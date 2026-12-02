@@ -53,3 +53,13 @@ export async function loadExampleCaseload() {
   revalidatePath("/app", "layout");
   redirect("/app");
 }
+
+/** Deletes every person that came from the example caseload (their documents, dates and e-mails cascade). */
+export async function removeExampleData() {
+  const { supabase } = await requireUser();
+  const { data } = await supabase.from("documents").select("ward_id").eq("source", "example");
+  const ids = [...new Set((data ?? []).map((d) => d.ward_id).filter(Boolean))] as string[];
+  for (let i = 0; i < ids.length; i += 50) await supabase.from("wards").delete().in("id", ids.slice(i, i + 50));
+  revalidatePath("/app", "layout");
+  redirect("/app");
+}

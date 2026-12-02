@@ -57,7 +57,7 @@ export function DocList({ docs, wardNames, empty = "No documents yet." }: { docs
                 {d.sender ? ` · ${d.sender}` : ""}
                 {wardNames && d.ward_id ? ` · ${wardNames[d.ward_id]}` : ""}
               </span>
-              {d.summary && <span className="block text-[13px] text-ink-soft mt-1 line-clamp-2">{d.summary}</span>}
+              {d.summary && <span className="text-[13px] text-ink-soft mt-1 line-clamp-2">{d.summary}</span>}
             </span>
           </Link>
         </li>

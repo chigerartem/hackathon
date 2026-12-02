@@ -55,7 +55,7 @@ wards = []
 for g in picked:
     wid = g["ward_id"]
     docs = q("""select * from documents where ward_id = ? and doc_type not in ('Cover sheet') order by date desc""", wid)
-    docs = [d for d in docs if d["doc_type"] != "Case notes"][: MAX_DOCS - 1] + [d for d in docs if d["doc_type"] == "Case notes"][:1]
+    docs = [d for d in docs if d["doc_type"] != "Case notes"][:MAX_DOCS]
     out_docs = []
     for d in docs:
         text, summary = body_and_summary(d["path"])
@@ -77,7 +77,7 @@ for g in picked:
         return None
 
     events = []
-    for t in q("select * from tasks where ward_id = ? and status = 'open' order by due_date limit ?", wid, MAX_EVENTS):
+    for t in q("select * from tasks where ward_id = ? and status = 'open' and due_date >= '2026-06-01' order by due_date limit ?", wid, MAX_EVENTS):
         events.append({"title": t["title"].replace("OVERDUE: ", ""), "due_date": t["due_date"], "kind": "renewal" if t["category"] == "Benefits" else "deadline",
                        "description": f"{t['category']} · priority {t['priority']}", "is_hard_deadline": t["category"] in ("Court", "Benefits"), "doc_key": link(t["title"])})
     for a in q("select * from appointments where ward_id = ? and status = 'planned' order by date limit 4", wid):

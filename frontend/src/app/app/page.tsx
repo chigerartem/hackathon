@@ -4,7 +4,7 @@ import DropZone from "@/components/drop-zone";
 import { DocList, EventList, Section } from "@/components/lists";
 import { today, isoInDays } from "@/lib/format";
 import type { DocumentRow, EventRow } from "@/lib/types";
-import { loadExampleCaseload } from "@/app/actions/example";
+import { loadExampleCaseload, removeExampleData } from "@/app/actions/example";
 
 export const instant = false;
 export const metadata = { title: "Overview · Rhein-Hilfe Desk" };
@@ -15,10 +15,11 @@ export default async function Overview() {
   const [{ data: wards }, { data: events }, { data: docs }, { count: unassigned }, { data: profile }] = await Promise.all([
     supabase.from("wards").select("id, first_name, last_name"),
     supabase.from("events").select("*").eq("status", "open").lte("due_date", horizon).order("due_date").limit(40),
-    supabase.from("documents").select("*").order("created_at", { ascending: false }).limit(8),
+    supabase.from("documents").select("*").order("created_at", { ascending: false }).order("document_date", { ascending: false, nullsFirst: false }).limit(8),
     supabase.from("documents").select("id", { count: "exact", head: true }).is("ward_id", null),
     supabase.from("profiles").select("full_name").eq("id", user.id).single(),
   ]);
+  const { count: exampleDocs } = await supabase.from("documents").select("id", { count: "exact", head: true }).eq("source", "example");
   const names = Object.fromEntries((wards ?? []).map((w) => [w.id, `${w.first_name} ${w.last_name}`]));
   const t = today();
   const ev = (events ?? []) as EventRow[];
@@ -85,6 +86,12 @@ export default async function Overview() {
           <DocList docs={(docs ?? []) as DocumentRow[]} wardNames={names} />
         </Section>
       </div>
+      {exampleDocs ? (
+        <form action={removeExampleData} className="mt-16 border-t border-rule pt-4 text-[13px] text-ink-faint">
+          This desk contains example data from the synthetic dataset.{" "}
+          <button className="text-brick hover:text-brick-deep underline underline-offset-4 cursor-pointer">Remove example data</button>
+        </form>
+      ) : null}
     </main>
   );
 }
