@@ -1,0 +1,470 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0143",
+    "salutation": "Ms",
+    "first_name": "Elena",
+    "last_name": "Plath",
+    "birth_name": "",
+    "birth_date": "2005-01-19",
+    "place_of_birth": "Seelow",
+    "age": 21,
+    "gender": "female",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Birgid-Freudenberger-Ring 8-4",
+    "postcode": "51373",
+    "city": "Leverkusen",
+    "registered_since": "2023-01-19",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 214 723423",
+    "health_insurance": "IKK classic",
+    "insurance_number": "S120704696",
+    "pension_insurance_number": "55 190105 P 304",
+    "tax_id": "42 912 278 105",
+    "id_card_number": "LY3592222",
+    "id_card_valid_until": "2031-06-25",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Often does not open mail – mail is redirected to the office.",
+    "wishes": "Wants to work again (supported employment).",
+    "profile": "psychiatric",
+    "date_of_death": "2026-04-13"
+  },
+  "guardianship": {
+    "id": "BTG-0143",
+    "ward_id": "BTR-0143",
+    "court_id": "CRT-03",
+    "case_number": "44 XVII 271/20",
+    "judge": "Trude Budig",
+    "rechtspfleger": "Zeljko Bohnbach",
+    "start_date": "2020-02-07",
+    "last_decision": "2020-02-07",
+    "review_due": "2027-02-07",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B",
+      "W"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-005",
+    "status": "closed",
+    "end_date": "2026-04-13",
+    "end_reason": "Death of the ward",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0143",
+        "guardianship_id": "BTG-0143",
+        "staff_id": "STF-005",
+        "from": "2020-02-07",
+        "to": "2026-04-13",
+        "court_decision": "2020-02-07"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0219",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE76862460623570203946",
+      "holder": "Elena Plath",
+      "opened": "2018-04-09",
+      "opening_balance": 1029.74,
+      "opening_balance_date": "2025-01-01",
+      "balance": 361.08,
+      "balance_date": "2026-04-13",
+      "online_banking_by_guardian": true,
+      "closed": "2026-04-13"
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0286",
+      "type": "Current account",
+      "description": "Commerzbank, DE76862460623570203946",
+      "value_at_start": 1029.74,
+      "value_current": 361.08,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-04-13",
+      "account_id": "KTO-0219"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0726",
+      "type": "Full disability pension (Rente wegen voller Erwerbsminderung)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1084.77,
+      "approved_from": "2009-03-30",
+      "approved_until": "",
+      "status": "ended (case closed)",
+      "file_number": "67446/698D",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0727",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Leverkusen – Amt für Soziales",
+      "amount_monthly": 61.34,
+      "approved_from": "2025-01-01",
+      "approved_until": "2025-12-31",
+      "status": "expired",
+      "file_number": "34677/232D",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0728",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Leverkusen – Amt für Soziales",
+      "amount_monthly": 61.34,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "ended (case closed)",
+      "file_number": "23555/225A",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0729",
+      "type": "Broadcasting fee exemption (Rundfunkbeitragsbefreiung)",
+      "provider": "ARD ZDF Deutschlandradio Beitragsservice",
+      "amount_monthly": null,
+      "approved_from": "2026-04-01",
+      "approved_until": "2027-03-31",
+      "status": "ended (case closed)",
+      "file_number": "36935/621H",
+      "notes": ""
+    },
+    {
+      "id": "LST-0730",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "IKK classic",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "79919/670B",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "debts": [
+    {
+      "id": "SCH-0079",
+      "creditor": "Credita Forderungsmanagement GmbH",
+      "kind": "Debt collection",
+      "original_amount": 620.33,
+      "open_amount": 293.6,
+      "monthly_rate": 30.0,
+      "status": "Instalment plan",
+      "since": "2023-01-13",
+      "file_reference": "Ref. 6041688"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0433",
+      "icd10": "F33.2",
+      "description": "Recurrent depressive disorder, current episode severe",
+      "kind": "Primary diagnosis",
+      "since": "2023-01-19",
+      "treated_by": "Praxis Dr. med. Reiner Kallert"
+    },
+    {
+      "id": "DIA-0434",
+      "icd10": "E66.90",
+      "description": "Obesity",
+      "kind": "Secondary diagnosis",
+      "since": "2023-01-19",
+      "treated_by": "Praxis Dr. med. Urban Eimer"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0402",
+      "drug": "Sertraline",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "F33.2",
+      "prescribed_by": "Praxis Dr. med. Reiner Kallert",
+      "since": "2025-03-26",
+      "administered_by": "relatives",
+      "notes": ""
+    },
+    {
+      "id": "MED-0403",
+      "drug": "Mirtazapine",
+      "dose": "15 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F33.2",
+      "prescribed_by": "Praxis Dr. med. Reiner Kallert",
+      "since": "2025-03-28",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1346",
+      "guardianship_id": "BTG-0143",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-18",
+      "status": "approved",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1347",
+      "guardianship_id": "BTG-0143",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-06",
+      "status": "approved",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1348",
+      "guardianship_id": "BTG-0143",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-16",
+      "status": "approved",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1349",
+      "guardianship_id": "BTG-0143",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-26",
+      "status": "court query",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1350",
+      "guardianship_id": "BTG-0143",
+      "type": "Final report (Schlussbericht, § 1872 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-04-13",
+      "due_date": "2026-05-25",
+      "submitted": "",
+      "status": "overdue",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1351",
+      "guardianship_id": "BTG-0143",
+      "type": "Final accounts (Schlussrechnung, § 1872 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-04-13",
+      "due_date": "2026-05-25",
+      "submitted": "2026-05-26",
+      "status": "approved",
+      "prepared_by": "STF-005"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0830",
+      "role": "GP",
+      "name": "Praxis Dr. med. Urban Eimer",
+      "relation": "",
+      "organization_id": "ORG-0065",
+      "phone": "+49 214 6650190",
+      "email": "praxis@praxis-dr-med-urban-eimer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0831",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Reiner Kallert",
+      "relation": "",
+      "organization_id": "ORG-0073",
+      "phone": "+49 228 9892396",
+      "email": "praxis@praxis-dr-med-reiner-kallert.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0832",
+      "role": "Relative",
+      "name": "Filiz Plath",
+      "relation": "Mother",
+      "organization_id": "",
+      "phone": "",
+      "email": "filiz.plath@example.org",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-0833",
+      "role": "Relative",
+      "name": "Mattias Löwer",
+      "relation": "Brother",
+      "organization_id": "",
+      "phone": "",
+      "email": "",
+      "emergency_contact": false,
+      "notes": "lives abroad"
+    },
+    {
+      "id": "KON-0834",
+      "role": "Relative",
+      "name": "Heidelinde Baum",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 214 6785756",
+      "email": "heidelinde.baum@example.org",
+      "emergency_contact": false,
+      "notes": "lives abroad"
+    },
+    {
+      "id": "KON-0835",
+      "role": "Benefits caseworker",
+      "name": "Jessica Schmiedecke (Stadt Leverkusen – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0020",
+      "phone": "+49 214 2841438",
+      "email": "j.schmiedecke@stadt-leverkusen-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0836",
+      "role": "Landlord",
+      "name": "Hans-Erich Gotthard (private landlord)",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 214 4372546",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00853",
+      "guardianship_id": "BTG-0143",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-15",
+      "status": "paid",
+      "paid_date": "2025-05-12",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00854",
+      "guardianship_id": "BTG-0143",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-16",
+      "status": "paid",
+      "paid_date": "2025-08-06",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00855",
+      "guardianship_id": "BTG-0143",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-08",
+      "status": "paid",
+      "paid_date": "2025-10-30",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00856",
+      "guardianship_id": "BTG-0143",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-09",
+      "status": "paid",
+      "paid_date": "2026-01-28",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00857",
+      "guardianship_id": "BTG-0143",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-15",
+      "status": "paid",
+      "paid_date": "2026-06-05",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00858",
+      "guardianship_id": "BTG-0143",
+      "period_from": "2026-04-01",
+      "period_to": "2026-04-13",
+      "months": 0.43,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 120.9,
+      "submitted": "2026-04-27",
+      "status": "paid",
+      "paid_date": "2026-06-17",
+      "amount_paid": 120.9,
+      "guardian_id": "STF-005"
+    }
+  ],
+  "activity_summary": {
+    "count": 38,
+    "home_visits": 2
+  }
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08">
+ <BkToCstmrStmt>
+  <GrpHdr><MsgId>STMT202610500717</MsgId><CreDtTm>2026-11-01T06:00:00</CreDtTm></GrpHdr>
+  <Stmt>
+   <Id>STMT202610500717</Id><ElctrncSeqNb>10</ElctrncSeqNb><CreDtTm>2026-11-01T06:00:00</CreDtTm>
+   <FrToDt><FrDtTm>2026-10-01T00:00:00</FrDtTm><ToDtTm>2026-10-31T23:59:59</ToDtTm></FrToDt>
+   <Acct><Id><IBAN>DE45808671488530500717</IBAN></Id><Ccy>EUR</Ccy><Ownr><Nm>Antonius Killer</Nm></Ownr><Svcr><FinInstnId><BICFI>COKSDE33XXX</BICFI><Nm>Kreissparkasse Köln</Nm></FinInstnId></Svcr></Acct>
+      <Bal><Tp><CdOrPrtry><Cd>OPBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">3248.52</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-10-01</Dt></Dt></Bal>
+      <Bal><Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">3378.27</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-10-31</Dt></Dt></Bal>
+      <Ntry><NtryRef>TRX-046017</NtryRef><Amt Ccy="EUR">152.01</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-10-05</Dt></BookgDt><ValDt><Dt>2026-10-05</Dt></ValDt><BkTxCd><Prtry><Cd>Standing order</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Wohnstift Rheinaue</Nm></Cdtr><CdtrAcct><Id><IBAN>DE42613479200739985985</IBAN></Id></CdtrAcct></RltdPties><RmtInf><Ustrd>Personal allowance (Barbetrag) 10/2026 Antonius Killer</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-046018</NtryRef><Amt Ccy="EUR">1564.72</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-10-05</Dt></BookgDt><ValDt><Dt>2026-10-05</Dt></ValDt><BkTxCd><Prtry><Cd>Direct debit</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Wohnstift Rheinaue</Nm></Cdtr><CdtrAcct><Id><IBAN>DE42613479200739985985</IBAN></Id></CdtrAcct></RltdPties><RmtInf><Ustrd>Care home fee, own contribution 10/2026</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-046019</NtryRef><Amt Ccy="EUR">37.00</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-10-12</Dt></BookgDt><ValDt><Dt>2026-10-12</Dt></ValDt><BkTxCd><Prtry><Cd>Direct debit</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Friseursalon im Haus</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Hairdresser</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-046020</NtryRef><Amt Ccy="EUR">1000.85</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-10-30</Dt></BookgDt><ValDt><Dt>2026-10-30</Dt></ValDt><BkTxCd><Prtry><Cd>Credit transfer</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Dbtr><Nm>Deutsche Rentenversicherung Rheinland</Nm></Dbtr></RltdPties><RmtInf><Ustrd>Old-age pension (Altersrente) 11/2026 pension no. 36 240431 K 676</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-046021</NtryRef><Amt Ccy="EUR">882.63</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-10-30</Dt></BookgDt><ValDt><Dt>2026-10-30</Dt></ValDt><BkTxCd><Prtry><Cd>Credit transfer</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Dbtr><Nm>Deutsche Rentenversicherung Rheinland</Nm></Dbtr></RltdPties><RmtInf><Ustrd>Survivor's pension (Witwen-/Witwerrente) 11/2026 pension no. 36 240431 K 676</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+  </Stmt>
+ </BkToCstmrStmt>
+</Document>

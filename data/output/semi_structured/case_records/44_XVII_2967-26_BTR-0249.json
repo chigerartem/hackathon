@@ -1,0 +1,617 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0249",
+    "salutation": "Ms",
+    "first_name": "Charlotte",
+    "last_name": "Bolzmann",
+    "birth_name": "",
+    "birth_date": "1947-06-29",
+    "place_of_birth": "Aachen",
+    "age": 79,
+    "gender": "female",
+    "marital_status": "widowed",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Protestant",
+    "street": "auch Schlauchinstr. 8867",
+    "postcode": "51375",
+    "city": "Leverkusen",
+    "registered_since": "2026-03-20",
+    "residence_type": "Nursing home (Pflegeheim)",
+    "facility_id": "ORG-0100",
+    "phone": "+49 228 9259060",
+    "health_insurance": "Techniker Krankenkasse",
+    "insurance_number": "L829052941",
+    "pension_insurance_number": "66 290647 B 334",
+    "tax_id": "48 875 760 713",
+    "id_card_number": "L65091823",
+    "id_card_valid_until": "2030-11-11",
+    "pflegegrad": 5,
+    "gdb": 100,
+    "merkzeichen": [
+      "G"
+    ],
+    "aids": [
+      "Shower chair",
+      "Rollator",
+      "Glasses"
+    ],
+    "advance_directive": true,
+    "communication_notes": "Usually no longer recognises the guardian; involve the key nurse.",
+    "wishes": "Values the Sunday service in the home.",
+    "profile": "senior_dementia",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0249",
+    "ward_id": "BTR-0249",
+    "court_id": "CRT-03",
+    "case_number": "44 XVII 2967/26",
+    "judge": "Polina Rosenow",
+    "rechtspfleger": "Zofia Wesack",
+    "start_date": "2026-07-14",
+    "last_decision": "2026-07-14",
+    "review_due": "2033-07-14",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Dealings with care facilities (Heim- und Wohnvertragsangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "H",
+      "P"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-009",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0290",
+        "guardianship_id": "BTG-0249",
+        "staff_id": "STF-009",
+        "from": "2026-07-14",
+        "to": "",
+        "court_decision": "2026-07-14"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0399",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE68652515798574781009",
+      "holder": "Charlotte Bolzmann",
+      "opened": "1999-07-26",
+      "opening_balance": 1931.71,
+      "opening_balance_date": "2026-07-14",
+      "balance": 4541.82,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0400",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE61259587160809721812",
+      "holder": "Charlotte Bolzmann",
+      "opened": "2017-01-14",
+      "opening_balance": 8646.16,
+      "opening_balance_date": "2026-07-14",
+      "balance": 8646.16,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0536",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE68652515798574781009",
+      "value_at_start": 1931.71,
+      "value_current": 4541.82,
+      "valuation_date_start": "2026-07-14",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0399"
+    },
+    {
+      "id": "VRM-0537",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Sparkasse KölnBonn, DE61259587160809721812",
+      "value_at_start": 8646.16,
+      "value_current": 8646.16,
+      "valuation_date_start": "2026-07-14",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0400"
+    },
+    {
+      "id": "VRM-0538",
+      "type": "Funeral provision (Bestattungsvorsorge)",
+      "description": "Trust agreement with Bestattungshaus Rheinfrieden (protected asset)",
+      "value_at_start": 3882.58,
+      "value_current": 3882.58,
+      "valuation_date_start": "2026-07-14",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    },
+    {
+      "id": "VRM-0539",
+      "type": "Personal allowance account (Verwahrgeld)",
+      "description": "Held by Altenzentrum Lindenhof",
+      "value_at_start": 37.87,
+      "value_current": 344.51,
+      "valuation_date_start": "2026-07-14",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1310",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1994.12,
+      "approved_from": "2009-01-15",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "78622/632B",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-1311",
+      "type": "Care level 5 (Pflegegrad 5)",
+      "provider": "Techniker Krankenkasse – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2025-02-01",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "86648/392C",
+      "notes": "full inpatient care"
+    },
+    {
+      "id": "LST-1312",
+      "type": "Long-term care assistance (Hilfe zur Pflege, SGB XII)",
+      "provider": "Stadt Leverkusen – Amt für Soziales",
+      "amount_monthly": 1455.1,
+      "approved_from": "2026-06-01",
+      "approved_until": "2027-05-31",
+      "status": "approved",
+      "file_number": "55563/909A",
+      "notes": "paid directly to the care home"
+    },
+    {
+      "id": "LST-1313",
+      "type": "Severe disability pass, degree of disability 100, marks G",
+      "provider": "Stadt Leverkusen – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2020-01-11",
+      "approved_until": "2027-08-17",
+      "status": "valid",
+      "file_number": "81579/894H",
+      "notes": ""
+    },
+    {
+      "id": "LST-1314",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "Techniker Krankenkasse",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "57351/524F",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0766",
+      "icd10": "F03",
+      "description": "Unspecified dementia",
+      "kind": "Primary diagnosis",
+      "since": "2008-11-10",
+      "treated_by": "Praxis Dr. med. Vittorio Thies"
+    },
+    {
+      "id": "DIA-0767",
+      "icd10": "M17.1",
+      "description": "Primary bilateral gonarthrosis",
+      "kind": "Secondary diagnosis",
+      "since": "2012-01-13",
+      "treated_by": "Praxis Dr. med. Aleksandr Linke"
+    },
+    {
+      "id": "DIA-0768",
+      "icd10": "H91.9",
+      "description": "Hearing loss, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2007-09-08",
+      "treated_by": "Praxis Dr. med. Urban Eimer"
+    },
+    {
+      "id": "DIA-0769",
+      "icd10": "J44.99",
+      "description": "Chronic obstructive pulmonary disease",
+      "kind": "Secondary diagnosis",
+      "since": "2016-06-04",
+      "treated_by": "Praxis Dr. med. Nick Reichmann"
+    },
+    {
+      "id": "DIA-0770",
+      "icd10": "E78.0",
+      "description": "Pure hypercholesterolaemia",
+      "kind": "Secondary diagnosis",
+      "since": "2011-06-25",
+      "treated_by": "Praxis Dr. med. Urban Eimer"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0731",
+      "drug": "Melperone",
+      "dose": "25 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F03",
+      "prescribed_by": "Praxis Dr. med. Vittorio Thies",
+      "since": "2022-12-28",
+      "administered_by": "care home staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0732",
+      "drug": "Metamizole",
+      "dose": "500 mg",
+      "schedule": "as needed, max. 4x daily",
+      "indication_icd10": "M17.1",
+      "prescribed_by": "Praxis Dr. med. Aleksandr Linke",
+      "since": "2020-06-13",
+      "administered_by": "care home staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0733",
+      "drug": "Tiotropium (inhaled)",
+      "dose": "18 µg",
+      "schedule": "1-0-0",
+      "indication_icd10": "J44.99",
+      "prescribed_by": "Praxis Dr. med. Nick Reichmann",
+      "since": "2026-10-20",
+      "administered_by": "care home staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0734",
+      "drug": "Atorvastatin",
+      "dose": "20 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "E78.0",
+      "prescribed_by": "Praxis Dr. med. Urban Eimer",
+      "since": "2014-10-31",
+      "administered_by": "care home staff",
+      "notes": ""
+    }
+  ],
+  "court_approvals": [
+    {
+      "id": "GEN-0048",
+      "guardianship_id": "BTG-0249",
+      "type": "Approval of measures restricting liberty (§ 1831 Abs. 4 BGB): bed rails and sensor mat",
+      "decided": "2026-09-05",
+      "valid_until": "2028-09-05",
+      "status": "in force",
+      "related_record": ""
+    },
+    {
+      "id": "GEN-0049",
+      "guardianship_id": "BTG-0249",
+      "type": "Approval of termination of the ward's tenancy (§ 1833 BGB)",
+      "decided": "2026-09-28",
+      "valid_until": "",
+      "status": "granted",
+      "related_record": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1960",
+      "guardianship_id": "BTG-0249",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2026-07-14",
+      "period_to": "2026-07-14",
+      "due_date": "2026-10-12",
+      "submitted": "2026-10-09",
+      "status": "submitted",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1961",
+      "guardianship_id": "BTG-0249",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2026-07-14",
+      "period_to": "2026-07-14",
+      "due_date": "2026-10-12",
+      "submitted": "2026-09-14",
+      "status": "court query",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1962",
+      "guardianship_id": "BTG-0249",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-07-14",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1963",
+      "guardianship_id": "BTG-0249",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-07-14",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1485",
+      "role": "GP",
+      "name": "Praxis Dr. med. Urban Eimer",
+      "relation": "",
+      "organization_id": "ORG-0065",
+      "phone": "+49 214 6650190",
+      "email": "praxis@praxis-dr-med-urban-eimer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1486",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Vittorio Thies",
+      "relation": "",
+      "organization_id": "ORG-0079",
+      "phone": "+49 214 2746552",
+      "email": "praxis@praxis-dr-med-vittorio-thies.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1487",
+      "role": "Specialist (Orthopaedics)",
+      "name": "Praxis Dr. med. Aleksandr Linke",
+      "relation": "",
+      "organization_id": "ORG-0084",
+      "phone": "+49 228 4528914",
+      "email": "praxis@praxis-dr-med-aleksandr-linke.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1488",
+      "role": "Specialist (Internal medicine)",
+      "name": "Praxis Dr. med. Nick Reichmann",
+      "relation": "",
+      "organization_id": "ORG-0083",
+      "phone": "+49 228 3633779",
+      "email": "praxis@praxis-dr-med-nick-reichmann.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1489",
+      "role": "Facility / key worker",
+      "name": "Klaus Peter Meyer (Altenzentrum Lindenhof)",
+      "relation": "",
+      "organization_id": "ORG-0100",
+      "phone": "+49 214 8646409",
+      "email": "kontakt@altenzentrum-lindenhof.example",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1572",
+      "staff_id": "STF-009",
+      "date": "2027-02-19",
+      "time": "15:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Urban Eimer",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1573",
+      "staff_id": "STF-009",
+      "date": "2026-12-03",
+      "time": "15:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Urban Eimer",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1574",
+      "staff_id": "STF-009",
+      "date": "2026-10-21",
+      "time": "13:30",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Vittorio Thies",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1575",
+      "staff_id": "STF-009",
+      "date": "2027-02-01",
+      "time": "15:00",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Vittorio Thies",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1576",
+      "staff_id": "STF-009",
+      "date": "2027-02-08",
+      "time": "09:45",
+      "type": "Specialist appointment (Orthopaedics)",
+      "location": "Praxis Dr. med. Aleksandr Linke",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1577",
+      "staff_id": "STF-009",
+      "date": "2026-11-09",
+      "time": "15:45",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Nick Reichmann",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1578",
+      "staff_id": "STF-009",
+      "date": "2026-09-07",
+      "time": "15:00",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Nick Reichmann",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1579",
+      "staff_id": "STF-009",
+      "date": "2026-10-12",
+      "time": "08:45",
+      "type": "Home visit by guardian",
+      "location": "auch Schlauchinstr. 8867, Leverkusen",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1580",
+      "staff_id": "STF-009",
+      "date": "2027-02-15",
+      "time": "14:45",
+      "type": "Home visit by guardian",
+      "location": "auch Schlauchinstr. 8867, Leverkusen",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1581",
+      "staff_id": "STF-009",
+      "date": "2027-02-26",
+      "time": "11:30",
+      "type": "Home visit by guardian",
+      "location": "auch Schlauchinstr. 8867, Leverkusen",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0886",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0249",
+      "title": "Answer court query on asset inventory 2026",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0887",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0249",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0888",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0249",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0889",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0249",
+      "title": "Talk to GP about medication",
+      "category": "Other",
+      "due_date": "2026-11-04",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01543",
+      "guardianship_id": "BTG-0249",
+      "period_from": "2026-07-14",
+      "period_to": "2026-09-30",
+      "months": 2.58,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1003.87,
+      "submitted": "2026-10-19",
+      "status": "paid",
+      "paid_date": "2026-11-09",
+      "amount_paid": 1003.87,
+      "guardian_id": "STF-009"
+    }
+  ],
+  "activity_summary": {
+    "count": 11,
+    "home_visits": 1
+  }
+}

@@ -1,0 +1,502 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0008",
+    "salutation": "Mr",
+    "first_name": "Artur",
+    "last_name": "Heydrich",
+    "birth_name": "",
+    "birth_date": "1982-08-23",
+    "place_of_birth": "Leverkusen",
+    "age": 44,
+    "gender": "male",
+    "marital_status": "divorced",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Protestant",
+    "street": "c/o emergency shelter, Gottlieb-Misicher-Straße 9/4",
+    "postcode": "51024",
+    "city": "Köln",
+    "registered_since": "2024-11-28",
+    "residence_type": "Homeless – emergency shelter (Notunterkunft)",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "AOK Rheinland/Hamburg",
+    "insurance_number": "W428993166",
+    "pension_insurance_number": "47 230882 H 769",
+    "tax_id": "61 528 926 340",
+    "id_card_number": "LY6189630",
+    "id_card_valid_until": "2034-02-21",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "In a crisis, contact via the social psychiatric service.",
+    "wishes": "Wants to work again (supported employment).",
+    "profile": "psychiatric",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0008",
+    "ward_id": "BTR-0008",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 709/25",
+    "judge": "Ansgar Davids",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2025-11-30",
+    "last_decision": "2025-11-30",
+    "review_due": "2032-11-30",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Decisions on placement and measures depriving liberty (Unterbringung, § 1831 BGB)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B",
+      "U"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-002",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0008",
+        "guardianship_id": "BTG-0008",
+        "staff_id": "STF-002",
+        "from": "2025-11-30",
+        "to": "",
+        "court_decision": "2025-11-30"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0013",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE67841043233045607582",
+      "holder": "Artur Heydrich",
+      "opened": "2016-03-24",
+      "opening_balance": 2113.97,
+      "opening_balance_date": "2025-11-30",
+      "balance": 4213.53,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0014",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE77622857336432215734",
+      "holder": "Artur Heydrich",
+      "opened": "2019-07-14",
+      "opening_balance": 288.04,
+      "opening_balance_date": "2025-11-30",
+      "balance": 2422.56,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0016",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE67841043233045607582",
+      "value_at_start": 2113.97,
+      "value_current": 4213.53,
+      "valuation_date_start": "2025-11-30",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0013"
+    },
+    {
+      "id": "VRM-0017",
+      "type": "Savings book (Sparbuch)",
+      "description": "Sparkasse KölnBonn, DE77622857336432215734",
+      "value_at_start": 288.04,
+      "value_current": 2422.56,
+      "valuation_date_start": "2025-11-30",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0014"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0032",
+      "type": "Full disability pension (Rente wegen voller Erwerbsminderung)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1084.21,
+      "approved_from": "2013-01-20",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "80157/933G",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    }
+  ],
+  "debts": [
+    {
+      "id": "SCH-0007",
+      "creditor": "Versandhaus Weststern GmbH",
+      "kind": "Mail-order purchase",
+      "original_amount": 1328.54,
+      "open_amount": 965.22,
+      "monthly_rate": 20.0,
+      "status": "Instalment plan",
+      "since": "2024-12-12",
+      "file_reference": "Cust. no. 7403706"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0024",
+      "icd10": "F20.0",
+      "description": "Paranoid schizophrenia",
+      "kind": "Primary diagnosis",
+      "since": "2015-08-27",
+      "treated_by": "Praxis Dr. med. Jutta Wähner"
+    },
+    {
+      "id": "DIA-0025",
+      "icd10": "F17.2",
+      "description": "Tobacco dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2011-06-29",
+      "treated_by": "Praxis Dr. med. Nina Bohnbach"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0021",
+      "drug": "Olanzapine",
+      "dose": "10 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F20.0",
+      "prescribed_by": "Praxis Dr. med. Jutta Wähner",
+      "since": "2016-10-19",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0004",
+      "clinic_id": "ORG-0118",
+      "clinic": "Fachklinik für Psychiatrie und Psychotherapie Am Waldrand",
+      "department": "General psychiatry",
+      "admission": "2026-03-30",
+      "discharge": "2026-04-28",
+      "reason": "Acute exacerbation of the underlying psychiatric illness",
+      "legal_basis": "voluntary"
+    },
+    {
+      "id": "KH-0005",
+      "clinic_id": "ORG-0118",
+      "clinic": "Fachklinik für Psychiatrie und Psychotherapie Am Waldrand",
+      "department": "General psychiatry",
+      "admission": "2025-12-07",
+      "discharge": "2026-01-24",
+      "reason": "Acute exacerbation of the underlying psychiatric illness",
+      "legal_basis": "voluntary"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0591",
+      "guardianship_id": "BTG-0008",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2025-11-30",
+      "period_to": "2025-11-30",
+      "due_date": "2026-02-28",
+      "submitted": "2026-02-08",
+      "status": "court query",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0592",
+      "guardianship_id": "BTG-0008",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2025-11-30",
+      "period_to": "2025-11-30",
+      "due_date": "2026-02-28",
+      "submitted": "2026-02-08",
+      "status": "approved",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0593",
+      "guardianship_id": "BTG-0008",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-11-30",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-19",
+      "status": "approved",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0594",
+      "guardianship_id": "BTG-0008",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-11-30",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-05",
+      "status": "approved",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0595",
+      "guardianship_id": "BTG-0008",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0596",
+      "guardianship_id": "BTG-0008",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-002"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0035",
+      "role": "GP",
+      "name": "Praxis Dr. med. Nina Bohnbach",
+      "relation": "",
+      "organization_id": "ORG-0052",
+      "phone": "+49 221 3941005",
+      "email": "praxis@praxis-dr-med-nina-bohnbach.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0036",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Jutta Wähner",
+      "relation": "",
+      "organization_id": "ORG-0072",
+      "phone": "+49 160 78701200",
+      "email": "praxis@praxis-dr-med-jutta-wahner.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0037",
+      "role": "Relative",
+      "name": "Sigurd Heydrich",
+      "relation": "Father",
+      "organization_id": "",
+      "phone": "+49 221 4431763",
+      "email": "sigurd.heydrich@example.org",
+      "emergency_contact": true,
+      "notes": "visits weekly"
+    },
+    {
+      "id": "KON-0038",
+      "role": "Social psychiatric service",
+      "name": "Zeki auch Schlauchin (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0047",
+      "staff_id": "STF-002",
+      "date": "2026-12-09",
+      "time": "12:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Nina Bohnbach",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0048",
+      "staff_id": "STF-002",
+      "date": "2026-12-17",
+      "time": "16:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Nina Bohnbach",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0049",
+      "staff_id": "STF-002",
+      "date": "2027-01-08",
+      "time": "12:45",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Jutta Wähner",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0050",
+      "staff_id": "STF-002",
+      "date": "2026-09-09",
+      "time": "13:15",
+      "type": "Home visit by guardian",
+      "location": "c/o emergency shelter, Gottlieb-Misicher-Straße 9/4, Köln",
+      "guardian_attends": true,
+      "status": "no-show",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0030",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0008",
+      "title": "Answer court query on initial report 2025",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0031",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0008",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0032",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0008",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0033",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0008",
+      "title": "Plan home visit",
+      "category": "Other",
+      "due_date": "2026-11-19",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0034",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0008",
+      "title": "Talk to GP about medication",
+      "category": "Other",
+      "due_date": "2026-11-14",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00042",
+      "guardianship_id": "BTG-0008",
+      "period_from": "2025-11-30",
+      "period_to": "2025-12-31",
+      "months": 1.03,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 549.73,
+      "submitted": "2026-01-09",
+      "status": "paid",
+      "paid_date": "2026-03-20",
+      "amount_paid": 549.73,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00043",
+      "guardianship_id": "BTG-0008",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1334.0,
+      "submitted": "2026-04-16",
+      "status": "paid",
+      "paid_date": "2026-05-29",
+      "amount_paid": 1334.0,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00044",
+      "guardianship_id": "BTG-0008",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1111.0,
+      "submitted": "2026-07-24",
+      "status": "paid",
+      "paid_date": "2026-08-25",
+      "amount_paid": 1111.0,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00045",
+      "guardianship_id": "BTG-0008",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1065.0,
+      "submitted": "2026-10-22",
+      "status": "paid",
+      "paid_date": "2026-11-24",
+      "amount_paid": 1065.0,
+      "guardian_id": "STF-002"
+    }
+  ],
+  "activity_summary": {
+    "count": 24,
+    "home_visits": 8
+  }
+}

@@ -1,0 +1,551 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0246",
+    "salutation": "Mr",
+    "first_name": "Angelo",
+    "last_name": "Adolph",
+    "birth_name": "",
+    "birth_date": "1990-09-10",
+    "place_of_birth": "Düsseldorf",
+    "age": 36,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Orthodox",
+    "street": "Höfigplatz 892",
+    "postcode": "53126",
+    "city": "Bonn",
+    "registered_since": "2009-04-12",
+    "residence_type": "Living with relatives",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "AOK Rheinland/Hamburg",
+    "insurance_number": "M873437900",
+    "pension_insurance_number": "18 100990 A 827",
+    "tax_id": "77 568 301 269",
+    "id_card_number": "LX6139817",
+    "id_card_valid_until": "2029-02-17",
+    "pflegegrad": 0,
+    "gdb": 80,
+    "merkzeichen": [
+      "G",
+      "H"
+    ],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Use plain language (Leichte Sprache).",
+    "wishes": "Wants to keep working in the workshop.",
+    "profile": "intellectual_disability",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0246",
+    "ward_id": "BTR-0246",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 700/13",
+    "judge": "Rolf-Dieter Heuser",
+    "rechtspfleger": "Sigrid Rosenow",
+    "start_date": "2013-03-21",
+    "last_decision": "2020-02-03",
+    "review_due": "2027-02-03",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Determination of residence (Aufenthaltsbestimmung)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B",
+      "A"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-009",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0287",
+        "guardianship_id": "BTG-0246",
+        "staff_id": "STF-009",
+        "from": "2013-03-21",
+        "to": "",
+        "court_decision": "2013-03-21"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0394",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE78236637222070274032",
+      "holder": "Angelo Adolph",
+      "opened": "2014-09-01",
+      "opening_balance": 1839.0,
+      "opening_balance_date": "2025-01-01",
+      "balance": 3652.14,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0395",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE33602904961735377511",
+      "holder": "Angelo Adolph",
+      "opened": "2012-04-23",
+      "opening_balance": 4886.78,
+      "opening_balance_date": "2025-01-01",
+      "balance": 4923.43,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0529",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE78236637222070274032",
+      "value_at_start": 1839.0,
+      "value_current": 3652.14,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0394"
+    },
+    {
+      "id": "VRM-0530",
+      "type": "Savings book (Sparbuch)",
+      "description": "Sparkasse KölnBonn, DE33602904961735377511",
+      "value_at_start": 4886.78,
+      "value_current": 4923.43,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0395"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1292",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Bonn – Amt für Soziales",
+      "amount_monthly": 722.51,
+      "approved_from": "2024-04-01",
+      "approved_until": "2025-03-31",
+      "status": "expired – renewed",
+      "file_number": "57190/137B",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1293",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Bonn – Amt für Soziales",
+      "amount_monthly": 722.51,
+      "approved_from": "2025-04-01",
+      "approved_until": "2026-03-31",
+      "status": "expired – renewed",
+      "file_number": "86365/394E",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1294",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Bonn – Amt für Soziales",
+      "amount_monthly": 722.51,
+      "approved_from": "2026-04-01",
+      "approved_until": "2027-03-31",
+      "status": "approved",
+      "file_number": "22589/901C",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1295",
+      "type": "Severe disability pass, degree of disability 80, marks G H",
+      "provider": "Stadt Bonn – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2026-02-06",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "54866/219D",
+      "notes": ""
+    },
+    {
+      "id": "LST-1296",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "AOK Rheinland/Hamburg",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "74915/455G",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0759",
+      "icd10": "F70.1",
+      "description": "Mild intellectual disability with significant behavioural impairment",
+      "kind": "Primary diagnosis",
+      "since": "1993-09-10",
+      "treated_by": "Praxis Dr. med. Reiner Kallert"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0723",
+      "drug": "Risperidone",
+      "dose": "1 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F70.1",
+      "prescribed_by": "Praxis Dr. med. Reiner Kallert",
+      "since": "2025-04-14",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1942",
+      "guardianship_id": "BTG-0246",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-04-13",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1943",
+      "guardianship_id": "BTG-0246",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-05-19",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1944",
+      "guardianship_id": "BTG-0246",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-03-31",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1945",
+      "guardianship_id": "BTG-0246",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-05-12",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1946",
+      "guardianship_id": "BTG-0246",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1947",
+      "guardianship_id": "BTG-0246",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1468",
+      "role": "GP",
+      "name": "Praxis Dr. med. Stephanie Renner",
+      "relation": "",
+      "organization_id": "ORG-0056",
+      "phone": "+49 228 1682524",
+      "email": "praxis@praxis-dr-med-stephanie-renner.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1469",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Reiner Kallert",
+      "relation": "",
+      "organization_id": "ORG-0073",
+      "phone": "+49 228 9892396",
+      "email": "praxis@praxis-dr-med-reiner-kallert.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1470",
+      "role": "Relative",
+      "name": "Elisa Adolph",
+      "relation": "Mother",
+      "organization_id": "",
+      "phone": "+49 170 53070356",
+      "email": "",
+      "emergency_contact": true,
+      "notes": "ward lives with this relative"
+    },
+    {
+      "id": "KON-1471",
+      "role": "Benefits caseworker",
+      "name": "Swen Schulz (Stadt Bonn – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0011",
+      "phone": "+49 228 4537923",
+      "email": "s.schulz@stadt-bonn-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1472",
+      "role": "Social psychiatric service",
+      "name": "Stefan Kusch (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1551",
+      "staff_id": "STF-009",
+      "date": "2026-11-18",
+      "time": "09:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Stephanie Renner",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1552",
+      "staff_id": "STF-009",
+      "date": "2026-12-21",
+      "time": "16:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Stephanie Renner",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1553",
+      "staff_id": "STF-009",
+      "date": "2027-03-02",
+      "time": "14:15",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Reiner Kallert",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1554",
+      "staff_id": "STF-009",
+      "date": "2026-11-30",
+      "time": "09:45",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Reiner Kallert",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1555",
+      "staff_id": "STF-009",
+      "date": "2027-01-13",
+      "time": "10:00",
+      "type": "Court hearing on extension of guardianship",
+      "location": "Amtsgericht Bonn – Betreuungsgericht",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1556",
+      "staff_id": "STF-009",
+      "date": "2027-02-04",
+      "time": "12:15",
+      "type": "Home visit by guardian",
+      "location": "Höfigplatz 892, Bonn",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1557",
+      "staff_id": "STF-009",
+      "date": "2027-02-09",
+      "time": "12:30",
+      "type": "Home visit by guardian",
+      "location": "Höfigplatz 892, Bonn",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0880",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0246",
+      "title": "Prepare statement on extension of the guardianship",
+      "category": "Court",
+      "due_date": "2026-12-05",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01524",
+      "guardianship_id": "BTG-0246",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-14",
+      "status": "paid (reduced by court)",
+      "paid_date": "2025-05-16",
+      "amount_paid": 510.31,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01525",
+      "guardianship_id": "BTG-0246",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-09",
+      "status": "paid",
+      "paid_date": "2025-09-18",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01526",
+      "guardianship_id": "BTG-0246",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-15",
+      "status": "paid",
+      "paid_date": "2025-12-24",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01527",
+      "guardianship_id": "BTG-0246",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-19",
+      "status": "paid",
+      "paid_date": "2026-02-20",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01528",
+      "guardianship_id": "BTG-0246",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-27",
+      "status": "paid",
+      "paid_date": "2026-06-03",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01529",
+      "guardianship_id": "BTG-0246",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-20",
+      "status": "paid",
+      "paid_date": "2026-10-02",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01530",
+      "guardianship_id": "BTG-0246",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-19",
+      "status": "paid",
+      "paid_date": "2026-11-20",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    }
+  ],
+  "activity_summary": {
+    "count": 46,
+    "home_visits": 9
+  }
+}

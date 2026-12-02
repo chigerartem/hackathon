@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08">
+ <BkToCstmrStmt>
+  <GrpHdr><MsgId>STMT202608632156</MsgId><CreDtTm>2026-09-01T06:00:00</CreDtTm></GrpHdr>
+  <Stmt>
+   <Id>STMT202608632156</Id><ElctrncSeqNb>8</ElctrncSeqNb><CreDtTm>2026-09-01T06:00:00</CreDtTm>
+   <FrToDt><FrDtTm>2026-08-01T00:00:00</FrDtTm><ToDtTm>2026-08-31T23:59:59</ToDtTm></FrToDt>
+   <Acct><Id><IBAN>DE12298593121090632156</IBAN></Id><Ccy>EUR</Ccy><Ownr><Nm>Aysel Atzler</Nm></Ownr><Svcr><FinInstnId><BICFI>COKSDE33XXX</BICFI><Nm>Kreissparkasse Köln</Nm></FinInstnId></Svcr></Acct>
+      <Bal><Tp><CdOrPrtry><Cd>OPBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">6423.21</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-08-01</Dt></Dt></Bal>
+      <Bal><Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">6699.24</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-08-31</Dt></Dt></Bal>
+      <Ntry><NtryRef>TRX-029327</NtryRef><Amt Ccy="EUR">72.12</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-08-05</Dt></BookgDt><ValDt><Dt>2026-08-05</Dt></ValDt><BkTxCd><Prtry><Cd>Credit transfer</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Takko Fashion</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Personal needs (approved by guardian)</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-029328</NtryRef><Amt Ccy="EUR">152.01</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-08-05</Dt></BookgDt><ValDt><Dt>2026-08-05</Dt></ValDt><BkTxCd><Prtry><Cd>Standing order</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Pflegeheim Kastanienhof</Nm></Cdtr><CdtrAcct><Id><IBAN>DE74622728940004123145</IBAN></Id></CdtrAcct></RltdPties><RmtInf><Ustrd>Personal allowance (Barbetrag) 08/2026 Aysel Atzler</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-029329</NtryRef><Amt Ccy="EUR">2438.18</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-08-05</Dt></BookgDt><ValDt><Dt>2026-08-05</Dt></ValDt><BkTxCd><Prtry><Cd>Direct debit</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Pflegeheim Kastanienhof</Nm></Cdtr><CdtrAcct><Id><IBAN>DE74622728940004123145</IBAN></Id></CdtrAcct></RltdPties><RmtInf><Ustrd>Care home fee, own contribution 08/2026</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-029330</NtryRef><Amt Ccy="EUR">36.01</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-08-21</Dt></BookgDt><ValDt><Dt>2026-08-21</Dt></ValDt><BkTxCd><Prtry><Cd>Direct debit</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Friseursalon im Haus</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Hairdresser</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-029331</NtryRef><Amt Ccy="EUR">2142.54</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-08-31</Dt></BookgDt><ValDt><Dt>2026-08-31</Dt></ValDt><BkTxCd><Prtry><Cd>Credit transfer</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Dbtr><Nm>Deutsche Rentenversicherung Rheinland</Nm></Dbtr></RltdPties><RmtInf><Ustrd>Old-age pension (Altersrente) 09/2026 pension no. 12 291041 A 566</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-029332</NtryRef><Amt Ccy="EUR">831.81</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-08-31</Dt></BookgDt><ValDt><Dt>2026-08-31</Dt></ValDt><BkTxCd><Prtry><Cd>Credit transfer</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Dbtr><Nm>Deutsche Rentenversicherung Rheinland</Nm></Dbtr></RltdPties><RmtInf><Ustrd>Survivor's pension (Witwen-/Witwerrente) 09/2026 pension no. 12 291041 A 566</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+  </Stmt>
+ </BkToCstmrStmt>
+</Document>

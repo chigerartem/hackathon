@@ -1,0 +1,680 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0188",
+    "salutation": "Mr",
+    "first_name": "Fritz",
+    "last_name": "Heß",
+    "birth_name": "",
+    "birth_date": "1938-01-10",
+    "place_of_birth": "Aachen",
+    "age": 88,
+    "gender": "male",
+    "marital_status": "widowed",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Kreuselweg 55/47",
+    "postcode": "53174",
+    "city": "Bonn",
+    "registered_since": "2023-01-07",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 228 9074312",
+    "health_insurance": "KKH Kaufmännische Krankenkasse",
+    "insurance_number": "B662878175",
+    "pension_insurance_number": "55 100138 H 555",
+    "tax_id": "28 943 436 932",
+    "id_card_number": "LK5543753",
+    "id_card_valid_until": "2032-04-18",
+    "pflegegrad": 2,
+    "gdb": 90,
+    "merkzeichen": [
+      "G"
+    ],
+    "aids": [
+      "Incontinence supplies",
+      "Wheelchair"
+    ],
+    "advance_directive": true,
+    "communication_notes": "Becomes restless in the evening; visit before 3 pm.",
+    "wishes": "Wishes regular visits from the family.",
+    "profile": "senior_dementia",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0188",
+    "ward_id": "BTR-0188",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 2363/23",
+    "judge": "Marie Beckmann",
+    "rechtspfleger": "Celal Hahn",
+    "start_date": "2023-08-29",
+    "last_decision": "2025-08-16",
+    "review_due": "2027-08-16",
+    "against_declared_will": true,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "W",
+      "P"
+    ],
+    "consent_reservation": "Consent reservation for asset management (Einwilligungsvorbehalt, § 1825 BGB)",
+    "current_guardian_id": "STF-008",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0229",
+        "guardianship_id": "BTG-0188",
+        "staff_id": "STF-008",
+        "from": "2023-08-29",
+        "to": "",
+        "court_decision": "2023-08-29"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0291",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE50354204881434581264",
+      "holder": "Fritz Heß",
+      "opened": "2021-02-28",
+      "opening_balance": 1145.51,
+      "opening_balance_date": "2025-01-01",
+      "balance": 3826.29,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0292",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE35539978811444894452",
+      "holder": "Fritz Heß",
+      "opened": "1999-03-31",
+      "opening_balance": 1313.48,
+      "opening_balance_date": "2025-01-01",
+      "balance": 1323.33,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0388",
+      "type": "Current account",
+      "description": "Kreissparkasse Köln, DE50354204881434581264",
+      "value_at_start": 1145.51,
+      "value_current": 3826.29,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0291"
+    },
+    {
+      "id": "VRM-0389",
+      "type": "Savings book (Sparbuch)",
+      "description": "Kreissparkasse Köln, DE35539978811444894452",
+      "value_at_start": 1313.48,
+      "value_current": 1323.33,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0292"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0980",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1101.01,
+      "approved_from": "2013-03-27",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "52208/449A",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0981",
+      "type": "Basic income support in old age (Grundsicherung im Alter, SGB XII)",
+      "provider": "Stadt Bonn – Amt für Soziales",
+      "amount_monthly": 231.67,
+      "approved_from": "2024-08-01",
+      "approved_until": "2025-07-31",
+      "status": "expired – renewed",
+      "file_number": "76369/271C",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0982",
+      "type": "Basic income support in old age (Grundsicherung im Alter, SGB XII)",
+      "provider": "Stadt Bonn – Amt für Soziales",
+      "amount_monthly": 231.67,
+      "approved_from": "2025-08-01",
+      "approved_until": "2026-07-31",
+      "status": "expired – renewed",
+      "file_number": "50733/189H",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0983",
+      "type": "Basic income support in old age (Grundsicherung im Alter, SGB XII)",
+      "provider": "Stadt Bonn – Amt für Soziales",
+      "amount_monthly": 231.67,
+      "approved_from": "2026-08-01",
+      "approved_until": "2027-07-31",
+      "status": "approved",
+      "file_number": "67120/753E",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0984",
+      "type": "Care level 2 (Pflegegrad 2)",
+      "provider": "KKH Kaufmännische Krankenkasse – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2024-04-29",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "43155/437F",
+      "notes": "care in kind via home care service"
+    },
+    {
+      "id": "LST-0985",
+      "type": "Severe disability pass, degree of disability 90, marks G",
+      "provider": "Stadt Bonn – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2017-01-26",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "35231/423G",
+      "notes": ""
+    },
+    {
+      "id": "LST-0986",
+      "type": "Broadcasting fee exemption (Rundfunkbeitragsbefreiung)",
+      "provider": "ARD ZDF Deutschlandradio Beitragsservice",
+      "amount_monthly": null,
+      "approved_from": "2026-10-01",
+      "approved_until": "2027-09-30",
+      "status": "approved",
+      "file_number": "18347/483A",
+      "notes": ""
+    },
+    {
+      "id": "LST-0987",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "KKH Kaufmännische Krankenkasse",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "60797/246G",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0571",
+      "icd10": "F03",
+      "description": "Unspecified dementia",
+      "kind": "Primary diagnosis",
+      "since": "2016-02-06",
+      "treated_by": "Praxis Dr. med. Jann Butte"
+    },
+    {
+      "id": "DIA-0572",
+      "icd10": "N39.48",
+      "description": "Other specified urinary incontinence",
+      "kind": "Secondary diagnosis",
+      "since": "2017-12-30",
+      "treated_by": "Praxis Dr. med. Mona Henschel"
+    },
+    {
+      "id": "DIA-0573",
+      "icd10": "E78.0",
+      "description": "Pure hypercholesterolaemia",
+      "kind": "Secondary diagnosis",
+      "since": "2004-08-13",
+      "treated_by": "Praxis Dr. med. Agatha Kuhl"
+    },
+    {
+      "id": "DIA-0574",
+      "icd10": "E11.90",
+      "description": "Type 2 diabetes mellitus without complications",
+      "kind": "Secondary diagnosis",
+      "since": "2020-02-10",
+      "treated_by": "Praxis Dr. med. Agatha Kuhl"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0533",
+      "drug": "Melperone",
+      "dose": "25 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F03",
+      "prescribed_by": "Praxis Dr. med. Jann Butte",
+      "since": "2018-05-18",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0534",
+      "drug": "Atorvastatin",
+      "dose": "20 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "E78.0",
+      "prescribed_by": "Praxis Dr. med. Agatha Kuhl",
+      "since": "2007-03-04",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0535",
+      "drug": "Metformin",
+      "dose": "1000 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "E11.90",
+      "prescribed_by": "Praxis Dr. med. Agatha Kuhl",
+      "since": "2021-07-25",
+      "administered_by": "home care service",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1614",
+      "guardianship_id": "BTG-0188",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-04-03",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1615",
+      "guardianship_id": "BTG-0188",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-04-26",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1616",
+      "guardianship_id": "BTG-0188",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-05-13",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1617",
+      "guardianship_id": "BTG-0188",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-04-11",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1618",
+      "guardianship_id": "BTG-0188",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1619",
+      "guardianship_id": "BTG-0188",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1120",
+      "role": "GP",
+      "name": "Praxis Dr. med. Agatha Kuhl",
+      "relation": "",
+      "organization_id": "ORG-0063",
+      "phone": "+49 152 32726318",
+      "email": "praxis@praxis-dr-med-agatha-kuhl.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1121",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Jann Butte",
+      "relation": "",
+      "organization_id": "ORG-0076",
+      "phone": "+49 228 1317071",
+      "email": "praxis@praxis-dr-med-jann-butte.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1122",
+      "role": "Specialist (Urology)",
+      "name": "Praxis Dr. med. Mona Henschel",
+      "relation": "",
+      "organization_id": "ORG-0086",
+      "phone": "+49 228 159486",
+      "email": "praxis@praxis-dr-med-mona-henschel.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1123",
+      "role": "Relative",
+      "name": "Kunigunde Heß",
+      "relation": "Son",
+      "organization_id": "",
+      "phone": "+49 228 4192129",
+      "email": "kunigunde.heß@example.org",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-1124",
+      "role": "Relative",
+      "name": "Klaus-Günter Dörr",
+      "relation": "Son",
+      "organization_id": "",
+      "phone": "+49 228 2403892",
+      "email": "klaus-günter.dörr@example.org",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1125",
+      "role": "Relative",
+      "name": "Czeslaw Heß",
+      "relation": "Son",
+      "organization_id": "",
+      "phone": "+49 228 9129903",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1126",
+      "role": "Home care service",
+      "name": "Ambulanter Pflegedienst Schenk",
+      "relation": "",
+      "organization_id": "ORG-0088",
+      "phone": "+49 228 9510455",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1127",
+      "role": "Benefits caseworker",
+      "name": "Ehrenfried Gehringer (Stadt Bonn – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0011",
+      "phone": "+49 228 4537923",
+      "email": "e.gehringer@stadt-bonn-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1128",
+      "role": "Landlord",
+      "name": "Franz-Peter Zahn (private landlord)",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 228 3767107",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1174",
+      "staff_id": "STF-008",
+      "date": "2026-11-02",
+      "time": "16:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Agatha Kuhl",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1175",
+      "staff_id": "STF-008",
+      "date": "2026-11-25",
+      "time": "15:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Agatha Kuhl",
+      "guardian_attends": false,
+      "status": "no-show",
+      "notes": ""
+    },
+    {
+      "id": "TER-1176",
+      "staff_id": "STF-008",
+      "date": "2026-12-31",
+      "time": "11:00",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Jann Butte",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1177",
+      "staff_id": "STF-008",
+      "date": "2027-02-22",
+      "time": "14:00",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Jann Butte",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1178",
+      "staff_id": "STF-008",
+      "date": "2027-01-25",
+      "time": "10:45",
+      "type": "Specialist appointment (Urology)",
+      "location": "Praxis Dr. med. Mona Henschel",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1179",
+      "staff_id": "STF-008",
+      "date": "2026-09-09",
+      "time": "08:00",
+      "type": "Home visit by guardian",
+      "location": "Kreuselweg 55/47, Bonn",
+      "guardian_attends": true,
+      "status": "cancelled",
+      "notes": ""
+    },
+    {
+      "id": "TER-1180",
+      "staff_id": "STF-008",
+      "date": "2026-12-23",
+      "time": "09:00",
+      "type": "Home visit by guardian",
+      "location": "Kreuselweg 55/47, Bonn",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0717",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0188",
+      "title": "Talk to GP about medication",
+      "category": "Other",
+      "due_date": "2026-11-06",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01157",
+      "guardianship_id": "BTG-0188",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 897.0,
+      "submitted": "2025-04-08",
+      "status": "paid",
+      "paid_date": "2025-05-12",
+      "amount_paid": 897.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01158",
+      "guardianship_id": "BTG-0188",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 897.0,
+      "submitted": "2025-07-23",
+      "status": "paid",
+      "paid_date": "2025-08-29",
+      "amount_paid": 897.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01159",
+      "guardianship_id": "BTG-0188",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 857.0,
+      "submitted": "2025-10-09",
+      "status": "paid",
+      "paid_date": "2025-12-09",
+      "amount_paid": 857.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01160",
+      "guardianship_id": "BTG-0188",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-26",
+      "status": "paid",
+      "paid_date": "2026-04-06",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01161",
+      "guardianship_id": "BTG-0188",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-20",
+      "status": "paid",
+      "paid_date": "2026-07-06",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01162",
+      "guardianship_id": "BTG-0188",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-23",
+      "status": "paid",
+      "paid_date": "2026-08-19",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01163",
+      "guardianship_id": "BTG-0188",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-19",
+      "status": "paid",
+      "paid_date": "2026-11-23",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    }
+  ],
+  "activity_summary": {
+    "count": 81,
+    "home_visits": 23
+  }
+}

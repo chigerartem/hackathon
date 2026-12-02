@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08">
+ <BkToCstmrStmt>
+  <GrpHdr><MsgId>STMT202610278442</MsgId><CreDtTm>2026-11-01T06:00:00</CreDtTm></GrpHdr>
+  <Stmt>
+   <Id>STMT202610278442</Id><ElctrncSeqNb>10</ElctrncSeqNb><CreDtTm>2026-11-01T06:00:00</CreDtTm>
+   <FrToDt><FrDtTm>2026-10-01T00:00:00</FrDtTm><ToDtTm>2026-10-31T23:59:59</ToDtTm></FrToDt>
+   <Acct><Id><IBAN>DE62423873257558278442</IBAN></Id><Ccy>EUR</Ccy><Ownr><Nm>Ottilie Segebahn</Nm></Ownr><Svcr><FinInstnId><BICFI>COKSDE33XXX</BICFI><Nm>Kreissparkasse Köln</Nm></FinInstnId></Svcr></Acct>
+      <Bal><Tp><CdOrPrtry><Cd>OPBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">2060.49</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-10-01</Dt></Dt></Bal>
+      <Bal><Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">3133.93</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-10-31</Dt></Dt></Bal>
+      <Ntry><NtryRef>TRX-020062</NtryRef><Amt Ccy="EUR">41.80</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-10-19</Dt></BookgDt><ValDt><Dt>2026-10-19</Dt></ValDt><BkTxCd><Prtry><Cd>Direct debit</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Friseursalon im Haus</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Hairdresser</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-020063</NtryRef><Amt Ccy="EUR">1115.24</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-10-30</Dt></BookgDt><ValDt><Dt>2026-10-30</Dt></ValDt><BkTxCd><Prtry><Cd>Credit transfer</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Dbtr><Nm>Deutsche Rentenversicherung Rheinland</Nm></Dbtr></RltdPties><RmtInf><Ustrd>Old-age pension (Altersrente) 11/2026 pension no. 74 080432 S 691</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+  </Stmt>
+ </BkToCstmrStmt>
+</Document>

@@ -1,0 +1,120 @@
+id,ward_id,clinic_id,clinic,department,admission,discharge,reason,legal_basis
+KH-0001,BTR-0002,ORG-0116,St.-Elisabeth-Krankenhaus,Cardiology,2026-09-08,2026-09-20,Hypertensive crisis,voluntary
+KH-0002,BTR-0002,ORG-0117,Evangelisches Klinikum Domblick,Trauma surgery,2026-02-15,2026-02-26,Fall with femoral neck fracture,voluntary
+KH-0003,BTR-0007,ORG-0119,Zentrum für seelische Gesundheit Rhein,General psychiatry,2026-03-11,2026-03-21,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0004,BTR-0008,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2026-03-30,2026-04-28,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0005,BTR-0008,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2025-12-07,2026-01-24,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0006,BTR-0014,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2025-08-03,2025-09-10,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0007,BTR-0014,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2025-03-25,2025-05-05,Acute exacerbation of the underlying psychiatric illness,PsychKG NRW (public-law placement)
+KH-0008,BTR-0017,ORG-0119,Zentrum für seelische Gesundheit Rhein,General psychiatry,2026-07-30,2026-09-01,Acute exacerbation of the underlying psychiatric illness,"§ 1831 Abs. 1 BGB (placement by guardian, court-approved)"
+KH-0009,BTR-0019,ORG-0116,St.-Elisabeth-Krankenhaus,Geriatrics,2025-12-07,2025-12-09,Dehydration,voluntary
+KH-0010,BTR-0021,ORG-0115,Klinikum Rheinufer,Trauma surgery,2025-10-24,2025-10-30,Fall with femoral neck fracture,voluntary
+KH-0011,BTR-0022,ORG-0116,St.-Elisabeth-Krankenhaus,Internal medicine,2026-11-01,2026-11-03,Pneumonia,voluntary
+KH-0012,BTR-0023,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,Addiction medicine,2025-03-26,2025-04-21,Qualified alcohol withdrawal treatment,PsychKG NRW (public-law placement)
+KH-0013,BTR-0024,ORG-0115,Klinikum Rheinufer,Neurology,2025-05-23,2025-06-08,Epileptic seizure,voluntary
+KH-0014,BTR-0034,ORG-0115,Klinikum Rheinufer,Internal medicine,2026-07-22,2026-08-09,Pneumonia,voluntary
+KH-0015,BTR-0040,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2025-08-04,2025-08-10,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0016,BTR-0044,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2025-05-28,2025-06-14,Acute exacerbation of the underlying psychiatric illness,"§ 1831 Abs. 1 BGB (placement by guardian, court-approved)"
+KH-0017,BTR-0044,ORG-0119,Zentrum für seelische Gesundheit Rhein,General psychiatry,2025-07-04,2025-08-28,Acute exacerbation of the underlying psychiatric illness,PsychKG NRW (public-law placement)
+KH-0018,BTR-0046,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,Addiction medicine,2025-03-09,2025-04-25,Qualified alcohol withdrawal treatment,voluntary
+KH-0019,BTR-0048,ORG-0119,Zentrum für seelische Gesundheit Rhein,Addiction medicine,2025-04-22,2025-05-15,Qualified alcohol withdrawal treatment,"§ 1831 Abs. 1 BGB (placement by guardian, court-approved)"
+KH-0020,BTR-0049,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2026-01-24,2026-03-10,Acute exacerbation of the underlying psychiatric illness,"§ 1831 Abs. 1 BGB (placement by guardian, court-approved)"
+KH-0021,BTR-0049,ORG-0119,Zentrum für seelische Gesundheit Rhein,General psychiatry,2025-12-31,2026-02-06,Acute exacerbation of the underlying psychiatric illness,"§ 1831 Abs. 1 BGB (placement by guardian, court-approved)"
+KH-0022,BTR-0051,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,Addiction medicine,2026-06-17,2026-08-08,Qualified alcohol withdrawal treatment,voluntary
+KH-0023,BTR-0055,ORG-0117,Evangelisches Klinikum Domblick,Internal medicine,2025-06-28,2025-07-13,Pneumonia,voluntary
+KH-0024,BTR-0056,ORG-0117,Evangelisches Klinikum Domblick,Geriatrics,2025-12-31,2026-01-03,Urinary tract infection with delirium,voluntary
+KH-0025,BTR-0060,ORG-0117,Evangelisches Klinikum Domblick,Cardiology,2025-03-05,2025-03-18,Hypertensive crisis,voluntary
+KH-0026,BTR-0061,ORG-0117,Evangelisches Klinikum Domblick,Geriatrics,2025-05-25,2025-06-04,Urinary tract infection with delirium,voluntary
+KH-0027,BTR-0061,ORG-0116,St.-Elisabeth-Krankenhaus,Cardiology,2026-03-08,2026-03-14,Hypertensive crisis,voluntary
+KH-0028,BTR-0066,ORG-0116,St.-Elisabeth-Krankenhaus,Neurology,2025-11-24,2025-12-08,Epileptic seizure,voluntary
+KH-0029,BTR-0070,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,Addiction medicine,2025-10-08,2025-12-06,Qualified alcohol withdrawal treatment,PsychKG NRW (public-law placement)
+KH-0030,BTR-0071,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2025-06-02,2025-07-12,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0031,BTR-0074,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2025-09-26,2025-11-13,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0032,BTR-0074,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2025-11-26,2025-12-13,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0033,BTR-0075,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2026-09-22,2026-10-31,Acute exacerbation of the underlying psychiatric illness,PsychKG NRW (public-law placement)
+KH-0034,BTR-0081,ORG-0119,Zentrum für seelische Gesundheit Rhein,General psychiatry,2026-10-15,2026-11-11,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0035,BTR-0081,ORG-0119,Zentrum für seelische Gesundheit Rhein,General psychiatry,2026-06-15,2026-07-13,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0036,BTR-0090,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2025-12-07,2026-01-07,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0037,BTR-0091,ORG-0116,St.-Elisabeth-Krankenhaus,Geriatrics,2026-04-27,2026-05-07,Dehydration,voluntary
+KH-0038,BTR-0091,ORG-0116,St.-Elisabeth-Krankenhaus,Internal medicine,2025-10-25,2025-11-05,Pneumonia,voluntary
+KH-0039,BTR-0093,ORG-0115,Klinikum Rheinufer,Trauma surgery,2026-11-24,,Fall with femoral neck fracture,voluntary
+KH-0040,BTR-0094,ORG-0119,Zentrum für seelische Gesundheit Rhein,General psychiatry,2025-08-02,2025-08-09,Acute exacerbation of the underlying psychiatric illness,PsychKG NRW (public-law placement)
+KH-0041,BTR-0094,ORG-0119,Zentrum für seelische Gesundheit Rhein,General psychiatry,2026-06-22,2026-08-13,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0042,BTR-0095,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2026-05-02,2026-06-17,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0043,BTR-0095,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2025-08-21,2025-09-17,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0044,BTR-0097,ORG-0119,Zentrum für seelische Gesundheit Rhein,General psychiatry,2026-11-08,,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0045,BTR-0097,ORG-0119,Zentrum für seelische Gesundheit Rhein,General psychiatry,2025-03-14,2025-04-12,Acute exacerbation of the underlying psychiatric illness,"§ 1831 Abs. 1 BGB (placement by guardian, court-approved)"
+KH-0046,BTR-0099,ORG-0116,St.-Elisabeth-Krankenhaus,Cardiology,2026-07-07,2026-07-23,Hypertensive crisis,voluntary
+KH-0047,BTR-0099,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,Addiction medicine,2026-09-05,2026-10-12,Qualified alcohol withdrawal treatment,voluntary
+KH-0048,BTR-0102,ORG-0119,Zentrum für seelische Gesundheit Rhein,Addiction medicine,2025-07-24,2025-09-11,Qualified alcohol withdrawal treatment,voluntary
+KH-0049,BTR-0104,ORG-0119,Zentrum für seelische Gesundheit Rhein,Addiction medicine,2026-06-12,2026-08-08,Qualified alcohol withdrawal treatment,"§ 1831 Abs. 1 BGB (placement by guardian, court-approved)"
+KH-0050,BTR-0106,ORG-0119,Zentrum für seelische Gesundheit Rhein,General psychiatry,2026-05-30,2026-06-22,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0051,BTR-0110,ORG-0116,St.-Elisabeth-Krankenhaus,Internal medicine,2026-02-24,2026-03-06,Pneumonia,voluntary
+KH-0052,BTR-0118,ORG-0119,Zentrum für seelische Gesundheit Rhein,General psychiatry,2026-01-26,2026-02-05,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0053,BTR-0119,ORG-0119,Zentrum für seelische Gesundheit Rhein,Addiction medicine,2025-10-05,2025-10-17,Qualified alcohol withdrawal treatment,"§ 1831 Abs. 1 BGB (placement by guardian, court-approved)"
+KH-0054,BTR-0125,ORG-0116,St.-Elisabeth-Krankenhaus,Neurology,2026-02-11,2026-02-23,Epileptic seizure,voluntary
+KH-0055,BTR-0125,ORG-0116,St.-Elisabeth-Krankenhaus,Cardiology,2025-04-07,2025-04-16,Hypertensive crisis,voluntary
+KH-0056,BTR-0131,ORG-0116,St.-Elisabeth-Krankenhaus,Internal medicine,2025-10-07,2025-10-11,Pneumonia,voluntary
+KH-0057,BTR-0134,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2025-03-02,2025-03-24,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0058,BTR-0137,ORG-0117,Evangelisches Klinikum Domblick,Neurology,2026-08-20,2026-08-23,Epileptic seizure,voluntary
+KH-0059,BTR-0137,ORG-0116,St.-Elisabeth-Krankenhaus,Neurology,2026-10-09,2026-10-22,Epileptic seizure,voluntary
+KH-0060,BTR-0138,ORG-0115,Klinikum Rheinufer,Internal medicine,2025-10-15,2025-10-18,Pneumonia,voluntary
+KH-0061,BTR-0138,ORG-0115,Klinikum Rheinufer,Cardiology,2026-01-30,2026-02-16,Hypertensive crisis,voluntary
+KH-0062,BTR-0139,ORG-0119,Zentrum für seelische Gesundheit Rhein,General psychiatry,2026-09-07,2026-09-13,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0063,BTR-0139,ORG-0119,Zentrum für seelische Gesundheit Rhein,General psychiatry,2026-05-28,2026-07-20,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0064,BTR-0145,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2025-06-26,2025-07-11,Acute exacerbation of the underlying psychiatric illness,"§ 1831 Abs. 1 BGB (placement by guardian, court-approved)"
+KH-0065,BTR-0147,ORG-0117,Evangelisches Klinikum Domblick,Geriatrics,2025-07-05,2025-07-07,Urinary tract infection with delirium,voluntary
+KH-0066,BTR-0148,ORG-0116,St.-Elisabeth-Krankenhaus,Cardiology,2026-04-12,2026-04-18,Hypertensive crisis,voluntary
+KH-0067,BTR-0149,ORG-0116,St.-Elisabeth-Krankenhaus,Cardiology,2026-04-15,2026-04-25,Hypertensive crisis,voluntary
+KH-0068,BTR-0150,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2026-02-16,2026-03-04,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0069,BTR-0155,ORG-0117,Evangelisches Klinikum Domblick,Trauma surgery,2025-10-21,2025-11-03,Fall with femoral neck fracture,voluntary
+KH-0070,BTR-0157,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2026-06-28,2026-07-04,Acute exacerbation of the underlying psychiatric illness,PsychKG NRW (public-law placement)
+KH-0071,BTR-0158,ORG-0115,Klinikum Rheinufer,Geriatrics,2026-09-30,2026-10-05,Dehydration,voluntary
+KH-0072,BTR-0160,ORG-0116,St.-Elisabeth-Krankenhaus,Trauma surgery,2025-09-02,2025-09-07,Fall with femoral neck fracture,voluntary
+KH-0073,BTR-0163,ORG-0117,Evangelisches Klinikum Domblick,Internal medicine,2025-03-23,2025-03-28,Pneumonia,voluntary
+KH-0074,BTR-0164,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,Addiction medicine,2025-06-06,2025-06-23,Qualified alcohol withdrawal treatment,"§ 1831 Abs. 1 BGB (placement by guardian, court-approved)"
+KH-0075,BTR-0166,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2025-09-20,2025-10-18,Acute exacerbation of the underlying psychiatric illness,"§ 1831 Abs. 1 BGB (placement by guardian, court-approved)"
+KH-0076,BTR-0169,ORG-0117,Evangelisches Klinikum Domblick,Neurology,2026-06-14,2026-06-27,Epileptic seizure,voluntary
+KH-0077,BTR-0170,ORG-0115,Klinikum Rheinufer,Cardiology,2025-09-15,2025-10-03,Hypertensive crisis,voluntary
+KH-0078,BTR-0170,ORG-0115,Klinikum Rheinufer,Geriatrics,2025-03-15,2025-03-28,Urinary tract infection with delirium,voluntary
+KH-0079,BTR-0171,ORG-0115,Klinikum Rheinufer,Internal medicine,2025-07-21,2025-07-23,Pneumonia,voluntary
+KH-0080,BTR-0184,ORG-0119,Zentrum für seelische Gesundheit Rhein,Addiction medicine,2025-07-29,2025-09-11,Qualified alcohol withdrawal treatment,voluntary
+KH-0081,BTR-0195,ORG-0117,Evangelisches Klinikum Domblick,Neurology,2025-10-26,2025-10-30,Epileptic seizure,voluntary
+KH-0082,BTR-0198,ORG-0115,Klinikum Rheinufer,Neurology,2025-05-21,2025-05-24,Epileptic seizure,voluntary
+KH-0083,BTR-0198,ORG-0116,St.-Elisabeth-Krankenhaus,Geriatrics,2026-04-08,2026-04-23,Urinary tract infection with delirium,voluntary
+KH-0084,BTR-0200,ORG-0119,Zentrum für seelische Gesundheit Rhein,General psychiatry,2026-05-04,2026-05-21,Acute exacerbation of the underlying psychiatric illness,PsychKG NRW (public-law placement)
+KH-0085,BTR-0207,ORG-0115,Klinikum Rheinufer,Internal medicine,2025-07-22,2025-08-02,Pneumonia,voluntary
+KH-0086,BTR-0207,ORG-0116,St.-Elisabeth-Krankenhaus,Trauma surgery,2025-01-03,2025-01-14,Fall with femoral neck fracture,voluntary
+KH-0087,BTR-0208,ORG-0115,Klinikum Rheinufer,Internal medicine,2026-08-19,2026-08-27,Pneumonia,voluntary
+KH-0088,BTR-0211,ORG-0119,Zentrum für seelische Gesundheit Rhein,General psychiatry,2026-08-12,2026-10-09,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0089,BTR-0211,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2026-09-13,2026-11-02,Acute exacerbation of the underlying psychiatric illness,PsychKG NRW (public-law placement)
+KH-0090,BTR-0214,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2026-02-16,2026-04-02,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0091,BTR-0220,ORG-0116,St.-Elisabeth-Krankenhaus,Geriatrics,2026-11-04,2026-11-14,Dehydration,voluntary
+KH-0092,BTR-0221,ORG-0116,St.-Elisabeth-Krankenhaus,Trauma surgery,2025-10-15,2025-10-25,Fall with femoral neck fracture,voluntary
+KH-0093,BTR-0223,ORG-0115,Klinikum Rheinufer,Cardiology,2025-11-05,2025-11-22,Hypertensive crisis,voluntary
+KH-0094,BTR-0223,ORG-0117,Evangelisches Klinikum Domblick,Trauma surgery,2025-02-10,2025-02-27,Fall with femoral neck fracture,voluntary
+KH-0095,BTR-0225,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2026-02-04,2026-02-20,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0096,BTR-0230,ORG-0115,Klinikum Rheinufer,Geriatrics,2025-11-20,2025-11-24,Urinary tract infection with delirium,voluntary
+KH-0097,BTR-0230,ORG-0116,St.-Elisabeth-Krankenhaus,Neurology,2026-05-26,2026-06-04,Epileptic seizure,voluntary
+KH-0098,BTR-0236,ORG-0117,Evangelisches Klinikum Domblick,Geriatrics,2025-09-10,2025-09-27,Dehydration,voluntary
+KH-0099,BTR-0240,ORG-0115,Klinikum Rheinufer,Geriatrics,2026-01-16,2026-01-28,Urinary tract infection with delirium,voluntary
+KH-0100,BTR-0241,ORG-0115,Klinikum Rheinufer,Cardiology,2026-09-21,2026-10-02,Hypertensive crisis,voluntary
+KH-0101,BTR-0242,ORG-0115,Klinikum Rheinufer,Cardiology,2025-01-29,2025-02-07,Hypertensive crisis,voluntary
+KH-0102,BTR-0242,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2026-11-18,,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0103,BTR-0244,ORG-0119,Zentrum für seelische Gesundheit Rhein,Addiction medicine,2025-02-05,2025-02-11,Qualified alcohol withdrawal treatment,"§ 1831 Abs. 1 BGB (placement by guardian, court-approved)"
+KH-0104,BTR-0245,ORG-0116,St.-Elisabeth-Krankenhaus,Internal medicine,2026-09-01,2026-09-10,Pneumonia,voluntary
+KH-0105,BTR-0247,ORG-0116,St.-Elisabeth-Krankenhaus,Geriatrics,2025-10-02,2025-10-16,Urinary tract infection with delirium,voluntary
+KH-0106,BTR-0251,ORG-0119,Zentrum für seelische Gesundheit Rhein,General psychiatry,2026-08-14,2026-09-24,Acute exacerbation of the underlying psychiatric illness,voluntary
+KH-0107,BTR-0252,ORG-0117,Evangelisches Klinikum Domblick,Cardiology,2025-10-31,2025-11-16,Hypertensive crisis,voluntary
+KH-0108,BTR-0252,ORG-0117,Evangelisches Klinikum Domblick,Internal medicine,2025-08-27,2025-08-31,Pneumonia,voluntary
+KH-0109,BTR-0253,ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,General psychiatry,2026-06-24,2026-08-16,Acute exacerbation of the underlying psychiatric illness,PsychKG NRW (public-law placement)
+KH-0110,BTR-0255,ORG-0116,St.-Elisabeth-Krankenhaus,Internal medicine,2026-07-27,2026-08-07,Pneumonia,voluntary
+KH-0111,BTR-0255,ORG-0115,Klinikum Rheinufer,Internal medicine,2025-05-03,2025-05-13,Pneumonia,voluntary
+KH-0112,BTR-0256,ORG-0115,Klinikum Rheinufer,Geriatrics,2026-01-22,2026-01-25,Dehydration,voluntary
+KH-0113,BTR-0257,ORG-0116,St.-Elisabeth-Krankenhaus,Geriatrics,2026-01-20,2026-02-01,Urinary tract infection with delirium,voluntary
+KH-0114,BTR-0258,ORG-0115,Klinikum Rheinufer,Cardiology,2026-04-15,2026-04-28,Hypertensive crisis,voluntary
+KH-0115,BTR-0258,ORG-0116,St.-Elisabeth-Krankenhaus,Trauma surgery,2026-08-24,2026-09-10,Fall with femoral neck fracture,voluntary
+KH-0116,BTR-0260,ORG-0117,Evangelisches Klinikum Domblick,Geriatrics,2025-07-21,2025-07-30,Dehydration,voluntary
+KH-0117,BTR-0260,ORG-0117,Evangelisches Klinikum Domblick,Internal medicine,2025-03-14,2025-03-24,Pneumonia,voluntary
+KH-0118,BTR-0261,ORG-0115,Klinikum Rheinufer,Trauma surgery,2025-02-19,2025-03-05,Fall with femoral neck fracture,voluntary
+KH-0119,BTR-0267,ORG-0115,Klinikum Rheinufer,Neurology,2026-09-24,2026-10-08,Epileptic seizure,voluntary

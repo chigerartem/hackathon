@@ -1,0 +1,596 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0093",
+    "salutation": "Ms",
+    "first_name": "Ottilie",
+    "last_name": "Segebahn",
+    "birth_name": "Vollbrecht",
+    "birth_date": "1932-04-08",
+    "place_of_birth": "Kleve",
+    "age": 94,
+    "gender": "female",
+    "marital_status": "widowed",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "none",
+    "street": "Strohstr. 44-50",
+    "postcode": "50928",
+    "city": "Köln",
+    "registered_since": "2025-09-13",
+    "residence_type": "Nursing home (Pflegeheim)",
+    "facility_id": "ORG-0104",
+    "phone": "",
+    "health_insurance": "Techniker Krankenkasse",
+    "insurance_number": "B338108562",
+    "pension_insurance_number": "74 080432 S 691",
+    "tax_id": "36 411 592 534",
+    "id_card_number": "LR5697820",
+    "id_card_valid_until": "2033-08-24",
+    "pflegegrad": 5,
+    "gdb": 100,
+    "merkzeichen": [
+      "B"
+    ],
+    "aids": [
+      "Incontinence supplies",
+      "Shower chair",
+      "Care bed"
+    ],
+    "advance_directive": true,
+    "communication_notes": "Usually no longer recognises the guardian; involve the key nurse.",
+    "wishes": "Wishes regular visits from the family.",
+    "profile": "senior_dementia",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0093",
+    "ward_id": "BTR-0093",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 2037/26",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Alwine Schleich",
+    "start_date": "2026-10-14",
+    "last_decision": "2026-10-14",
+    "review_due": "2033-10-14",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Dealings with care facilities (Heim- und Wohnvertragsangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "H",
+      "P"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-004",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0093",
+        "guardianship_id": "BTG-0093",
+        "staff_id": "STF-004",
+        "from": "2026-10-14",
+        "to": "",
+        "court_decision": "2026-10-14"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0140",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE62423873257558278442",
+      "holder": "Ottilie Segebahn",
+      "opened": "2000-06-19",
+      "opening_balance": 2060.49,
+      "opening_balance_date": "2026-10-14",
+      "balance": 3205.84,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0141",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE31280329361674118175",
+      "holder": "Ottilie Segebahn",
+      "opened": "2004-06-25",
+      "opening_balance": 3877.68,
+      "opening_balance_date": "2026-10-14",
+      "balance": 3877.68,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0180",
+      "type": "Current account",
+      "description": "Kreissparkasse Köln, DE62423873257558278442",
+      "value_at_start": 2060.49,
+      "value_current": 3205.84,
+      "valuation_date_start": "2026-10-14",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0140"
+    },
+    {
+      "id": "VRM-0181",
+      "type": "Savings book (Sparbuch)",
+      "description": "Kreissparkasse Köln, DE31280329361674118175",
+      "value_at_start": 3877.68,
+      "value_current": 3877.68,
+      "valuation_date_start": "2026-10-14",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0141"
+    },
+    {
+      "id": "VRM-0182",
+      "type": "Funeral provision (Bestattungsvorsorge)",
+      "description": "Trust agreement with Bestattungshaus Rheinfrieden (protected asset)",
+      "value_at_start": 6584.04,
+      "value_current": 6584.04,
+      "valuation_date_start": "2026-10-14",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    },
+    {
+      "id": "VRM-0183",
+      "type": "Personal allowance account (Verwahrgeld)",
+      "description": "Held by Pflegeheim Kastanienhof",
+      "value_at_start": 349.04,
+      "value_current": 230.85,
+      "valuation_date_start": "2026-10-14",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0460",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1115.24,
+      "approved_from": "2011-08-31",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "89648/877B",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0461",
+      "type": "Care level 5 (Pflegegrad 5)",
+      "provider": "Techniker Krankenkasse – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2022-04-22",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "19211/328A",
+      "notes": "full inpatient care"
+    },
+    {
+      "id": "LST-0462",
+      "type": "Long-term care assistance (Hilfe zur Pflege, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 1914.08,
+      "approved_from": "2026-02-01",
+      "approved_until": "2027-01-31",
+      "status": "approved",
+      "file_number": "37218/248B",
+      "notes": "paid directly to the care home"
+    },
+    {
+      "id": "LST-0463",
+      "type": "Severe disability pass, degree of disability 100, marks B",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2026-07-05",
+      "approved_until": "2027-06-04",
+      "status": "valid",
+      "file_number": "65939/203H",
+      "notes": ""
+    },
+    {
+      "id": "LST-0464",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "Techniker Krankenkasse",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "64995/242F",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0264",
+      "icd10": "G30.1",
+      "description": "Alzheimer's disease with late onset",
+      "kind": "Primary diagnosis",
+      "since": "2011-03-15",
+      "treated_by": "Praxis Dr. med. Hans-Walter Bärer"
+    },
+    {
+      "id": "DIA-0265",
+      "icd10": "M17.1",
+      "description": "Primary bilateral gonarthrosis",
+      "kind": "Secondary diagnosis",
+      "since": "2008-07-22",
+      "treated_by": "Praxis Dr. med. Jasmin Preiß"
+    },
+    {
+      "id": "DIA-0266",
+      "icd10": "J44.99",
+      "description": "Chronic obstructive pulmonary disease",
+      "kind": "Secondary diagnosis",
+      "since": "2011-09-20",
+      "treated_by": "Praxis Dr. med. Leonore Fröhlich"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0244",
+      "drug": "Donepezil",
+      "dose": "10 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "G30.1",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2026-06-05",
+      "administered_by": "care home staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0245",
+      "drug": "Memantine",
+      "dose": "20 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "G30.1",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2013-06-10",
+      "administered_by": "care home staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0246",
+      "drug": "Metamizole",
+      "dose": "500 mg",
+      "schedule": "as needed, max. 4x daily",
+      "indication_icd10": "M17.1",
+      "prescribed_by": "Praxis Dr. med. Jasmin Preiß",
+      "since": "2026-05-09",
+      "administered_by": "care home staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0247",
+      "drug": "Tiotropium (inhaled)",
+      "dose": "18 µg",
+      "schedule": "1-0-0",
+      "indication_icd10": "J44.99",
+      "prescribed_by": "Praxis Dr. med. Leonore Fröhlich",
+      "since": "2013-10-30",
+      "administered_by": "care home staff",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0039",
+      "clinic_id": "ORG-0115",
+      "clinic": "Klinikum Rheinufer",
+      "department": "Trauma surgery",
+      "admission": "2026-11-24",
+      "discharge": "",
+      "reason": "Fall with femoral neck fracture",
+      "legal_basis": "voluntary"
+    }
+  ],
+  "court_approvals": [
+    {
+      "id": "GEN-0014",
+      "guardianship_id": "BTG-0093",
+      "type": "Approval of measures restricting liberty (§ 1831 Abs. 4 BGB): lap belt in wheelchair",
+      "decided": "2026-10-15",
+      "valid_until": "2028-10-15",
+      "status": "in force",
+      "related_record": ""
+    },
+    {
+      "id": "GEN-0015",
+      "guardianship_id": "BTG-0093",
+      "type": "Approval of termination of the ward's tenancy (§ 1833 BGB)",
+      "decided": "2026-10-14",
+      "valid_until": "",
+      "status": "granted",
+      "related_record": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1071",
+      "guardianship_id": "BTG-0093",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2026-10-14",
+      "period_to": "2026-10-14",
+      "due_date": "2027-01-12",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1072",
+      "guardianship_id": "BTG-0093",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2026-10-14",
+      "period_to": "2026-10-14",
+      "due_date": "2027-01-12",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1073",
+      "guardianship_id": "BTG-0093",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-10-14",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1074",
+      "guardianship_id": "BTG-0093",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-10-14",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0514",
+      "role": "GP",
+      "name": "Praxis Dr. med. Telse Baum",
+      "relation": "",
+      "organization_id": "ORG-0053",
+      "phone": "+49 152 70008866",
+      "email": "praxis@praxis-dr-med-telse-baum.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0515",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Hans-Walter Bärer",
+      "relation": "",
+      "organization_id": "ORG-0078",
+      "phone": "+49 221 5955396",
+      "email": "praxis@praxis-dr-med-hans-walter-barer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0516",
+      "role": "Specialist (Orthopaedics)",
+      "name": "Praxis Dr. med. Jasmin Preiß",
+      "relation": "",
+      "organization_id": "ORG-0085",
+      "phone": "+49 151 13388090",
+      "email": "praxis@praxis-dr-med-jasmin-preiss.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0517",
+      "role": "Specialist (Internal medicine)",
+      "name": "Praxis Dr. med. Leonore Fröhlich",
+      "relation": "",
+      "organization_id": "ORG-0080",
+      "phone": "+49 221 8974152",
+      "email": "praxis@praxis-dr-med-leonore-frohlich.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0518",
+      "role": "Facility / key worker",
+      "name": "Ralph Meister (Pflegeheim Kastanienhof)",
+      "relation": "",
+      "organization_id": "ORG-0104",
+      "phone": "+49 221 9773542",
+      "email": "kontakt@pflegeheim-kastanienhof.example",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0577",
+      "staff_id": "STF-004",
+      "date": "2026-12-10",
+      "time": "14:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Telse Baum",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0578",
+      "staff_id": "STF-004",
+      "date": "2027-01-26",
+      "time": "14:30",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Hans-Walter Bärer",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0579",
+      "staff_id": "STF-004",
+      "date": "2027-03-01",
+      "time": "10:00",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Hans-Walter Bärer",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0580",
+      "staff_id": "STF-004",
+      "date": "2026-11-18",
+      "time": "08:45",
+      "type": "Specialist appointment (Orthopaedics)",
+      "location": "Praxis Dr. med. Jasmin Preiß",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0581",
+      "staff_id": "STF-004",
+      "date": "2026-10-27",
+      "time": "09:45",
+      "type": "Specialist appointment (Orthopaedics)",
+      "location": "Praxis Dr. med. Jasmin Preiß",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0582",
+      "staff_id": "STF-004",
+      "date": "2027-02-19",
+      "time": "08:45",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Leonore Fröhlich",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0583",
+      "staff_id": "STF-004",
+      "date": "2026-10-15",
+      "time": "10:30",
+      "type": "Home visit by guardian",
+      "location": "Strohstr. 44-50, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0584",
+      "staff_id": "STF-004",
+      "date": "2026-10-20",
+      "time": "10:00",
+      "type": "Home visit by guardian",
+      "location": "Strohstr. 44-50, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0348",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0093",
+      "title": "Prepare initial report for 2026",
+      "category": "Court",
+      "due_date": "2027-01-12",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0349",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0093",
+      "title": "Prepare asset inventory for 2026",
+      "category": "Court",
+      "due_date": "2027-01-12",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0350",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0093",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0351",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0093",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0352",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0093",
+      "title": "Talk to GP about medication",
+      "category": "Other",
+      "due_date": "2026-12-23",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0353",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0093",
+      "title": "Birthday card",
+      "category": "Other",
+      "due_date": "2026-11-19",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "activity_summary": {
+    "count": 6,
+    "home_visits": 2
+  }
+}

@@ -1,0 +1,501 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0238",
+    "salutation": "Ms",
+    "first_name": "Mirella",
+    "last_name": "Bauer",
+    "birth_name": "Sölzer",
+    "birth_date": "1984-10-03",
+    "place_of_birth": "Aachen",
+    "age": 42,
+    "gender": "female",
+    "marital_status": "divorced",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Viola-Steuer-Weg 4",
+    "postcode": "53159",
+    "city": "Bonn",
+    "registered_since": "2012-10-10",
+    "residence_type": "Supported housing (besondere Wohnform, Eingliederungshilfe)",
+    "facility_id": "ORG-0111",
+    "phone": "+49 228 5943221",
+    "health_insurance": "Techniker Krankenkasse",
+    "insurance_number": "B655110218",
+    "pension_insurance_number": "40 031084 B 722",
+    "tax_id": "37 245 949 562",
+    "id_card_number": "LL2738540",
+    "id_card_valid_until": "2027-06-14",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Responds well to a fixed weekly routine.",
+    "wishes": "Wants to work again (supported employment).",
+    "profile": "psychiatric",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0238",
+    "ward_id": "BTR-0238",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 352/12",
+    "judge": "Magdalene Jopich",
+    "rechtspfleger": "Celal Hahn",
+    "start_date": "2012-06-18",
+    "last_decision": "2026-05-03",
+    "review_due": "2033-05-03",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-009",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0279",
+        "guardianship_id": "BTG-0238",
+        "staff_id": "STF-009",
+        "from": "2012-06-18",
+        "to": "",
+        "court_decision": "2012-06-18"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0380",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE02337685544696725411",
+      "holder": "Mirella Bauer",
+      "opened": "2014-09-27",
+      "opening_balance": 1395.31,
+      "opening_balance_date": "2025-01-01",
+      "balance": 3777.1,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0381",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE60217419360545802191",
+      "holder": "Mirella Bauer",
+      "opened": "2011-05-22",
+      "opening_balance": 1860.71,
+      "opening_balance_date": "2025-01-01",
+      "balance": 4164.24,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0507",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE02337685544696725411",
+      "value_at_start": 1395.31,
+      "value_current": 3777.1,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0380"
+    },
+    {
+      "id": "VRM-0508",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Sparkasse KölnBonn, DE60217419360545802191",
+      "value_at_start": 1860.71,
+      "value_current": 4164.24,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0381"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1255",
+      "type": "Full disability pension (Rente wegen voller Erwerbsminderung)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1344.17,
+      "approved_from": "2016-12-26",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "63650/380C",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-1256",
+      "type": "Integration assistance – support services (Eingliederungshilfe, SGB IX)",
+      "provider": "Landschaftsverband Rheinland (LVR)",
+      "amount_monthly": null,
+      "approved_from": "2026-02-01",
+      "approved_until": "2028-01-31",
+      "status": "approved",
+      "file_number": "86313/808F",
+      "notes": "paid directly to the service provider"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0735",
+      "icd10": "F33.2",
+      "description": "Recurrent depressive disorder, current episode severe",
+      "kind": "Primary diagnosis",
+      "since": "2012-07-04",
+      "treated_by": "Praxis Dr. med. Reiner Kallert"
+    },
+    {
+      "id": "DIA-0736",
+      "icd10": "F17.2",
+      "description": "Tobacco dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2011-06-15",
+      "treated_by": "Praxis Dr. med. Kreszenz Wulff"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0703",
+      "drug": "Sertraline",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "F33.2",
+      "prescribed_by": "Praxis Dr. med. Reiner Kallert",
+      "since": "2019-03-27",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0704",
+      "drug": "Mirtazapine",
+      "dose": "15 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F33.2",
+      "prescribed_by": "Praxis Dr. med. Reiner Kallert",
+      "since": "2018-05-28",
+      "administered_by": "facility staff",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1894",
+      "guardianship_id": "BTG-0238",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-04-07",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1895",
+      "guardianship_id": "BTG-0238",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-05-04",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1896",
+      "guardianship_id": "BTG-0238",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-04-17",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1897",
+      "guardianship_id": "BTG-0238",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-04-15",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1898",
+      "guardianship_id": "BTG-0238",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1899",
+      "guardianship_id": "BTG-0238",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1426",
+      "role": "GP",
+      "name": "Praxis Dr. med. Kreszenz Wulff",
+      "relation": "",
+      "organization_id": "ORG-0067",
+      "phone": "+49 176 21776478",
+      "email": "praxis@praxis-dr-med-kreszenz-wulff.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1427",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Reiner Kallert",
+      "relation": "",
+      "organization_id": "ORG-0073",
+      "phone": "+49 228 9892396",
+      "email": "praxis@praxis-dr-med-reiner-kallert.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1428",
+      "role": "Facility / key worker",
+      "name": "Senta Lindner (Wohnverbund Rheinblick)",
+      "relation": "",
+      "organization_id": "ORG-0111",
+      "phone": "+49 228 3019694",
+      "email": "kontakt@wohnverbund-rheinblick.example",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1496",
+      "staff_id": "STF-009",
+      "date": "2026-09-18",
+      "time": "16:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Kreszenz Wulff",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1497",
+      "staff_id": "STF-009",
+      "date": "2027-02-04",
+      "time": "15:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Kreszenz Wulff",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1498",
+      "staff_id": "STF-009",
+      "date": "2026-10-14",
+      "time": "15:00",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Reiner Kallert",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1499",
+      "staff_id": "STF-009",
+      "date": "2026-12-18",
+      "time": "15:30",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Reiner Kallert",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1500",
+      "staff_id": "STF-009",
+      "date": "2026-09-24",
+      "time": "08:30",
+      "type": "Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe)",
+      "location": "Wohnverbund Rheinblick",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1501",
+      "staff_id": "STF-009",
+      "date": "2026-12-30",
+      "time": "10:45",
+      "type": "Home visit by guardian",
+      "location": "Viola-Steuer-Weg 4, Bonn",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0854",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0238",
+      "title": "Birthday card",
+      "category": "Other",
+      "due_date": "2027-01-09",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01471",
+      "guardianship_id": "BTG-0238",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-04-10",
+      "status": "paid",
+      "paid_date": "2025-06-16",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01472",
+      "guardianship_id": "BTG-0238",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-07-22",
+      "status": "paid",
+      "paid_date": "2025-08-11",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01473",
+      "guardianship_id": "BTG-0238",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-10-13",
+      "status": "paid",
+      "paid_date": "2025-12-22",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01474",
+      "guardianship_id": "BTG-0238",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-01-08",
+      "status": "paid",
+      "paid_date": "2026-02-05",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01475",
+      "guardianship_id": "BTG-0238",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-04-27",
+      "status": "paid",
+      "paid_date": "2026-06-12",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01476",
+      "guardianship_id": "BTG-0238",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-07-24",
+      "status": "paid",
+      "paid_date": "2026-10-05",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01477",
+      "guardianship_id": "BTG-0238",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-10-16",
+      "status": "paid",
+      "paid_date": "2026-11-12",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-009"
+    }
+  ],
+  "activity_summary": {
+    "count": 88,
+    "home_visits": 19
+  }
+}

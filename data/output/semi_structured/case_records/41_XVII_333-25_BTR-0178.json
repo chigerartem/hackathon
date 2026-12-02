@@ -1,0 +1,634 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0178",
+    "salutation": "Mr",
+    "first_name": "Raymund",
+    "last_name": "Becker",
+    "birth_name": "",
+    "birth_date": "1971-01-15",
+    "place_of_birth": "Leverkusen",
+    "age": 55,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "Turkish",
+    "languages": "Turkish, German",
+    "religion": "none",
+    "street": "Lorchring 24",
+    "postcode": "50838",
+    "city": "Köln",
+    "registered_since": "2011-12-17",
+    "residence_type": "Living with relatives",
+    "facility_id": "",
+    "phone": "+49 221 1540013",
+    "health_insurance": "KKH Kaufmännische Krankenkasse",
+    "insurance_number": "K549933051",
+    "pension_insurance_number": "37 150171 B 510",
+    "tax_id": "51 213 896 182",
+    "id_card_number": "LN2144406",
+    "id_card_valid_until": "2031-02-19",
+    "pflegegrad": 2,
+    "gdb": 80,
+    "merkzeichen": [
+      "G",
+      "B"
+    ],
+    "aids": [
+      "Glasses",
+      "Rollator",
+      "Incontinence supplies",
+      "Home emergency call system"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Communicates mostly non-verbally; involve the key worker.",
+    "wishes": "Would like a holiday at the North Sea.",
+    "profile": "intellectual_disability",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0178",
+    "ward_id": "BTR-0178",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 333/25",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2025-04-15",
+    "last_decision": "2025-04-15",
+    "review_due": "2032-04-15",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-007",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0212",
+        "guardianship_id": "BTG-0178",
+        "staff_id": "STF-006",
+        "from": "2025-04-15",
+        "to": "2025-10-13",
+        "court_decision": "2025-04-15"
+      },
+      {
+        "id": "ZUW-0213",
+        "guardianship_id": "BTG-0178",
+        "staff_id": "STF-007",
+        "from": "2025-10-14",
+        "to": "",
+        "court_decision": "2025-10-09"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0272",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE22259257280005786324",
+      "holder": "Raymund Becker",
+      "opened": "1998-01-15",
+      "opening_balance": 1336.01,
+      "opening_balance_date": "2025-04-15",
+      "balance": 2852.98,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0273",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE97802051526162583636",
+      "holder": "Raymund Becker",
+      "opened": "2008-06-14",
+      "opening_balance": 6513.62,
+      "opening_balance_date": "2025-04-15",
+      "balance": 6562.47,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0357",
+      "type": "Current account",
+      "description": "Volksbank Köln Bonn eG, DE22259257280005786324",
+      "value_at_start": 1336.01,
+      "value_current": 2852.98,
+      "valuation_date_start": "2025-04-15",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0272"
+    },
+    {
+      "id": "VRM-0358",
+      "type": "Savings book (Sparbuch)",
+      "description": "Volksbank Köln Bonn eG, DE97802051526162583636",
+      "value_at_start": 6513.62,
+      "value_current": 6562.47,
+      "valuation_date_start": "2025-04-15",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0273"
+    },
+    {
+      "id": "VRM-0359",
+      "type": "Life insurance",
+      "description": "Endowment policy, surrender value",
+      "value_at_start": 12620.32,
+      "value_current": 12872.72,
+      "valuation_date_start": "2025-04-15",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0915",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 713.95,
+      "approved_from": "2024-07-01",
+      "approved_until": "2025-06-30",
+      "status": "expired – renewed",
+      "file_number": "53800/480F",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0916",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 713.95,
+      "approved_from": "2025-07-01",
+      "approved_until": "2026-06-30",
+      "status": "expired – renewed",
+      "file_number": "45253/184C",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0917",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 713.95,
+      "approved_from": "2026-07-01",
+      "approved_until": "2027-06-30",
+      "status": "approved",
+      "file_number": "96512/173A",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0918",
+      "type": "Care level 2 (Pflegegrad 2)",
+      "provider": "KKH Kaufmännische Krankenkasse – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2022-02-06",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "64234/626H",
+      "notes": "care in kind via home care service"
+    },
+    {
+      "id": "LST-0919",
+      "type": "Severe disability pass, degree of disability 80, marks G B",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2019-10-13",
+      "approved_until": "2030-10-11",
+      "status": "valid",
+      "file_number": "42378/585D",
+      "notes": ""
+    },
+    {
+      "id": "LST-0920",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "KKH Kaufmännische Krankenkasse",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "83973/174E",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0537",
+      "icd10": "F70.1",
+      "description": "Mild intellectual disability with significant behavioural impairment",
+      "kind": "Primary diagnosis",
+      "since": "1976-01-15",
+      "treated_by": "Praxis Dr. med. Babette Mohaupt"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0493",
+      "drug": "Risperidone",
+      "dose": "1 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F70.1",
+      "prescribed_by": "Praxis Dr. med. Babette Mohaupt",
+      "since": "2015-02-05",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1556",
+      "guardianship_id": "BTG-0178",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2025-04-15",
+      "period_to": "2025-04-15",
+      "due_date": "2025-07-14",
+      "submitted": "",
+      "status": "overdue",
+      "prepared_by": "STF-006"
+    },
+    {
+      "id": "BER-1557",
+      "guardianship_id": "BTG-0178",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2025-04-15",
+      "period_to": "2025-04-15",
+      "due_date": "2025-07-14",
+      "submitted": "2025-07-01",
+      "status": "approved",
+      "prepared_by": "STF-006"
+    },
+    {
+      "id": "BER-1558",
+      "guardianship_id": "BTG-0178",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-04-15",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-23",
+      "status": "approved",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1559",
+      "guardianship_id": "BTG-0178",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-04-15",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "",
+      "status": "overdue",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1560",
+      "guardianship_id": "BTG-0178",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1561",
+      "guardianship_id": "BTG-0178",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1057",
+      "role": "GP",
+      "name": "Praxis Dr. med. Andree Bien",
+      "relation": "",
+      "organization_id": "ORG-0062",
+      "phone": "+49 152 7789850",
+      "email": "praxis@praxis-dr-med-andree-bien.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1058",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Babette Mohaupt",
+      "relation": "",
+      "organization_id": "ORG-0070",
+      "phone": "+49 221 3217625",
+      "email": "praxis@praxis-dr-med-babette-mohaupt.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1059",
+      "role": "Relative",
+      "name": "Angelica Becker",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 221 5692194",
+      "email": "",
+      "emergency_contact": true,
+      "notes": "ward lives with this relative"
+    },
+    {
+      "id": "KON-1060",
+      "role": "Relative",
+      "name": "Hans Peter Becker",
+      "relation": "Father",
+      "organization_id": "",
+      "phone": "+49 221 504890",
+      "email": "hans.becker@example.org",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1061",
+      "role": "Relative",
+      "name": "Andrzej Becker",
+      "relation": "Father",
+      "organization_id": "",
+      "phone": "+49 157 91971158",
+      "email": "andrzej.becker@example.org",
+      "emergency_contact": false,
+      "notes": "ward does not wish contact"
+    },
+    {
+      "id": "KON-1062",
+      "role": "Workshop social services",
+      "name": "Alicia Rosenow (Lindenhof-Werkstätten gGmbH)",
+      "relation": "",
+      "organization_id": "ORG-0113",
+      "phone": "+49 221 9830529",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1063",
+      "role": "Benefits caseworker",
+      "name": "Guiseppe Koch (Stadt Köln – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0002",
+      "phone": "+49 221 9249732",
+      "email": "g.koch@stadt-koln-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1064",
+      "role": "Social psychiatric service",
+      "name": "Gilbert Hermighausen (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1118",
+      "staff_id": "STF-007",
+      "date": "2026-12-29",
+      "time": "09:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Andree Bien",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1119",
+      "staff_id": "STF-007",
+      "date": "2026-12-16",
+      "time": "10:00",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Babette Mohaupt",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1120",
+      "staff_id": "STF-007",
+      "date": "2027-01-05",
+      "time": "15:15",
+      "type": "Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe)",
+      "location": "Landschaftsverband Rheinland (LVR)",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1121",
+      "staff_id": "STF-007",
+      "date": "2026-12-01",
+      "time": "09:45",
+      "type": "Home visit by guardian",
+      "location": "Lorchring 24, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0678",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0178",
+      "title": "OVERDUE: Initial report for 2025",
+      "category": "Court",
+      "due_date": "2025-07-14",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0679",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0178",
+      "title": "OVERDUE: Annual accounts for 2025",
+      "category": "Court",
+      "due_date": "2026-03-31",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0680",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0178",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0681",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0178",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0682",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0178",
+      "title": "Assets close to protected limit (EUR 10,000) – inform benefits agency?",
+      "category": "Finance",
+      "due_date": "2026-12-16",
+      "priority": "low",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0683",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0178",
+      "title": "Organise transport for specialist appointment",
+      "category": "Other",
+      "due_date": "2027-01-15",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0684",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0178",
+      "title": "Organise transport for specialist appointment",
+      "category": "Other",
+      "due_date": "2026-11-19",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01094",
+      "guardianship_id": "BTG-0178",
+      "period_from": "2025-04-15",
+      "period_to": "2025-06-30",
+      "months": 2.53,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1347.73,
+      "submitted": "2025-07-14",
+      "status": "paid",
+      "paid_date": "2025-09-18",
+      "amount_paid": 1347.73,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-01095",
+      "guardianship_id": "BTG-0178",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1203.0,
+      "submitted": "2025-10-23",
+      "status": "paid",
+      "paid_date": "2025-11-14",
+      "amount_paid": 1203.0,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-01096",
+      "guardianship_id": "BTG-0178",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1065.0,
+      "submitted": "2026-01-19",
+      "status": "paid",
+      "paid_date": "2026-02-16",
+      "amount_paid": 1065.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-01097",
+      "guardianship_id": "BTG-0178",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1065.0,
+      "submitted": "2026-04-22",
+      "status": "paid",
+      "paid_date": "2026-06-29",
+      "amount_paid": 1065.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-01098",
+      "guardianship_id": "BTG-0178",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 897.0,
+      "submitted": "2026-07-17",
+      "status": "paid",
+      "paid_date": "2026-09-22",
+      "amount_paid": 897.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-01099",
+      "guardianship_id": "BTG-0178",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 897.0,
+      "submitted": "2026-10-26",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-007"
+    }
+  ],
+  "activity_summary": {
+    "count": 50,
+    "home_visits": 10
+  }
+}

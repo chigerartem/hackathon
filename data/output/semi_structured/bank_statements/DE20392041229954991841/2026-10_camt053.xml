@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08">
+ <BkToCstmrStmt>
+  <GrpHdr><MsgId>STMT202610991841</MsgId><CreDtTm>2026-11-01T06:00:00</CreDtTm></GrpHdr>
+  <Stmt>
+   <Id>STMT202610991841</Id><ElctrncSeqNb>10</ElctrncSeqNb><CreDtTm>2026-11-01T06:00:00</CreDtTm>
+   <FrToDt><FrDtTm>2026-10-01T00:00:00</FrDtTm><ToDtTm>2026-10-31T23:59:59</ToDtTm></FrToDt>
+   <Acct><Id><IBAN>DE20392041229954991841</IBAN></Id><Ccy>EUR</Ccy><Ownr><Nm>Gert Trupp</Nm></Ownr><Svcr><FinInstnId><BICFI>COKSDE33XXX</BICFI><Nm>Kreissparkasse Köln</Nm></FinInstnId></Svcr></Acct>
+      <Bal><Tp><CdOrPrtry><Cd>OPBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">2476.69</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-10-01</Dt></Dt></Bal>
+      <Bal><Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">2486.77</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-10-31</Dt></Dt></Bal>
+      <Ntry><NtryRef>TRX-012899</NtryRef><Amt Ccy="EUR">87.18</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-10-01</Dt></BookgDt><ValDt><Dt>2026-10-01</Dt></ValDt><BkTxCd><Prtry><Cd>Direct debit</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Rheinland Versicherung AG</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Personal liability insurance 2026</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-012900</NtryRef><Amt Ccy="EUR">152.01</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-10-05</Dt></BookgDt><ValDt><Dt>2026-10-05</Dt></ValDt><BkTxCd><Prtry><Cd>Standing order</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Seniorenresidenz Sonnenhof</Nm></Cdtr><CdtrAcct><Id><IBAN>DE21626408246225877191</IBAN></Id></CdtrAcct></RltdPties><RmtInf><Ustrd>Personal allowance (Barbetrag) 10/2026 Gert Trupp</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-012901</NtryRef><Amt Ccy="EUR">1250.24</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-10-05</Dt></BookgDt><ValDt><Dt>2026-10-05</Dt></ValDt><BkTxCd><Prtry><Cd>Direct debit</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Seniorenresidenz Sonnenhof</Nm></Cdtr><CdtrAcct><Id><IBAN>DE21626408246225877191</IBAN></Id></CdtrAcct></RltdPties><RmtInf><Ustrd>Care home fee, own contribution 10/2026</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-012902</NtryRef><Amt Ccy="EUR">43.90</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-10-19</Dt></BookgDt><ValDt><Dt>2026-10-19</Dt></ValDt><BkTxCd><Prtry><Cd>Direct debit</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Friseursalon im Haus</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Hairdresser</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-012903</NtryRef><Amt Ccy="EUR">1128.47</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-10-30</Dt></BookgDt><ValDt><Dt>2026-10-30</Dt></ValDt><BkTxCd><Prtry><Cd>Credit transfer</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Dbtr><Nm>Deutsche Rentenversicherung Rheinland</Nm></Dbtr></RltdPties><RmtInf><Ustrd>Old-age pension (Altersrente) 11/2026 pension no. 42 210430 T 554</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-012904</NtryRef><Amt Ccy="EUR">414.94</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-10-30</Dt></BookgDt><ValDt><Dt>2026-10-30</Dt></ValDt><BkTxCd><Prtry><Cd>Credit transfer</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Dbtr><Nm>Deutsche Rentenversicherung Rheinland</Nm></Dbtr></RltdPties><RmtInf><Ustrd>Survivor's pension (Witwen-/Witwerrente) 11/2026 pension no. 42 210430 T 554</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+  </Stmt>
+ </BkToCstmrStmt>
+</Document>

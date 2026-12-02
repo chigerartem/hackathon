@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08">
+ <BkToCstmrStmt>
+  <GrpHdr><MsgId>STMT202609467100</MsgId><CreDtTm>2026-10-01T06:00:00</CreDtTm></GrpHdr>
+  <Stmt>
+   <Id>STMT202609467100</Id><ElctrncSeqNb>9</ElctrncSeqNb><CreDtTm>2026-10-01T06:00:00</CreDtTm>
+   <FrToDt><FrDtTm>2026-09-01T00:00:00</FrDtTm><ToDtTm>2026-09-30T23:59:59</ToDtTm></FrToDt>
+   <Acct><Id><IBAN>DE22841808060792467100</IBAN></Id><Ccy>EUR</Ccy><Ownr><Nm>Tamara Pölitz</Nm></Ownr><Svcr><FinInstnId><BICFI>GENODED1VBK</BICFI><Nm>Volksbank Köln Bonn eG</Nm></FinInstnId></Svcr></Acct>
+      <Bal><Tp><CdOrPrtry><Cd>OPBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">3921.33</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-09-01</Dt></Dt></Bal>
+      <Bal><Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">4098.99</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-09-30</Dt></Dt></Bal>
+      <Ntry><NtryRef>TRX-040354</NtryRef><Amt Ccy="EUR">152.01</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-09-07</Dt></BookgDt><ValDt><Dt>2026-09-07</Dt></ValDt><BkTxCd><Prtry><Cd>Standing order</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Pflegeheim Kastanienhof</Nm></Cdtr><CdtrAcct><Id><IBAN>DE74622728940004123145</IBAN></Id></CdtrAcct></RltdPties><RmtInf><Ustrd>Personal allowance (Barbetrag) 09/2026 Tamara Pölitz</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-040355</NtryRef><Amt Ccy="EUR">2196.00</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-09-07</Dt></BookgDt><ValDt><Dt>2026-09-07</Dt></ValDt><BkTxCd><Prtry><Cd>Direct debit</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Pflegeheim Kastanienhof</Nm></Cdtr><CdtrAcct><Id><IBAN>DE74622728940004123145</IBAN></Id></CdtrAcct></RltdPties><RmtInf><Ustrd>Care home fee, own contribution 09/2026</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-040356</NtryRef><Amt Ccy="EUR">40.46</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-09-15</Dt></BookgDt><ValDt><Dt>2026-09-15</Dt></ValDt><BkTxCd><Prtry><Cd>Credit transfer</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>C&amp;A</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Clothing (approved by guardian)</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-040357</NtryRef><Amt Ccy="EUR">1892.41</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-09-30</Dt></BookgDt><ValDt><Dt>2026-09-30</Dt></ValDt><BkTxCd><Prtry><Cd>Credit transfer</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Dbtr><Nm>Deutsche Rentenversicherung Rheinland</Nm></Dbtr></RltdPties><RmtInf><Ustrd>Old-age pension (Altersrente) 10/2026 pension no. 66 300340 P 579</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-040358</NtryRef><Amt Ccy="EUR">673.72</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-09-30</Dt></BookgDt><ValDt><Dt>2026-09-30</Dt></ValDt><BkTxCd><Prtry><Cd>Credit transfer</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Dbtr><Nm>Deutsche Rentenversicherung Rheinland</Nm></Dbtr></RltdPties><RmtInf><Ustrd>Survivor's pension (Witwen-/Witwerrente) 10/2026 pension no. 66 300340 P 579</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+  </Stmt>
+ </BkToCstmrStmt>
+</Document>

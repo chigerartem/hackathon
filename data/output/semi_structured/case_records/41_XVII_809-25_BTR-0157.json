@@ -1,0 +1,524 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0157",
+    "salutation": "Mr",
+    "first_name": "Arnfried",
+    "last_name": "Schulz",
+    "birth_name": "",
+    "birth_date": "1967-01-17",
+    "place_of_birth": "Bonn",
+    "age": 59,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Ron-Pieper-Allee 6/8",
+    "postcode": "50670",
+    "city": "Köln",
+    "registered_since": "2003-01-30",
+    "residence_type": "Living with relatives",
+    "facility_id": "",
+    "phone": "+49 162 8628405",
+    "health_insurance": "Techniker Krankenkasse",
+    "insurance_number": "L652863616",
+    "pension_insurance_number": "66 170167 S 397",
+    "tax_id": "60 709 542 200",
+    "id_card_number": "LX1130311",
+    "id_card_valid_until": "2033-12-14",
+    "pflegegrad": 0,
+    "gdb": 90,
+    "merkzeichen": [
+      "G"
+    ],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Cannot read – explain important content verbally.",
+    "wishes": "Wants to keep working in the workshop.",
+    "profile": "intellectual_disability",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0157",
+    "ward_id": "BTR-0157",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 809/25",
+    "judge": "Dieter Schäfer",
+    "rechtspfleger": "Alwine Schleich",
+    "start_date": "2025-08-31",
+    "last_decision": "2025-08-31",
+    "review_due": "2032-08-31",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-007",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0170",
+        "guardianship_id": "BTG-0157",
+        "staff_id": "STF-006",
+        "from": "2025-08-31",
+        "to": "2025-10-13",
+        "court_decision": "2025-08-31"
+      },
+      {
+        "id": "ZUW-0171",
+        "guardianship_id": "BTG-0157",
+        "staff_id": "STF-007",
+        "from": "2025-10-14",
+        "to": "",
+        "court_decision": "2025-10-07"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0239",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Postbank",
+      "bic": "PBNKDEFFXXX",
+      "iban": "DE13796464707447955894",
+      "holder": "Arnfried Schulz",
+      "opened": "2010-07-06",
+      "opening_balance": 1729.37,
+      "opening_balance_date": "2025-08-31",
+      "balance": 3483.32,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0312",
+      "type": "Current account",
+      "description": "Postbank, DE13796464707447955894",
+      "value_at_start": 1729.37,
+      "value_current": 3483.32,
+      "valuation_date_start": "2025-08-31",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0239"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0797",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 792.8,
+      "approved_from": "2025-08-01",
+      "approved_until": "2026-07-31",
+      "status": "expired – renewed",
+      "file_number": "58140/579D",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0798",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 792.8,
+      "approved_from": "2026-08-01",
+      "approved_until": "2027-07-31",
+      "status": "approved",
+      "file_number": "52896/657E",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0799",
+      "type": "Severe disability pass, degree of disability 90, marks G",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2019-11-21",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "82899/226C",
+      "notes": ""
+    },
+    {
+      "id": "LST-0800",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "Techniker Krankenkasse",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "50835/514B",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0475",
+      "icd10": "F70.1",
+      "description": "Mild intellectual disability with significant behavioural impairment",
+      "kind": "Primary diagnosis",
+      "since": "1973-01-17",
+      "treated_by": "Praxis Dr. med. Babette Mohaupt"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0432",
+      "drug": "Risperidone",
+      "dose": "1 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F70.1",
+      "prescribed_by": "Praxis Dr. med. Babette Mohaupt",
+      "since": "1977-02-04",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0070",
+      "clinic_id": "ORG-0118",
+      "clinic": "Fachklinik für Psychiatrie und Psychotherapie Am Waldrand",
+      "department": "General psychiatry",
+      "admission": "2026-06-28",
+      "discharge": "2026-07-04",
+      "reason": "Acute exacerbation of the underlying psychiatric illness",
+      "legal_basis": "PsychKG NRW (public-law placement)"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1430",
+      "guardianship_id": "BTG-0157",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2025-08-31",
+      "period_to": "2025-08-31",
+      "due_date": "2025-11-29",
+      "submitted": "2025-12-19",
+      "status": "approved",
+      "prepared_by": "STF-006"
+    },
+    {
+      "id": "BER-1431",
+      "guardianship_id": "BTG-0157",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2025-08-31",
+      "period_to": "2025-08-31",
+      "due_date": "2025-11-29",
+      "submitted": "2025-11-17",
+      "status": "approved",
+      "prepared_by": "STF-006"
+    },
+    {
+      "id": "BER-1432",
+      "guardianship_id": "BTG-0157",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-08-31",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "",
+      "status": "overdue",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1433",
+      "guardianship_id": "BTG-0157",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-08-31",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-18",
+      "status": "approved",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1434",
+      "guardianship_id": "BTG-0157",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1435",
+      "guardianship_id": "BTG-0157",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0925",
+      "role": "GP",
+      "name": "Praxis Dr. med. Leyla Löffler",
+      "relation": "",
+      "organization_id": "ORG-0064",
+      "phone": "+49 221 6828339",
+      "email": "praxis@praxis-dr-med-leyla-loffler.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0926",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Babette Mohaupt",
+      "relation": "",
+      "organization_id": "ORG-0070",
+      "phone": "+49 221 3217625",
+      "email": "praxis@praxis-dr-med-babette-mohaupt.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0927",
+      "role": "Relative",
+      "name": "Constance Schulz",
+      "relation": "Mother",
+      "organization_id": "",
+      "phone": "+49 221 9203866",
+      "email": "",
+      "emergency_contact": true,
+      "notes": "ward lives with this relative"
+    },
+    {
+      "id": "KON-0928",
+      "role": "Relative",
+      "name": "Adelheid Schulz",
+      "relation": "Mother",
+      "organization_id": "",
+      "phone": "+49 151 78080799",
+      "email": "",
+      "emergency_contact": false,
+      "notes": "ward does not wish contact"
+    },
+    {
+      "id": "KON-0929",
+      "role": "Benefits caseworker",
+      "name": "Olena Wohlgemut (Stadt Köln – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0002",
+      "phone": "+49 221 9249732",
+      "email": "o.wohlgemut@stadt-koln-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0930",
+      "role": "Social psychiatric service",
+      "name": "Milka Wagner (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0979",
+      "staff_id": "STF-007",
+      "date": "2027-01-11",
+      "time": "09:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Leyla Löffler",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0980",
+      "staff_id": "STF-007",
+      "date": "2027-01-06",
+      "time": "14:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Leyla Löffler",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0981",
+      "staff_id": "STF-007",
+      "date": "2027-01-12",
+      "time": "15:15",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Babette Mohaupt",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0982",
+      "staff_id": "STF-007",
+      "date": "2026-10-19",
+      "time": "14:00",
+      "type": "Home visit by guardian",
+      "location": "Ron-Pieper-Allee 6/8, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0583",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0157",
+      "title": "OVERDUE: Annual report for 2025",
+      "category": "Court",
+      "due_date": "2026-03-31",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0584",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0157",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0585",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0157",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0586",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0157",
+      "title": "Plan home visit",
+      "category": "Other",
+      "due_date": "2026-12-30",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0587",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0157",
+      "title": "Birthday card",
+      "category": "Other",
+      "due_date": "2026-11-21",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00949",
+      "guardianship_id": "BTG-0157",
+      "period_from": "2025-08-31",
+      "period_to": "2025-09-30",
+      "months": 1.03,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 549.16,
+      "submitted": "2025-10-16",
+      "status": "paid",
+      "paid_date": "2025-11-27",
+      "amount_paid": 549.16,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-00950",
+      "guardianship_id": "BTG-0157",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1334.0,
+      "submitted": "2026-01-19",
+      "status": "paid",
+      "paid_date": "2026-02-20",
+      "amount_paid": 1334.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-00951",
+      "guardianship_id": "BTG-0157",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1111.0,
+      "submitted": "2026-04-24",
+      "status": "paid",
+      "paid_date": "2026-06-23",
+      "amount_paid": 1111.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-00952",
+      "guardianship_id": "BTG-0157",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1065.0,
+      "submitted": "2026-07-20",
+      "status": "paid",
+      "paid_date": "2026-08-24",
+      "amount_paid": 1065.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-00953",
+      "guardianship_id": "BTG-0157",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 953.0,
+      "submitted": "2026-10-12",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-007"
+    }
+  ],
+  "activity_summary": {
+    "count": 48,
+    "home_visits": 11
+  }
+}

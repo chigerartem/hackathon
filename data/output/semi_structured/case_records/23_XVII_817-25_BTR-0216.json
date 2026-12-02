@@ -1,0 +1,641 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0216",
+    "salutation": "Ms",
+    "first_name": "Angela",
+    "last_name": "Hesse",
+    "birth_name": "",
+    "birth_date": "1953-02-03",
+    "place_of_birth": "Bonn",
+    "age": 73,
+    "gender": "female",
+    "marital_status": "married",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Mohauptring 3490",
+    "postcode": "53226",
+    "city": "Bonn",
+    "registered_since": "2016-05-28",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "KKH Kaufmännische Krankenkasse",
+    "insurance_number": "H184176333",
+    "pension_insurance_number": "12 030253 H 562",
+    "tax_id": "79 216 778 241",
+    "id_card_number": "LC3204328",
+    "id_card_valid_until": "2032-05-04",
+    "pflegegrad": 3,
+    "gdb": 80,
+    "merkzeichen": [
+      "G",
+      "B"
+    ],
+    "aids": [
+      "Home emergency call system",
+      "Rollator",
+      "Wheelchair",
+      "Incontinence supplies"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Easy to reach by phone but forgets agreements – confirm in writing.",
+    "wishes": "Wants to keep the cat.",
+    "profile": "senior_frail",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0216",
+    "ward_id": "BTR-0216",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 817/25",
+    "judge": "Marie Beckmann",
+    "rechtspfleger": "Celal Hahn",
+    "start_date": "2025-04-06",
+    "last_decision": "2025-04-06",
+    "review_due": "2032-04-06",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Health care (Gesundheitssorge)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "W",
+      "G",
+      "P"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-008",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0257",
+        "guardianship_id": "BTG-0216",
+        "staff_id": "STF-008",
+        "from": "2025-04-06",
+        "to": "",
+        "court_decision": "2025-04-06"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0342",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE22399242019415003645",
+      "holder": "Angela Hesse",
+      "opened": "2015-02-06",
+      "opening_balance": 2177.45,
+      "opening_balance_date": "2025-04-06",
+      "balance": 6892.35,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0343",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE38356771040041340821",
+      "holder": "Angela Hesse",
+      "opened": "2008-09-07",
+      "opening_balance": 4030.65,
+      "opening_balance_date": "2025-04-06",
+      "balance": 9374.86,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0454",
+      "type": "Current account",
+      "description": "Commerzbank, DE22399242019415003645",
+      "value_at_start": 2177.45,
+      "value_current": 6892.35,
+      "valuation_date_start": "2025-04-06",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0342"
+    },
+    {
+      "id": "VRM-0455",
+      "type": "Savings book (Sparbuch)",
+      "description": "Commerzbank, DE38356771040041340821",
+      "value_at_start": 4030.65,
+      "value_current": 9374.86,
+      "valuation_date_start": "2025-04-06",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0343"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1136",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1322.26,
+      "approved_from": "2008-11-26",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "89045/616B",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-1137",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Bonn – Wohngeldstelle",
+      "amount_monthly": 172.37,
+      "approved_from": "2024-12-01",
+      "approved_until": "2025-11-30",
+      "status": "expired – renewed",
+      "file_number": "66864/967B",
+      "notes": ""
+    },
+    {
+      "id": "LST-1138",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Bonn – Wohngeldstelle",
+      "amount_monthly": 172.37,
+      "approved_from": "2025-12-01",
+      "approved_until": "2026-11-30",
+      "status": "expired – renewed",
+      "file_number": "36868/282C",
+      "notes": ""
+    },
+    {
+      "id": "LST-1139",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Bonn – Wohngeldstelle",
+      "amount_monthly": 172.37,
+      "approved_from": "2026-12-01",
+      "approved_until": "2027-11-30",
+      "status": "approved",
+      "file_number": "59502/526C",
+      "notes": ""
+    },
+    {
+      "id": "LST-1140",
+      "type": "Care level 3 (Pflegegrad 3)",
+      "provider": "KKH Kaufmännische Krankenkasse – Pflegekasse",
+      "amount_monthly": 599.0,
+      "approved_from": "2025-01-12",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "15126/677F",
+      "notes": "care allowance paid to ward"
+    },
+    {
+      "id": "LST-1141",
+      "type": "Severe disability pass, degree of disability 80, marks G B",
+      "provider": "Stadt Bonn – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2022-07-11",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "96726/180E",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0668",
+      "icd10": "E78.0",
+      "description": "Pure hypercholesterolaemia",
+      "kind": "Primary diagnosis",
+      "since": "2002-10-15",
+      "treated_by": "Praxis Dr. med. Stephanie Renner"
+    },
+    {
+      "id": "DIA-0669",
+      "icd10": "I10.90",
+      "description": "Essential hypertension",
+      "kind": "Secondary diagnosis",
+      "since": "2025-10-22",
+      "treated_by": "Praxis Dr. med. Stephanie Renner"
+    },
+    {
+      "id": "DIA-0670",
+      "icd10": "N39.48",
+      "description": "Other specified urinary incontinence",
+      "kind": "Secondary diagnosis",
+      "since": "2004-03-19",
+      "treated_by": "Praxis Dr. med. Mona Henschel"
+    },
+    {
+      "id": "DIA-0671",
+      "icd10": "E11.90",
+      "description": "Type 2 diabetes mellitus without complications",
+      "kind": "Secondary diagnosis",
+      "since": "2019-04-09",
+      "treated_by": "Praxis Dr. med. Stephanie Renner"
+    },
+    {
+      "id": "DIA-0672",
+      "icd10": "F06.7",
+      "description": "Mild cognitive disorder",
+      "kind": "Secondary diagnosis",
+      "since": "2013-10-19",
+      "treated_by": "Praxis Dr. med. Johan Kramer"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0639",
+      "drug": "Atorvastatin",
+      "dose": "20 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "E78.0",
+      "prescribed_by": "Praxis Dr. med. Stephanie Renner",
+      "since": "2025-10-19",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0640",
+      "drug": "Ramipril",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Stephanie Renner",
+      "since": "2026-07-15",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0641",
+      "drug": "Amlodipine",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Stephanie Renner",
+      "since": "2026-02-03",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0642",
+      "drug": "Metformin",
+      "dose": "1000 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "E11.90",
+      "prescribed_by": "Praxis Dr. med. Stephanie Renner",
+      "since": "2023-03-25",
+      "administered_by": "home care service",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1772",
+      "guardianship_id": "BTG-0216",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2025-04-06",
+      "period_to": "2025-04-06",
+      "due_date": "2025-07-05",
+      "submitted": "2025-07-04",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1773",
+      "guardianship_id": "BTG-0216",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2025-04-06",
+      "period_to": "2025-04-06",
+      "due_date": "2025-07-05",
+      "submitted": "",
+      "status": "overdue",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1774",
+      "guardianship_id": "BTG-0216",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-04-06",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-05-25",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1775",
+      "guardianship_id": "BTG-0216",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-04-06",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "",
+      "status": "overdue",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1776",
+      "guardianship_id": "BTG-0216",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1777",
+      "guardianship_id": "BTG-0216",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1291",
+      "role": "GP",
+      "name": "Praxis Dr. med. Stephanie Renner",
+      "relation": "",
+      "organization_id": "ORG-0056",
+      "phone": "+49 228 1682524",
+      "email": "praxis@praxis-dr-med-stephanie-renner.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1292",
+      "role": "Specialist (Urology)",
+      "name": "Praxis Dr. med. Mona Henschel",
+      "relation": "",
+      "organization_id": "ORG-0086",
+      "phone": "+49 228 159486",
+      "email": "praxis@praxis-dr-med-mona-henschel.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1293",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Johan Kramer",
+      "relation": "",
+      "organization_id": "ORG-0075",
+      "phone": "+49 228 2295773",
+      "email": "praxis@praxis-dr-med-johan-kramer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1294",
+      "role": "Relative",
+      "name": "Gordana Hesse",
+      "relation": "Nephew",
+      "organization_id": "",
+      "phone": "",
+      "email": "gordana.hesse@example.org",
+      "emergency_contact": true,
+      "notes": "visits weekly"
+    },
+    {
+      "id": "KON-1295",
+      "role": "Home care service",
+      "name": "Ambulanter Pflegedienst Dobes",
+      "relation": "",
+      "organization_id": "ORG-0096",
+      "phone": "+49 228 749691",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1296",
+      "role": "Landlord",
+      "name": "Wohnungsgenossenschaft Am Dom eG",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 228 8437688",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1369",
+      "staff_id": "STF-008",
+      "date": "2027-02-22",
+      "time": "10:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Stephanie Renner",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1370",
+      "staff_id": "STF-008",
+      "date": "2026-09-14",
+      "time": "13:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Stephanie Renner",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1371",
+      "staff_id": "STF-008",
+      "date": "2026-09-09",
+      "time": "16:45",
+      "type": "Specialist appointment (Urology)",
+      "location": "Praxis Dr. med. Mona Henschel",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1372",
+      "staff_id": "STF-008",
+      "date": "2027-01-18",
+      "time": "12:00",
+      "type": "Specialist appointment (Urology)",
+      "location": "Praxis Dr. med. Mona Henschel",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1373",
+      "staff_id": "STF-008",
+      "date": "2027-01-14",
+      "time": "14:45",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Johan Kramer",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1374",
+      "staff_id": "STF-008",
+      "date": "2026-10-26",
+      "time": "08:30",
+      "type": "Home visit by guardian",
+      "location": "Mohauptring 3490, Bonn",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0797",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0216",
+      "title": "OVERDUE: Asset inventory for 2025",
+      "category": "Court",
+      "due_date": "2025-07-05",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0798",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0216",
+      "title": "OVERDUE: Annual accounts for 2025",
+      "category": "Court",
+      "due_date": "2026-04-30",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0799",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0216",
+      "title": "Organise transport for specialist appointment",
+      "category": "Other",
+      "due_date": "2026-11-25",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01343",
+      "guardianship_id": "BTG-0216",
+      "period_from": "2025-04-06",
+      "period_to": "2025-06-30",
+      "months": 2.83,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1507.33,
+      "submitted": "2025-07-25",
+      "status": "paid",
+      "paid_date": "2025-09-26",
+      "amount_paid": 1507.33,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01344",
+      "guardianship_id": "BTG-0216",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1203.0,
+      "submitted": "2025-10-22",
+      "status": "paid",
+      "paid_date": "2025-11-27",
+      "amount_paid": 1203.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01345",
+      "guardianship_id": "BTG-0216",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1065.0,
+      "submitted": "2026-01-19",
+      "status": "paid",
+      "paid_date": "2026-03-04",
+      "amount_paid": 1065.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01346",
+      "guardianship_id": "BTG-0216",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1065.0,
+      "submitted": "2026-04-15",
+      "status": "paid",
+      "paid_date": "2026-05-11",
+      "amount_paid": 1065.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01347",
+      "guardianship_id": "BTG-0216",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 897.0,
+      "submitted": "2026-07-10",
+      "status": "paid",
+      "paid_date": "2026-08-17",
+      "amount_paid": 897.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01348",
+      "guardianship_id": "BTG-0216",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 897.0,
+      "submitted": "2026-10-19",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-008"
+    }
+  ],
+  "activity_summary": {
+    "count": 37,
+    "home_visits": 8
+  }
+}

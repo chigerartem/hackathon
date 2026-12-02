@@ -1,0 +1,629 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0082",
+    "salutation": "Ms",
+    "first_name": "Mirja",
+    "last_name": "Bender",
+    "birth_name": "Weiß",
+    "birth_date": "1938-12-26",
+    "place_of_birth": "Köln",
+    "age": 87,
+    "gender": "female",
+    "marital_status": "widowed",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "none",
+    "street": "Sergej-Gierschner-Gasse 8-3",
+    "postcode": "50711",
+    "city": "Köln",
+    "registered_since": "2009-02-07",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 152 64047881",
+    "health_insurance": "DAK-Gesundheit",
+    "insurance_number": "E983923281",
+    "pension_insurance_number": "19 261238 B 770",
+    "tax_id": "63 446 175 419",
+    "id_card_number": "LZ3024277",
+    "id_card_valid_until": "2027-05-19",
+    "pflegegrad": 3,
+    "gdb": 50,
+    "merkzeichen": [
+      "G"
+    ],
+    "aids": [
+      "Wheelchair"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Becomes restless in the evening; visit before 3 pm.",
+    "wishes": "No life-prolonging measures (see advance directive).",
+    "profile": "senior_dementia",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0082",
+    "ward_id": "BTR-0082",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 828/21",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2021-08-25",
+    "last_decision": "2021-08-25",
+    "review_due": "2028-08-25",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)",
+      "Decisions on placement and measures depriving liberty (Unterbringung, § 1831 BGB)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "W",
+      "P",
+      "U"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-004",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0082",
+        "guardianship_id": "BTG-0082",
+        "staff_id": "STF-004",
+        "from": "2021-08-25",
+        "to": "",
+        "court_decision": "2021-08-25"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0123",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE59586570369989077642",
+      "holder": "Mirja Bender",
+      "opened": "2021-03-13",
+      "opening_balance": 975.69,
+      "opening_balance_date": "2025-01-01",
+      "balance": 9217.36,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0124",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE63347841841332767300",
+      "holder": "Mirja Bender",
+      "opened": "2001-06-12",
+      "opening_balance": 1751.37,
+      "opening_balance_date": "2025-01-01",
+      "balance": 12930.32,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0161",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE59586570369989077642",
+      "value_at_start": 975.69,
+      "value_current": 9217.36,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0123"
+    },
+    {
+      "id": "VRM-0162",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Sparkasse KölnBonn, DE63347841841332767300",
+      "value_at_start": 1751.37,
+      "value_current": 12930.32,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0124"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0404",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1071.04,
+      "approved_from": "2015-07-26",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "57263/696C",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0405",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Köln – Wohngeldstelle",
+      "amount_monthly": 281.52,
+      "approved_from": "2024-04-01",
+      "approved_until": "2025-09-30",
+      "status": "expired – renewed",
+      "file_number": "77663/216C",
+      "notes": ""
+    },
+    {
+      "id": "LST-0406",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Köln – Wohngeldstelle",
+      "amount_monthly": 281.52,
+      "approved_from": "2025-10-01",
+      "approved_until": "2027-03-31",
+      "status": "approved",
+      "file_number": "89444/756G",
+      "notes": ""
+    },
+    {
+      "id": "LST-0407",
+      "type": "Care level 3 (Pflegegrad 3)",
+      "provider": "DAK-Gesundheit – Pflegekasse",
+      "amount_monthly": 599.0,
+      "approved_from": "2024-02-10",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "78116/954C",
+      "notes": "care allowance paid to ward"
+    },
+    {
+      "id": "LST-0408",
+      "type": "Severe disability pass, degree of disability 50, marks G",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2018-04-27",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "84181/850F",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0235",
+      "icd10": "F03",
+      "description": "Unspecified dementia",
+      "kind": "Primary diagnosis",
+      "since": "2016-02-21",
+      "treated_by": "Praxis Dr. med. Helmut Seip"
+    },
+    {
+      "id": "DIA-0236",
+      "icd10": "I10.90",
+      "description": "Essential hypertension",
+      "kind": "Secondary diagnosis",
+      "since": "2018-09-20",
+      "treated_by": "Praxis Dr. med. Andree Bien"
+    },
+    {
+      "id": "DIA-0237",
+      "icd10": "H91.9",
+      "description": "Hearing loss, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2020-07-02",
+      "treated_by": "Praxis Dr. med. Andree Bien"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0215",
+      "drug": "Melperone",
+      "dose": "25 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F03",
+      "prescribed_by": "Praxis Dr. med. Helmut Seip",
+      "since": "2017-07-03",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0216",
+      "drug": "Ramipril",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Andree Bien",
+      "since": "2025-04-21",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0217",
+      "drug": "Amlodipine",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Andree Bien",
+      "since": "2021-09-02",
+      "administered_by": "home care service",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1011",
+      "guardianship_id": "BTG-0082",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-13",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1012",
+      "guardianship_id": "BTG-0082",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-07",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1013",
+      "guardianship_id": "BTG-0082",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-08",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1014",
+      "guardianship_id": "BTG-0082",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-02",
+      "status": "court query",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1015",
+      "guardianship_id": "BTG-0082",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1016",
+      "guardianship_id": "BTG-0082",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0449",
+      "role": "GP",
+      "name": "Praxis Dr. med. Andree Bien",
+      "relation": "",
+      "organization_id": "ORG-0062",
+      "phone": "+49 152 7789850",
+      "email": "praxis@praxis-dr-med-andree-bien.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0450",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Helmut Seip",
+      "relation": "",
+      "organization_id": "ORG-0077",
+      "phone": "+49 152 10832887",
+      "email": "praxis@praxis-dr-med-helmut-seip.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0451",
+      "role": "Relative",
+      "name": "Albert Bender",
+      "relation": "Niece",
+      "organization_id": "",
+      "phone": "+49 221 9804731",
+      "email": "albert.bender@example.org",
+      "emergency_contact": true,
+      "notes": "occasional contact"
+    },
+    {
+      "id": "KON-0452",
+      "role": "Relative",
+      "name": "Fanny Rosenow",
+      "relation": "Niece",
+      "organization_id": "",
+      "phone": "+49 221 4391236",
+      "email": "fanny.rosenow@example.org",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0453",
+      "role": "Home care service",
+      "name": "Ambulanter Pflegedienst Röhricht",
+      "relation": "",
+      "organization_id": "ORG-0089",
+      "phone": "+49 221 2600715",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0454",
+      "role": "Landlord",
+      "name": "Rheinblick Immobilien GmbH",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 221 9438049",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0508",
+      "staff_id": "STF-004",
+      "date": "2027-02-22",
+      "time": "15:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Andree Bien",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0509",
+      "staff_id": "STF-004",
+      "date": "2026-11-30",
+      "time": "08:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Andree Bien",
+      "guardian_attends": true,
+      "status": "no-show",
+      "notes": ""
+    },
+    {
+      "id": "TER-0510",
+      "staff_id": "STF-004",
+      "date": "2026-12-21",
+      "time": "12:00",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Helmut Seip",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0511",
+      "staff_id": "STF-004",
+      "date": "2027-01-04",
+      "time": "09:15",
+      "type": "Home visit by guardian",
+      "location": "Sergej-Gierschner-Gasse 8-3, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0512",
+      "staff_id": "STF-004",
+      "date": "2027-02-24",
+      "time": "13:15",
+      "type": "Home visit by guardian",
+      "location": "Sergej-Gierschner-Gasse 8-3, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0513",
+      "staff_id": "STF-004",
+      "date": "2026-11-16",
+      "time": "09:00",
+      "type": "Home visit by guardian",
+      "location": "Sergej-Gierschner-Gasse 8-3, Köln",
+      "guardian_attends": true,
+      "status": "no-show",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0305",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0082",
+      "title": "Answer court query on annual accounts 2025",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0306",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0082",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0307",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0082",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0308",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0082",
+      "title": "Cancel mobile phone contract",
+      "category": "Other",
+      "due_date": "2026-12-14",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00491",
+      "guardianship_id": "BTG-0082",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-15",
+      "status": "paid",
+      "paid_date": "2025-06-11",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00492",
+      "guardianship_id": "BTG-0082",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-14",
+      "status": "paid",
+      "paid_date": "2025-09-08",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00493",
+      "guardianship_id": "BTG-0082",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-24",
+      "status": "paid",
+      "paid_date": "2025-12-24",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00494",
+      "guardianship_id": "BTG-0082",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-16",
+      "status": "paid",
+      "paid_date": "2026-02-25",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00495",
+      "guardianship_id": "BTG-0082",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-20",
+      "status": "paid",
+      "paid_date": "2026-06-03",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00496",
+      "guardianship_id": "BTG-0082",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-08",
+      "status": "paid",
+      "paid_date": "2026-09-21",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00497",
+      "guardianship_id": "BTG-0082",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-12",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-004"
+    }
+  ],
+  "activity_summary": {
+    "count": 48,
+    "home_visits": 13
+  }
+}

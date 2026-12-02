@@ -1,0 +1,646 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0001",
+    "salutation": "Ms",
+    "first_name": "Sara",
+    "last_name": "Caspar",
+    "birth_name": "",
+    "birth_date": "1936-09-20",
+    "place_of_birth": "Köln",
+    "age": 90,
+    "gender": "female",
+    "marital_status": "widowed",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Steve-Dietz-Allee 12/98",
+    "postcode": "50982",
+    "city": "Köln",
+    "registered_since": "2021-05-07",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 221 4537867",
+    "health_insurance": "BARMER",
+    "insurance_number": "F576535947",
+    "pension_insurance_number": "69 200936 C 117",
+    "tax_id": "66 109 577 137",
+    "id_card_number": "LF9056551",
+    "id_card_valid_until": "2033-10-28",
+    "pflegegrad": 1,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Easy to reach by phone but forgets agreements – confirm in writing.",
+    "wishes": "Prefers help with shopping over meals on wheels.",
+    "profile": "senior_frail",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0001",
+    "ward_id": "BTR-0001",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 339/24",
+    "judge": "Ansgar Davids",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2024-12-27",
+    "last_decision": "2024-12-27",
+    "review_due": "2031-12-27",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Health care (Gesundheitssorge)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "W",
+      "G"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-002",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0001",
+        "guardianship_id": "BTG-0001",
+        "staff_id": "STF-002",
+        "from": "2024-12-27",
+        "to": "",
+        "court_decision": "2024-12-27"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0001",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE42448349768027531700",
+      "holder": "Sara Caspar",
+      "opened": "2000-09-15",
+      "opening_balance": 1668.38,
+      "opening_balance_date": "2025-01-01",
+      "balance": 4986.33,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0002",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE83780106977991088511",
+      "holder": "Sara Caspar",
+      "opened": "2016-01-05",
+      "opening_balance": 1378.28,
+      "opening_balance_date": "2025-01-01",
+      "balance": 3788.02,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0001",
+      "type": "Current account",
+      "description": "Volksbank Köln Bonn eG, DE42448349768027531700",
+      "value_at_start": 1668.38,
+      "value_current": 4986.33,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0001"
+    },
+    {
+      "id": "VRM-0002",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Volksbank Köln Bonn eG, DE83780106977991088511",
+      "value_at_start": 1378.28,
+      "value_current": 3788.02,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0002"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0001",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1579.15,
+      "approved_from": "2018-05-05",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "20982/255A",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0002",
+      "type": "Care level 1 (Pflegegrad 1)",
+      "provider": "BARMER – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2025-01-25",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "98330/764H",
+      "notes": "care in kind via home care service"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0001",
+      "icd10": "J44.99",
+      "description": "Chronic obstructive pulmonary disease",
+      "kind": "Primary diagnosis",
+      "since": "2021-08-04",
+      "treated_by": "Praxis Dr. med. Christine Stey"
+    },
+    {
+      "id": "DIA-0002",
+      "icd10": "I10.90",
+      "description": "Essential hypertension",
+      "kind": "Secondary diagnosis",
+      "since": "2014-06-13",
+      "treated_by": "Praxis Dr. med. Rudi Rogge"
+    },
+    {
+      "id": "DIA-0003",
+      "icd10": "N39.48",
+      "description": "Other specified urinary incontinence",
+      "kind": "Secondary diagnosis",
+      "since": "2014-09-18",
+      "treated_by": "Praxis Dr. med. Andy Oderwald"
+    },
+    {
+      "id": "DIA-0004",
+      "icd10": "E78.0",
+      "description": "Pure hypercholesterolaemia",
+      "kind": "Secondary diagnosis",
+      "since": "2019-02-23",
+      "treated_by": "Praxis Dr. med. Rudi Rogge"
+    },
+    {
+      "id": "DIA-0005",
+      "icd10": "F33.2",
+      "description": "Recurrent depressive disorder, current episode severe",
+      "kind": "Secondary diagnosis",
+      "since": "2003-10-20",
+      "treated_by": "Praxis Dr. med. Herwig Kraus"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0001",
+      "drug": "Tiotropium (inhaled)",
+      "dose": "18 µg",
+      "schedule": "1-0-0",
+      "indication_icd10": "J44.99",
+      "prescribed_by": "Praxis Dr. med. Christine Stey",
+      "since": "2022-07-31",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0002",
+      "drug": "Ramipril",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Rudi Rogge",
+      "since": "2016-08-14",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0003",
+      "drug": "Amlodipine",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Rudi Rogge",
+      "since": "2025-07-06",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0004",
+      "drug": "Atorvastatin",
+      "dose": "20 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "E78.0",
+      "prescribed_by": "Praxis Dr. med. Rudi Rogge",
+      "since": "2022-09-19",
+      "administered_by": "facility staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0005",
+      "drug": "Sertraline",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "F33.2",
+      "prescribed_by": "Praxis Dr. med. Herwig Kraus",
+      "since": "2013-04-01",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0006",
+      "drug": "Mirtazapine",
+      "dose": "15 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F33.2",
+      "prescribed_by": "Praxis Dr. med. Herwig Kraus",
+      "since": "2016-04-12",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0551",
+      "guardianship_id": "BTG-0001",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-12-27",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-18",
+      "status": "approved",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0552",
+      "guardianship_id": "BTG-0001",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-12-27",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-15",
+      "status": "approved",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0553",
+      "guardianship_id": "BTG-0001",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-19",
+      "status": "court query",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0554",
+      "guardianship_id": "BTG-0001",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-08",
+      "status": "approved",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0555",
+      "guardianship_id": "BTG-0001",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0556",
+      "guardianship_id": "BTG-0001",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-002"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0001",
+      "role": "GP",
+      "name": "Praxis Dr. med. Rudi Rogge",
+      "relation": "",
+      "organization_id": "ORG-0059",
+      "phone": "+49 221 1933230",
+      "email": "praxis@praxis-dr-med-rudi-rogge.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0002",
+      "role": "Specialist (Internal medicine)",
+      "name": "Praxis Dr. med. Christine Stey",
+      "relation": "",
+      "organization_id": "ORG-0081",
+      "phone": "+49 221 1837893",
+      "email": "praxis@praxis-dr-med-christine-stey.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0003",
+      "role": "Specialist (Urology)",
+      "name": "Praxis Dr. med. Andy Oderwald",
+      "relation": "",
+      "organization_id": "ORG-0087",
+      "phone": "+49 221 4494880",
+      "email": "praxis@praxis-dr-med-andy-oderwald.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0004",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Herwig Kraus",
+      "relation": "",
+      "organization_id": "ORG-0069",
+      "phone": "+49 221 9010817",
+      "email": "praxis@praxis-dr-med-herwig-kraus.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0005",
+      "role": "Landlord",
+      "name": "Evangelos Langern (private landlord)",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 221 2878181",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0001",
+      "staff_id": "STF-002",
+      "date": "2027-02-02",
+      "time": "13:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Rudi Rogge",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0002",
+      "staff_id": "STF-002",
+      "date": "2026-11-30",
+      "time": "12:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Rudi Rogge",
+      "guardian_attends": false,
+      "status": "cancelled",
+      "notes": ""
+    },
+    {
+      "id": "TER-0003",
+      "staff_id": "STF-002",
+      "date": "2027-02-01",
+      "time": "13:45",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Christine Stey",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0004",
+      "staff_id": "STF-002",
+      "date": "2026-11-09",
+      "time": "11:00",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Christine Stey",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0005",
+      "staff_id": "STF-002",
+      "date": "2026-09-29",
+      "time": "12:00",
+      "type": "Specialist appointment (Urology)",
+      "location": "Praxis Dr. med. Andy Oderwald",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0006",
+      "staff_id": "STF-002",
+      "date": "2027-01-14",
+      "time": "14:30",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Herwig Kraus",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0007",
+      "staff_id": "STF-002",
+      "date": "2027-02-01",
+      "time": "12:45",
+      "type": "Home visit by guardian",
+      "location": "Steve-Dietz-Allee 12/98, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0008",
+      "staff_id": "STF-002",
+      "date": "2026-10-26",
+      "time": "11:15",
+      "type": "Home visit by guardian",
+      "location": "Steve-Dietz-Allee 12/98, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0009",
+      "staff_id": "STF-002",
+      "date": "2026-09-28",
+      "time": "10:15",
+      "type": "Home visit by guardian",
+      "location": "Steve-Dietz-Allee 12/98, Köln",
+      "guardian_attends": true,
+      "status": "cancelled",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0001",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0001",
+      "title": "Answer court query on annual report 2025",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0002",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0001",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0003",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0001",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00001",
+      "guardianship_id": "BTG-0001",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1465.0,
+      "submitted": "2025-04-25",
+      "status": "paid",
+      "paid_date": "2025-05-28",
+      "amount_paid": 1465.0,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00002",
+      "guardianship_id": "BTG-0001",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1157.0,
+      "submitted": "2025-07-11",
+      "status": "paid",
+      "paid_date": "2025-08-19",
+      "amount_paid": 1157.0,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00003",
+      "guardianship_id": "BTG-0001",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1065.0,
+      "submitted": "2025-10-20",
+      "status": "paid",
+      "paid_date": "2025-12-15",
+      "amount_paid": 1065.0,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00004",
+      "guardianship_id": "BTG-0001",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1009.0,
+      "submitted": "2026-01-12",
+      "status": "paid",
+      "paid_date": "2026-03-17",
+      "amount_paid": 1009.0,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00005",
+      "guardianship_id": "BTG-0001",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 897.0,
+      "submitted": "2026-04-20",
+      "status": "paid",
+      "paid_date": "2026-06-05",
+      "amount_paid": 897.0,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00006",
+      "guardianship_id": "BTG-0001",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 897.0,
+      "submitted": "2026-07-22",
+      "status": "paid",
+      "paid_date": "2026-09-25",
+      "amount_paid": 897.0,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00007",
+      "guardianship_id": "BTG-0001",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 897.0,
+      "submitted": "2026-10-19",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-002"
+    }
+  ],
+  "activity_summary": {
+    "count": 89,
+    "home_visits": 19
+  }
+}

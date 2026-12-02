@@ -1,0 +1,437 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0063",
+    "salutation": "Ms",
+    "first_name": "Mirella",
+    "last_name": "Johann",
+    "birth_name": "",
+    "birth_date": "1962-02-19",
+    "place_of_birth": "Aachen",
+    "age": 64,
+    "gender": "female",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Kläre-Freudenberger-Straße 87-14",
+    "postcode": "50679",
+    "city": "Köln",
+    "registered_since": "1991-11-03",
+    "residence_type": "Living with relatives",
+    "facility_id": "",
+    "phone": "+49 172 46186579",
+    "health_insurance": "DAK-Gesundheit",
+    "insurance_number": "K630763568",
+    "pension_insurance_number": "58 190262 J 327",
+    "tax_id": "19 542 716 194",
+    "id_card_number": "L97217353",
+    "id_card_valid_until": "2030-08-22",
+    "pflegegrad": 2,
+    "gdb": 80,
+    "merkzeichen": [],
+    "aids": [
+      "Hearing aid"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Aphasia – use yes/no questions and picture cards.",
+    "wishes": "Wishes to continue occupational therapy.",
+    "profile": "brain_injury",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0063",
+    "ward_id": "BTR-0063",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 1255/15",
+    "judge": "Dieter Schäfer",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2015-12-29",
+    "last_decision": "2022-11-07",
+    "review_due": "2029-11-07",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "P"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-003",
+    "status": "closed",
+    "end_date": "2025-11-01",
+    "end_reason": "Ward moved out of the service area – guardian replaced",
+    "means_status": "vermögend (has assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0063",
+        "guardianship_id": "BTG-0063",
+        "staff_id": "STF-003",
+        "from": "2015-12-29",
+        "to": "2025-11-01",
+        "court_decision": "2015-12-29"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0094",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Postbank",
+      "bic": "PBNKDEFFXXX",
+      "iban": "DE77324631687292675386",
+      "holder": "Mirella Johann",
+      "opened": "2012-06-27",
+      "opening_balance": 1345.26,
+      "opening_balance_date": "2025-01-01",
+      "balance": 3641.3,
+      "balance_date": "2025-11-01",
+      "online_banking_by_guardian": true,
+      "closed": "2025-11-01"
+    },
+    {
+      "id": "KTO-0095",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Postbank",
+      "bic": "PBNKDEFFXXX",
+      "iban": "DE49550078324035936139",
+      "holder": "Mirella Johann",
+      "opened": "2023-12-02",
+      "opening_balance": 43869.92,
+      "opening_balance_date": "2025-01-01",
+      "balance": 50550.23,
+      "balance_date": "2025-11-01",
+      "online_banking_by_guardian": true,
+      "closed": "2025-11-01"
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0120",
+      "type": "Current account",
+      "description": "Postbank, DE77324631687292675386",
+      "value_at_start": 1345.26,
+      "value_current": 3641.3,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2025-11-01",
+      "account_id": "KTO-0094"
+    },
+    {
+      "id": "VRM-0121",
+      "type": "Savings book (Sparbuch)",
+      "description": "Postbank, DE49550078324035936139",
+      "value_at_start": 43869.92,
+      "value_current": 50550.23,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2025-11-01",
+      "account_id": "KTO-0095"
+    },
+    {
+      "id": "VRM-0122",
+      "type": "Real estate",
+      "description": "Freehold flat Hendriksplatz 50/80, Köln (let, monthly rent EUR 1,311.94 paid to landlord's agent and held in trust)",
+      "value_at_start": 374841.03,
+      "value_current": 382337.85,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2025-11-01",
+      "account_id": ""
+    },
+    {
+      "id": "VRM-0123",
+      "type": "Life insurance",
+      "description": "Endowment policy, surrender value",
+      "value_at_start": 7723.27,
+      "value_current": 7877.73,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2025-11-01",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0306",
+      "type": "Full disability pension (Rente wegen voller Erwerbsminderung)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1710.76,
+      "approved_from": "2014-05-21",
+      "approved_until": "",
+      "status": "ended (case closed)",
+      "file_number": "42072/323F",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0307",
+      "type": "Care level 2 (Pflegegrad 2)",
+      "provider": "DAK-Gesundheit – Pflegekasse",
+      "amount_monthly": 347.0,
+      "approved_from": "2025-04-07",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "64687/627C",
+      "notes": "care allowance paid to ward"
+    },
+    {
+      "id": "LST-0308",
+      "type": "Severe disability pass, degree of disability 80",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2023-08-20",
+      "approved_until": "2029-10-09",
+      "status": "valid",
+      "file_number": "64446/935F",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0178",
+      "icd10": "I69.3",
+      "description": "Sequelae of cerebral infarction",
+      "kind": "Primary diagnosis",
+      "since": "2008-09-20",
+      "treated_by": "Praxis Dr. med. Hans-Walter Bärer"
+    },
+    {
+      "id": "DIA-0179",
+      "icd10": "R47.0",
+      "description": "Dysphasia and aphasia",
+      "kind": "Secondary diagnosis",
+      "since": "2015-09-16",
+      "treated_by": "Praxis Dr. med. Hans-Walter Bärer"
+    },
+    {
+      "id": "DIA-0180",
+      "icd10": "G81.9",
+      "description": "Hemiplegia, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2004-06-15",
+      "treated_by": "Praxis Dr. med. Hans-Walter Bärer"
+    },
+    {
+      "id": "DIA-0181",
+      "icd10": "I10.90",
+      "description": "Essential hypertension",
+      "kind": "Secondary diagnosis",
+      "since": "2012-05-21",
+      "treated_by": "Praxis Dr. med. Thomas Margraf"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0160",
+      "drug": "Acetylsalicylic acid",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I69.3",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2022-04-14",
+      "administered_by": "relatives",
+      "notes": ""
+    },
+    {
+      "id": "MED-0161",
+      "drug": "Atorvastatin",
+      "dose": "40 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "I69.3",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2012-01-21",
+      "administered_by": "facility staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0162",
+      "drug": "Baclofen",
+      "dose": "10 mg",
+      "schedule": "1-1-1",
+      "indication_icd10": "G81.9",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2013-07-04",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0163",
+      "drug": "Ramipril",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Thomas Margraf",
+      "since": "2026-09-18",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0164",
+      "drug": "Amlodipine",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Thomas Margraf",
+      "since": "2026-02-06",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0903",
+      "guardianship_id": "BTG-0063",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-06",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0904",
+      "guardianship_id": "BTG-0063",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-19",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0905",
+      "guardianship_id": "BTG-0063",
+      "type": "Final report (Schlussbericht, § 1872 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-11-01",
+      "due_date": "2025-12-13",
+      "submitted": "2025-12-23",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0906",
+      "guardianship_id": "BTG-0063",
+      "type": "Final accounts (Schlussrechnung, § 1872 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-11-01",
+      "due_date": "2025-12-13",
+      "submitted": "2025-11-22",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0350",
+      "role": "GP",
+      "name": "Praxis Dr. med. Thomas Margraf",
+      "relation": "",
+      "organization_id": "ORG-0060",
+      "phone": "+49 221 2451868",
+      "email": "praxis@praxis-dr-med-thomas-margraf.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0351",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Hans-Walter Bärer",
+      "relation": "",
+      "organization_id": "ORG-0078",
+      "phone": "+49 221 5955396",
+      "email": "praxis@praxis-dr-med-hans-walter-barer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0352",
+      "role": "Relative",
+      "name": "Amalia Johann",
+      "relation": "Wife",
+      "organization_id": "",
+      "phone": "",
+      "email": "",
+      "emergency_contact": true,
+      "notes": "ward lives with this relative"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00372",
+      "guardianship_id": "BTG-0063",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2025-04-17",
+      "status": "paid",
+      "paid_date": "2025-04-21",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00373",
+      "guardianship_id": "BTG-0063",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2025-07-21",
+      "status": "paid",
+      "paid_date": "2025-07-28",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00374",
+      "guardianship_id": "BTG-0063",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2025-10-20",
+      "status": "paid",
+      "paid_date": "2025-10-28",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00375",
+      "guardianship_id": "BTG-0063",
+      "period_from": "2025-10-01",
+      "period_to": "2025-11-01",
+      "months": 1.03,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 393.7,
+      "submitted": "2025-11-18",
+      "status": "paid",
+      "paid_date": "2025-11-24",
+      "amount_paid": 393.7,
+      "guardian_id": "STF-003"
+    }
+  ],
+  "activity_summary": {
+    "count": 22,
+    "home_visits": 7
+  }
+}

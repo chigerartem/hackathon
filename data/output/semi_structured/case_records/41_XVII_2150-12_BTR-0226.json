@@ -1,0 +1,415 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0226",
+    "salutation": "Mr",
+    "first_name": "Siegward",
+    "last_name": "Noack",
+    "birth_name": "",
+    "birth_date": "1976-12-25",
+    "place_of_birth": "Geithain",
+    "age": 49,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Mangoldgasse 6",
+    "postcode": "51008",
+    "city": "Köln",
+    "registered_since": "2012-02-18",
+    "residence_type": "Supported housing (besondere Wohnform, Eingliederungshilfe)",
+    "facility_id": "ORG-0109",
+    "phone": "+49 162 80493953",
+    "health_insurance": "BARMER",
+    "insurance_number": "S156772260",
+    "pension_insurance_number": "16 251276 N 663",
+    "tax_id": "22 877 812 147",
+    "id_card_number": "L34458534",
+    "id_card_valid_until": "2027-05-26",
+    "pflegegrad": 0,
+    "gdb": 90,
+    "merkzeichen": [
+      "G"
+    ],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Use plain language (Leichte Sprache).",
+    "wishes": "Would like a holiday at the North Sea.",
+    "profile": "intellectual_disability",
+    "date_of_death": "2025-12-17"
+  },
+  "guardianship": {
+    "id": "BTG-0226",
+    "ward_id": "BTR-0226",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 2150/12",
+    "judge": "Dieter Schäfer",
+    "rechtspfleger": "Alwine Schleich",
+    "start_date": "2012-06-23",
+    "last_decision": "2012-06-23",
+    "review_due": "2019-06-23",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Dealings with care facilities (Heim- und Wohnvertragsangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B",
+      "A",
+      "H"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-008",
+    "status": "closed",
+    "end_date": "2025-12-17",
+    "end_reason": "Death of the ward",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0267",
+        "guardianship_id": "BTG-0226",
+        "staff_id": "STF-008",
+        "from": "2012-06-23",
+        "to": "2025-12-17",
+        "court_decision": "2012-06-23"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0360",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Postbank",
+      "bic": "PBNKDEFFXXX",
+      "iban": "DE68269791832452423026",
+      "holder": "Siegward Noack",
+      "opened": "2022-08-22",
+      "opening_balance": 815.94,
+      "opening_balance_date": "2025-01-01",
+      "balance": 2341.26,
+      "balance_date": "2025-12-17",
+      "online_banking_by_guardian": true,
+      "closed": "2025-12-17"
+    },
+    {
+      "id": "KTO-0361",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Postbank",
+      "bic": "PBNKDEFFXXX",
+      "iban": "DE10269709007558934284",
+      "holder": "Siegward Noack",
+      "opened": "2004-10-02",
+      "opening_balance": 3814.82,
+      "opening_balance_date": "2025-01-01",
+      "balance": 3814.82,
+      "balance_date": "2025-12-17",
+      "online_banking_by_guardian": true,
+      "closed": "2025-12-17"
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0478",
+      "type": "Current account",
+      "description": "Postbank, DE68269791832452423026",
+      "value_at_start": 815.94,
+      "value_current": 2341.26,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2025-12-17",
+      "account_id": "KTO-0360"
+    },
+    {
+      "id": "VRM-0479",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Postbank, DE10269709007558934284",
+      "value_at_start": 3814.82,
+      "value_current": 3814.82,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2025-12-17",
+      "account_id": "KTO-0361"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1190",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 904.91,
+      "approved_from": "2024-11-01",
+      "approved_until": "2025-10-31",
+      "status": "expired",
+      "file_number": "33184/879F",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1191",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 904.91,
+      "approved_from": "2025-11-01",
+      "approved_until": "2026-10-31",
+      "status": "ended (case closed)",
+      "file_number": "66102/329A",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1192",
+      "type": "Integration assistance – support services (Eingliederungshilfe, SGB IX)",
+      "provider": "Landschaftsverband Rheinland (LVR)",
+      "amount_monthly": null,
+      "approved_from": "2025-06-01",
+      "approved_until": "2027-05-31",
+      "status": "approved",
+      "file_number": "76167/212G",
+      "notes": "paid directly to the service provider"
+    },
+    {
+      "id": "LST-1193",
+      "type": "Severe disability pass, degree of disability 90, marks G",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2024-05-14",
+      "approved_until": "2027-03-19",
+      "status": "valid",
+      "file_number": "79743/755H",
+      "notes": ""
+    },
+    {
+      "id": "LST-1194",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "BARMER",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "73153/460A",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0703",
+      "icd10": "F70.1",
+      "description": "Mild intellectual disability with significant behavioural impairment",
+      "kind": "Primary diagnosis",
+      "since": "1980-12-25",
+      "treated_by": "Praxis Dr. med. Jutta Wähner"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0674",
+      "drug": "Risperidone",
+      "dose": "1 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F70.1",
+      "prescribed_by": "Praxis Dr. med. Jutta Wähner",
+      "since": "1995-11-11",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1828",
+      "guardianship_id": "BTG-0226",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-24",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1829",
+      "guardianship_id": "BTG-0226",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-10",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1830",
+      "guardianship_id": "BTG-0226",
+      "type": "Final report (Schlussbericht, § 1872 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-17",
+      "due_date": "2026-01-28",
+      "submitted": "2026-01-16",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1831",
+      "guardianship_id": "BTG-0226",
+      "type": "Final accounts (Schlussrechnung, § 1872 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-17",
+      "due_date": "2026-01-28",
+      "submitted": "2026-02-05",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1353",
+      "role": "GP",
+      "name": "Praxis Dr. med. Andree Bien",
+      "relation": "",
+      "organization_id": "ORG-0062",
+      "phone": "+49 152 7789850",
+      "email": "praxis@praxis-dr-med-andree-bien.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1354",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Jutta Wähner",
+      "relation": "",
+      "organization_id": "ORG-0072",
+      "phone": "+49 160 78701200",
+      "email": "praxis@praxis-dr-med-jutta-wahner.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1355",
+      "role": "Relative",
+      "name": "Franz Noack",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 221 7627430",
+      "email": "franz.noack@example.org",
+      "emergency_contact": true,
+      "notes": "ward does not wish contact"
+    },
+    {
+      "id": "KON-1356",
+      "role": "Facility / key worker",
+      "name": "Kuno Weimer (Haus Lebensweg)",
+      "relation": "",
+      "organization_id": "ORG-0109",
+      "phone": "+49 221 6851158",
+      "email": "kontakt@haus-lebensweg.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1357",
+      "role": "Workshop social services",
+      "name": "Thorsten Wohlgemut (Lindenhof-Werkstätten gGmbH)",
+      "relation": "",
+      "organization_id": "ORG-0113",
+      "phone": "+49 221 9830529",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1358",
+      "role": "Benefits caseworker",
+      "name": "Marietta Jungfer (Stadt Köln – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0002",
+      "phone": "+49 221 9249732",
+      "email": "m.jungfer@stadt-koln-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1359",
+      "role": "Social psychiatric service",
+      "name": "Julius Vollbrecht (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01402",
+      "guardianship_id": "BTG-0226",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-04-25",
+      "status": "paid (reduced by court)",
+      "paid_date": "2025-07-02",
+      "amount_paid": 535.42,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01403",
+      "guardianship_id": "BTG-0226",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-07-16",
+      "status": "paid",
+      "paid_date": "2025-09-02",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01404",
+      "guardianship_id": "BTG-0226",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-10-27",
+      "status": "paid",
+      "paid_date": "2026-01-08",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01405",
+      "guardianship_id": "BTG-0226",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-17",
+      "months": 2.55,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 484.19,
+      "submitted": "2026-01-05",
+      "status": "paid",
+      "paid_date": "2026-03-16",
+      "amount_paid": 484.19,
+      "guardian_id": "STF-008"
+    }
+  ],
+  "activity_summary": {
+    "count": 41,
+    "home_visits": 12
+  }
+}

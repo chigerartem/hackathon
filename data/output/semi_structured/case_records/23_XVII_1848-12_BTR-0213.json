@@ -1,0 +1,508 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0213",
+    "salutation": "Mr",
+    "first_name": "Karl",
+    "last_name": "Noack",
+    "birth_name": "",
+    "birth_date": "1992-11-27",
+    "place_of_birth": "Düsseldorf",
+    "age": 34,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "none",
+    "street": "Bert-Klingelhöfer-Gasse 2-5",
+    "postcode": "53179",
+    "city": "Bonn",
+    "registered_since": "2012-01-31",
+    "residence_type": "Living with relatives",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "IKK classic",
+    "insurance_number": "D411968621",
+    "pension_insurance_number": "35 271192 N 698",
+    "tax_id": "76 526 561 539",
+    "id_card_number": "LG6851441",
+    "id_card_valid_until": "2027-10-21",
+    "pflegegrad": 4,
+    "gdb": 50,
+    "merkzeichen": [],
+    "aids": [
+      "Wheelchair",
+      "Glasses",
+      "Incontinence supplies"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Tires quickly; conversations max. 20 minutes.",
+    "wishes": "Wants to drive a car again.",
+    "profile": "brain_injury",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0213",
+    "ward_id": "BTR-0213",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 1848/12",
+    "judge": "Marie Beckmann",
+    "rechtspfleger": "Celal Hahn",
+    "start_date": "2012-09-24",
+    "last_decision": "2026-09-03",
+    "review_due": "2033-09-03",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-008",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0254",
+        "guardianship_id": "BTG-0213",
+        "staff_id": "STF-008",
+        "from": "2012-09-24",
+        "to": "",
+        "court_decision": "2012-09-24"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0336",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE06118749957059749022",
+      "holder": "Karl Noack",
+      "opened": "2019-05-12",
+      "opening_balance": 1655.64,
+      "opening_balance_date": "2025-01-01",
+      "balance": 11401.51,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0337",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE20459918810507423870",
+      "holder": "Karl Noack",
+      "opened": "2018-04-01",
+      "opening_balance": 1334.45,
+      "opening_balance_date": "2025-01-01",
+      "balance": 18949.19,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0448",
+      "type": "Current account",
+      "description": "Volksbank Köln Bonn eG, DE06118749957059749022",
+      "value_at_start": 1655.64,
+      "value_current": 11401.51,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0336"
+    },
+    {
+      "id": "VRM-0449",
+      "type": "Savings book (Sparbuch)",
+      "description": "Volksbank Köln Bonn eG, DE20459918810507423870",
+      "value_at_start": 1334.45,
+      "value_current": 18949.19,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0337"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1127",
+      "type": "Full disability pension (Rente wegen voller Erwerbsminderung)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1253.37,
+      "approved_from": "2012-10-04",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "54407/746H",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-1128",
+      "type": "Care level 4 (Pflegegrad 4)",
+      "provider": "IKK classic – Pflegekasse",
+      "amount_monthly": 800.0,
+      "approved_from": "2023-09-13",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "86060/983G",
+      "notes": "care allowance paid to ward"
+    },
+    {
+      "id": "LST-1129",
+      "type": "Severe disability pass, degree of disability 50",
+      "provider": "Stadt Bonn – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2020-09-17",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "28392/194B",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0663",
+      "icd10": "I69.3",
+      "description": "Sequelae of cerebral infarction",
+      "kind": "Primary diagnosis",
+      "since": "2011-06-03",
+      "treated_by": "Praxis Dr. med. Johan Kramer"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0635",
+      "drug": "Acetylsalicylic acid",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I69.3",
+      "prescribed_by": "Praxis Dr. med. Johan Kramer",
+      "since": "2018-01-19",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0636",
+      "drug": "Atorvastatin",
+      "dose": "40 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "I69.3",
+      "prescribed_by": "Praxis Dr. med. Johan Kramer",
+      "since": "2023-10-18",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1757",
+      "guardianship_id": "BTG-0213",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-04-24",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1758",
+      "guardianship_id": "BTG-0213",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "",
+      "status": "overdue",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1759",
+      "guardianship_id": "BTG-0213",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-05-14",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1760",
+      "guardianship_id": "BTG-0213",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-04-21",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1761",
+      "guardianship_id": "BTG-0213",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1762",
+      "guardianship_id": "BTG-0213",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1279",
+      "role": "GP",
+      "name": "Praxis Dr. med. Kreszenz Wulff",
+      "relation": "",
+      "organization_id": "ORG-0067",
+      "phone": "+49 176 21776478",
+      "email": "praxis@praxis-dr-med-kreszenz-wulff.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1280",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Johan Kramer",
+      "relation": "",
+      "organization_id": "ORG-0075",
+      "phone": "+49 228 2295773",
+      "email": "praxis@praxis-dr-med-johan-kramer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1281",
+      "role": "Relative",
+      "name": "Dusan Noack",
+      "relation": "Wife",
+      "organization_id": "",
+      "phone": "+49 228 5132328",
+      "email": "dusan.noack@example.org",
+      "emergency_contact": true,
+      "notes": "ward lives with this relative"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1351",
+      "staff_id": "STF-008",
+      "date": "2026-12-24",
+      "time": "10:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Kreszenz Wulff",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1352",
+      "staff_id": "STF-008",
+      "date": "2026-10-12",
+      "time": "09:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Kreszenz Wulff",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1353",
+      "staff_id": "STF-008",
+      "date": "2026-12-14",
+      "time": "08:00",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Johan Kramer",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1354",
+      "staff_id": "STF-008",
+      "date": "2026-10-26",
+      "time": "14:15",
+      "type": "Home visit by guardian",
+      "location": "Bert-Klingelhöfer-Gasse 2-5, Bonn",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0788",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0213",
+      "title": "OVERDUE: Annual accounts for 2024",
+      "category": "Court",
+      "due_date": "2025-04-30",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0789",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0213",
+      "title": "Birthday card",
+      "category": "Other",
+      "due_date": "2027-01-02",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0790",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0213",
+      "title": "Plan home visit",
+      "category": "Other",
+      "due_date": "2026-12-16",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01322",
+      "guardianship_id": "BTG-0213",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-21",
+      "status": "paid",
+      "paid_date": "2025-05-28",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01323",
+      "guardianship_id": "BTG-0213",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-08",
+      "status": "paid",
+      "paid_date": "2025-09-08",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01324",
+      "guardianship_id": "BTG-0213",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-16",
+      "status": "paid",
+      "paid_date": "2025-12-29",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01325",
+      "guardianship_id": "BTG-0213",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-23",
+      "status": "paid",
+      "paid_date": "2026-03-02",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01326",
+      "guardianship_id": "BTG-0213",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-13",
+      "status": "paid",
+      "paid_date": "2026-05-18",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01327",
+      "guardianship_id": "BTG-0213",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-15",
+      "status": "paid",
+      "paid_date": "2026-09-01",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01328",
+      "guardianship_id": "BTG-0213",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-22",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-008"
+    }
+  ],
+  "activity_summary": {
+    "count": 57,
+    "home_visits": 14
+  }
+}

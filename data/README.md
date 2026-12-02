@@ -1,98 +1,81 @@
-# Синтетический датасет: rechtliche Betreuung (опекунство, Германия)
+# Synthetic dataset: Rhein-Hilfe Betreuungsverein e.V.
 
-Полностью выдуманные данные для системы опекунов (Betreuer:innen) и подопечных (Betreute).
-Значения на немецком, поля на английском. «Сегодня» в данных — **2026-12-02**; банковские
-операции охватывают 12 месяцев: **2025-12-01 … 2026-11-30**.
+A complete, internally consistent simulation of a **fictional German guardianship association**
+(*Betreuungsverein*, legal guardianship under §§ 1814 ff. BGB and the BtOG) based in Köln with a
+branch in Bonn. All content is in English; German legal terms and document names
+(Meldebescheinigung, Bescheid, Beschluss, Jahresbericht, Rechnungslegung …) are kept.
 
-## Форматы
+- **Reference date ("today"):** 2 December 2026
+- **Bank and bookkeeping period:** 1 January 2025 – 30 November 2026
+- **Everything is fictional:** people, case numbers, IBANs, the association and its documents.
+  Real public bodies (courts, Jobcenter, DRV, health insurers) appear only as names.
 
-| Путь | Что |
+All three layers come from **one simulation**, so they agree with each other. For example, the
+balances in an annual accounts document match the transactions table, the CAMT statements and
+the asset inventory. A hospital stay appears in the table, the discharge letter, the e-mail from
+hospital social services, the annual report and the team meeting minutes.
+
+## Contents (`output/`)
+
+| Layer | Path | What |
+|---|---|---|
+| Structured | `structured/rhein_hilfe.sqlite`, `structured/csv/` | 35 tables: the CuraDesk case-management export and the association's books |
+| Semi-structured | `semi_structured/case_records/*.json` | one nested JSON record per case |
+| | `semi_structured/bank_statements/<IBAN>/*_camt053.xml` | ISO 20022 CAMT.053 statements of ward accounts (last 6 months) and of the association |
+| | `semi_structured/mailbox/*.eml` | ~530 e-mails (hospitals, care homes, Jobcenter, relatives, internal) with threading |
+| | `semi_structured/calendars/*.ics` | staff calendars (appointments, team meetings, events, leave) |
+| | `semi_structured/organisation/*.json` | org chart, association master data |
+| Unstructured | `documents/` | ~4,400 Markdown documents, organised like the association's file server |
+
+### Document tree (`documents/`)
+
+```
+01_Association/        statutes, register extract, § 14 BtOG recognition, tax exemption, org chart,
+                       board minutes (quarterly), general assembly minutes, annual activity report 2025
+02_Policies/           data protection, four-eyes payments, cash handling, case allocation & deputies,
+                       complaints (+ log), home-visit safety, records retention  (YAML front matter)
+03_Staff/              staff directory, job descriptions, training record
+04_Cases/<case-no>_<Name>/   per ward: cover sheet, court decisions, Betreuerausweis, Meldebescheinigung,
+                       asset inventory, initial/annual/final reports, annual accounts, benefit notices,
+                       pension adjustment notices, discharge letters, medication plan, court approvals,
+                       service-charge statements, care contracts, case notes, creditor letters & replies,
+                       applications, court letters
+05_Finance/            annual financial statement 2025, budget 2026, budget report 2026 YTD, grant usage report
+06_Volunteer_Programme/ course curriculum, support agreement template, event programme
+07_Team_Meetings/      monthly team meeting minutes with case reviews
+08_Data_Protection/    record of processing activities, incident log
+```
+
+## Key tables
+
+| Table | Content |
 |---|---|
-| `output/betreuung.sqlite` | все таблицы в одной SQLite-базе. Списки хранятся как JSON-строки |
-| `output/json/<table>.json` | массив объектов на таблицу, удобно для моков фронтенда |
-| `output/csv/<table>.csv` | CSV (UTF-8, запятая). Списки склеены через `; ` |
-| `output/meta.json` | seed, дата генерации, количество строк |
+| `association`, `staff`, `board`, `members`, `volunteers` | the organisation: 13 employees (one left in 09/2025 and was replaced), honorary board, 92 members, 46 volunteer guardians |
+| `wards`, `guardianships`, `guardianship_assignments` | ~270 cases (incl. closed ones), scope of duties, consent reservation, review dates, change of guardian |
+| `accounts`, `transactions`, `assets`, `debts`, `benefits` | ward finances: ~57,000 bookings with running balances, savings, debts, benefit approvals |
+| `diagnoses`, `medications`, `hospital_stays`, `court_approvals` | health (ICD-10-GM), placements under § 1831 BGB, approvals |
+| `court_reports`, `activities`, `appointments`, `tasks` | reporting duties incl. overdue ones, ~15,600 work-log entries, calendar, to-dos |
+| `vbvg_invoices`, `ledger`, `budget` | the association's compensation claims (VBVG), general ledger, budget 2026 |
+| `events`, `consultations`, `staff_trainings`, `absences`, `complaints`, `data_protection_incidents` | cross-sectional work, HR and quality management |
+| `documents`, `emails` | registry of every generated document / e-mail with its file path |
 
-Перегенерировать (тот же seed даёт те же данные):
+## Built-in ground truth for AI features
+
+- `transactions.anomaly` marks injected irregularities: `duplicate_payment`, `large_cash_withdrawal`,
+  `unknown_transfer`, `subscription_trap`, `returned_debit` (about 12 % of wards). Hide this
+  column from a detector.
+- Overdue court reports (`court_reports.status = 'overdue'`) are reflected in court reminders,
+  internal e-mails, tasks and team minutes.
+- Incoming letters and e-mails are suitable for triage, extraction and drafting replies; documents
+  with known numbers (accounts, notices) are suitable for RAG and consistency checks.
+
+## Regenerate
 
 ```bash
 uv run data/generator/generate.py
 ```
-```bash
-uv run data/generator/generate.py --wards 400 --seed 7
-```
 
-## Объём (по умолчанию: 150 подопечных, seed 42)
+The same seed gives identical output. Modules live in `data/generator/`: `organization.py`,
+`cases.py`, `finance_verein.py`, `docs_case.py`, `docs_org.py`, `export.py`.
 
-~20 600 транзакций · ~3 900 записей о работе опекуна · ~1 800 документов · ~1 000 встреч ·
-~800 отчётов в суд · ~600 писем · ~580 соцвыплат · ~470 диагнозов · ~440 препаратов · ~320 задач.
-Опекунов 56: 3 профессиональных и 53 родственника-волонтёра.
-
-## Таблицы и связи
-
-Центр модели — `wards` (подопечные). Почти все таблицы ссылаются на неё через `ward_id`.
-
-```
-guardians 1─n guardianships n─1 wards ─┬─ accounts 1─n transactions
-courts    1─n guardianships            ├─ assets, debts, benefits
-                                       ├─ diagnoses, medications, hospital_stays
-                                       ├─ court_approvals, court_reports
-                                       ├─ contacts, appointments, documents
-                                       └─ activities, mail, tasks  (+ guardian_id)
-organizations: суды, ведомства, кассы, банки, врачи, дома престарелых, кредиторы
-```
-
-| Таблица | Содержание | Ключевые поля |
-|---|---|---|
-| `wards` | подопечные | `profile`, `residence_type`, `pflegegrad`, `gdb`, `merkzeichen`, `communication_notes`, `wishes` |
-| `guardians` | опекуны: профессиональные (Berufs-/Vereinsbetreuer, 30–36 дел) и родственники-волонтёры | `type`, `relation_to_ward`, `vbvg_table` |
-| `guardianships` | судебное назначение опеки | `case_number` (Az. XVII), `scope` (Aufgabenkreise), `consent_reservation` (Einwilligungsvorbehalt), `review_due`, `next_annual_report_due`, `compensation_payer` |
-| `courts` | Amtsgerichte – Betreuungsgericht | судьи, Rechtspfleger |
-| `accounts` | Girokonto + Sparbuch/Tagesgeld | `iban` (выдуманный, с правильной контрольной суммой), `balance` |
-| `transactions` | банковские операции | `amount` (+ доход / − расход), `category`, `type`, `balance_after`, **`anomaly`** |
-| `assets` | Vermögensverzeichnis: счета, Bestattungsvorsorge, недвижимость, страховки, авто | `type`, `value` |
-| `debts` | долги | `status` (Ratenzahlung, Inkasso, Tituliert, Insolvenzverfahren…), `monthly_rate` |
-| `benefits` | соцвыплаты и статусы: пенсия, Bürgergeld, Grundsicherung, Wohngeld, Pflegegrad, Hilfe zur Pflege, Eingliederungshilfe, Schwerbehindertenausweis, освобождения | `approved_until`, `status` |
-| `diagnoses` | диагнозы ICD-10-GM | `icd10`, `kind` (Haupt-/Nebendiagnose) |
-| `medications` | лекарства, связанные с диагнозами | `dose`, `schedule` (1-0-1), `administered_by` |
-| `hospital_stays` | госпитализации, в т.ч. принудительные | `legal_basis` (freiwillig / § 1831 BGB / PsychKG NRW) |
-| `court_approvals` | разрешения суда: § 1831 (Unterbringung, FEM), § 1832 (Zwangsmaßnahme), § 1833 (Kündigung Wohnung), § 1849 | `valid_until`, `status` |
-| `court_reports` | Jahresbericht, Rechnungslegung, Anfangsbericht, Vermögensverzeichnis | `due_date`, `submitted`, `status` (вкл. *überfällig*) |
-| `contacts` | родственники, врачи, учреждения, сотрудники ведомств | `role`, `relation`, `emergency_contact` |
-| `appointments` | встречи за ±90 дней: врачи, Depotspritze, MD-Begutachtung, суд, Hilfeplangespräch | `status`, `guardian_attends` |
-| `activities` | журнал работы опекуна (Tätigkeitsnachweis) | `type`, `channel`, `duration_min`, `description` |
-| `mail` | входящая почта с текстом письма | `body`, `category`, `action_required`, `deadline`, `status` |
-| `documents` | метаданные документов (Beschluss, Bescheide, Arztbriefe, Verträge, Kontoauszüge) | `doc_type`, `file_name` |
-| `tasks` | задачи опекуна: автоматические (сроки, просрочки, долги, низкий баланс) и ручные | `category`, `due_date`, `priority` |
-
-## Типы подопечных (`wards.profile`)
-
-| profile | Описание | Типичное |
-|---|---|---|
-| `senior_dementia` | 74–96 лет, деменция | Pflegeheim, Pflegegrad 3–5, Rente, Barbetrag, FEM-Genehmigung |
-| `senior_frail` | 68–90 лет, соматика / лёгкие когнитивные нарушения | своя квартира, Pflegedienst, Grundsicherung/Wohngeld |
-| `psychiatric` | 21–62 года, шизофрения, биполярное расстройство, депрессия, Borderline | Bürgergeld/EM-Rente, Wochengeld, долги, Unterbringung |
-| `intellectual_disability` | 18–60 лет, умственная отсталость | WfbM, Besondere Wohnform, опекуны — родители |
-| `addiction` | 35–66 лет, алкогольная зависимость | долги, Einwilligungsvorbehalt, Entzug, Wohnungslosigkeit |
-| `brain_injury` | 28–75 лет, последствия инсульта / ЧМТ | EM-Rente, Pflegegeld, афазия |
-
-Связи внутри профиля согласованы между собой: например, диагноз определяет препараты и
-врача, место проживания — расходы, наличие соцвыплаты — освобождение от Rundfunkbeitrag,
-крупные накопления — вознаграждение опекуна со счёта подопечного.
-
-## Для AI-функций
-
-- **`transactions.anomaly`** — заложенная разметка подозрительных операций:
-  `duplicate_payment`, `large_cash_withdrawal`, `unknown_transfer`, `subscription_trap`,
-  `returned_debit`. Затронуто около 12 % подопечных. Подходит для детектора злоупотреблений и
-  ошибок. Если делаете детектор, не показывайте ему эту колонку.
-- **`mail.body`** — реалистичные тексты писем от Jobcenter, DRV, суда, кредиторов, клиник.
-  Подходят для автоматической сортировки почты: определить категорию, срок, что нужно сделать
-  и создать задачу.
-- **`activities.description`** + `duration_min` — материал для автоматических Jahresbericht и
-  Tätigkeitsnachweis.
-- **`tasks`**, `court_reports.status = 'überfällig'`, `benefits.status` — данные для
-  дашборда сроков.
-
-Все имена, адреса, IBAN, номера дел и страховые номера выдуманы. Названия реальных
-больничных касс, банков и сетей магазинов используются только как справочные значения.
+VBVG flat rates, salaries and grants are plausible approximations, not legally exact values.

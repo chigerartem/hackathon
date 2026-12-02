@@ -1,0 +1,654 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0037",
+    "salutation": "Mr",
+    "first_name": "Sergio",
+    "last_name": "Ortmann",
+    "birth_name": "",
+    "birth_date": "1937-04-30",
+    "place_of_birth": "Düsseldorf",
+    "age": 89,
+    "gender": "male",
+    "marital_status": "widowed",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Protestant",
+    "street": "Eva-Marie-Pieper-Weg 1246",
+    "postcode": "50986",
+    "city": "Köln",
+    "registered_since": "1992-03-08",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "IKK classic",
+    "insurance_number": "D562954633",
+    "pension_insurance_number": "44 300437 O 464",
+    "tax_id": "96 786 711 634",
+    "id_card_number": "L45339934",
+    "id_card_valid_until": "2029-06-10",
+    "pflegegrad": 3,
+    "gdb": 80,
+    "merkzeichen": [
+      "G"
+    ],
+    "aids": [
+      "Rollator",
+      "Incontinence supplies",
+      "Hearing aid",
+      "Glasses"
+    ],
+    "advance_directive": true,
+    "communication_notes": "Becomes restless in the evening; visit before 3 pm.",
+    "wishes": "Wishes regular visits from the family.",
+    "profile": "senior_dementia",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0037",
+    "ward_id": "BTR-0037",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 1693/21",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2021-08-03",
+    "last_decision": "2021-08-03",
+    "review_due": "2028-08-03",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "W"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-003",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0037",
+        "guardianship_id": "BTG-0037",
+        "staff_id": "STF-003",
+        "from": "2021-08-03",
+        "to": "",
+        "court_decision": "2021-08-03"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0056",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE62167342699537301081",
+      "holder": "Sergio Ortmann",
+      "opened": "2002-02-18",
+      "opening_balance": 682.25,
+      "opening_balance_date": "2025-01-01",
+      "balance": 12770.52,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0057",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE40347754204247754307",
+      "holder": "Sergio Ortmann",
+      "opened": "1996-12-03",
+      "opening_balance": 4059.35,
+      "opening_balance_date": "2025-01-01",
+      "balance": 19392.89,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0074",
+      "type": "Current account",
+      "description": "Commerzbank, DE62167342699537301081",
+      "value_at_start": 682.25,
+      "value_current": 12770.52,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0056"
+    },
+    {
+      "id": "VRM-0075",
+      "type": "Savings book (Sparbuch)",
+      "description": "Commerzbank, DE40347754204247754307",
+      "value_at_start": 4059.35,
+      "value_current": 19392.89,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0057"
+    },
+    {
+      "id": "VRM-0076",
+      "type": "Life insurance",
+      "description": "Endowment policy, surrender value",
+      "value_at_start": 12788.47,
+      "value_current": 13044.24,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0177",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1897.1,
+      "approved_from": "2022-12-01",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "45804/976H",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0178",
+      "type": "Care level 3 (Pflegegrad 3)",
+      "provider": "IKK classic – Pflegekasse",
+      "amount_monthly": 599.0,
+      "approved_from": "2021-11-30",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "70409/150G",
+      "notes": "care allowance paid to ward"
+    },
+    {
+      "id": "LST-0179",
+      "type": "Severe disability pass, degree of disability 80, marks G",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2020-11-11",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "67662/680G",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0104",
+      "icd10": "G30.1",
+      "description": "Alzheimer's disease with late onset",
+      "kind": "Primary diagnosis",
+      "since": "2006-04-19",
+      "treated_by": "Praxis Dr. med. Hans-Walter Bärer"
+    },
+    {
+      "id": "DIA-0105",
+      "icd10": "M17.1",
+      "description": "Primary bilateral gonarthrosis",
+      "kind": "Secondary diagnosis",
+      "since": "2020-07-09",
+      "treated_by": "Praxis Dr. med. Jasmin Preiß"
+    },
+    {
+      "id": "DIA-0106",
+      "icd10": "H91.9",
+      "description": "Hearing loss, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2015-06-21",
+      "treated_by": "Praxis Dr. med. Gina Schulz"
+    },
+    {
+      "id": "DIA-0107",
+      "icd10": "N39.48",
+      "description": "Other specified urinary incontinence",
+      "kind": "Secondary diagnosis",
+      "since": "2008-10-28",
+      "treated_by": "Praxis Dr. med. Andy Oderwald"
+    },
+    {
+      "id": "DIA-0108",
+      "icd10": "E78.0",
+      "description": "Pure hypercholesterolaemia",
+      "kind": "Secondary diagnosis",
+      "since": "2008-08-06",
+      "treated_by": "Praxis Dr. med. Gina Schulz"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0098",
+      "drug": "Donepezil",
+      "dose": "10 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "G30.1",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2020-06-11",
+      "administered_by": "facility staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0099",
+      "drug": "Memantine",
+      "dose": "20 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "G30.1",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2009-12-18",
+      "administered_by": "relatives",
+      "notes": ""
+    },
+    {
+      "id": "MED-0100",
+      "drug": "Metamizole",
+      "dose": "500 mg",
+      "schedule": "as needed, max. 4x daily",
+      "indication_icd10": "M17.1",
+      "prescribed_by": "Praxis Dr. med. Jasmin Preiß",
+      "since": "2021-02-23",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0101",
+      "drug": "Atorvastatin",
+      "dose": "20 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "E78.0",
+      "prescribed_by": "Praxis Dr. med. Gina Schulz",
+      "since": "2020-10-10",
+      "administered_by": "facility staff",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0754",
+      "guardianship_id": "BTG-0037",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-06",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0755",
+      "guardianship_id": "BTG-0037",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-02",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0756",
+      "guardianship_id": "BTG-0037",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-03",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0757",
+      "guardianship_id": "BTG-0037",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-29",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0758",
+      "guardianship_id": "BTG-0037",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0759",
+      "guardianship_id": "BTG-0037",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0199",
+      "role": "GP",
+      "name": "Praxis Dr. med. Gina Schulz",
+      "relation": "",
+      "organization_id": "ORG-0061",
+      "phone": "+49 221 1364748",
+      "email": "praxis@praxis-dr-med-gina-schulz.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0200",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Hans-Walter Bärer",
+      "relation": "",
+      "organization_id": "ORG-0078",
+      "phone": "+49 221 5955396",
+      "email": "praxis@praxis-dr-med-hans-walter-barer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0201",
+      "role": "Specialist (Orthopaedics)",
+      "name": "Praxis Dr. med. Jasmin Preiß",
+      "relation": "",
+      "organization_id": "ORG-0085",
+      "phone": "+49 151 13388090",
+      "email": "praxis@praxis-dr-med-jasmin-preiss.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0202",
+      "role": "Specialist (Urology)",
+      "name": "Praxis Dr. med. Andy Oderwald",
+      "relation": "",
+      "organization_id": "ORG-0087",
+      "phone": "+49 221 4494880",
+      "email": "praxis@praxis-dr-med-andy-oderwald.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0203",
+      "role": "Relative",
+      "name": "Hans-Günther Ortmann",
+      "relation": "Daughter",
+      "organization_id": "",
+      "phone": "+49 221 4703244",
+      "email": "",
+      "emergency_contact": true,
+      "notes": "lives abroad"
+    },
+    {
+      "id": "KON-0204",
+      "role": "Relative",
+      "name": "Marianna Staude",
+      "relation": "Niece",
+      "organization_id": "",
+      "phone": "+49 221 7464830",
+      "email": "marianna.staude@example.org",
+      "emergency_contact": false,
+      "notes": "visits weekly"
+    },
+    {
+      "id": "KON-0205",
+      "role": "Landlord",
+      "name": "Cecilia Lindau (private landlord)",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 221 5776201",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0230",
+      "staff_id": "STF-003",
+      "date": "2026-12-28",
+      "time": "09:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Gina Schulz",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0231",
+      "staff_id": "STF-003",
+      "date": "2027-01-13",
+      "time": "08:45",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Hans-Walter Bärer",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0232",
+      "staff_id": "STF-003",
+      "date": "2026-09-07",
+      "time": "12:45",
+      "type": "Specialist appointment (Orthopaedics)",
+      "location": "Praxis Dr. med. Jasmin Preiß",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0233",
+      "staff_id": "STF-003",
+      "date": "2026-09-24",
+      "time": "09:15",
+      "type": "Specialist appointment (Orthopaedics)",
+      "location": "Praxis Dr. med. Jasmin Preiß",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0234",
+      "staff_id": "STF-003",
+      "date": "2026-09-03",
+      "time": "09:45",
+      "type": "Specialist appointment (Urology)",
+      "location": "Praxis Dr. med. Andy Oderwald",
+      "guardian_attends": true,
+      "status": "no-show",
+      "notes": ""
+    },
+    {
+      "id": "TER-0235",
+      "staff_id": "STF-003",
+      "date": "2026-09-14",
+      "time": "08:15",
+      "type": "Specialist appointment (Urology)",
+      "location": "Praxis Dr. med. Andy Oderwald",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0236",
+      "staff_id": "STF-003",
+      "date": "2026-10-15",
+      "time": "16:45",
+      "type": "Home visit by guardian",
+      "location": "Eva-Marie-Pieper-Weg 1246, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0237",
+      "staff_id": "STF-003",
+      "date": "2027-01-11",
+      "time": "11:15",
+      "type": "Home visit by guardian",
+      "location": "Eva-Marie-Pieper-Weg 1246, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0140",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0037",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0141",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0037",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00213",
+      "guardianship_id": "BTG-0037",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-14",
+      "status": "paid",
+      "paid_date": "2025-06-06",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00214",
+      "guardianship_id": "BTG-0037",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-08",
+      "status": "paid",
+      "paid_date": "2025-08-04",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00215",
+      "guardianship_id": "BTG-0037",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-27",
+      "status": "paid",
+      "paid_date": "2025-12-01",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00216",
+      "guardianship_id": "BTG-0037",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-19",
+      "status": "paid",
+      "paid_date": "2026-02-12",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00217",
+      "guardianship_id": "BTG-0037",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-13",
+      "status": "paid",
+      "paid_date": "2026-05-05",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00218",
+      "guardianship_id": "BTG-0037",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-16",
+      "status": "paid",
+      "paid_date": "2026-08-04",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00219",
+      "guardianship_id": "BTG-0037",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-14",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-003"
+    }
+  ],
+  "activity_summary": {
+    "count": 58,
+    "home_visits": 12
+  }
+}

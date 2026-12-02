@@ -1,0 +1,6 @@
+id,first_name,last_name,role,background,elected,term_ends,honorary,allowance_per_year,email
+BRD-01,Adelbert,Mohaupt,Chair (1. Vorsitzende:r),Retired presiding judge at the Landgericht Köln,2024-06-13,2027-06-30,True,840.0,adelbert.mohaupt@vorstand.rhein-hilfe.example
+BRD-02,Tomislav,Hövel,Deputy Chair (2. Vorsitzende:r),"Protestant pastor, Köln-Deutz parish",2024-06-13,2027-06-30,True,840.0,tomislav.hovel@vorstand.rhein-hilfe.example
+BRD-03,Marika,Ritter,Treasurer (Schatzmeister:in),Retired bank branch manager,2024-06-13,2027-06-30,True,840.0,marika.ritter@vorstand.rhein-hilfe.example
+BRD-04,Damian,Briemer,Secretary (Schriftführer:in),"Social worker, municipal social psychiatric service",2024-06-13,2027-06-30,True,840.0,damian.briemer@vorstand.rhein-hilfe.example
+BRD-05,Heinz-Wilhelm,Kaul,Board member (Beisitzer:in),Volunteer guardian since 2016,2024-06-13,2027-06-30,True,840.0,heinz-wilhelm.kaul@vorstand.rhein-hilfe.example

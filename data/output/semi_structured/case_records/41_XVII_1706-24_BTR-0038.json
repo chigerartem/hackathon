@@ -1,0 +1,582 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0038",
+    "salutation": "Mr",
+    "first_name": "Augustin",
+    "last_name": "Pruschke",
+    "birth_name": "",
+    "birth_date": "2001-01-02",
+    "place_of_birth": "Düsseldorf",
+    "age": 25,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Börnerstr. 6",
+    "postcode": "51121",
+    "city": "Köln",
+    "registered_since": "2019-10-17",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 221 6487534",
+    "health_insurance": "KKH Kaufmännische Krankenkasse",
+    "insurance_number": "S642513376",
+    "pension_insurance_number": "43 020101 P 267",
+    "tax_id": "14 163 762 169",
+    "id_card_number": "L92422327",
+    "id_card_valid_until": "2029-10-16",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "In a crisis, contact via the social psychiatric service.",
+    "wishes": "Rejects depot medication.",
+    "profile": "psychiatric",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0038",
+    "ward_id": "BTR-0038",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 1706/24",
+    "judge": "Dieter Schäfer",
+    "rechtspfleger": "Alwine Schleich",
+    "start_date": "2024-02-15",
+    "last_decision": "2024-02-15",
+    "review_due": "2031-02-15",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B",
+      "W"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-003",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0038",
+        "guardianship_id": "BTG-0038",
+        "staff_id": "STF-003",
+        "from": "2024-02-15",
+        "to": "",
+        "court_decision": "2024-02-15"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0058",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE89408193524418296275",
+      "holder": "Augustin Pruschke",
+      "opened": "2009-02-06",
+      "opening_balance": 1882.81,
+      "opening_balance_date": "2025-01-01",
+      "balance": 3811.93,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0077",
+      "type": "Current account",
+      "description": "Kreissparkasse Köln, DE89408193524418296275",
+      "value_at_start": 1882.81,
+      "value_current": 3811.93,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0058"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0180",
+      "type": "Full disability pension (Rente wegen voller Erwerbsminderung)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1160.68,
+      "approved_from": "2010-07-21",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "37397/905G",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0181",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Köln – Wohngeldstelle",
+      "amount_monthly": 212.65,
+      "approved_from": "2024-05-01",
+      "approved_until": "2025-10-31",
+      "status": "expired – renewed",
+      "file_number": "98951/994A",
+      "notes": ""
+    },
+    {
+      "id": "LST-0182",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Köln – Wohngeldstelle",
+      "amount_monthly": 212.65,
+      "approved_from": "2025-11-01",
+      "approved_until": "2027-04-30",
+      "status": "approved",
+      "file_number": "28639/161D",
+      "notes": ""
+    }
+  ],
+  "debts": [
+    {
+      "id": "SCH-0020",
+      "creditor": "Rhein-Ruhr Inkasso GmbH",
+      "kind": "Debt collection",
+      "original_amount": 2373.18,
+      "open_amount": 2640.69,
+      "monthly_rate": 0.0,
+      "status": "Referred to debt counselling",
+      "since": "2024-04-11",
+      "file_reference": "File 4684551"
+    },
+    {
+      "id": "SCH-0021",
+      "creditor": "Evi Kraushaar (private landlord)",
+      "kind": "Rent arrears",
+      "original_amount": 4390.76,
+      "open_amount": 5462.7,
+      "monthly_rate": 0.0,
+      "status": "Unclear – being checked",
+      "since": "2022-02-11",
+      "file_reference": "Cust. no. 8553083"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0109",
+      "icd10": "F20.0",
+      "description": "Paranoid schizophrenia",
+      "kind": "Primary diagnosis",
+      "since": "2022-10-23",
+      "treated_by": "Praxis Dr. med. Jutta Wähner"
+    },
+    {
+      "id": "DIA-0110",
+      "icd10": "F17.2",
+      "description": "Tobacco dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2021-12-11",
+      "treated_by": "Praxis Dr. med. Leyla Löffler"
+    },
+    {
+      "id": "DIA-0111",
+      "icd10": "F12.2",
+      "description": "Cannabis dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2022-11-04",
+      "treated_by": "Praxis Dr. med. Jutta Wähner"
+    },
+    {
+      "id": "DIA-0112",
+      "icd10": "E66.90",
+      "description": "Obesity",
+      "kind": "Secondary diagnosis",
+      "since": "2019-12-04",
+      "treated_by": "Praxis Dr. med. Leyla Löffler"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0102",
+      "drug": "Paliperidone palmitate (depot)",
+      "dose": "100 mg",
+      "schedule": "every 4 weeks i.m.",
+      "indication_icd10": "F20.0",
+      "prescribed_by": "Praxis Dr. med. Jutta Wähner",
+      "since": "2025-04-06",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0760",
+      "guardianship_id": "BTG-0038",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-02-15",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-08",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0761",
+      "guardianship_id": "BTG-0038",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-02-15",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-25",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0762",
+      "guardianship_id": "BTG-0038",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-22",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0763",
+      "guardianship_id": "BTG-0038",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-05",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0764",
+      "guardianship_id": "BTG-0038",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0765",
+      "guardianship_id": "BTG-0038",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0206",
+      "role": "GP",
+      "name": "Praxis Dr. med. Leyla Löffler",
+      "relation": "",
+      "organization_id": "ORG-0064",
+      "phone": "+49 221 6828339",
+      "email": "praxis@praxis-dr-med-leyla-loffler.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0207",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Jutta Wähner",
+      "relation": "",
+      "organization_id": "ORG-0072",
+      "phone": "+49 160 78701200",
+      "email": "praxis@praxis-dr-med-jutta-wahner.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0208",
+      "role": "Relative",
+      "name": "Peter Pruschke",
+      "relation": "Father",
+      "organization_id": "",
+      "phone": "+49 221 5471452",
+      "email": "peter.pruschke@example.org",
+      "emergency_contact": true,
+      "notes": "visits weekly"
+    },
+    {
+      "id": "KON-0209",
+      "role": "Landlord",
+      "name": "Evi Kraushaar (private landlord)",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 221 3484238",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0238",
+      "staff_id": "STF-003",
+      "date": "2026-10-26",
+      "time": "11:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Leyla Löffler",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0239",
+      "staff_id": "STF-003",
+      "date": "2026-11-09",
+      "time": "16:15",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Jutta Wähner",
+      "guardian_attends": false,
+      "status": "no-show",
+      "notes": ""
+    },
+    {
+      "id": "TER-0240",
+      "staff_id": "STF-003",
+      "date": "2026-11-23",
+      "time": "14:00",
+      "type": "Depot injection",
+      "location": "Praxis Dr. med. Jutta Wähner",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0241",
+      "staff_id": "STF-003",
+      "date": "2026-12-21",
+      "time": "10:00",
+      "type": "Depot injection",
+      "location": "Praxis Dr. med. Jutta Wähner",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0242",
+      "staff_id": "STF-003",
+      "date": "2027-01-18",
+      "time": "10:45",
+      "type": "Depot injection",
+      "location": "Praxis Dr. med. Jutta Wähner",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0243",
+      "staff_id": "STF-003",
+      "date": "2027-02-15",
+      "time": "15:30",
+      "type": "Depot injection",
+      "location": "Praxis Dr. med. Jutta Wähner",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0244",
+      "staff_id": "STF-003",
+      "date": "2027-03-01",
+      "time": "14:45",
+      "type": "Home visit by guardian",
+      "location": "Börnerstr. 6, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0245",
+      "staff_id": "STF-003",
+      "date": "2027-01-22",
+      "time": "12:45",
+      "type": "Home visit by guardian",
+      "location": "Börnerstr. 6, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0246",
+      "staff_id": "STF-003",
+      "date": "2027-01-27",
+      "time": "16:45",
+      "type": "Home visit by guardian",
+      "location": "Börnerstr. 6, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0142",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0038",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0143",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0038",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0144",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0038",
+      "title": "Check claim of Evi Kraushaar (private landlord) (EUR 5,462.70)",
+      "category": "Debts",
+      "due_date": "2026-12-28",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00220",
+      "guardianship_id": "BTG-0038",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 953.0,
+      "submitted": "2025-04-10",
+      "status": "paid",
+      "paid_date": "2025-05-08",
+      "amount_paid": 953.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00221",
+      "guardianship_id": "BTG-0038",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 897.0,
+      "submitted": "2025-07-18",
+      "status": "paid",
+      "paid_date": "2025-09-26",
+      "amount_paid": 897.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00222",
+      "guardianship_id": "BTG-0038",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 897.0,
+      "submitted": "2025-10-17",
+      "status": "paid",
+      "paid_date": "2025-12-01",
+      "amount_paid": 897.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00223",
+      "guardianship_id": "BTG-0038",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 897.0,
+      "submitted": "2026-01-09",
+      "status": "paid",
+      "paid_date": "2026-02-02",
+      "amount_paid": 897.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00224",
+      "guardianship_id": "BTG-0038",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 857.0,
+      "submitted": "2026-04-20",
+      "status": "paid",
+      "paid_date": "2026-06-26",
+      "amount_paid": 857.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00225",
+      "guardianship_id": "BTG-0038",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-13",
+      "status": "paid",
+      "paid_date": "2026-09-23",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00226",
+      "guardianship_id": "BTG-0038",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-13",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-003"
+    }
+  ],
+  "activity_summary": {
+    "count": 79,
+    "home_visits": 15
+  }
+}

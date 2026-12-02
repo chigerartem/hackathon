@@ -1,0 +1,55 @@
+id,ward_id,guardianship_id,type,decided,valid_until,status,related_record
+GEN-0001,BTR-0013,BTG-0013,Approval of measures restricting liberty (§ 1831 Abs. 4 BGB): bed rails and sensor mat,2026-05-01,2028-05-01,in force,
+GEN-0002,BTR-0013,BTG-0013,Approval of termination of the ward's tenancy (§ 1833 BGB),2026-04-08,,granted,
+GEN-0003,BTR-0017,BTG-0017,Approval of placement depriving liberty (§ 1831 Abs. 1 BGB),2026-08-01,2027-01-30,in force,KH-0008
+GEN-0004,BTR-0033,BTG-0033,Approval of termination of the ward's tenancy (§ 1833 BGB),2026-05-02,,granted,
+GEN-0005,BTR-0044,BTG-0044,Approval of placement depriving liberty (§ 1831 Abs. 1 BGB),2025-05-30,2025-07-25,expired,KH-0016
+GEN-0006,BTR-0044,BTG-0044,Approval of consent to coercive medical treatment (§ 1832 BGB),2025-06-06,2025-07-11,expired,KH-0016
+GEN-0007,BTR-0048,BTG-0048,Approval of placement depriving liberty (§ 1831 Abs. 1 BGB),2025-04-24,2025-06-05,expired,KH-0019
+GEN-0008,BTR-0049,BTG-0049,Approval of placement depriving liberty (§ 1831 Abs. 1 BGB),2026-01-24,2026-03-21,expired,KH-0020
+GEN-0009,BTR-0049,BTG-0049,Approval of placement depriving liberty (§ 1831 Abs. 1 BGB),2026-01-02,2026-02-13,expired,KH-0021
+GEN-0010,BTR-0049,BTG-0049,Approval of consent to coercive medical treatment (§ 1832 BGB),2026-01-09,2026-02-13,expired,KH-0021
+GEN-0011,BTR-0060,BTG-0060,Approval of measures restricting liberty (§ 1831 Abs. 4 BGB): bed rails and sensor mat,2026-10-26,2028-10-26,in force,
+GEN-0012,BTR-0060,BTG-0060,Approval of termination of the ward's tenancy (§ 1833 BGB),2025-10-08,,granted,
+GEN-0013,BTR-0070,BTG-0070,Approval of termination of the ward's tenancy (§ 1833 BGB),2024-04-12,,granted,
+GEN-0014,BTR-0093,BTG-0093,Approval of measures restricting liberty (§ 1831 Abs. 4 BGB): lap belt in wheelchair,2026-10-15,2028-10-15,in force,
+GEN-0015,BTR-0093,BTG-0093,Approval of termination of the ward's tenancy (§ 1833 BGB),2026-10-14,,granted,
+GEN-0016,BTR-0097,BTG-0097,Approval of placement depriving liberty (§ 1831 Abs. 1 BGB),2025-03-14,2025-04-25,expired,KH-0045
+GEN-0017,BTR-0104,BTG-0104,Approval of placement depriving liberty (§ 1831 Abs. 1 BGB),2026-06-13,2026-08-08,expired,KH-0049
+GEN-0018,BTR-0104,BTG-0104,Approval of termination of the ward's tenancy (§ 1833 BGB),2024-07-29,,granted,
+GEN-0019,BTR-0107,BTG-0107,Approval of termination of the ward's tenancy (§ 1833 BGB),2026-09-18,,granted,
+GEN-0020,BTR-0109,BTG-0109,Approval of measures restricting liberty (§ 1831 Abs. 4 BGB): lap belt in wheelchair,2026-02-16,2028-02-16,in force,
+GEN-0021,BTR-0111,BTG-0111,Approval of disposal of invested assets (§ 1849 BGB),2026-02-22,,granted,KTO-0167
+GEN-0022,BTR-0115,BTG-0115,Approval of measures restricting liberty (§ 1831 Abs. 4 BGB): bed rails at night,2025-06-25,2027-06-25,in force,
+GEN-0023,BTR-0119,BTG-0119,Approval of placement depriving liberty (§ 1831 Abs. 1 BGB),2025-10-05,2025-12-28,expired,KH-0053
+GEN-0024,BTR-0135,BTG-0135,Approval of termination of the ward's tenancy (§ 1833 BGB),2026-04-29,,granted,
+GEN-0025,BTR-0138,BTG-0138,Approval of termination of the ward's tenancy (§ 1833 BGB),2025-02-28,,granted,
+GEN-0026,BTR-0140,BTG-0140,Approval of measures restricting liberty (§ 1831 Abs. 4 BGB): bed rails and sensor mat,2025-12-31,2027-12-31,in force,
+GEN-0027,BTR-0140,BTG-0140,Approval of termination of the ward's tenancy (§ 1833 BGB),2026-01-27,,granted,
+GEN-0028,BTR-0144,BTG-0144,Approval of disposal of invested assets (§ 1849 BGB),2026-04-16,,granted,KTO-0221
+GEN-0029,BTR-0145,BTG-0145,Approval of placement depriving liberty (§ 1831 Abs. 1 BGB),2025-06-26,2025-08-07,expired,KH-0064
+GEN-0030,BTR-0147,BTG-0147,Approval of disposal of invested assets (§ 1849 BGB),2026-06-04,,granted,KTO-0226
+GEN-0031,BTR-0164,BTG-0164,Approval of placement depriving liberty (§ 1831 Abs. 1 BGB),2025-06-08,2025-07-20,expired,KH-0074
+GEN-0032,BTR-0166,BTG-0166,Approval of placement depriving liberty (§ 1831 Abs. 1 BGB),2025-09-20,2025-12-13,expired,KH-0075
+GEN-0033,BTR-0171,BTG-0171,Approval of termination of the ward's tenancy (§ 1833 BGB),2024-07-26,,granted,
+GEN-0034,BTR-0173,BTG-0173,Approval of measures restricting liberty (§ 1831 Abs. 4 BGB): bed rails and sensor mat,2026-02-17,2028-02-17,in force,
+GEN-0035,BTR-0175,BTG-0175,Approval of termination of the ward's tenancy (§ 1833 BGB),2024-02-19,,granted,
+GEN-0036,BTR-0175,BTG-0175,Approval of disposal of invested assets (§ 1849 BGB),2026-07-16,,granted,KTO-0268
+GEN-0037,BTR-0176,BTG-0176,Approval of disposal of invested assets (§ 1849 BGB),2026-04-08,,granted,KTO-0270
+GEN-0038,BTR-0186,BTG-0186,Approval of termination of the ward's tenancy (§ 1833 BGB),2023-12-17,,granted,
+GEN-0039,BTR-0198,BTG-0198,Approval of termination of the ward's tenancy (§ 1833 BGB),2024-01-14,,granted,
+GEN-0040,BTR-0208,BTG-0208,Approval of termination of the ward's tenancy (§ 1833 BGB),2024-05-17,,granted,
+GEN-0041,BTR-0217,BTG-0217,Approval of termination of the ward's tenancy (§ 1833 BGB),2024-07-05,,granted,
+GEN-0042,BTR-0219,BTG-0219,Approval of termination of the ward's tenancy (§ 1833 BGB),2025-03-20,,granted,
+GEN-0043,BTR-0221,BTG-0221,Approval of measures restricting liberty (§ 1831 Abs. 4 BGB): bed rails and sensor mat,2026-09-22,2028-09-22,in force,
+GEN-0044,BTR-0237,BTG-0237,Approval of disposal of invested assets (§ 1849 BGB),2026-03-08,,granted,KTO-0379
+GEN-0045,BTR-0239,BTG-0239,Approval of disposal of invested assets (§ 1849 BGB),2026-05-07,,granted,KTO-0383
+GEN-0046,BTR-0244,BTG-0244,Approval of placement depriving liberty (§ 1831 Abs. 1 BGB),2025-02-07,2025-04-04,expired,KH-0103
+GEN-0047,BTR-0247,BTG-0247,Approval of measures restricting liberty (§ 1831 Abs. 4 BGB): bed rails and sensor mat,2025-06-20,2027-06-20,in force,
+GEN-0048,BTR-0249,BTG-0249,Approval of measures restricting liberty (§ 1831 Abs. 4 BGB): bed rails and sensor mat,2026-09-05,2028-09-05,in force,
+GEN-0049,BTR-0249,BTG-0249,Approval of termination of the ward's tenancy (§ 1833 BGB),2026-09-28,,granted,
+GEN-0050,BTR-0250,BTG-0250,Approval of measures restricting liberty (§ 1831 Abs. 4 BGB): bed rails and sensor mat,2025-03-12,2027-03-12,in force,
+GEN-0051,BTR-0256,BTG-0256,Approval of termination of the ward's tenancy (§ 1833 BGB),2024-04-28,,granted,
+GEN-0052,BTR-0258,BTG-0258,Approval of termination of the ward's tenancy (§ 1833 BGB),2025-06-24,,granted,
+GEN-0053,BTR-0261,BTG-0261,Approval of termination of the ward's tenancy (§ 1833 BGB),2026-03-31,,granted,
+GEN-0054,BTR-0261,BTG-0261,Approval of disposal of invested assets (§ 1849 BGB),2026-09-28,,granted,KTO-0420

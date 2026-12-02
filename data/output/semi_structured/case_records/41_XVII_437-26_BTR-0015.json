@@ -1,0 +1,470 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0015",
+    "salutation": "Mr",
+    "first_name": "Sigfried",
+    "last_name": "Döring",
+    "birth_name": "",
+    "birth_date": "1984-01-28",
+    "place_of_birth": "Köln",
+    "age": 42,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Orthodox",
+    "street": "Drewesstr. 2242",
+    "postcode": "51079",
+    "city": "Köln",
+    "registered_since": "2025-07-25",
+    "residence_type": "Supported housing (besondere Wohnform, Eingliederungshilfe)",
+    "facility_id": "ORG-0106",
+    "phone": "+49 221 5158907",
+    "health_insurance": "AOK Rheinland/Hamburg",
+    "insurance_number": "L944517782",
+    "pension_insurance_number": "26 280184 D 288",
+    "tax_id": "56 247 195 763",
+    "id_card_number": "LG1258314",
+    "id_card_valid_until": "2028-04-15",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "In a crisis, contact via the social psychiatric service.",
+    "wishes": "Rejects depot medication.",
+    "profile": "psychiatric",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0015",
+    "ward_id": "BTR-0015",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 437/26",
+    "judge": "Dieter Schäfer",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2026-05-05",
+    "last_decision": "2026-05-05",
+    "review_due": "2028-05-05",
+    "against_declared_will": true,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Decisions on placement and measures depriving liberty (Unterbringung, § 1831 BGB)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B",
+      "U"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-002",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0015",
+        "guardianship_id": "BTG-0015",
+        "staff_id": "STF-002",
+        "from": "2026-05-05",
+        "to": "",
+        "court_decision": "2026-05-05"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0024",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE60341987210097083224",
+      "holder": "Sigfried Döring",
+      "opened": "2025-04-02",
+      "opening_balance": 980.34,
+      "opening_balance_date": "2026-05-05",
+      "balance": 1870.86,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0025",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE78731259201756535507",
+      "holder": "Sigfried Döring",
+      "opened": "2019-03-24",
+      "opening_balance": 6754.6,
+      "opening_balance_date": "2026-05-05",
+      "balance": 6754.6,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0031",
+      "type": "Current account",
+      "description": "Commerzbank, DE60341987210097083224",
+      "value_at_start": 980.34,
+      "value_current": 1870.86,
+      "valuation_date_start": "2026-05-05",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0024"
+    },
+    {
+      "id": "VRM-0032",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Commerzbank, DE78731259201756535507",
+      "value_at_start": 6754.6,
+      "value_current": 6754.6,
+      "valuation_date_start": "2026-05-05",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0025"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0065",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 991.89,
+      "approved_from": "2025-09-01",
+      "approved_until": "2026-08-31",
+      "status": "expired – renewed",
+      "file_number": "98403/531C",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0066",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 991.89,
+      "approved_from": "2026-09-01",
+      "approved_until": "2027-08-31",
+      "status": "approved",
+      "file_number": "38035/574G",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0067",
+      "type": "Integration assistance – support services (Eingliederungshilfe, SGB IX)",
+      "provider": "Landschaftsverband Rheinland (LVR)",
+      "amount_monthly": null,
+      "approved_from": "2026-09-01",
+      "approved_until": "2028-08-31",
+      "status": "approved",
+      "file_number": "11267/612E",
+      "notes": "paid directly to the service provider"
+    },
+    {
+      "id": "LST-0068",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "AOK Rheinland/Hamburg",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "50889/567E",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0044",
+      "icd10": "F20.0",
+      "description": "Paranoid schizophrenia",
+      "kind": "Primary diagnosis",
+      "since": "2012-06-04",
+      "treated_by": "Praxis Dr. med. Jutta Wähner"
+    },
+    {
+      "id": "DIA-0045",
+      "icd10": "F12.2",
+      "description": "Cannabis dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2006-12-27",
+      "treated_by": "Praxis Dr. med. Jutta Wähner"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0039",
+      "drug": "Olanzapine",
+      "dose": "10 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F20.0",
+      "prescribed_by": "Praxis Dr. med. Jutta Wähner",
+      "since": "2024-12-04",
+      "administered_by": "relatives",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0631",
+      "guardianship_id": "BTG-0015",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2026-05-05",
+      "period_to": "2026-05-05",
+      "due_date": "2026-08-03",
+      "submitted": "2026-08-26",
+      "status": "approved",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0632",
+      "guardianship_id": "BTG-0015",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2026-05-05",
+      "period_to": "2026-05-05",
+      "due_date": "2026-08-03",
+      "submitted": "2026-07-18",
+      "status": "approved",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0633",
+      "guardianship_id": "BTG-0015",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-05-05",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0634",
+      "guardianship_id": "BTG-0015",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-05-05",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-002"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0073",
+      "role": "GP",
+      "name": "Praxis Dr. med. Nina Bohnbach",
+      "relation": "",
+      "organization_id": "ORG-0052",
+      "phone": "+49 221 3941005",
+      "email": "praxis@praxis-dr-med-nina-bohnbach.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0074",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Jutta Wähner",
+      "relation": "",
+      "organization_id": "ORG-0072",
+      "phone": "+49 160 78701200",
+      "email": "praxis@praxis-dr-med-jutta-wahner.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0075",
+      "role": "Relative",
+      "name": "Damaris Döring",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 221 7434717",
+      "email": "damaris.döring@example.org",
+      "emergency_contact": true,
+      "notes": "lives abroad"
+    },
+    {
+      "id": "KON-0076",
+      "role": "Relative",
+      "name": "Heidrun Döring",
+      "relation": "Mother",
+      "organization_id": "",
+      "phone": "+49 221 3482286",
+      "email": "heidrun.döring@example.org",
+      "emergency_contact": false,
+      "notes": "ward does not wish contact"
+    },
+    {
+      "id": "KON-0077",
+      "role": "Facility / key worker",
+      "name": "Annekatrin Budig (Wohnhaus Regenbogen)",
+      "relation": "",
+      "organization_id": "ORG-0106",
+      "phone": "+49 221 3405700",
+      "email": "kontakt@wohnhaus-regenbogen.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0078",
+      "role": "Benefits caseworker",
+      "name": "Riza Jessel (Jobcenter Köln)",
+      "relation": "",
+      "organization_id": "ORG-0001",
+      "phone": "+49 221 1819583",
+      "email": "r.jessel@jobcenter-koln.example",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0089",
+      "staff_id": "STF-002",
+      "date": "2027-01-21",
+      "time": "12:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Nina Bohnbach",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0090",
+      "staff_id": "STF-002",
+      "date": "2026-09-14",
+      "time": "16:30",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Jutta Wähner",
+      "guardian_attends": true,
+      "status": "cancelled",
+      "notes": ""
+    },
+    {
+      "id": "TER-0091",
+      "staff_id": "STF-002",
+      "date": "2026-11-05",
+      "time": "09:15",
+      "type": "Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe)",
+      "location": "Wohnhaus Regenbogen",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0092",
+      "staff_id": "STF-002",
+      "date": "2026-09-24",
+      "time": "16:00",
+      "type": "Home visit by guardian",
+      "location": "Drewesstr. 2242, Köln",
+      "guardian_attends": true,
+      "status": "cancelled",
+      "notes": ""
+    },
+    {
+      "id": "TER-0093",
+      "staff_id": "STF-002",
+      "date": "2026-11-23",
+      "time": "16:30",
+      "type": "Home visit by guardian",
+      "location": "Drewesstr. 2242, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0056",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0015",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0057",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0015",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0058",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0015",
+      "title": "Cancel mobile phone contract",
+      "category": "Other",
+      "due_date": "2026-12-14",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0059",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0015",
+      "title": "Talk to GP about medication",
+      "category": "Other",
+      "due_date": "2026-12-11",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00084",
+      "guardianship_id": "BTG-0015",
+      "period_from": "2026-05-05",
+      "period_to": "2026-06-30",
+      "months": 1.87,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 727.81,
+      "submitted": "2026-07-21",
+      "status": "paid",
+      "paid_date": "2026-09-11",
+      "amount_paid": 727.81,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00085",
+      "guardianship_id": "BTG-0015",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 953.0,
+      "submitted": "2026-10-19",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-002"
+    }
+  ],
+  "activity_summary": {
+    "count": 16,
+    "home_visits": 5
+  }
+}

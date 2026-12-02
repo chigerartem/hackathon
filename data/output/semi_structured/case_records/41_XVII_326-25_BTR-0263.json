@@ -1,0 +1,520 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0263",
+    "salutation": "Ms",
+    "first_name": "Janet",
+    "last_name": "Neuschäfer",
+    "birth_name": "",
+    "birth_date": "1973-12-12",
+    "place_of_birth": "Bonn",
+    "age": 52,
+    "gender": "female",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "none",
+    "street": "Strohring 5-9",
+    "postcode": "51101",
+    "city": "Köln",
+    "registered_since": "2024-06-02",
+    "residence_type": "Supported housing (besondere Wohnform, Eingliederungshilfe)",
+    "facility_id": "ORG-0108",
+    "phone": "",
+    "health_insurance": "BARMER",
+    "insurance_number": "W199693856",
+    "pension_insurance_number": "78 121273 N 758",
+    "tax_id": "69 569 625 773",
+    "id_card_number": "L83016945",
+    "id_card_valid_until": "2030-10-09",
+    "pflegegrad": 2,
+    "gdb": 50,
+    "merkzeichen": [
+      "G",
+      "B",
+      "H"
+    ],
+    "aids": [
+      "Shower chair",
+      "Care bed",
+      "Wheelchair"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Communicates mostly non-verbally; involve the key worker.",
+    "wishes": "Would like a holiday at the North Sea.",
+    "profile": "intellectual_disability",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0263",
+    "ward_id": "BTR-0263",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 326/25",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Alwine Schleich",
+    "start_date": "2025-12-28",
+    "last_decision": "2025-12-28",
+    "review_due": "2032-12-28",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Dealings with care facilities (Heim- und Wohnvertragsangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B",
+      "H"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-007",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0304",
+        "guardianship_id": "BTG-0263",
+        "staff_id": "STF-007",
+        "from": "2025-12-28",
+        "to": "",
+        "court_decision": "2025-12-28"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0423",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE97654415108507332844",
+      "holder": "Janet Neuschäfer",
+      "opened": "2009-11-27",
+      "opening_balance": 263.83,
+      "opening_balance_date": "2025-12-28",
+      "balance": 1330.46,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0424",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE36602746507759897852",
+      "holder": "Janet Neuschäfer",
+      "opened": "2024-07-12",
+      "opening_balance": 3606.25,
+      "opening_balance_date": "2025-12-28",
+      "balance": 4963.11,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0571",
+      "type": "Current account",
+      "description": "Volksbank Köln Bonn eG, DE97654415108507332844",
+      "value_at_start": 263.83,
+      "value_current": 1330.46,
+      "valuation_date_start": "2025-12-28",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0423"
+    },
+    {
+      "id": "VRM-0572",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Volksbank Köln Bonn eG, DE36602746507759897852",
+      "value_at_start": 3606.25,
+      "value_current": 4963.11,
+      "valuation_date_start": "2025-12-28",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0424"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1384",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 917.99,
+      "approved_from": "2025-02-01",
+      "approved_until": "2026-01-31",
+      "status": "expired – renewed",
+      "file_number": "44092/455A",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1385",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 917.99,
+      "approved_from": "2026-02-01",
+      "approved_until": "2027-01-31",
+      "status": "approved",
+      "file_number": "41287/777C",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1386",
+      "type": "Care level 2 (Pflegegrad 2)",
+      "provider": "BARMER – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2024-08-29",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "41363/841D",
+      "notes": "care in kind via home care service"
+    },
+    {
+      "id": "LST-1387",
+      "type": "Integration assistance – support services (Eingliederungshilfe, SGB IX)",
+      "provider": "Landschaftsverband Rheinland (LVR)",
+      "amount_monthly": null,
+      "approved_from": "2025-05-01",
+      "approved_until": "2027-04-30",
+      "status": "approved",
+      "file_number": "79051/293D",
+      "notes": "paid directly to the service provider"
+    },
+    {
+      "id": "LST-1388",
+      "type": "Severe disability pass, degree of disability 50, marks G B H",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2023-06-09",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "41227/377C",
+      "notes": ""
+    },
+    {
+      "id": "LST-1389",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "BARMER",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "86895/684G",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0816",
+      "icd10": "F71.0",
+      "description": "Moderate intellectual disability",
+      "kind": "Primary diagnosis",
+      "since": "1980-12-12",
+      "treated_by": "Praxis Dr. med. Inka Hörle"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-2040",
+      "guardianship_id": "BTG-0263",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2025-12-28",
+      "period_to": "2025-12-28",
+      "due_date": "2026-03-28",
+      "submitted": "",
+      "status": "overdue",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-2041",
+      "guardianship_id": "BTG-0263",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2025-12-28",
+      "period_to": "2025-12-28",
+      "due_date": "2026-03-28",
+      "submitted": "2026-02-26",
+      "status": "approved",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-2042",
+      "guardianship_id": "BTG-0263",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-12-28",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-06",
+      "status": "approved",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-2043",
+      "guardianship_id": "BTG-0263",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-12-28",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-23",
+      "status": "court query",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-2044",
+      "guardianship_id": "BTG-0263",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-2045",
+      "guardianship_id": "BTG-0263",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1569",
+      "role": "GP",
+      "name": "Praxis Dr. med. Marjan Rogge",
+      "relation": "",
+      "organization_id": "ORG-0066",
+      "phone": "+49 162 57775103",
+      "email": "praxis@praxis-dr-med-marjan-rogge.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1570",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Inka Hörle",
+      "relation": "",
+      "organization_id": "ORG-0068",
+      "phone": "+49 151 43091325",
+      "email": "praxis@praxis-dr-med-inka-horle.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1571",
+      "role": "Facility / key worker",
+      "name": "Bastian Bolnbach (Wohnheim Am Mühlenbach)",
+      "relation": "",
+      "organization_id": "ORG-0108",
+      "phone": "+49 221 5138571",
+      "email": "kontakt@wohnheim-am-muhlenbach.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1572",
+      "role": "Workshop social services",
+      "name": "John Sölzer (Lindenhof-Werkstätten gGmbH)",
+      "relation": "",
+      "organization_id": "ORG-0113",
+      "phone": "+49 221 9830529",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1573",
+      "role": "Benefits caseworker",
+      "name": "Lutz Aumann (Stadt Köln – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0002",
+      "phone": "+49 221 9249732",
+      "email": "l.aumann@stadt-koln-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1574",
+      "role": "Social psychiatric service",
+      "name": "Ida Stiebitz (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1658",
+      "staff_id": "STF-007",
+      "date": "2026-09-10",
+      "time": "15:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Marjan Rogge",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1659",
+      "staff_id": "STF-007",
+      "date": "2027-02-05",
+      "time": "13:15",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Inka Hörle",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1660",
+      "staff_id": "STF-007",
+      "date": "2026-11-05",
+      "time": "12:00",
+      "type": "Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe)",
+      "location": "Wohnheim Am Mühlenbach",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1661",
+      "staff_id": "STF-007",
+      "date": "2027-01-26",
+      "time": "08:30",
+      "type": "Home visit by guardian",
+      "location": "Strohring 5-9, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0920",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0263",
+      "title": "OVERDUE: Initial report for 2025",
+      "category": "Court",
+      "due_date": "2026-03-28",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0921",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0263",
+      "title": "Answer court query on annual accounts 2025",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0922",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0263",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0923",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0263",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01629",
+      "guardianship_id": "BTG-0263",
+      "period_from": "2025-12-28",
+      "period_to": "2025-12-31",
+      "months": 0.13,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 50.19,
+      "submitted": "2026-01-12",
+      "status": "paid",
+      "paid_date": "2026-02-11",
+      "amount_paid": 50.19,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-01630",
+      "guardianship_id": "BTG-0263",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1060.0,
+      "submitted": "2026-04-13",
+      "status": "paid",
+      "paid_date": "2026-05-21",
+      "amount_paid": 1060.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-01631",
+      "guardianship_id": "BTG-0263",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 811.0,
+      "submitted": "2026-07-17",
+      "status": "paid",
+      "paid_date": "2026-08-18",
+      "amount_paid": 811.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-01632",
+      "guardianship_id": "BTG-0263",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 741.0,
+      "submitted": "2026-10-08",
+      "status": "paid",
+      "paid_date": "2026-11-30",
+      "amount_paid": 741.0,
+      "guardian_id": "STF-007"
+    }
+  ],
+  "activity_summary": {
+    "count": 27,
+    "home_visits": 8
+  }
+}

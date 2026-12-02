@@ -1,0 +1,479 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0231",
+    "salutation": "Ms",
+    "first_name": "Nelly",
+    "last_name": "Stroh",
+    "birth_name": "",
+    "birth_date": "1974-04-05",
+    "place_of_birth": "Düsseldorf",
+    "age": 52,
+    "gender": "female",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Kasimir-Baum-Straße 2",
+    "postcode": "53132",
+    "city": "Bonn",
+    "registered_since": "2024-03-14",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 228 8385191",
+    "health_insurance": "KKH Kaufmännische Krankenkasse",
+    "insurance_number": "S232125607",
+    "pension_insurance_number": "24 050474 S 819",
+    "tax_id": "34 737 273 615",
+    "id_card_number": "LV6037208",
+    "id_card_valid_until": "2033-01-23",
+    "pflegegrad": 0,
+    "gdb": 80,
+    "merkzeichen": [
+      "G",
+      "H"
+    ],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Responds well to a fixed weekly routine.",
+    "wishes": "Wants to work again (supported employment).",
+    "profile": "psychiatric",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0231",
+    "ward_id": "BTR-0231",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 1321/26",
+    "judge": "Magdalene Jopich",
+    "rechtspfleger": "Sigrid Rosenow",
+    "start_date": "2026-01-30",
+    "last_decision": "2026-01-30",
+    "review_due": "2033-01-30",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Decisions on placement and measures depriving liberty (Unterbringung, § 1831 BGB)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B",
+      "W",
+      "U"
+    ],
+    "consent_reservation": "Consent reservation for asset management (Einwilligungsvorbehalt, § 1825 BGB)",
+    "current_guardian_id": "STF-009",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0272",
+        "guardianship_id": "BTG-0231",
+        "staff_id": "STF-009",
+        "from": "2026-01-30",
+        "to": "",
+        "court_decision": "2026-01-30"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0370",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE98570956092226720237",
+      "holder": "Nelly Stroh",
+      "opened": "2005-06-14",
+      "opening_balance": 380.18,
+      "opening_balance_date": "2026-01-30",
+      "balance": 1685.02,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0493",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE98570956092226720237",
+      "value_at_start": 380.18,
+      "value_current": 1685.02,
+      "valuation_date_start": "2026-01-30",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0370"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1214",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Bonn",
+      "amount_monthly": 1139.7,
+      "approved_from": "2025-11-01",
+      "approved_until": "2026-10-31",
+      "status": "expired – renewed",
+      "file_number": "89403/209E",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1215",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Bonn",
+      "amount_monthly": 1139.7,
+      "approved_from": "2026-11-01",
+      "approved_until": "2027-10-31",
+      "status": "approved",
+      "file_number": "16245/894E",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1216",
+      "type": "Severe disability pass, degree of disability 80, marks G H",
+      "provider": "Stadt Bonn – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2025-04-17",
+      "approved_until": "2028-01-18",
+      "status": "valid",
+      "file_number": "69134/591E",
+      "notes": ""
+    },
+    {
+      "id": "LST-1217",
+      "type": "Broadcasting fee exemption (Rundfunkbeitragsbefreiung)",
+      "provider": "ARD ZDF Deutschlandradio Beitragsservice",
+      "amount_monthly": null,
+      "approved_from": "2026-04-01",
+      "approved_until": "2027-03-31",
+      "status": "approved",
+      "file_number": "19883/925G",
+      "notes": ""
+    },
+    {
+      "id": "LST-1218",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "KKH Kaufmännische Krankenkasse",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "88637/389H",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0715",
+      "icd10": "F31.6",
+      "description": "Bipolar affective disorder, current episode mixed",
+      "kind": "Primary diagnosis",
+      "since": "2011-06-01",
+      "treated_by": "Praxis Dr. med. Senta Kreusel"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0687",
+      "drug": "Lithium carbonate",
+      "dose": "450 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "F31.6",
+      "prescribed_by": "Praxis Dr. med. Senta Kreusel",
+      "since": "2011-10-16",
+      "administered_by": "facility staff",
+      "notes": "serum level check every 3 months"
+    },
+    {
+      "id": "MED-0688",
+      "drug": "Quetiapine",
+      "dose": "100 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F31.6",
+      "prescribed_by": "Praxis Dr. med. Senta Kreusel",
+      "since": "2023-05-26",
+      "administered_by": "facility staff",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1854",
+      "guardianship_id": "BTG-0231",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2026-01-30",
+      "period_to": "2026-01-30",
+      "due_date": "2026-04-30",
+      "submitted": "2026-04-27",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1855",
+      "guardianship_id": "BTG-0231",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2026-01-30",
+      "period_to": "2026-01-30",
+      "due_date": "2026-04-30",
+      "submitted": "2026-05-10",
+      "status": "court query",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1856",
+      "guardianship_id": "BTG-0231",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-30",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1857",
+      "guardianship_id": "BTG-0231",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-30",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1385",
+      "role": "GP",
+      "name": "Praxis Dr. med. Stephanie Renner",
+      "relation": "",
+      "organization_id": "ORG-0056",
+      "phone": "+49 228 1682524",
+      "email": "praxis@praxis-dr-med-stephanie-renner.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1386",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Senta Kreusel",
+      "relation": "",
+      "organization_id": "ORG-0074",
+      "phone": "+49 160 90889098",
+      "email": "praxis@praxis-dr-med-senta-kreusel.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1387",
+      "role": "Relative",
+      "name": "Gülten Stroh",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 228 4358027",
+      "email": "",
+      "emergency_contact": true,
+      "notes": "occasional contact"
+    },
+    {
+      "id": "KON-1388",
+      "role": "Relative",
+      "name": "Danuta Heuser",
+      "relation": "Mother",
+      "organization_id": "",
+      "phone": "",
+      "email": "danuta.heuser@example.org",
+      "emergency_contact": false,
+      "notes": "occasional contact"
+    },
+    {
+      "id": "KON-1389",
+      "role": "Benefits caseworker",
+      "name": "Gabriella Lange (Jobcenter Bonn)",
+      "relation": "",
+      "organization_id": "ORG-0010",
+      "phone": "+49 228 6122674",
+      "email": "g.lange@jobcenter-bonn.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1390",
+      "role": "Landlord",
+      "name": "Frieda Hecker (private landlord)",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 172 24577185",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1447",
+      "staff_id": "STF-009",
+      "date": "2027-01-25",
+      "time": "13:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Stephanie Renner",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1448",
+      "staff_id": "STF-009",
+      "date": "2027-01-18",
+      "time": "12:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Stephanie Renner",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1449",
+      "staff_id": "STF-009",
+      "date": "2027-03-01",
+      "time": "09:00",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Senta Kreusel",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1450",
+      "staff_id": "STF-009",
+      "date": "2026-12-03",
+      "time": "15:00",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Senta Kreusel",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1451",
+      "staff_id": "STF-009",
+      "date": "2027-02-15",
+      "time": "09:30",
+      "type": "Jobcenter appointment",
+      "location": "Jobcenter Bonn",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1452",
+      "staff_id": "STF-009",
+      "date": "2027-01-11",
+      "time": "10:45",
+      "type": "Home visit by guardian",
+      "location": "Kasimir-Baum-Straße 2, Bonn",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1453",
+      "staff_id": "STF-009",
+      "date": "2026-09-24",
+      "time": "12:15",
+      "type": "Home visit by guardian",
+      "location": "Kasimir-Baum-Straße 2, Bonn",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1454",
+      "staff_id": "STF-009",
+      "date": "2026-09-24",
+      "time": "09:15",
+      "type": "Home visit by guardian",
+      "location": "Kasimir-Baum-Straße 2, Bonn",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0834",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0231",
+      "title": "Answer court query on asset inventory 2026",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01426",
+      "guardianship_id": "BTG-0231",
+      "period_from": "2026-01-30",
+      "period_to": "2026-03-31",
+      "months": 2.06,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1098.32,
+      "submitted": "2026-04-17",
+      "status": "paid (reduced by court)",
+      "paid_date": "2026-06-01",
+      "amount_paid": 847.54,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01427",
+      "guardianship_id": "BTG-0231",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1203.0,
+      "submitted": "2026-07-17",
+      "status": "paid",
+      "paid_date": "2026-09-25",
+      "amount_paid": 1203.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01428",
+      "guardianship_id": "BTG-0231",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1065.0,
+      "submitted": "2026-10-14",
+      "status": "paid",
+      "paid_date": "2026-11-02",
+      "amount_paid": 1065.0,
+      "guardian_id": "STF-009"
+    }
+  ],
+  "activity_summary": {
+    "count": 34,
+    "home_visits": 12
+  }
+}

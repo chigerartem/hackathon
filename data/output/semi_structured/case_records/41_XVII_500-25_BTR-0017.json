@@ -1,0 +1,498 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0017",
+    "salutation": "Mr",
+    "first_name": "Rupert",
+    "last_name": "Finke",
+    "birth_name": "",
+    "birth_date": "1971-06-10",
+    "place_of_birth": "Essen",
+    "age": 55,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Mangoldgasse 6",
+    "postcode": "51008",
+    "city": "Köln",
+    "registered_since": "2023-08-29",
+    "residence_type": "Supported housing (besondere Wohnform, Eingliederungshilfe)",
+    "facility_id": "ORG-0109",
+    "phone": "",
+    "health_insurance": "AOK Rheinland/Hamburg",
+    "insurance_number": "S231536644",
+    "pension_insurance_number": "56 100671 F 493",
+    "tax_id": "43 872 767 592",
+    "id_card_number": "LM4856748",
+    "id_card_valid_until": "2032-01-25",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Distrustful of authorities; announce appointments in writing.",
+    "wishes": "Wishes to live in an own flat without support.",
+    "profile": "psychiatric",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0017",
+    "ward_id": "BTR-0017",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 500/25",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Alwine Schleich",
+    "start_date": "2025-06-04",
+    "last_decision": "2025-06-04",
+    "review_due": "2027-06-04",
+    "against_declared_will": true,
+    "scope": [
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)",
+      "Decisions on placement and measures depriving liberty (Unterbringung, § 1831 BGB)"
+    ],
+    "scope_codes": [
+      "A",
+      "B",
+      "P",
+      "U"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-002",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0017",
+        "guardianship_id": "BTG-0017",
+        "staff_id": "STF-002",
+        "from": "2025-06-04",
+        "to": "",
+        "court_decision": "2025-06-04"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0027",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE19497964753527619641",
+      "holder": "Rupert Finke",
+      "opened": "2008-07-14",
+      "opening_balance": 1208.5,
+      "opening_balance_date": "2025-06-04",
+      "balance": 2628.41,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0034",
+      "type": "Current account",
+      "description": "Volksbank Köln Bonn eG, DE19497964753527619641",
+      "value_at_start": 1208.5,
+      "value_current": 2628.41,
+      "valuation_date_start": "2025-06-04",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0027"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0074",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 1119.17,
+      "approved_from": "2024-08-01",
+      "approved_until": "2025-07-31",
+      "status": "expired – renewed",
+      "file_number": "40638/280A",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0075",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 1119.17,
+      "approved_from": "2025-08-01",
+      "approved_until": "2026-07-31",
+      "status": "expired – renewed",
+      "file_number": "53857/898F",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0076",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 1119.17,
+      "approved_from": "2026-08-01",
+      "approved_until": "2027-07-31",
+      "status": "approved",
+      "file_number": "40843/365A",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0077",
+      "type": "Integration assistance – support services (Eingliederungshilfe, SGB IX)",
+      "provider": "Landschaftsverband Rheinland (LVR)",
+      "amount_monthly": null,
+      "approved_from": "2025-11-01",
+      "approved_until": "2027-10-31",
+      "status": "approved",
+      "file_number": "13329/803C",
+      "notes": "paid directly to the service provider"
+    },
+    {
+      "id": "LST-0078",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "AOK Rheinland/Hamburg",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "72162/304G",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0047",
+      "icd10": "F20.0",
+      "description": "Paranoid schizophrenia",
+      "kind": "Primary diagnosis",
+      "since": "2016-08-08",
+      "treated_by": "Praxis Dr. med. Inka Hörle"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0040",
+      "drug": "Olanzapine",
+      "dose": "10 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F20.0",
+      "prescribed_by": "Praxis Dr. med. Inka Hörle",
+      "since": "2021-08-22",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0008",
+      "clinic_id": "ORG-0119",
+      "clinic": "Zentrum für seelische Gesundheit Rhein",
+      "department": "General psychiatry",
+      "admission": "2026-07-30",
+      "discharge": "2026-09-01",
+      "reason": "Acute exacerbation of the underlying psychiatric illness",
+      "legal_basis": "§ 1831 Abs. 1 BGB (placement by guardian, court-approved)"
+    }
+  ],
+  "court_approvals": [
+    {
+      "id": "GEN-0003",
+      "guardianship_id": "BTG-0017",
+      "type": "Approval of placement depriving liberty (§ 1831 Abs. 1 BGB)",
+      "decided": "2026-08-01",
+      "valid_until": "2027-01-30",
+      "status": "in force",
+      "related_record": "KH-0008"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0641",
+      "guardianship_id": "BTG-0017",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2025-06-04",
+      "period_to": "2025-06-04",
+      "due_date": "2025-09-02",
+      "submitted": "2025-08-14",
+      "status": "approved",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0642",
+      "guardianship_id": "BTG-0017",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-06-04",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-25",
+      "status": "approved",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0643",
+      "guardianship_id": "BTG-0017",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-002"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0085",
+      "role": "GP",
+      "name": "Praxis Dr. med. Marjan Rogge",
+      "relation": "",
+      "organization_id": "ORG-0066",
+      "phone": "+49 162 57775103",
+      "email": "praxis@praxis-dr-med-marjan-rogge.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0086",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Inka Hörle",
+      "relation": "",
+      "organization_id": "ORG-0068",
+      "phone": "+49 151 43091325",
+      "email": "praxis@praxis-dr-med-inka-horle.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0087",
+      "role": "Relative",
+      "name": "Gabor Finke",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 151 33378692",
+      "email": "",
+      "emergency_contact": true,
+      "notes": "occasional contact"
+    },
+    {
+      "id": "KON-0088",
+      "role": "Facility / key worker",
+      "name": "Jens-Uwe Gumprich (Haus Lebensweg)",
+      "relation": "",
+      "organization_id": "ORG-0109",
+      "phone": "+49 221 6851158",
+      "email": "kontakt@haus-lebensweg.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0089",
+      "role": "Benefits caseworker",
+      "name": "Hakan Schleich (Jobcenter Köln)",
+      "relation": "",
+      "organization_id": "ORG-0001",
+      "phone": "+49 221 1819583",
+      "email": "h.schleich@jobcenter-koln.example",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0099",
+      "staff_id": "STF-002",
+      "date": "2027-02-18",
+      "time": "16:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Marjan Rogge",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0100",
+      "staff_id": "STF-002",
+      "date": "2026-10-08",
+      "time": "09:00",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Inka Hörle",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0101",
+      "staff_id": "STF-002",
+      "date": "2026-12-02",
+      "time": "13:30",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Inka Hörle",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0102",
+      "staff_id": "STF-002",
+      "date": "2026-09-28",
+      "time": "10:00",
+      "type": "Jobcenter appointment",
+      "location": "Jobcenter Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0103",
+      "staff_id": "STF-002",
+      "date": "2027-01-29",
+      "time": "09:30",
+      "type": "Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe)",
+      "location": "Haus Lebensweg",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0104",
+      "staff_id": "STF-002",
+      "date": "2027-02-22",
+      "time": "08:45",
+      "type": "Home visit by guardian",
+      "location": "Mangoldgasse 6, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0064",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0017",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0065",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0017",
+      "title": "Talk to GP about medication",
+      "category": "Other",
+      "due_date": "2026-12-31",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00093",
+      "guardianship_id": "BTG-0017",
+      "period_from": "2025-06-04",
+      "period_to": "2025-06-30",
+      "months": 0.9,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 350.1,
+      "submitted": "2025-07-21",
+      "status": "paid",
+      "paid_date": "2025-09-08",
+      "amount_paid": 350.1,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00094",
+      "guardianship_id": "BTG-0017",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1060.0,
+      "submitted": "2025-10-13",
+      "status": "paid",
+      "paid_date": "2025-11-24",
+      "amount_paid": 1060.0,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00095",
+      "guardianship_id": "BTG-0017",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 811.0,
+      "submitted": "2026-01-14",
+      "status": "paid",
+      "paid_date": "2026-03-30",
+      "amount_paid": 811.0,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00096",
+      "guardianship_id": "BTG-0017",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 741.0,
+      "submitted": "2026-04-24",
+      "status": "paid",
+      "paid_date": "2026-07-06",
+      "amount_paid": 741.0,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00097",
+      "guardianship_id": "BTG-0017",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 700.0,
+      "submitted": "2026-07-09",
+      "status": "paid",
+      "paid_date": "2026-08-24",
+      "amount_paid": 700.0,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00098",
+      "guardianship_id": "BTG-0017",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 618.0,
+      "submitted": "2026-10-08",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-002"
+    }
+  ],
+  "activity_summary": {
+    "count": 66,
+    "home_visits": 15
+  }
+}

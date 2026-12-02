@@ -1,0 +1,624 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0052",
+    "salutation": "Mr",
+    "first_name": "Rigo",
+    "last_name": "Nohlmans",
+    "birth_name": "",
+    "birth_date": "1968-11-14",
+    "place_of_birth": "Köln",
+    "age": 58,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "none",
+    "street": "Oswin-Röhrdanz-Weg 37/28",
+    "postcode": "50732",
+    "city": "Köln",
+    "registered_since": "1988-10-15",
+    "residence_type": "Living with relatives",
+    "facility_id": "",
+    "phone": "+49 221 6221801",
+    "health_insurance": "IKK classic",
+    "insurance_number": "M609789357",
+    "pension_insurance_number": "48 141168 N 633",
+    "tax_id": "58 317 749 252",
+    "id_card_number": "LM2195239",
+    "id_card_valid_until": "2026-10-17",
+    "pflegegrad": 1,
+    "gdb": 70,
+    "merkzeichen": [
+      "G"
+    ],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Cannot read – explain important content verbally.",
+    "wishes": "Would like a holiday at the North Sea.",
+    "profile": "intellectual_disability",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0052",
+    "ward_id": "BTR-0052",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 2842/25",
+    "judge": "Ansgar Davids",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2025-09-13",
+    "last_decision": "2025-09-13",
+    "review_due": "2032-09-13",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Determination of residence (Aufenthaltsbestimmung)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B",
+      "A"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-003",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0052",
+        "guardianship_id": "BTG-0052",
+        "staff_id": "STF-003",
+        "from": "2025-09-13",
+        "to": "",
+        "court_decision": "2025-09-13"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0076",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE56480975420497347694",
+      "holder": "Rigo Nohlmans",
+      "opened": "2020-09-01",
+      "opening_balance": 756.08,
+      "opening_balance_date": "2025-09-13",
+      "balance": 1539.72,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0077",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE54647635493700080465",
+      "holder": "Rigo Nohlmans",
+      "opened": "2019-08-10",
+      "opening_balance": 4465.95,
+      "opening_balance_date": "2025-09-13",
+      "balance": 4499.44,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0097",
+      "type": "Current account",
+      "description": "Volksbank Köln Bonn eG, DE56480975420497347694",
+      "value_at_start": 756.08,
+      "value_current": 1539.72,
+      "valuation_date_start": "2025-09-13",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0076"
+    },
+    {
+      "id": "VRM-0098",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Volksbank Köln Bonn eG, DE54647635493700080465",
+      "value_at_start": 4465.95,
+      "value_current": 4499.44,
+      "valuation_date_start": "2025-09-13",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0077"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0243",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 620.0,
+      "approved_from": "2025-07-01",
+      "approved_until": "2026-06-30",
+      "status": "expired – renewed",
+      "file_number": "61162/223D",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0244",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 620.0,
+      "approved_from": "2026-07-01",
+      "approved_until": "2027-06-30",
+      "status": "approved",
+      "file_number": "69006/727A",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0245",
+      "type": "Care level 1 (Pflegegrad 1)",
+      "provider": "IKK classic – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2022-09-10",
+      "approved_until": "",
+      "status": "application for higher care level pending",
+      "file_number": "95846/860D",
+      "notes": "care in kind via home care service"
+    },
+    {
+      "id": "LST-0246",
+      "type": "Severe disability pass, degree of disability 70, marks G",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2024-03-03",
+      "approved_until": "2030-03-16",
+      "status": "valid",
+      "file_number": "48170/401D",
+      "notes": ""
+    },
+    {
+      "id": "LST-0247",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "IKK classic",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "19195/802C",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0149",
+      "icd10": "F70.1",
+      "description": "Mild intellectual disability with significant behavioural impairment",
+      "kind": "Primary diagnosis",
+      "since": "1973-11-14",
+      "treated_by": "Praxis Dr. med. Herwig Kraus"
+    },
+    {
+      "id": "DIA-0150",
+      "icd10": "Q90.9",
+      "description": "Down syndrome, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2003-04-16",
+      "treated_by": "Praxis Dr. med. Telse Baum"
+    },
+    {
+      "id": "DIA-0151",
+      "icd10": "E03.9",
+      "description": "Hypothyroidism, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2023-03-31",
+      "treated_by": "Praxis Dr. med. Telse Baum"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0131",
+      "drug": "Risperidone",
+      "dose": "1 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F70.1",
+      "prescribed_by": "Praxis Dr. med. Herwig Kraus",
+      "since": "2002-11-23",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0132",
+      "drug": "Levothyroxine",
+      "dose": "50 µg",
+      "schedule": "1-0-0 (fasting)",
+      "indication_icd10": "E03.9",
+      "prescribed_by": "Praxis Dr. med. Telse Baum",
+      "since": "2024-04-13",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0842",
+      "guardianship_id": "BTG-0052",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2025-09-13",
+      "period_to": "2025-09-13",
+      "due_date": "2025-12-12",
+      "submitted": "2025-11-18",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0843",
+      "guardianship_id": "BTG-0052",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2025-09-13",
+      "period_to": "2025-09-13",
+      "due_date": "2025-12-12",
+      "submitted": "",
+      "status": "overdue",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0844",
+      "guardianship_id": "BTG-0052",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-09-13",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-07",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0845",
+      "guardianship_id": "BTG-0052",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-09-13",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-31",
+      "status": "court query",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0846",
+      "guardianship_id": "BTG-0052",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0847",
+      "guardianship_id": "BTG-0052",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0284",
+      "role": "GP",
+      "name": "Praxis Dr. med. Telse Baum",
+      "relation": "",
+      "organization_id": "ORG-0053",
+      "phone": "+49 152 70008866",
+      "email": "praxis@praxis-dr-med-telse-baum.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0285",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Herwig Kraus",
+      "relation": "",
+      "organization_id": "ORG-0069",
+      "phone": "+49 221 9010817",
+      "email": "praxis@praxis-dr-med-herwig-kraus.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0286",
+      "role": "Relative",
+      "name": "Rocco Nohlmans",
+      "relation": "Brother",
+      "organization_id": "",
+      "phone": "+49 221 6502018",
+      "email": "",
+      "emergency_contact": true,
+      "notes": "ward lives with this relative"
+    },
+    {
+      "id": "KON-0287",
+      "role": "Relative",
+      "name": "Ortwin Nohlmans",
+      "relation": "Brother",
+      "organization_id": "",
+      "phone": "",
+      "email": "ortwin.nohlmans@example.org",
+      "emergency_contact": false,
+      "notes": "lives abroad"
+    },
+    {
+      "id": "KON-0288",
+      "role": "Workshop social services",
+      "name": "Irmengard Naser (Lindenhof-Werkstätten gGmbH)",
+      "relation": "",
+      "organization_id": "ORG-0113",
+      "phone": "+49 221 9830529",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0289",
+      "role": "Benefits caseworker",
+      "name": "Anneli Langern (Stadt Köln – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0002",
+      "phone": "+49 221 9249732",
+      "email": "a.langern@stadt-koln-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0290",
+      "role": "Social psychiatric service",
+      "name": "Krystyna Lange (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0337",
+      "staff_id": "STF-003",
+      "date": "2027-03-01",
+      "time": "15:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Telse Baum",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0338",
+      "staff_id": "STF-003",
+      "date": "2027-01-13",
+      "time": "09:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Telse Baum",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0339",
+      "staff_id": "STF-003",
+      "date": "2026-12-28",
+      "time": "11:15",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Herwig Kraus",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0340",
+      "staff_id": "STF-003",
+      "date": "2026-10-30",
+      "time": "12:15",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Herwig Kraus",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0341",
+      "staff_id": "STF-003",
+      "date": "2026-12-08",
+      "time": "09:30",
+      "type": "Care level assessment by Medizinischer Dienst",
+      "location": "Oswin-Röhrdanz-Weg 37/28, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0342",
+      "staff_id": "STF-003",
+      "date": "2026-11-09",
+      "time": "15:45",
+      "type": "Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe)",
+      "location": "Landschaftsverband Rheinland (LVR)",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0343",
+      "staff_id": "STF-003",
+      "date": "2026-09-24",
+      "time": "10:30",
+      "type": "Home visit by guardian",
+      "location": "Oswin-Röhrdanz-Weg 37/28, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0344",
+      "staff_id": "STF-003",
+      "date": "2026-09-16",
+      "time": "12:00",
+      "type": "Home visit by guardian",
+      "location": "Oswin-Röhrdanz-Weg 37/28, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0194",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0052",
+      "title": "OVERDUE: Asset inventory for 2025",
+      "category": "Court",
+      "due_date": "2025-12-12",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0195",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0052",
+      "title": "Answer court query on annual accounts 2025",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0196",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0052",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0197",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0052",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0198",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0052",
+      "title": "Renew identity card (book appointment at Bürgeramt)",
+      "category": "Authorities",
+      "due_date": "2026-10-17",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00308",
+      "guardianship_id": "BTG-0052",
+      "period_from": "2025-09-13",
+      "period_to": "2025-09-30",
+      "months": 0.6,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 319.2,
+      "submitted": "2025-10-27",
+      "status": "paid",
+      "paid_date": "2025-12-29",
+      "amount_paid": 319.2,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00309",
+      "guardianship_id": "BTG-0052",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1465.0,
+      "submitted": "2026-01-12",
+      "status": "paid",
+      "paid_date": "2026-03-03",
+      "amount_paid": 1465.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00310",
+      "guardianship_id": "BTG-0052",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1157.0,
+      "submitted": "2026-04-20",
+      "status": "paid",
+      "paid_date": "2026-06-10",
+      "amount_paid": 1157.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00311",
+      "guardianship_id": "BTG-0052",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1065.0,
+      "submitted": "2026-07-17",
+      "status": "paid",
+      "paid_date": "2026-08-10",
+      "amount_paid": 1065.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00312",
+      "guardianship_id": "BTG-0052",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1009.0,
+      "submitted": "2026-10-08",
+      "status": "paid",
+      "paid_date": "2026-11-09",
+      "amount_paid": 1009.0,
+      "guardian_id": "STF-003"
+    }
+  ],
+  "activity_summary": {
+    "count": 59,
+    "home_visits": 11
+  }
+}

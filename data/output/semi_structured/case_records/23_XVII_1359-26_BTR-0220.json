@@ -1,0 +1,578 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0220",
+    "salutation": "Mr",
+    "first_name": "Ronny",
+    "last_name": "Gröttner",
+    "birth_name": "",
+    "birth_date": "1994-10-18",
+    "place_of_birth": "Bonn",
+    "age": 32,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "Turkish",
+    "languages": "Turkish, German",
+    "religion": "Protestant",
+    "street": "Augustin-Löchel-Gasse 4-3",
+    "postcode": "53216",
+    "city": "Bonn",
+    "registered_since": "2022-10-11",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 228 2427369",
+    "health_insurance": "IKK classic",
+    "insurance_number": "D733715661",
+    "pension_insurance_number": "51 181094 G 334",
+    "tax_id": "74 143 842 964",
+    "id_card_number": "LM3826488",
+    "id_card_valid_until": "2026-09-22",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "In a crisis, contact via the social psychiatric service.",
+    "wishes": "Wishes to live in an own flat without support.",
+    "profile": "psychiatric",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0220",
+    "ward_id": "BTR-0220",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 1359/26",
+    "judge": "Magdalene Jopich",
+    "rechtspfleger": "Sigrid Rosenow",
+    "start_date": "2026-01-09",
+    "last_decision": "2026-01-09",
+    "review_due": "2033-01-09",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)",
+      "Decisions on placement and measures depriving liberty (Unterbringung, § 1831 BGB)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "W",
+      "P",
+      "U"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-008",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0261",
+        "guardianship_id": "BTG-0220",
+        "staff_id": "STF-008",
+        "from": "2026-01-09",
+        "to": "",
+        "court_decision": "2026-01-09"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0349",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE43868717566676946320",
+      "holder": "Ronny Gröttner",
+      "opened": "2011-03-24",
+      "opening_balance": 432.75,
+      "opening_balance_date": "2026-01-09",
+      "balance": 2171.51,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0464",
+      "type": "Current account",
+      "description": "Commerzbank, DE43868717566676946320",
+      "value_at_start": 432.75,
+      "value_current": 2171.51,
+      "valuation_date_start": "2026-01-09",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0349"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1161",
+      "type": "Full disability pension (Rente wegen voller Erwerbsminderung)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 782.87,
+      "approved_from": "2016-02-29",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "17711/202D",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-1162",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Bonn – Amt für Soziales",
+      "amount_monthly": 570.87,
+      "approved_from": "2025-06-01",
+      "approved_until": "2026-05-31",
+      "status": "expired – renewed",
+      "file_number": "15315/765B",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1163",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Bonn – Amt für Soziales",
+      "amount_monthly": 570.87,
+      "approved_from": "2026-06-01",
+      "approved_until": "2027-05-31",
+      "status": "approved",
+      "file_number": "52146/429F",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1164",
+      "type": "Broadcasting fee exemption (Rundfunkbeitragsbefreiung)",
+      "provider": "ARD ZDF Deutschlandradio Beitragsservice",
+      "amount_monthly": null,
+      "approved_from": "2026-12-01",
+      "approved_until": "2027-11-30",
+      "status": "approved",
+      "file_number": "56774/254H",
+      "notes": ""
+    },
+    {
+      "id": "LST-1165",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "IKK classic",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "59986/318H",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "debts": [
+    {
+      "id": "SCH-0119",
+      "creditor": "Rheinblick Immobilien GmbH",
+      "kind": "Rent arrears",
+      "original_amount": 2158.11,
+      "open_amount": 2183.1,
+      "monthly_rate": 0.0,
+      "status": "With debt collector",
+      "since": "2025-11-08",
+      "file_reference": "Ref. 1522692"
+    },
+    {
+      "id": "SCH-0120",
+      "creditor": "Stadt Bonn – Bußgeldstelle",
+      "kind": "Fine",
+      "original_amount": 3663.04,
+      "open_amount": 2164.27,
+      "monthly_rate": 10.0,
+      "status": "Instalment plan",
+      "since": "2021-03-24",
+      "file_reference": "Ref. 9139560"
+    },
+    {
+      "id": "SCH-0121",
+      "creditor": "Versandhaus Weststern GmbH",
+      "kind": "Mail-order purchase",
+      "original_amount": 888.3,
+      "open_amount": 1193.98,
+      "monthly_rate": 0.0,
+      "status": "Unclear – being checked",
+      "since": "2021-05-29",
+      "file_reference": "Cust. no. 5247010"
+    },
+    {
+      "id": "SCH-0122",
+      "creditor": "FunkNetz Mobil GmbH",
+      "kind": "Mobile phone contract",
+      "original_amount": 1436.11,
+      "open_amount": 1650.71,
+      "monthly_rate": 0.0,
+      "status": "With debt collector",
+      "since": "2023-11-01",
+      "file_reference": "File 9859684"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0684",
+      "icd10": "F31.6",
+      "description": "Bipolar affective disorder, current episode mixed",
+      "kind": "Primary diagnosis",
+      "since": "2021-05-01",
+      "treated_by": "Praxis Dr. med. Reiner Kallert"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0655",
+      "drug": "Lithium carbonate",
+      "dose": "450 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "F31.6",
+      "prescribed_by": "Praxis Dr. med. Reiner Kallert",
+      "since": "2026-10-08",
+      "administered_by": "facility staff",
+      "notes": "serum level check every 3 months"
+    },
+    {
+      "id": "MED-0656",
+      "drug": "Quetiapine",
+      "dose": "100 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F31.6",
+      "prescribed_by": "Praxis Dr. med. Reiner Kallert",
+      "since": "2022-07-31",
+      "administered_by": "relatives",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0091",
+      "clinic_id": "ORG-0116",
+      "clinic": "St.-Elisabeth-Krankenhaus",
+      "department": "Geriatrics",
+      "admission": "2026-11-04",
+      "discharge": "2026-11-14",
+      "reason": "Dehydration",
+      "legal_basis": "voluntary"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1796",
+      "guardianship_id": "BTG-0220",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2026-01-09",
+      "period_to": "2026-01-09",
+      "due_date": "2026-04-09",
+      "submitted": "2026-05-04",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1797",
+      "guardianship_id": "BTG-0220",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2026-01-09",
+      "period_to": "2026-01-09",
+      "due_date": "2026-04-09",
+      "submitted": "2026-04-01",
+      "status": "court query",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1798",
+      "guardianship_id": "BTG-0220",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-09",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1799",
+      "guardianship_id": "BTG-0220",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-09",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1318",
+      "role": "GP",
+      "name": "Praxis Dr. med. Kreszenz Wulff",
+      "relation": "",
+      "organization_id": "ORG-0067",
+      "phone": "+49 176 21776478",
+      "email": "praxis@praxis-dr-med-kreszenz-wulff.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1319",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Reiner Kallert",
+      "relation": "",
+      "organization_id": "ORG-0073",
+      "phone": "+49 228 9892396",
+      "email": "praxis@praxis-dr-med-reiner-kallert.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1320",
+      "role": "Relative",
+      "name": "Sieglinde Gröttner",
+      "relation": "Father",
+      "organization_id": "",
+      "phone": "+49 162 80821041",
+      "email": "",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-1321",
+      "role": "Relative",
+      "name": "Ottmar Gröttner",
+      "relation": "Brother",
+      "organization_id": "",
+      "phone": "+49 228 6597053",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1322",
+      "role": "Relative",
+      "name": "Utz Börner",
+      "relation": "Father",
+      "organization_id": "",
+      "phone": "+49 228 6829970",
+      "email": "",
+      "emergency_contact": false,
+      "notes": "visits weekly"
+    },
+    {
+      "id": "KON-1323",
+      "role": "Benefits caseworker",
+      "name": "Dieter Kraushaar (Stadt Bonn – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0011",
+      "phone": "+49 228 4537923",
+      "email": "d.kraushaar@stadt-bonn-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1324",
+      "role": "Social psychiatric service",
+      "name": "Brigitta Kruschwitz (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1325",
+      "role": "Landlord",
+      "name": "Rheinblick Immobilien GmbH",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 151 50462197",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1396",
+      "staff_id": "STF-008",
+      "date": "2027-01-11",
+      "time": "14:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Kreszenz Wulff",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1397",
+      "staff_id": "STF-008",
+      "date": "2026-10-02",
+      "time": "14:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Kreszenz Wulff",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1398",
+      "staff_id": "STF-008",
+      "date": "2026-12-21",
+      "time": "16:30",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Reiner Kallert",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1399",
+      "staff_id": "STF-008",
+      "date": "2026-10-07",
+      "time": "10:15",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Reiner Kallert",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1400",
+      "staff_id": "STF-008",
+      "date": "2026-10-05",
+      "time": "08:15",
+      "type": "Home visit by guardian",
+      "location": "Augustin-Löchel-Gasse 4-3, Bonn",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0808",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0220",
+      "title": "Answer court query on asset inventory 2026",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0809",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0220",
+      "title": "Check claim of Rheinblick Immobilien GmbH (EUR 2,183.10)",
+      "category": "Debts",
+      "due_date": "2026-12-10",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0810",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0220",
+      "title": "Check claim of Versandhaus Weststern GmbH (EUR 1,193.98)",
+      "category": "Debts",
+      "due_date": "2027-01-01",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0811",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0220",
+      "title": "Check claim of FunkNetz Mobil GmbH (EUR 1,650.71)",
+      "category": "Debts",
+      "due_date": "2026-12-15",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0812",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0220",
+      "title": "Renew identity card (book appointment at Bürgeramt)",
+      "category": "Authorities",
+      "due_date": "2026-09-22",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0813",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0220",
+      "title": "Cancel mobile phone contract",
+      "category": "Other",
+      "due_date": "2026-12-29",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01370",
+      "guardianship_id": "BTG-0220",
+      "period_from": "2026-01-09",
+      "period_to": "2026-03-31",
+      "months": 2.74,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1458.71,
+      "submitted": "2026-04-08",
+      "status": "paid",
+      "paid_date": "2026-05-15",
+      "amount_paid": 1458.71,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01371",
+      "guardianship_id": "BTG-0220",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1203.0,
+      "submitted": "2026-07-13",
+      "status": "paid",
+      "paid_date": "2026-08-21",
+      "amount_paid": 1203.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01372",
+      "guardianship_id": "BTG-0220",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1065.0,
+      "submitted": "2026-10-13",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-008"
+    }
+  ],
+  "activity_summary": {
+    "count": 33,
+    "home_visits": 9
+  }
+}

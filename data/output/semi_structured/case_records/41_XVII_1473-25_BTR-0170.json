@@ -1,0 +1,565 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0170",
+    "salutation": "Mr",
+    "first_name": "Klaus-Peter",
+    "last_name": "Börner",
+    "birth_name": "",
+    "birth_date": "1967-01-25",
+    "place_of_birth": "Sebnitz",
+    "age": 59,
+    "gender": "male",
+    "marital_status": "divorced",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Protestant",
+    "street": "Jonas-Hande-Gasse 6",
+    "postcode": "51045",
+    "city": "Köln",
+    "registered_since": "2015-10-13",
+    "residence_type": "Living with relatives",
+    "facility_id": "",
+    "phone": "+49 221 8757363",
+    "health_insurance": "AOK Rheinland/Hamburg",
+    "insurance_number": "T982058154",
+    "pension_insurance_number": "59 250167 B 977",
+    "tax_id": "94 870 222 361",
+    "id_card_number": "LF4837167",
+    "id_card_valid_until": "2030-06-08",
+    "pflegegrad": 2,
+    "gdb": 70,
+    "merkzeichen": [
+      "B"
+    ],
+    "aids": [
+      "Shower chair"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Spouse helps when communication is difficult.",
+    "wishes": "Wants to return to the own flat.",
+    "profile": "brain_injury",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0170",
+    "ward_id": "BTR-0170",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 1473/25",
+    "judge": "Ansgar Davids",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2025-01-03",
+    "last_decision": "2025-01-03",
+    "review_due": "2032-01-03",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-007",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0196",
+        "guardianship_id": "BTG-0170",
+        "staff_id": "STF-006",
+        "from": "2025-01-03",
+        "to": "2025-10-13",
+        "court_decision": "2025-01-03"
+      },
+      {
+        "id": "ZUW-0197",
+        "guardianship_id": "BTG-0170",
+        "staff_id": "STF-007",
+        "from": "2025-10-14",
+        "to": "",
+        "court_decision": "2025-10-02"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0260",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE35315528031739315184",
+      "holder": "Klaus-Peter Börner",
+      "opened": "2002-11-03",
+      "opening_balance": 696.51,
+      "opening_balance_date": "2025-01-03",
+      "balance": 9091.86,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0261",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE74309383584176401918",
+      "holder": "Klaus-Peter Börner",
+      "opened": "2011-06-23",
+      "opening_balance": 1515.27,
+      "opening_balance_date": "2025-01-03",
+      "balance": 11757.68,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0338",
+      "type": "Current account",
+      "description": "Volksbank Köln Bonn eG, DE35315528031739315184",
+      "value_at_start": 696.51,
+      "value_current": 9091.86,
+      "valuation_date_start": "2025-01-03",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0260"
+    },
+    {
+      "id": "VRM-0339",
+      "type": "Savings book (Sparbuch)",
+      "description": "Volksbank Köln Bonn eG, DE74309383584176401918",
+      "value_at_start": 1515.27,
+      "value_current": 11757.68,
+      "valuation_date_start": "2025-01-03",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0261"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0870",
+      "type": "Full disability pension (Rente wegen voller Erwerbsminderung)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1625.28,
+      "approved_from": "2020-02-26",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "15649/993H",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0871",
+      "type": "Care level 2 (Pflegegrad 2)",
+      "provider": "AOK Rheinland/Hamburg – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2021-09-04",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "36607/775F",
+      "notes": "care in kind via home care service"
+    },
+    {
+      "id": "LST-0872",
+      "type": "Severe disability pass, degree of disability 70, marks B",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2024-05-20",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "29646/601F",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0511",
+      "icd10": "I69.3",
+      "description": "Sequelae of cerebral infarction",
+      "kind": "Primary diagnosis",
+      "since": "2013-02-24",
+      "treated_by": "Praxis Dr. med. Helmut Seip"
+    },
+    {
+      "id": "DIA-0512",
+      "icd10": "R47.0",
+      "description": "Dysphasia and aphasia",
+      "kind": "Secondary diagnosis",
+      "since": "2013-08-13",
+      "treated_by": "Praxis Dr. med. Helmut Seip"
+    },
+    {
+      "id": "DIA-0513",
+      "icd10": "I10.90",
+      "description": "Essential hypertension",
+      "kind": "Secondary diagnosis",
+      "since": "2004-06-23",
+      "treated_by": "Praxis Dr. med. Amelie Jessel"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0461",
+      "drug": "Acetylsalicylic acid",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I69.3",
+      "prescribed_by": "Praxis Dr. med. Helmut Seip",
+      "since": "2017-09-28",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0462",
+      "drug": "Atorvastatin",
+      "dose": "40 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "I69.3",
+      "prescribed_by": "Praxis Dr. med. Helmut Seip",
+      "since": "2022-03-15",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0463",
+      "drug": "Ramipril",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Amelie Jessel",
+      "since": "2010-11-04",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0464",
+      "drug": "Amlodipine",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Amelie Jessel",
+      "since": "2023-04-16",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0077",
+      "clinic_id": "ORG-0115",
+      "clinic": "Klinikum Rheinufer",
+      "department": "Cardiology",
+      "admission": "2025-09-15",
+      "discharge": "2025-10-03",
+      "reason": "Hypertensive crisis",
+      "legal_basis": "voluntary"
+    },
+    {
+      "id": "KH-0078",
+      "clinic_id": "ORG-0115",
+      "clinic": "Klinikum Rheinufer",
+      "department": "Geriatrics",
+      "admission": "2025-03-15",
+      "discharge": "2025-03-28",
+      "reason": "Urinary tract infection with delirium",
+      "legal_basis": "voluntary"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1508",
+      "guardianship_id": "BTG-0170",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2025-01-03",
+      "period_to": "2025-01-03",
+      "due_date": "2025-04-03",
+      "submitted": "2025-04-21",
+      "status": "approved",
+      "prepared_by": "STF-006"
+    },
+    {
+      "id": "BER-1509",
+      "guardianship_id": "BTG-0170",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2025-01-03",
+      "period_to": "2025-01-03",
+      "due_date": "2025-04-03",
+      "submitted": "2025-04-22",
+      "status": "approved",
+      "prepared_by": "STF-006"
+    },
+    {
+      "id": "BER-1510",
+      "guardianship_id": "BTG-0170",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-03",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-05",
+      "status": "approved",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1511",
+      "guardianship_id": "BTG-0170",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-03",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-16",
+      "status": "approved",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1512",
+      "guardianship_id": "BTG-0170",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1513",
+      "guardianship_id": "BTG-0170",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1011",
+      "role": "GP",
+      "name": "Praxis Dr. med. Amelie Jessel",
+      "relation": "",
+      "organization_id": "ORG-0057",
+      "phone": "+49 221 6997151",
+      "email": "praxis@praxis-dr-med-amelie-jessel.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1012",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Helmut Seip",
+      "relation": "",
+      "organization_id": "ORG-0077",
+      "phone": "+49 152 10832887",
+      "email": "praxis@praxis-dr-med-helmut-seip.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1013",
+      "role": "Relative",
+      "name": "Ingrid Börner",
+      "relation": "Husband",
+      "organization_id": "",
+      "phone": "+49 221 631092",
+      "email": "ingrid.börner@example.org",
+      "emergency_contact": true,
+      "notes": "ward lives with this relative"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1069",
+      "staff_id": "STF-007",
+      "date": "2027-02-02",
+      "time": "08:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Amelie Jessel",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1070",
+      "staff_id": "STF-007",
+      "date": "2026-09-29",
+      "time": "15:45",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Helmut Seip",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1071",
+      "staff_id": "STF-007",
+      "date": "2026-09-14",
+      "time": "15:30",
+      "type": "Home visit by guardian",
+      "location": "Jonas-Hande-Gasse 6, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1072",
+      "staff_id": "STF-007",
+      "date": "2026-12-22",
+      "time": "10:30",
+      "type": "Home visit by guardian",
+      "location": "Jonas-Hande-Gasse 6, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0649",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0170",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0650",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0170",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01038",
+      "guardianship_id": "BTG-0170",
+      "period_from": "2025-01-03",
+      "period_to": "2025-03-31",
+      "months": 2.94,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1561.68,
+      "submitted": "2025-04-11",
+      "status": "paid",
+      "paid_date": "2025-06-11",
+      "amount_paid": 1561.68,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-01039",
+      "guardianship_id": "BTG-0170",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1203.0,
+      "submitted": "2025-07-09",
+      "status": "paid",
+      "paid_date": "2025-08-13",
+      "amount_paid": 1203.0,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-01040",
+      "guardianship_id": "BTG-0170",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1065.0,
+      "submitted": "2025-10-23",
+      "status": "paid",
+      "paid_date": "2025-12-04",
+      "amount_paid": 1065.0,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-01041",
+      "guardianship_id": "BTG-0170",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1065.0,
+      "submitted": "2026-01-14",
+      "status": "paid",
+      "paid_date": "2026-03-06",
+      "amount_paid": 1065.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-01042",
+      "guardianship_id": "BTG-0170",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 897.0,
+      "submitted": "2026-04-27",
+      "status": "paid",
+      "paid_date": "2026-05-18",
+      "amount_paid": 897.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-01043",
+      "guardianship_id": "BTG-0170",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 897.0,
+      "submitted": "2026-07-20",
+      "status": "paid",
+      "paid_date": "2026-09-14",
+      "amount_paid": 897.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-01044",
+      "guardianship_id": "BTG-0170",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 897.0,
+      "submitted": "2026-10-15",
+      "status": "paid",
+      "paid_date": "2026-11-16",
+      "amount_paid": 897.0,
+      "guardian_id": "STF-007"
+    }
+  ],
+  "activity_summary": {
+    "count": 77,
+    "home_visits": 14
+  }
+}

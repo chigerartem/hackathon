@@ -1,0 +1,557 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0095",
+    "salutation": "Mr",
+    "first_name": "Pirmin",
+    "last_name": "Barkholz",
+    "birth_name": "",
+    "birth_date": "1969-09-20",
+    "place_of_birth": "Düsseldorf",
+    "age": 57,
+    "gender": "male",
+    "marital_status": "divorced",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Muslim",
+    "street": "Mitschkeweg 9-7",
+    "postcode": "50757",
+    "city": "Köln",
+    "registered_since": "2010-08-06",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 221 4156729",
+    "health_insurance": "AOK Rheinland/Hamburg",
+    "insurance_number": "L345744945",
+    "pension_insurance_number": "20 200969 B 685",
+    "tax_id": "12 905 797 662",
+    "id_card_number": "LF8516112",
+    "id_card_valid_until": "2034-07-11",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Responds well to a fixed weekly routine.",
+    "wishes": "Wants to work again (supported employment).",
+    "profile": "psychiatric",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0095",
+    "ward_id": "BTR-0095",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 1989/19",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Alwine Schleich",
+    "start_date": "2019-03-19",
+    "last_decision": "2026-01-28",
+    "review_due": "2033-01-28",
+    "against_declared_will": false,
+    "scope": [
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)"
+    ],
+    "scope_codes": [
+      "A",
+      "B"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-004",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0095",
+        "guardianship_id": "BTG-0095",
+        "staff_id": "STF-004",
+        "from": "2019-03-19",
+        "to": "",
+        "court_decision": "2019-03-19"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0143",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE83278795376993146986",
+      "holder": "Pirmin Barkholz",
+      "opened": "1996-10-10",
+      "opening_balance": 2059.35,
+      "opening_balance_date": "2025-01-01",
+      "balance": 3237.11,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0185",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE83278795376993146986",
+      "value_at_start": 2059.35,
+      "value_current": 3237.11,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0143"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0471",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 1269.26,
+      "approved_from": "2024-03-01",
+      "approved_until": "2025-02-28",
+      "status": "expired – renewed",
+      "file_number": "77357/225B",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0472",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 1269.26,
+      "approved_from": "2025-03-01",
+      "approved_until": "2026-02-28",
+      "status": "expired – renewed",
+      "file_number": "31324/958A",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0473",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 1269.26,
+      "approved_from": "2026-03-01",
+      "approved_until": "2027-02-28",
+      "status": "approved",
+      "file_number": "14752/991F",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0474",
+      "type": "Broadcasting fee exemption (Rundfunkbeitragsbefreiung)",
+      "provider": "ARD ZDF Deutschlandradio Beitragsservice",
+      "amount_monthly": null,
+      "approved_from": "2026-07-01",
+      "approved_until": "2027-06-30",
+      "status": "approved",
+      "file_number": "52026/802F",
+      "notes": ""
+    },
+    {
+      "id": "LST-0475",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "AOK Rheinland/Hamburg",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "55342/349A",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0268",
+      "icd10": "F31.6",
+      "description": "Bipolar affective disorder, current episode mixed",
+      "kind": "Primary diagnosis",
+      "since": "2002-05-18",
+      "treated_by": "Praxis Dr. med. Babette Mohaupt"
+    },
+    {
+      "id": "DIA-0269",
+      "icd10": "F17.2",
+      "description": "Tobacco dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2006-06-29",
+      "treated_by": "Praxis Dr. med. Marjan Rogge"
+    },
+    {
+      "id": "DIA-0270",
+      "icd10": "F12.2",
+      "description": "Cannabis dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2012-03-16",
+      "treated_by": "Praxis Dr. med. Babette Mohaupt"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0250",
+      "drug": "Lithium carbonate",
+      "dose": "450 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "F31.6",
+      "prescribed_by": "Praxis Dr. med. Babette Mohaupt",
+      "since": "2024-01-02",
+      "administered_by": "facility staff",
+      "notes": "serum level check every 3 months"
+    },
+    {
+      "id": "MED-0251",
+      "drug": "Quetiapine",
+      "dose": "100 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F31.6",
+      "prescribed_by": "Praxis Dr. med. Babette Mohaupt",
+      "since": "2014-11-08",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0042",
+      "clinic_id": "ORG-0118",
+      "clinic": "Fachklinik für Psychiatrie und Psychotherapie Am Waldrand",
+      "department": "General psychiatry",
+      "admission": "2026-05-02",
+      "discharge": "2026-06-17",
+      "reason": "Acute exacerbation of the underlying psychiatric illness",
+      "legal_basis": "voluntary"
+    },
+    {
+      "id": "KH-0043",
+      "clinic_id": "ORG-0118",
+      "clinic": "Fachklinik für Psychiatrie und Psychotherapie Am Waldrand",
+      "department": "General psychiatry",
+      "admission": "2025-08-21",
+      "discharge": "2025-09-17",
+      "reason": "Acute exacerbation of the underlying psychiatric illness",
+      "legal_basis": "voluntary"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1081",
+      "guardianship_id": "BTG-0095",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-07",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1082",
+      "guardianship_id": "BTG-0095",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-05",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1083",
+      "guardianship_id": "BTG-0095",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0525",
+      "role": "GP",
+      "name": "Praxis Dr. med. Marjan Rogge",
+      "relation": "",
+      "organization_id": "ORG-0066",
+      "phone": "+49 162 57775103",
+      "email": "praxis@praxis-dr-med-marjan-rogge.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0526",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Babette Mohaupt",
+      "relation": "",
+      "organization_id": "ORG-0070",
+      "phone": "+49 221 3217625",
+      "email": "praxis@praxis-dr-med-babette-mohaupt.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0527",
+      "role": "Relative",
+      "name": "Veli Barkholz",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 221 9397113",
+      "email": "",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-0528",
+      "role": "Benefits caseworker",
+      "name": "Mustafa Förster (Jobcenter Köln)",
+      "relation": "",
+      "organization_id": "ORG-0001",
+      "phone": "+49 221 1819583",
+      "email": "m.förster@jobcenter-koln.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0529",
+      "role": "Social psychiatric service",
+      "name": "Karl-August Graf (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0530",
+      "role": "Landlord",
+      "name": "Stadtbau Wohnen GmbH",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 221 9239597",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0588",
+      "staff_id": "STF-004",
+      "date": "2027-02-09",
+      "time": "11:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Marjan Rogge",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0589",
+      "staff_id": "STF-004",
+      "date": "2026-12-02",
+      "time": "09:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Marjan Rogge",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0590",
+      "staff_id": "STF-004",
+      "date": "2027-01-01",
+      "time": "10:45",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Babette Mohaupt",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0591",
+      "staff_id": "STF-004",
+      "date": "2026-11-18",
+      "time": "11:15",
+      "type": "Jobcenter appointment",
+      "location": "Jobcenter Köln",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0592",
+      "staff_id": "STF-004",
+      "date": "2026-12-08",
+      "time": "10:30",
+      "type": "Home visit by guardian",
+      "location": "Mitschkeweg 9-7, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0593",
+      "staff_id": "STF-004",
+      "date": "2027-01-27",
+      "time": "09:45",
+      "type": "Home visit by guardian",
+      "location": "Mitschkeweg 9-7, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0594",
+      "staff_id": "STF-004",
+      "date": "2027-01-21",
+      "time": "08:15",
+      "type": "Home visit by guardian",
+      "location": "Mitschkeweg 9-7, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0357",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0095",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0358",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0095",
+      "title": "Plan home visit",
+      "category": "Other",
+      "due_date": "2026-12-12",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00561",
+      "guardianship_id": "BTG-0095",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-08",
+      "status": "paid",
+      "paid_date": "2025-06-17",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00562",
+      "guardianship_id": "BTG-0095",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-21",
+      "status": "paid",
+      "paid_date": "2025-09-08",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00563",
+      "guardianship_id": "BTG-0095",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-08",
+      "status": "paid",
+      "paid_date": "2025-11-24",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00564",
+      "guardianship_id": "BTG-0095",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-12",
+      "status": "paid",
+      "paid_date": "2026-02-13",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00565",
+      "guardianship_id": "BTG-0095",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-20",
+      "status": "paid",
+      "paid_date": "2026-05-18",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00566",
+      "guardianship_id": "BTG-0095",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-20",
+      "status": "paid",
+      "paid_date": "2026-09-21",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00567",
+      "guardianship_id": "BTG-0095",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-19",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-004"
+    }
+  ],
+  "activity_summary": {
+    "count": 52,
+    "home_visits": 13
+  }
+}

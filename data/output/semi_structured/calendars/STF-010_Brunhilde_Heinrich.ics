@@ -1,0 +1,750 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rhein-Hilfe//CuraDesk 5//EN
+X-WR-CALNAME:Brunhilde Heinrich
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:TEAM-2025-01-07@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250107T093000
+DTEND;TZID=Europe/Berlin:20250107T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ABW-055@rhein-hilfe.example
+DTSTART;VALUE=DATE:20250113
+DTEND;VALUE=DATE:20250118
+SUMMARY:Annual leave
+LOCATION:
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-001@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250120T180000
+DTEND;TZID=Europe/Berlin:20250120T200000
+SUMMARY:Exchange evening for volunteer guardians (Erfahrungsaustausch)
+LOCATION:Online (video conference)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2025-02-04@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250204T093000
+DTEND;TZID=Europe/Berlin:20250204T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-004@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250210T180000
+DTEND;TZID=Europe/Berlin:20250210T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Online (video conference)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-005@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250217T180000
+DTEND;TZID=Europe/Berlin:20250217T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Online (video conference)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-007@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250220T180000
+DTEND;TZID=Europe/Berlin:20250220T200000
+SUMMARY:Exchange evening for volunteer guardians (Erfahrungsaustausch)
+LOCATION:Bürgerhaus Leverkusen-Opladen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-006@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250224T180000
+DTEND;TZID=Europe/Berlin:20250224T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Bürgerhaus Leverkusen-Opladen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-008@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250226T180000
+DTEND;TZID=Europe/Berlin:20250226T200000
+SUMMARY:Information evening: Lasting power of attorney and advance directive (
+LOCATION:Stadtbibliothek Köln – Zentralbibliothek
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2025-03-04@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250304T093000
+DTEND;TZID=Europe/Berlin:20250304T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-010@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250320T180000
+DTEND;TZID=Europe/Berlin:20250320T200000
+SUMMARY:Exchange evening for volunteer guardians (Erfahrungsaustausch)
+LOCATION:Rhein-Hilfe branch office Bonn
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2025-04-01@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250401T093000
+DTEND;TZID=Europe/Berlin:20250401T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-016@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250411T180000
+DTEND;TZID=Europe/Berlin:20250411T200000
+SUMMARY:Information evening: Lasting power of attorney and advance directive (
+LOCATION:Haus der Familie Bonn
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-014@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250421T180000
+DTEND;TZID=Europe/Berlin:20250421T200000
+SUMMARY:Exchange evening for volunteer guardians (Erfahrungsaustausch)
+LOCATION:Haus der Familie Bonn
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2025-05-06@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250506T093000
+DTEND;TZID=Europe/Berlin:20250506T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-017@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250508T180000
+DTEND;TZID=Europe/Berlin:20250508T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Gemeindesaal St. Severin, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-018@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250515T180000
+DTEND;TZID=Europe/Berlin:20250515T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Rhein-Hilfe head office, meeting room
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-020@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250520T180000
+DTEND;TZID=Europe/Berlin:20250520T200000
+SUMMARY:Exchange evening for volunteer guardians (Erfahrungsaustausch)
+LOCATION:Bürgerhaus Leverkusen-Opladen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-019@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250522T180000
+DTEND;TZID=Europe/Berlin:20250522T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Bürgerhaus Leverkusen-Opladen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2025-06-03@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250603T093000
+DTEND;TZID=Europe/Berlin:20250603T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-025@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250617T180000
+DTEND;TZID=Europe/Berlin:20250617T200000
+SUMMARY:Information evening: Lasting power of attorney and advance directive (
+LOCATION:Bürgerhaus Leverkusen-Opladen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-023@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250620T180000
+DTEND;TZID=Europe/Berlin:20250620T200000
+SUMMARY:Exchange evening for volunteer guardians (Erfahrungsaustausch)
+LOCATION:Online (video conference)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2025-07-01@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250701T093000
+DTEND;TZID=Europe/Berlin:20250701T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ABW-058@rhein-hilfe.example
+DTSTART;VALUE=DATE:20250714
+DTEND;VALUE=DATE:20250717
+SUMMARY:Sick leave
+LOCATION:
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2025-09-02@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250902T093000
+DTEND;TZID=Europe/Berlin:20250902T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-031@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250908T180000
+DTEND;TZID=Europe/Berlin:20250908T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Gemeindesaal St. Severin, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-036@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250908T180000
+DTEND;TZID=Europe/Berlin:20250908T200000
+SUMMARY:Information evening: Lasting power of attorney and advance directive (
+LOCATION:Seniorennetzwerk Köln-Nippes
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-032@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250915T180000
+DTEND;TZID=Europe/Berlin:20250915T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Ev. Gemeindezentrum Bergisch Gladbach
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-033@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250922T180000
+DTEND;TZID=Europe/Berlin:20250922T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Ev. Gemeindezentrum Bergisch Gladbach
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-034@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250922T180000
+DTEND;TZID=Europe/Berlin:20250922T200000
+SUMMARY:Exchange evening for volunteer guardians (Erfahrungsaustausch)
+LOCATION:Seniorennetzwerk Köln-Nippes
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2025-10-07@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20251007T093000
+DTEND;TZID=Europe/Berlin:20251007T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-037@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20251020T180000
+DTEND;TZID=Europe/Berlin:20251020T200000
+SUMMARY:Exchange evening for volunteer guardians (Erfahrungsaustausch)
+LOCATION:Bürgerhaus Leverkusen-Opladen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ABW-057@rhein-hilfe.example
+DTSTART;VALUE=DATE:20251103
+DTEND;VALUE=DATE:20251111
+SUMMARY:Annual leave
+LOCATION:
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2025-11-04@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20251104T093000
+DTEND;TZID=Europe/Berlin:20251104T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ABW-056@rhein-hilfe.example
+DTSTART;VALUE=DATE:20251110
+DTEND;VALUE=DATE:20251118
+SUMMARY:Annual leave
+LOCATION:
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-040@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20251110T180000
+DTEND;TZID=Europe/Berlin:20251110T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Seniorennetzwerk Köln-Nippes
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-041@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20251117T180000
+DTEND;TZID=Europe/Berlin:20251117T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Seniorennetzwerk Köln-Nippes
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-043@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20251120T180000
+DTEND;TZID=Europe/Berlin:20251120T200000
+SUMMARY:Exchange evening for volunteer guardians (Erfahrungsaustausch)
+LOCATION:Rhein-Hilfe branch office Bonn
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-042@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20251124T180000
+DTEND;TZID=Europe/Berlin:20251124T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Stadtbibliothek Köln – Zentralbibliothek
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2025-12-02@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20251202T093000
+DTEND;TZID=Europe/Berlin:20251202T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-048@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20251222T180000
+DTEND;TZID=Europe/Berlin:20251222T200000
+SUMMARY:Information evening: Lasting power of attorney and advance directive (
+LOCATION:Ev. Gemeindezentrum Bergisch Gladbach
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-01-06@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260106T093000
+DTEND;TZID=Europe/Berlin:20260106T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-049@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260120T180000
+DTEND;TZID=Europe/Berlin:20260120T200000
+SUMMARY:Exchange evening for volunteer guardians (Erfahrungsaustausch)
+LOCATION:Seniorennetzwerk Köln-Nippes
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ABW-061@rhein-hilfe.example
+DTSTART;VALUE=DATE:20260121
+DTEND;VALUE=DATE:20260202
+SUMMARY:Annual leave
+LOCATION:
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-02-03@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260203T093000
+DTEND;TZID=Europe/Berlin:20260203T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-051@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260209T180000
+DTEND;TZID=Europe/Berlin:20260209T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Bürgerhaus Leverkusen-Opladen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-052@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260216T180000
+DTEND;TZID=Europe/Berlin:20260216T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Seniorennetzwerk Köln-Nippes
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-054@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260220T180000
+DTEND;TZID=Europe/Berlin:20260220T200000
+SUMMARY:Exchange evening for volunteer guardians (Erfahrungsaustausch)
+LOCATION:Online (video conference)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-053@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260223T180000
+DTEND;TZID=Europe/Berlin:20260223T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Ev. Gemeindezentrum Bergisch Gladbach
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-03-03@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260303T093000
+DTEND;TZID=Europe/Berlin:20260303T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-057@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260320T180000
+DTEND;TZID=Europe/Berlin:20260320T200000
+SUMMARY:Exchange evening for volunteer guardians (Erfahrungsaustausch)
+LOCATION:Seniorennetzwerk Köln-Nippes
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-060@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260325T170000
+DTEND;TZID=Europe/Berlin:20260325T190000
+SUMMARY:Workshop: Applying for social benefits as a guardian
+LOCATION:Seniorennetzwerk Köln-Nippes
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ABW-060@rhein-hilfe.example
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260426
+SUMMARY:Annual leave
+LOCATION:
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-04-07@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260407T093000
+DTEND;TZID=Europe/Berlin:20260407T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-061@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260420T180000
+DTEND;TZID=Europe/Berlin:20260420T200000
+SUMMARY:Exchange evening for volunteer guardians (Erfahrungsaustausch)
+LOCATION:Online (video conference)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-062@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260421T180000
+DTEND;TZID=Europe/Berlin:20260421T200000
+SUMMARY:Information evening: Lasting power of attorney and advance directive (
+LOCATION:Seniorennetzwerk Köln-Nippes
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-063@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260422T180000
+DTEND;TZID=Europe/Berlin:20260422T200000
+SUMMARY:Information evening: Lasting power of attorney and advance directive (
+LOCATION:Gemeindesaal St. Severin, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ABW-059@rhein-hilfe.example
+DTSTART;VALUE=DATE:20260505
+DTEND;VALUE=DATE:20260520
+SUMMARY:Annual leave
+LOCATION:
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-05-05@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260505T093000
+DTEND;TZID=Europe/Berlin:20260505T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-064@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260508T180000
+DTEND;TZID=Europe/Berlin:20260508T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Gemeindesaal St. Severin, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-065@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260515T180000
+DTEND;TZID=Europe/Berlin:20260515T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Haus der Familie Bonn
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-067@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260520T180000
+DTEND;TZID=Europe/Berlin:20260520T200000
+SUMMARY:Exchange evening for volunteer guardians (Erfahrungsaustausch)
+LOCATION:Online (video conference)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-066@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260522T180000
+DTEND;TZID=Europe/Berlin:20260522T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Gemeindesaal St. Severin, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-06-02@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260602T093000
+DTEND;TZID=Europe/Berlin:20260602T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-070@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260622T180000
+DTEND;TZID=Europe/Berlin:20260622T200000
+SUMMARY:Exchange evening for volunteer guardians (Erfahrungsaustausch)
+LOCATION:Bürgerhaus Leverkusen-Opladen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-07-07@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260707T093000
+DTEND;TZID=Europe/Berlin:20260707T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-077@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260813T180000
+DTEND;TZID=Europe/Berlin:20260813T200000
+SUMMARY:Information evening: Lasting power of attorney and advance directive (
+LOCATION:Rhein-Hilfe branch office Bonn
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-09-01@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260901T093000
+DTEND;TZID=Europe/Berlin:20260901T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-079@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260908T180000
+DTEND;TZID=Europe/Berlin:20260908T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Rhein-Hilfe head office, meeting room
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-080@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260915T180000
+DTEND;TZID=Europe/Berlin:20260915T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Stadtbibliothek Köln – Zentralbibliothek
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-082@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260921T180000
+DTEND;TZID=Europe/Berlin:20260921T200000
+SUMMARY:Exchange evening for volunteer guardians (Erfahrungsaustausch)
+LOCATION:Rhein-Hilfe branch office Bonn
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-081@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260922T180000
+DTEND;TZID=Europe/Berlin:20260922T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Haus der Familie Bonn
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-10-06@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261006T093000
+DTEND;TZID=Europe/Berlin:20261006T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-084@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261020T180000
+DTEND;TZID=Europe/Berlin:20261020T200000
+SUMMARY:Exchange evening for volunteer guardians (Erfahrungsaustausch)
+LOCATION:Gemeindesaal St. Severin, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-11-03@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261103T093000
+DTEND;TZID=Europe/Berlin:20261103T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-094@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261104T180000
+DTEND;TZID=Europe/Berlin:20261104T200000
+SUMMARY:Information evening: Lasting power of attorney and advance directive (
+LOCATION:Seniorennetzwerk Köln-Nippes
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-089@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261109T180000
+DTEND;TZID=Europe/Berlin:20261109T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Online (video conference)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-093@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261109T180000
+DTEND;TZID=Europe/Berlin:20261109T200000
+SUMMARY:Information evening: Lasting power of attorney and advance directive (
+LOCATION:Bürgerhaus Leverkusen-Opladen
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-090@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261116T180000
+DTEND;TZID=Europe/Berlin:20261116T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Seniorennetzwerk Köln-Nippes
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-092@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261120T180000
+DTEND;TZID=Europe/Berlin:20261120T200000
+SUMMARY:Exchange evening for volunteer guardians (Erfahrungsaustausch)
+LOCATION:Online (video conference)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-091@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261123T180000
+DTEND;TZID=Europe/Berlin:20261123T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Rhein-Hilfe branch office Bonn
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-12-01@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261201T093000
+DTEND;TZID=Europe/Berlin:20261201T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-096@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261207T180000
+DTEND;TZID=Europe/Berlin:20261207T200000
+SUMMARY:Information evening: Lasting power of attorney and advance directive (
+LOCATION:Seniorennetzwerk Köln-Nippes
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-097@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261214T180000
+DTEND;TZID=Europe/Berlin:20261214T200000
+SUMMARY:Information evening: Lasting power of attorney and advance directive (
+LOCATION:Seniorennetzwerk Köln-Nippes
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-098@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261215T180000
+DTEND;TZID=Europe/Berlin:20261215T200000
+SUMMARY:Information evening: Lasting power of attorney and advance directive (
+LOCATION:Rhein-Hilfe head office, meeting room
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-102@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270118T180000
+DTEND;TZID=Europe/Berlin:20270118T200000
+SUMMARY:Information evening: Lasting power of attorney and advance directive (
+LOCATION:Gemeindesaal St. Severin, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-099@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270120T180000
+DTEND;TZID=Europe/Berlin:20270120T200000
+SUMMARY:Exchange evening for volunteer guardians (Erfahrungsaustausch)
+LOCATION:Rhein-Hilfe branch office Bonn
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-100@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270125T180000
+DTEND;TZID=Europe/Berlin:20270125T200000
+SUMMARY:Information evening: Lasting power of attorney and advance directive (
+LOCATION:Ev. Gemeindezentrum Bergisch Gladbach
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-103@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270208T180000
+DTEND;TZID=Europe/Berlin:20270208T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Rhein-Hilfe head office, meeting room
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-108@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270209T180000
+DTEND;TZID=Europe/Berlin:20270209T200000
+SUMMARY:Information evening: Lasting power of attorney and advance directive (
+LOCATION:Rhein-Hilfe branch office Bonn
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-104@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270215T180000
+DTEND;TZID=Europe/Berlin:20270215T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Gemeindesaal St. Severin, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-105@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270222T180000
+DTEND;TZID=Europe/Berlin:20270222T200000
+SUMMARY:Introductory course for volunteer guardians (Einführungskurs), session
+LOCATION:Seniorennetzwerk Köln-Nippes
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-106@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270222T180000
+DTEND;TZID=Europe/Berlin:20270222T200000
+SUMMARY:Exchange evening for volunteer guardians (Erfahrungsaustausch)
+LOCATION:Bürgerhaus Leverkusen-Opladen
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

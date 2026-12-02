@@ -1,0 +1,477 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0215",
+    "salutation": "Ms",
+    "first_name": "Gundel",
+    "last_name": "Kranz",
+    "birth_name": "",
+    "birth_date": "2004-01-21",
+    "place_of_birth": "Leverkusen",
+    "age": 22,
+    "gender": "female",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "none",
+    "street": "c/o emergency shelter, Dorina-Junitz-Straße 1",
+    "postcode": "53146",
+    "city": "Bonn",
+    "registered_since": "2022-01-21",
+    "residence_type": "Homeless – emergency shelter (Notunterkunft)",
+    "facility_id": "",
+    "phone": "+49 228 3443134",
+    "health_insurance": "BARMER",
+    "insurance_number": "M664041949",
+    "pension_insurance_number": "69 210104 K 536",
+    "tax_id": "44 914 462 710",
+    "id_card_number": "LW5756051",
+    "id_card_valid_until": "2034-07-17",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Often does not open mail – mail is redirected to the office.",
+    "wishes": "Wishes to live in an own flat without support.",
+    "profile": "psychiatric",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0215",
+    "ward_id": "BTR-0215",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 2553/15",
+    "judge": "Marie Beckmann",
+    "rechtspfleger": "Sigrid Rosenow",
+    "start_date": "2015-11-24",
+    "last_decision": "2022-10-27",
+    "review_due": "2029-10-27",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "P"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-008",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0256",
+        "guardianship_id": "BTG-0215",
+        "staff_id": "STF-008",
+        "from": "2015-11-24",
+        "to": "",
+        "court_decision": "2015-11-24"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0340",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE26570938544298541191",
+      "holder": "Gundel Kranz",
+      "opened": "2010-03-28",
+      "opening_balance": 903.28,
+      "opening_balance_date": "2025-01-01",
+      "balance": 3526.18,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0341",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE63301705525261207122",
+      "holder": "Gundel Kranz",
+      "opened": "1997-11-25",
+      "opening_balance": 1758.98,
+      "opening_balance_date": "2025-01-01",
+      "balance": 5271.35,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0452",
+      "type": "Current account",
+      "description": "Volksbank Köln Bonn eG, DE26570938544298541191",
+      "value_at_start": 903.28,
+      "value_current": 3526.18,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0340"
+    },
+    {
+      "id": "VRM-0453",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Volksbank Köln Bonn eG, DE63301705525261207122",
+      "value_at_start": 1758.98,
+      "value_current": 5271.35,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0341"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1135",
+      "type": "Full disability pension (Rente wegen voller Erwerbsminderung)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1054.77,
+      "approved_from": "2008-12-24",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "85749/712B",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0666",
+      "icd10": "F20.0",
+      "description": "Paranoid schizophrenia",
+      "kind": "Primary diagnosis",
+      "since": "2022-01-21",
+      "treated_by": "Praxis Dr. med. Reiner Kallert"
+    },
+    {
+      "id": "DIA-0667",
+      "icd10": "F17.2",
+      "description": "Tobacco dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2022-01-21",
+      "treated_by": "Praxis Dr. med. Agatha Kuhl"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0638",
+      "drug": "Olanzapine",
+      "dose": "10 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F20.0",
+      "prescribed_by": "Praxis Dr. med. Reiner Kallert",
+      "since": "2024-08-29",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1766",
+      "guardianship_id": "BTG-0215",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-04-29",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1767",
+      "guardianship_id": "BTG-0215",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-04-09",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1768",
+      "guardianship_id": "BTG-0215",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-05-15",
+      "status": "court query",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1769",
+      "guardianship_id": "BTG-0215",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-05-09",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1770",
+      "guardianship_id": "BTG-0215",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1771",
+      "guardianship_id": "BTG-0215",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1288",
+      "role": "GP",
+      "name": "Praxis Dr. med. Agatha Kuhl",
+      "relation": "",
+      "organization_id": "ORG-0063",
+      "phone": "+49 152 32726318",
+      "email": "praxis@praxis-dr-med-agatha-kuhl.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1289",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Reiner Kallert",
+      "relation": "",
+      "organization_id": "ORG-0073",
+      "phone": "+49 228 9892396",
+      "email": "praxis@praxis-dr-med-reiner-kallert.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1290",
+      "role": "Relative",
+      "name": "Tilmann Kranz",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 228 7585151",
+      "email": "tilmann.kranz@example.org",
+      "emergency_contact": true,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1363",
+      "staff_id": "STF-008",
+      "date": "2026-12-31",
+      "time": "10:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Agatha Kuhl",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1364",
+      "staff_id": "STF-008",
+      "date": "2026-12-28",
+      "time": "15:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Agatha Kuhl",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1365",
+      "staff_id": "STF-008",
+      "date": "2026-09-16",
+      "time": "16:45",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Reiner Kallert",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1366",
+      "staff_id": "STF-008",
+      "date": "2027-01-18",
+      "time": "11:00",
+      "type": "Home visit by guardian",
+      "location": "c/o emergency shelter, Dorina-Junitz-Straße 1, Bonn",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1367",
+      "staff_id": "STF-008",
+      "date": "2026-11-04",
+      "time": "15:15",
+      "type": "Home visit by guardian",
+      "location": "c/o emergency shelter, Dorina-Junitz-Straße 1, Bonn",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1368",
+      "staff_id": "STF-008",
+      "date": "2026-09-14",
+      "time": "09:15",
+      "type": "Home visit by guardian",
+      "location": "c/o emergency shelter, Dorina-Junitz-Straße 1, Bonn",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0796",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0215",
+      "title": "Answer court query on annual report 2025",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01336",
+      "guardianship_id": "BTG-0215",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-24",
+      "status": "paid",
+      "paid_date": "2025-05-28",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01337",
+      "guardianship_id": "BTG-0215",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-17",
+      "status": "paid",
+      "paid_date": "2025-08-18",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01338",
+      "guardianship_id": "BTG-0215",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-13",
+      "status": "paid",
+      "paid_date": "2025-12-19",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01339",
+      "guardianship_id": "BTG-0215",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-19",
+      "status": "paid",
+      "paid_date": "2026-03-27",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01340",
+      "guardianship_id": "BTG-0215",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-08",
+      "status": "paid",
+      "paid_date": "2026-06-11",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01341",
+      "guardianship_id": "BTG-0215",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-21",
+      "status": "paid",
+      "paid_date": "2026-09-04",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01342",
+      "guardianship_id": "BTG-0215",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-12",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-008"
+    }
+  ],
+  "activity_summary": {
+    "count": 45,
+    "home_visits": 15
+  }
+}

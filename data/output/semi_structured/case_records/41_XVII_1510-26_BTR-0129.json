@@ -1,0 +1,581 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0129",
+    "salutation": "Ms",
+    "first_name": "Mirjana",
+    "last_name": "Römer",
+    "birth_name": "",
+    "birth_date": "1952-02-06",
+    "place_of_birth": "Leverkusen",
+    "age": 74,
+    "gender": "female",
+    "marital_status": "widowed",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Charlotte-Pölitz-Platz 3-3",
+    "postcode": "50735",
+    "city": "Köln",
+    "registered_since": "1987-05-27",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 221 721640",
+    "health_insurance": "BARMER",
+    "insurance_number": "K449887616",
+    "pension_insurance_number": "66 060252 R 926",
+    "tax_id": "79 890 664 381",
+    "id_card_number": "LK2989407",
+    "id_card_valid_until": "2029-07-26",
+    "pflegegrad": 4,
+    "gdb": 50,
+    "merkzeichen": [
+      "aG"
+    ],
+    "aids": [
+      "Shower chair",
+      "Rollator"
+    ],
+    "advance_directive": true,
+    "communication_notes": "Short-term memory severely impaired; conversations work best in the morning.",
+    "wishes": "Values the Sunday service in the home.",
+    "profile": "senior_dementia",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0129",
+    "ward_id": "BTR-0129",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 1510/26",
+    "judge": "Ansgar Davids",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2026-07-04",
+    "last_decision": "2026-07-04",
+    "review_due": "2033-07-04",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)",
+      "Decisions on placement and measures depriving liberty (Unterbringung, § 1831 BGB)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "W",
+      "P",
+      "U"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-005",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0129",
+        "guardianship_id": "BTG-0129",
+        "staff_id": "STF-005",
+        "from": "2026-07-04",
+        "to": "",
+        "court_decision": "2026-07-04"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0194",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE52836092496994861771",
+      "holder": "Mirjana Römer",
+      "opened": "2006-11-15",
+      "opening_balance": 1036.93,
+      "opening_balance_date": "2026-07-04",
+      "balance": 2564.59,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0195",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE51686159759053925013",
+      "holder": "Mirjana Römer",
+      "opened": "2013-04-01",
+      "opening_balance": 4075.83,
+      "opening_balance_date": "2026-07-04",
+      "balance": 4604.38,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0251",
+      "type": "Current account",
+      "description": "Volksbank Köln Bonn eG, DE52836092496994861771",
+      "value_at_start": 1036.93,
+      "value_current": 2564.59,
+      "valuation_date_start": "2026-07-04",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0194"
+    },
+    {
+      "id": "VRM-0252",
+      "type": "Savings book (Sparbuch)",
+      "description": "Volksbank Köln Bonn eG, DE51686159759053925013",
+      "value_at_start": 4075.83,
+      "value_current": 4604.38,
+      "valuation_date_start": "2026-07-04",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0195"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0648",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1194.54,
+      "approved_from": "2016-11-02",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "63673/987F",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0649",
+      "type": "Basic income support in old age (Grundsicherung im Alter, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 42.01,
+      "approved_from": "2026-07-01",
+      "approved_until": "2027-06-30",
+      "status": "approved",
+      "file_number": "54599/404H",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0650",
+      "type": "Care level 4 (Pflegegrad 4)",
+      "provider": "BARMER – Pflegekasse",
+      "amount_monthly": 800.0,
+      "approved_from": "2023-11-19",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "44969/767F",
+      "notes": "care allowance paid to ward"
+    },
+    {
+      "id": "LST-0651",
+      "type": "Severe disability pass, degree of disability 50, marks aG",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2019-09-05",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "75562/900G",
+      "notes": ""
+    },
+    {
+      "id": "LST-0652",
+      "type": "Broadcasting fee exemption (Rundfunkbeitragsbefreiung)",
+      "provider": "ARD ZDF Deutschlandradio Beitragsservice",
+      "amount_monthly": null,
+      "approved_from": "2026-12-01",
+      "approved_until": "2027-11-30",
+      "status": "approved",
+      "file_number": "78201/229D",
+      "notes": ""
+    },
+    {
+      "id": "LST-0653",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "BARMER",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "65981/282H",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0383",
+      "icd10": "G30.1",
+      "description": "Alzheimer's disease with late onset",
+      "kind": "Primary diagnosis",
+      "since": "2008-07-17",
+      "treated_by": "Praxis Dr. med. Hans-Walter Bärer"
+    },
+    {
+      "id": "DIA-0384",
+      "icd10": "E78.0",
+      "description": "Pure hypercholesterolaemia",
+      "kind": "Secondary diagnosis",
+      "since": "2015-03-15",
+      "treated_by": "Praxis Dr. med. Marjan Rogge"
+    },
+    {
+      "id": "DIA-0385",
+      "icd10": "I10.90",
+      "description": "Essential hypertension",
+      "kind": "Secondary diagnosis",
+      "since": "2005-12-21",
+      "treated_by": "Praxis Dr. med. Marjan Rogge"
+    },
+    {
+      "id": "DIA-0386",
+      "icd10": "N39.48",
+      "description": "Other specified urinary incontinence",
+      "kind": "Secondary diagnosis",
+      "since": "2021-08-12",
+      "treated_by": "Praxis Dr. med. Andy Oderwald"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0357",
+      "drug": "Donepezil",
+      "dose": "10 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "G30.1",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2022-10-01",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0358",
+      "drug": "Memantine",
+      "dose": "20 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "G30.1",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2013-02-01",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0359",
+      "drug": "Atorvastatin",
+      "dose": "20 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "E78.0",
+      "prescribed_by": "Praxis Dr. med. Marjan Rogge",
+      "since": "2016-02-03",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0360",
+      "drug": "Ramipril",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Marjan Rogge",
+      "since": "2016-08-15",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0361",
+      "drug": "Amlodipine",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Marjan Rogge",
+      "since": "2021-10-14",
+      "administered_by": "home care service",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1271",
+      "guardianship_id": "BTG-0129",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2026-07-04",
+      "period_to": "2026-07-04",
+      "due_date": "2026-10-02",
+      "submitted": "2026-09-11",
+      "status": "approved",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1272",
+      "guardianship_id": "BTG-0129",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2026-07-04",
+      "period_to": "2026-07-04",
+      "due_date": "2026-10-02",
+      "submitted": "2026-09-20",
+      "status": "approved",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1273",
+      "guardianship_id": "BTG-0129",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-07-04",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1274",
+      "guardianship_id": "BTG-0129",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-07-04",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-005"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0738",
+      "role": "GP",
+      "name": "Praxis Dr. med. Marjan Rogge",
+      "relation": "",
+      "organization_id": "ORG-0066",
+      "phone": "+49 162 57775103",
+      "email": "praxis@praxis-dr-med-marjan-rogge.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0739",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Hans-Walter Bärer",
+      "relation": "",
+      "organization_id": "ORG-0078",
+      "phone": "+49 221 5955396",
+      "email": "praxis@praxis-dr-med-hans-walter-barer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0740",
+      "role": "Specialist (Urology)",
+      "name": "Praxis Dr. med. Andy Oderwald",
+      "relation": "",
+      "organization_id": "ORG-0087",
+      "phone": "+49 221 4494880",
+      "email": "praxis@praxis-dr-med-andy-oderwald.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0741",
+      "role": "Relative",
+      "name": "Juergen Römer",
+      "relation": "Son",
+      "organization_id": "",
+      "phone": "+49 221 1944587",
+      "email": "juergen.römer@example.org",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-0742",
+      "role": "Relative",
+      "name": "Jeanette Römer",
+      "relation": "Daughter",
+      "organization_id": "",
+      "phone": "+49 221 9265445",
+      "email": "jeanette.römer@example.org",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0743",
+      "role": "Relative",
+      "name": "Claus Bolnbach",
+      "relation": "Son",
+      "organization_id": "",
+      "phone": "+49 221 3116395",
+      "email": "claus.bolnbach@example.org",
+      "emergency_contact": false,
+      "notes": "ward does not wish contact"
+    },
+    {
+      "id": "KON-0744",
+      "role": "Home care service",
+      "name": "Ambulanter Pflegedienst Röhricht",
+      "relation": "",
+      "organization_id": "ORG-0089",
+      "phone": "+49 221 2600715",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0745",
+      "role": "Benefits caseworker",
+      "name": "Gunar Lübs (Stadt Köln – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0002",
+      "phone": "+49 221 9249732",
+      "email": "g.lübs@stadt-koln-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0746",
+      "role": "Landlord",
+      "name": "Gemeinnützige Wohnstätten Rhein eG",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 221 2700655",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0809",
+      "staff_id": "STF-005",
+      "date": "2026-09-14",
+      "time": "11:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Marjan Rogge",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0810",
+      "staff_id": "STF-005",
+      "date": "2027-01-12",
+      "time": "11:30",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Hans-Walter Bärer",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0811",
+      "staff_id": "STF-005",
+      "date": "2026-10-20",
+      "time": "13:45",
+      "type": "Specialist appointment (Urology)",
+      "location": "Praxis Dr. med. Andy Oderwald",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0812",
+      "staff_id": "STF-005",
+      "date": "2026-10-19",
+      "time": "08:15",
+      "type": "Specialist appointment (Urology)",
+      "location": "Praxis Dr. med. Andy Oderwald",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0813",
+      "staff_id": "STF-005",
+      "date": "2026-11-25",
+      "time": "08:30",
+      "type": "Home visit by guardian",
+      "location": "Charlotte-Pölitz-Platz 3-3, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0814",
+      "staff_id": "STF-005",
+      "date": "2026-11-10",
+      "time": "16:45",
+      "type": "Home visit by guardian",
+      "location": "Charlotte-Pölitz-Platz 3-3, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0815",
+      "staff_id": "STF-005",
+      "date": "2027-02-17",
+      "time": "08:00",
+      "type": "Home visit by guardian",
+      "location": "Charlotte-Pölitz-Platz 3-3, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0485",
+      "staff_id": "STF-005",
+      "guardianship_id": "BTG-0129",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0486",
+      "staff_id": "STF-005",
+      "guardianship_id": "BTG-0129",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00772",
+      "guardianship_id": "BTG-0129",
+      "period_from": "2026-07-04",
+      "period_to": "2026-09-30",
+      "months": 2.9,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1544.52,
+      "submitted": "2026-10-15",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-005"
+    }
+  ],
+  "activity_summary": {
+    "count": 11,
+    "home_visits": 1
+  }
+}

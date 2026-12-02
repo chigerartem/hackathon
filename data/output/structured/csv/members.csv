@@ -1,0 +1,93 @@
+id,name,type,joined,left,annual_fee,payment_method,city
+MBR-001,Kath. Kirchengemeinde St. Severin,Institutional member,1998-04-07,,150.0,Bank transfer,Bergisch Gladbach
+MBR-002,Ev. Kirchengemeinde Köln-Deutz,Institutional member,2023-10-19,,150.0,SEPA direct debit,Köln
+MBR-003,Seniorenzentrum Am Rheinpark gGmbH,Institutional member,1996-10-28,,150.0,Bank transfer,Köln
+MBR-004,Lindenhof-Werkstätten gGmbH,Institutional member,1997-12-26,,150.0,SEPA direct debit,Bergisch Gladbach
+MBR-005,Bürgerstiftung Rheinland (fictional),Institutional member,1998-11-05,,150.0,SEPA direct debit,Köln
+MBR-006,Pflegeteam Rhein GmbH,Institutional member,2008-12-27,,150.0,SEPA direct debit,Köln
+MBR-007,Lebenshilfe-Ortsverein Rheinblick,Institutional member,2016-02-10,,150.0,SEPA direct debit,Leverkusen
+MBR-008,Klaus-Peter Jacob,Individual member,1998-02-24,,36.0,SEPA direct debit,Leverkusen
+MBR-009,Marcus Löffler,Individual member,2012-12-13,,36.0,SEPA direct debit,Bonn
+MBR-010,Muharrem Hermann,Individual member,2017-07-22,,36.0,SEPA direct debit,Bergisch Gladbach
+MBR-011,Irene Jacobi Jäckel,Individual member,2004-06-05,,36.0,SEPA direct debit,Leverkusen
+MBR-012,Cäcilie Kraus,Individual member,2014-04-05,,36.0,SEPA direct debit,Bonn
+MBR-013,Silke Nette,Individual member,2007-12-30,,36.0,SEPA direct debit,Bonn
+MBR-014,Ayten Hellwig,Individual member,2020-02-27,,36.0,SEPA direct debit,Köln
+MBR-015,Hans-Hinrich Rudolph,Individual member,2001-12-26,,36.0,SEPA direct debit,Leverkusen
+MBR-016,Hans Jürgen Ruppert,Individual member,2004-03-12,,36.0,SEPA direct debit,Leverkusen
+MBR-017,Ewa Thies,Individual member,1994-03-10,,36.0,SEPA direct debit,Köln
+MBR-018,Ewa Barkholz,Individual member,2019-07-03,,36.0,SEPA direct debit,Bonn
+MBR-019,Zita Sorgatz,Individual member,2018-02-07,,36.0,SEPA direct debit,Bonn
+MBR-020,Heidelinde Höfig,Individual member,2003-10-04,,36.0,SEPA direct debit,Köln
+MBR-021,Adam Rosemann,Individual member,2024-05-16,,36.0,SEPA direct debit,Leverkusen
+MBR-022,Songül Striebitz,Individual member,2019-11-11,,36.0,SEPA direct debit,Bonn
+MBR-023,Reiner Weinhage,Individual member,2002-02-14,,36.0,SEPA direct debit,Bonn
+MBR-024,Yvonne Binner,Individual member,2017-05-17,,36.0,SEPA direct debit,Köln
+MBR-025,Ullrich auch Schlauchin,Individual member,2024-09-12,,36.0,SEPA direct debit,Leverkusen
+MBR-026,Natascha Oestrovsky,Individual member,1993-12-18,,36.0,SEPA direct debit,Leverkusen
+MBR-027,Sarah Hörle,Individual member,1995-09-20,,36.0,Bank transfer,Köln
+MBR-028,Reimund Hein,Individual member,2011-05-23,,36.0,SEPA direct debit,Köln
+MBR-029,Lissy Kitzmann,Individual member,2018-08-30,,36.0,SEPA direct debit,Köln
+MBR-030,Dora Schuster,Individual member,2012-01-31,,36.0,SEPA direct debit,Köln
+MBR-031,Donald Scholl,Individual member,2010-06-24,,36.0,SEPA direct debit,Bergisch Gladbach
+MBR-032,Fatih Stiebitz,Individual member,2007-02-11,,36.0,SEPA direct debit,Köln
+MBR-033,Piotr Ullmann,Individual member,2002-09-26,,36.0,SEPA direct debit,Köln
+MBR-034,Oxana Sorgatz,Individual member,2001-03-18,,36.0,SEPA direct debit,Leverkusen
+MBR-035,Marisa Etzler,Individual member,2020-01-20,,36.0,SEPA direct debit,Bonn
+MBR-036,Lutz Dietz,Individual member,2024-12-12,,36.0,SEPA direct debit,Köln
+MBR-037,Toralf Schottin,Individual member,2021-06-14,,36.0,Bank transfer,Köln
+MBR-038,Mareile Benthin,Individual member,2017-11-04,,36.0,SEPA direct debit,Bonn
+MBR-039,Gernot Zirme,Individual member,1996-08-13,,36.0,SEPA direct debit,Bergisch Gladbach
+MBR-040,Heinz-Werner Beer,Individual member,2018-12-12,,36.0,SEPA direct debit,Leverkusen
+MBR-041,Klaus Knappe,Individual member,2024-10-20,,36.0,SEPA direct debit,Bergisch Gladbach
+MBR-042,Myriam Eigenwillig,Individual member,1997-01-08,,36.0,Bank transfer,Bonn
+MBR-043,Baptist Hübel,Individual member,1994-07-29,,36.0,Bank transfer,Bergisch Gladbach
+MBR-044,Gottlieb Weinhold,Individual member,1994-05-06,,36.0,SEPA direct debit,Bonn
+MBR-045,Hartmut Gertz,Individual member,2001-04-10,,36.0,SEPA direct debit,Bonn
+MBR-046,Dajana Eigenwillig,Individual member,2019-09-03,,36.0,Bank transfer,Köln
+MBR-047,Ramona Reuter,Individual member,2011-09-25,,36.0,SEPA direct debit,Köln
+MBR-048,Susan Kobelt,Individual member,2024-07-13,,36.0,SEPA direct debit,Leverkusen
+MBR-049,Josip Otto,Individual member,2018-02-02,2025-05-30,36.0,SEPA direct debit,Bonn
+MBR-050,Traude Heydrich,Individual member,2011-07-19,,36.0,Bank transfer,Köln
+MBR-051,Selim Gehringer,Individual member,2017-10-02,,36.0,SEPA direct debit,Bergisch Gladbach
+MBR-052,Elke Nerger,Individual member,2015-10-11,,36.0,SEPA direct debit,Köln
+MBR-053,Wilma Hübel,Individual member,1999-04-17,,36.0,SEPA direct debit,Leverkusen
+MBR-054,Nathalie Kambs,Individual member,2021-09-04,,36.0,SEPA direct debit,Köln
+MBR-055,Romy Drewes,Individual member,1994-01-11,,36.0,SEPA direct debit,Köln
+MBR-056,Irmtrud Bruder,Individual member,1998-09-07,,36.0,SEPA direct debit,Bonn
+MBR-057,Christopher Wende,Individual member,2005-09-05,,36.0,SEPA direct debit,Leverkusen
+MBR-058,Wilhelmine Hecker,Individual member,2018-02-21,,36.0,SEPA direct debit,Bergisch Gladbach
+MBR-059,Stefano Stey,Individual member,1999-07-16,,36.0,SEPA direct debit,Leverkusen
+MBR-060,Mirjam Steuer,Individual member,2016-03-10,,36.0,SEPA direct debit,Bonn
+MBR-061,Hans-Ulrich Roht,Individual member,2019-06-06,,36.0,SEPA direct debit,Köln
+MBR-062,Gretl Conradi,Individual member,2015-02-21,,36.0,SEPA direct debit,Bergisch Gladbach
+MBR-063,Regina Kroker,Individual member,2007-11-07,,36.0,Bank transfer,Köln
+MBR-064,Ahmed Hettner,Individual member,2003-11-22,,36.0,SEPA direct debit,Bonn
+MBR-065,Juergen Ebert,Individual member,2025-01-18,,36.0,SEPA direct debit,Köln
+MBR-066,Ira Koch,Individual member,1995-01-28,,36.0,Bank transfer,Bonn
+MBR-067,Michael Weiß,Individual member,2013-03-01,,36.0,Bank transfer,Köln
+MBR-068,Michael Hesse,Individual member,2011-10-22,,36.0,Bank transfer,Köln
+MBR-069,Lidija Kranz,Individual member,2005-04-21,,36.0,SEPA direct debit,Köln
+MBR-070,Sami Schweitzer,Individual member,2023-08-31,,36.0,SEPA direct debit,Bonn
+MBR-071,Walther Köhler,Individual member,2015-04-21,,36.0,SEPA direct debit,Köln
+MBR-072,Babett Steuer,Individual member,2024-02-12,,36.0,Bank transfer,Köln
+MBR-073,Edelgard Mude,Individual member,1997-10-30,,36.0,SEPA direct debit,Köln
+MBR-074,Alida Scholl,Individual member,2024-07-18,,36.0,SEPA direct debit,Bonn
+MBR-075,Thoralf Rörricht,Individual member,2006-07-29,,36.0,SEPA direct debit,Köln
+MBR-076,Gottlob Schmidt,Individual member,2018-10-20,,36.0,SEPA direct debit,Köln
+MBR-077,Dorina Seifert,Individual member,2010-07-29,,36.0,SEPA direct debit,Bergisch Gladbach
+MBR-078,Annamaria Schuster,Individual member,2014-02-06,,36.0,SEPA direct debit,Köln
+MBR-079,Samir Mitschke,Individual member,2014-04-14,,36.0,SEPA direct debit,Köln
+MBR-080,Therese Thies,Individual member,2008-11-30,,36.0,SEPA direct debit,Leverkusen
+MBR-081,Gerd Seip,Individual member,2013-11-27,,36.0,SEPA direct debit,Leverkusen
+MBR-082,Harald Drub,Individual member,1998-03-14,,36.0,SEPA direct debit,Bergisch Gladbach
+MBR-083,Britt Bien,Individual member,2024-10-12,,36.0,Bank transfer,Leverkusen
+MBR-084,Viktoria Bender,Individual member,2018-10-20,,36.0,SEPA direct debit,Köln
+MBR-085,Gerfried Nohlmans,Individual member,2015-09-12,,36.0,Bank transfer,Köln
+MBR-086,Bogdan Dietz,Individual member,2009-03-21,,36.0,SEPA direct debit,Bonn
+MBR-087,Erik Renner,Individual member,2025-10-02,,36.0,SEPA direct debit,Köln
+MBR-088,Cengiz Kraushaar,Individual member,2021-07-24,,36.0,SEPA direct debit,Leverkusen
+MBR-089,Insa Koch II,Individual member,2009-10-12,,36.0,SEPA direct debit,Bonn
+MBR-090,Marie-Theres Weimer,Individual member,2012-01-20,,36.0,SEPA direct debit,Bergisch Gladbach
+MBR-091,Nicolai Reuter,Individual member,2009-10-29,,36.0,Bank transfer,Köln
+MBR-092,Hilda Schaaf,Individual member,2015-01-11,,36.0,SEPA direct debit,Bonn

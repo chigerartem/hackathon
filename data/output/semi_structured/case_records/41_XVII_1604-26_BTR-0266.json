@@ -1,0 +1,409 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0266",
+    "salutation": "Ms",
+    "first_name": "Gesche",
+    "last_name": "Spieß",
+    "birth_name": "Stey",
+    "birth_date": "1967-05-28",
+    "place_of_birth": "Düsseldorf",
+    "age": 59,
+    "gender": "female",
+    "marital_status": "divorced",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "none",
+    "street": "Mangoldgasse 6",
+    "postcode": "51008",
+    "city": "Köln",
+    "registered_since": "2026-06-12",
+    "residence_type": "Supported housing (besondere Wohnform, Eingliederungshilfe)",
+    "facility_id": "ORG-0109",
+    "phone": "",
+    "health_insurance": "AOK Rheinland/Hamburg",
+    "insurance_number": "A561630727",
+    "pension_insurance_number": "67 280567 S 389",
+    "tax_id": "11 685 567 628",
+    "id_card_number": "L53075075",
+    "id_card_valid_until": "2028-03-16",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Often does not open mail – mail is redirected to the office.",
+    "wishes": "Wishes to live in an own flat without support.",
+    "profile": "psychiatric",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0266",
+    "ward_id": "BTR-0266",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 1604/26",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2026-08-28",
+    "last_decision": "2026-08-28",
+    "review_due": "2033-08-28",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-007",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0307",
+        "guardianship_id": "BTG-0266",
+        "staff_id": "STF-007",
+        "from": "2026-08-28",
+        "to": "",
+        "court_decision": "2026-08-28"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0428",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE75174034696237662179",
+      "holder": "Gesche Spieß",
+      "opened": "2009-01-30",
+      "opening_balance": 609.27,
+      "opening_balance_date": "2026-08-28",
+      "balance": 1405.53,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0579",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE75174034696237662179",
+      "value_at_start": 609.27,
+      "value_current": 1405.53,
+      "valuation_date_start": "2026-08-28",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0428"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1401",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 996.17,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "renewal due",
+      "file_number": "76345/854B",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1402",
+      "type": "Integration assistance – support services (Eingliederungshilfe, SGB IX)",
+      "provider": "Landschaftsverband Rheinland (LVR)",
+      "amount_monthly": null,
+      "approved_from": "2025-08-01",
+      "approved_until": "2027-07-31",
+      "status": "approved",
+      "file_number": "57652/777C",
+      "notes": "paid directly to the service provider"
+    },
+    {
+      "id": "LST-1403",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "AOK Rheinland/Hamburg",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "18701/545A",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0822",
+      "icd10": "F20.0",
+      "description": "Paranoid schizophrenia",
+      "kind": "Primary diagnosis",
+      "since": "2002-02-17",
+      "treated_by": "Praxis Dr. med. Nadin Wieloch"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0789",
+      "drug": "Olanzapine",
+      "dose": "10 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F20.0",
+      "prescribed_by": "Praxis Dr. med. Nadin Wieloch",
+      "since": "2015-10-06",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-2056",
+      "guardianship_id": "BTG-0266",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2026-08-28",
+      "period_to": "2026-08-28",
+      "due_date": "2026-11-26",
+      "submitted": "2026-11-28",
+      "status": "submitted",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-2057",
+      "guardianship_id": "BTG-0266",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2026-08-28",
+      "period_to": "2026-08-28",
+      "due_date": "2026-11-26",
+      "submitted": "2026-12-01",
+      "status": "submitted",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-2058",
+      "guardianship_id": "BTG-0266",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-08-28",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-2059",
+      "guardianship_id": "BTG-0266",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-08-28",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1584",
+      "role": "GP",
+      "name": "Praxis Dr. med. Thomas Margraf",
+      "relation": "",
+      "organization_id": "ORG-0060",
+      "phone": "+49 221 2451868",
+      "email": "praxis@praxis-dr-med-thomas-margraf.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1585",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Nadin Wieloch",
+      "relation": "",
+      "organization_id": "ORG-0071",
+      "phone": "+49 221 4046066",
+      "email": "praxis@praxis-dr-med-nadin-wieloch.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1586",
+      "role": "Relative",
+      "name": "Mechtild Spieß",
+      "relation": "Brother",
+      "organization_id": "",
+      "phone": "+49 221 2579834",
+      "email": "",
+      "emergency_contact": true,
+      "notes": "lives abroad"
+    },
+    {
+      "id": "KON-1587",
+      "role": "Relative",
+      "name": "Sabine Spieß",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 221 3899136",
+      "email": "sabine.spieß@example.org",
+      "emergency_contact": false,
+      "notes": "lives abroad"
+    },
+    {
+      "id": "KON-1588",
+      "role": "Facility / key worker",
+      "name": "Britt Schmidtke (Haus Lebensweg)",
+      "relation": "",
+      "organization_id": "ORG-0109",
+      "phone": "+49 221 6851158",
+      "email": "kontakt@haus-lebensweg.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1589",
+      "role": "Benefits caseworker",
+      "name": "Bert Atzler (Jobcenter Köln)",
+      "relation": "",
+      "organization_id": "ORG-0001",
+      "phone": "+49 221 1819583",
+      "email": "b.atzler@jobcenter-koln.example",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1674",
+      "staff_id": "STF-007",
+      "date": "2026-10-19",
+      "time": "09:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Thomas Margraf",
+      "guardian_attends": false,
+      "status": "no-show",
+      "notes": ""
+    },
+    {
+      "id": "TER-1675",
+      "staff_id": "STF-007",
+      "date": "2027-01-20",
+      "time": "13:15",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Nadin Wieloch",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1676",
+      "staff_id": "STF-007",
+      "date": "2026-10-02",
+      "time": "14:00",
+      "type": "Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe)",
+      "location": "Haus Lebensweg",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1677",
+      "staff_id": "STF-007",
+      "date": "2027-01-25",
+      "time": "12:30",
+      "type": "Home visit by guardian",
+      "location": "Mangoldgasse 6, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0931",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0266",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0932",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0266",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0933",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0266",
+      "title": "Apply for renewal: Citizen's income",
+      "category": "Benefits",
+      "due_date": "2026-12-01",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0934",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0266",
+      "title": "Cancel mobile phone contract",
+      "category": "Other",
+      "due_date": "2027-01-07",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0935",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0266",
+      "title": "Cancel mobile phone contract",
+      "category": "Other",
+      "due_date": "2026-11-09",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01637",
+      "guardianship_id": "BTG-0266",
+      "period_from": "2026-08-28",
+      "period_to": "2026-09-30",
+      "months": 1.13,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 439.19,
+      "submitted": "2026-10-16",
+      "status": "paid",
+      "paid_date": "2026-12-01",
+      "amount_paid": 439.19,
+      "guardian_id": "STF-007"
+    }
+  ],
+  "activity_summary": {
+    "count": 9,
+    "home_visits": 3
+  }
+}

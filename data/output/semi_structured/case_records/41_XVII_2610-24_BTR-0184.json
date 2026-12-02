@@ -1,0 +1,473 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0184",
+    "salutation": "Mr",
+    "first_name": "Constantin",
+    "last_name": "Albers",
+    "birth_name": "",
+    "birth_date": "1975-08-01",
+    "place_of_birth": "Aachen",
+    "age": 51,
+    "gender": "male",
+    "marital_status": "divorced",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Orthodox",
+    "street": "Barthplatz 10/75",
+    "postcode": "51129",
+    "city": "Köln",
+    "registered_since": "2016-06-13",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "IKK classic",
+    "insurance_number": "W782421891",
+    "pension_insurance_number": "32 010875 A 260",
+    "tax_id": "33 948 608 934",
+    "id_card_number": "L62498256",
+    "id_card_valid_until": "2028-02-22",
+    "pflegegrad": 2,
+    "gdb": 60,
+    "merkzeichen": [
+      "G",
+      "B",
+      "H"
+    ],
+    "aids": [
+      "Care bed",
+      "Home emergency call system",
+      "Incontinence supplies",
+      "Hearing aid"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Rarely keeps appointments; reminder the day before.",
+    "wishes": "Wants to start long-term rehabilitation.",
+    "profile": "addiction",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0184",
+    "ward_id": "BTR-0184",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 2610/24",
+    "judge": "Dieter Schäfer",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2024-05-09",
+    "last_decision": "2024-05-09",
+    "review_due": "2026-05-09",
+    "against_declared_will": true,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Health care (Gesundheitssorge)",
+      "Decisions on placement and measures depriving liberty (Unterbringung, § 1831 BGB)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "G",
+      "U"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-006",
+    "status": "closed",
+    "end_date": "2025-09-28",
+    "end_reason": "Transferred to a volunteer guardian (§ 1817 BGB)",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0224",
+        "guardianship_id": "BTG-0184",
+        "staff_id": "STF-006",
+        "from": "2024-05-09",
+        "to": "2025-09-28",
+        "court_decision": "2024-05-09"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0284",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE08292954627953244531",
+      "holder": "Constantin Albers",
+      "opened": "2003-12-03",
+      "opening_balance": 605.6,
+      "opening_balance_date": "2025-01-01",
+      "balance": 1207.12,
+      "balance_date": "2025-09-28",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0377",
+      "type": "Current account",
+      "description": "Commerzbank, DE08292954627953244531",
+      "value_at_start": 605.6,
+      "value_current": 1207.12,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2025-09-28",
+      "account_id": "KTO-0284"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0957",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 1358.75,
+      "approved_from": "2024-07-01",
+      "approved_until": "2025-06-30",
+      "status": "expired",
+      "file_number": "53072/541B",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0958",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 1358.75,
+      "approved_from": "2025-07-01",
+      "approved_until": "2026-06-30",
+      "status": "expired",
+      "file_number": "24389/944C",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0959",
+      "type": "Care level 2 (Pflegegrad 2)",
+      "provider": "IKK classic – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2025-11-02",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "49423/116G",
+      "notes": "care in kind via home care service"
+    },
+    {
+      "id": "LST-0960",
+      "type": "Severe disability pass, degree of disability 60, marks G B H",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2023-11-10",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "43203/556B",
+      "notes": ""
+    },
+    {
+      "id": "LST-0961",
+      "type": "Broadcasting fee exemption (Rundfunkbeitragsbefreiung)",
+      "provider": "ARD ZDF Deutschlandradio Beitragsservice",
+      "amount_monthly": null,
+      "approved_from": "2025-05-01",
+      "approved_until": "2026-04-30",
+      "status": "ended (case closed)",
+      "file_number": "56318/646H",
+      "notes": ""
+    },
+    {
+      "id": "LST-0962",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "IKK classic",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "71718/477D",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "debts": [
+    {
+      "id": "SCH-0108",
+      "creditor": "FunkNetz Mobil GmbH",
+      "kind": "Mobile phone contract",
+      "original_amount": 1450.67,
+      "open_amount": 1109.08,
+      "monthly_rate": 10.0,
+      "status": "Instalment plan",
+      "since": "2021-11-04",
+      "file_reference": "Ref. 9033340"
+    },
+    {
+      "id": "SCH-0109",
+      "creditor": "Stadtwerke Köln",
+      "kind": "Energy arrears",
+      "original_amount": 1043.87,
+      "open_amount": 1147.96,
+      "monthly_rate": 0.0,
+      "status": "With debt collector",
+      "since": "2022-09-23",
+      "file_reference": "Cust. no. 8644990"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0554",
+      "icd10": "F10.2",
+      "description": "Alcohol dependence syndrome",
+      "kind": "Primary diagnosis",
+      "since": "2022-09-19",
+      "treated_by": "Praxis Dr. med. Nadin Wieloch"
+    },
+    {
+      "id": "DIA-0555",
+      "icd10": "K70.3",
+      "description": "Alcoholic cirrhosis of the liver",
+      "kind": "Secondary diagnosis",
+      "since": "2005-01-19",
+      "treated_by": "Praxis Dr. med. Christine Stey"
+    },
+    {
+      "id": "DIA-0556",
+      "icd10": "F17.2",
+      "description": "Tobacco dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2005-07-06",
+      "treated_by": "Praxis Dr. med. Amelie Jessel"
+    },
+    {
+      "id": "DIA-0557",
+      "icd10": "I10.90",
+      "description": "Essential hypertension",
+      "kind": "Secondary diagnosis",
+      "since": "2010-10-13",
+      "treated_by": "Praxis Dr. med. Amelie Jessel"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0514",
+      "drug": "Thiamine (vitamin B1)",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "F10.2",
+      "prescribed_by": "Praxis Dr. med. Nadin Wieloch",
+      "since": "2025-04-24",
+      "administered_by": "facility staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0515",
+      "drug": "Spironolactone",
+      "dose": "50 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "K70.3",
+      "prescribed_by": "Praxis Dr. med. Christine Stey",
+      "since": "2007-03-11",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0516",
+      "drug": "Lactulose",
+      "dose": "10 ml",
+      "schedule": "1-0-1",
+      "indication_icd10": "K70.3",
+      "prescribed_by": "Praxis Dr. med. Christine Stey",
+      "since": "2015-02-20",
+      "administered_by": "facility staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0517",
+      "drug": "Ramipril",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Amelie Jessel",
+      "since": "2015-12-07",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0518",
+      "drug": "Amlodipine",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Amelie Jessel",
+      "since": "2018-04-17",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0080",
+      "clinic_id": "ORG-0119",
+      "clinic": "Zentrum für seelische Gesundheit Rhein",
+      "department": "Addiction medicine",
+      "admission": "2025-07-29",
+      "discharge": "2025-09-11",
+      "reason": "Qualified alcohol withdrawal treatment",
+      "legal_basis": "voluntary"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1592",
+      "guardianship_id": "BTG-0184",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-05-09",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-02",
+      "status": "approved",
+      "prepared_by": "STF-006"
+    },
+    {
+      "id": "BER-1593",
+      "guardianship_id": "BTG-0184",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-05-09",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-01",
+      "status": "approved",
+      "prepared_by": "STF-006"
+    },
+    {
+      "id": "BER-1594",
+      "guardianship_id": "BTG-0184",
+      "type": "Final report (Schlussbericht, § 1872 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-09-28",
+      "due_date": "2025-11-09",
+      "submitted": "2025-11-24",
+      "status": "approved",
+      "prepared_by": "STF-006"
+    },
+    {
+      "id": "BER-1595",
+      "guardianship_id": "BTG-0184",
+      "type": "Final accounts (Schlussrechnung, § 1872 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-09-28",
+      "due_date": "2025-11-09",
+      "submitted": "2025-11-07",
+      "status": "approved",
+      "prepared_by": "STF-006"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1098",
+      "role": "GP",
+      "name": "Praxis Dr. med. Amelie Jessel",
+      "relation": "",
+      "organization_id": "ORG-0057",
+      "phone": "+49 221 6997151",
+      "email": "praxis@praxis-dr-med-amelie-jessel.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1099",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Nadin Wieloch",
+      "relation": "",
+      "organization_id": "ORG-0071",
+      "phone": "+49 221 4046066",
+      "email": "praxis@praxis-dr-med-nadin-wieloch.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1100",
+      "role": "Specialist (Internal medicine)",
+      "name": "Praxis Dr. med. Christine Stey",
+      "relation": "",
+      "organization_id": "ORG-0081",
+      "phone": "+49 221 1837893",
+      "email": "praxis@praxis-dr-med-christine-stey.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1101",
+      "role": "Benefits caseworker",
+      "name": "Annett Hellwig (Jobcenter Köln)",
+      "relation": "",
+      "organization_id": "ORG-0001",
+      "phone": "+49 221 1819583",
+      "email": "a.hellwig@jobcenter-koln.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1102",
+      "role": "Landlord",
+      "name": "Rheinische Wohnungsbau eG",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 221 4928260",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01133",
+      "guardianship_id": "BTG-0184",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1065.0,
+      "submitted": "2025-04-15",
+      "status": "paid",
+      "paid_date": "2025-06-19",
+      "amount_paid": 1065.0,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-01134",
+      "guardianship_id": "BTG-0184",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 953.0,
+      "submitted": "2025-07-17",
+      "status": "paid",
+      "paid_date": "2025-09-16",
+      "amount_paid": 953.0,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-01135",
+      "guardianship_id": "BTG-0184",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-28",
+      "months": 2.93,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 877.07,
+      "submitted": "2025-10-13",
+      "status": "paid",
+      "paid_date": "2025-11-28",
+      "amount_paid": 877.07,
+      "guardian_id": "STF-006"
+    }
+  ],
+  "activity_summary": {
+    "count": 23,
+    "home_visits": 3
+  }
+}

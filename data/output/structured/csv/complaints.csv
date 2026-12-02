@@ -1,0 +1,10 @@
+id,received,complainant_type,about_staff_id,summary,handled_by,outcome,status,closed
+BES-001,2026-03-02,Relative,STF-008,Daughter complains that she is not informed about her mother's finances.,STF-002,Explained data protection limits and the ward's wishes; agreed quarterly update with the ward's consent.,resolved,2026-04-06
+BES-002,2025-06-05,Ward,STF-007,Ward complains that the weekly allowance is too low.,STF-002,Budget reviewed with the ward; allowance increased by EUR 10 from next month.,resolved,2025-07-14
+BES-003,2026-02-03,Care home,STF-005,Care home complains about late payment of the home fee.,STF-002,"Payment delay caused by late benefit decision; paid in full, standing order adjusted.",resolved,2026-02-27
+BES-004,2026-03-18,Neighbour,STF-003,Neighbour reports noise and alcohol consumption in the ward's flat.,STF-002,Not a guardianship matter as such; spoke with the ward and the social psychiatric service.,closed – no action,2026-03-28
+BES-005,2026-02-10,Relative,STF-007,Son disputes the decision to move his father to a nursing home.,STF-002,Court approval obtained; son referred to the court; mediation meeting held.,resolved,2026-03-08
+BES-006,2025-04-24,Ward,STF-009,Ward asks for a different guardian.,STF-002,Discussed in team meeting; request forwarded to court with statement; court decision pending.,open,
+BES-007,2026-05-18,Authority,STF-009,Jobcenter complains about missing documents despite reminder.,STF-002,Documents had been sent by post; resent by email with proof; guardian reminded of fax/email confirmation.,resolved,2026-06-10
+BES-008,2025-08-27,Relative,STF-004,Sister complains that guardian is hard to reach by phone.,STF-002,Callback hours communicated; voicemail added; team lead spoke with guardian.,resolved,2025-10-06
+BES-009,2025-03-13,Ward,STF-006,Ward complains that a letter was opened without permission.,STF-002,Mail scope covers opening mail; explained to ward; letter handed over at next visit.,resolved,2025-03-30

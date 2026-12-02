@@ -1,0 +1,141 @@
+{
+  "organisation": "Rhein-Hilfe Betreuungsverein e.V.",
+  "as_of": "2026-12-02",
+  "board": [
+    {
+      "name": "Adelbert Mohaupt",
+      "role": "Chair (1. Vorsitzende:r)",
+      "term_ends": "2027-06-30"
+    },
+    {
+      "name": "Tomislav Hövel",
+      "role": "Deputy Chair (2. Vorsitzende:r)",
+      "term_ends": "2027-06-30"
+    },
+    {
+      "name": "Marika Ritter",
+      "role": "Treasurer (Schatzmeister:in)",
+      "term_ends": "2027-06-30"
+    },
+    {
+      "name": "Damian Briemer",
+      "role": "Secretary (Schriftführer:in)",
+      "term_ends": "2027-06-30"
+    },
+    {
+      "name": "Heinz-Wilhelm Kaul",
+      "role": "Board member (Beisitzer:in)",
+      "term_ends": "2027-06-30"
+    }
+  ],
+  "management": {
+    "id": "STF-001",
+    "name": "Katerina Langern",
+    "title": "Managing Director (Geschäftsführung)",
+    "office": "Köln",
+    "fte": 1.0,
+    "active_cases": 0,
+    "reports": [
+      {
+        "id": "STF-002",
+        "name": "Käthe Stoll",
+        "title": "Team Lead Guardianship (Teamleitung Betreuung)",
+        "office": "Köln",
+        "fte": 1.0,
+        "active_cases": 17,
+        "reports": [
+          {
+            "id": "STF-003",
+            "name": "Robby Girschner",
+            "title": "Association guardian (Vereinsbetreuer:in)",
+            "office": "Köln",
+            "fte": 1.0,
+            "active_cases": 42,
+            "reports": []
+          },
+          {
+            "id": "STF-004",
+            "name": "Christel Gertz",
+            "title": "Association guardian (Vereinsbetreuer:in)",
+            "office": "Köln",
+            "fte": 1.0,
+            "active_cases": 43,
+            "reports": []
+          },
+          {
+            "id": "STF-005",
+            "name": "Annelise Schmidt",
+            "title": "Association guardian (Vereinsbetreuer:in)",
+            "office": "Köln",
+            "fte": 0.8,
+            "active_cases": 32,
+            "reports": []
+          },
+          {
+            "id": "STF-007",
+            "name": "Ludmilla Stoll",
+            "title": "Association guardian (Vereinsbetreuer:in)",
+            "office": "Köln",
+            "fte": 1.0,
+            "active_cases": 45,
+            "reports": []
+          },
+          {
+            "id": "STF-008",
+            "name": "Ehrentraud Oestrovsky",
+            "title": "Association guardian (Vereinsbetreuer:in)",
+            "office": "Bonn",
+            "fte": 1.0,
+            "active_cases": 40,
+            "reports": []
+          },
+          {
+            "id": "STF-009",
+            "name": "Tina Säuberlich",
+            "title": "Association guardian (Vereinsbetreuer:in)",
+            "office": "Bonn",
+            "fte": 0.75,
+            "active_cases": 32,
+            "reports": []
+          }
+        ]
+      },
+      {
+        "id": "STF-010",
+        "name": "Brunhilde Heinrich",
+        "title": "Volunteer Programme Coordinator (Querschnittsarbeit)",
+        "office": "Köln",
+        "fte": 0.75,
+        "active_cases": 0,
+        "reports": []
+      },
+      {
+        "id": "STF-011",
+        "name": "Irmengard Schweitzer",
+        "title": "Office Manager (Verwaltung)",
+        "office": "Köln",
+        "fte": 1.0,
+        "active_cases": 0,
+        "reports": []
+      },
+      {
+        "id": "STF-012",
+        "name": "Elisabeth Mies",
+        "title": "Finance Clerk – ward accounts and bookkeeping",
+        "office": "Köln",
+        "fte": 0.5,
+        "active_cases": 0,
+        "reports": []
+      },
+      {
+        "id": "STF-013",
+        "name": "Ferenc Stahr",
+        "title": "Office Assistant (Bonn branch)",
+        "office": "Bonn",
+        "fte": 0.5,
+        "active_cases": 0,
+        "reports": []
+      }
+    ]
+  }
+}

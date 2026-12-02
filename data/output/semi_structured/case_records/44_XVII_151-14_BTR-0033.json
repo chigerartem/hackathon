@@ -1,0 +1,635 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0033",
+    "salutation": "Ms",
+    "first_name": "Rosita",
+    "last_name": "Mende",
+    "birth_name": "",
+    "birth_date": "1964-03-29",
+    "place_of_birth": "Köln",
+    "age": 62,
+    "gender": "female",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Müllergasse 86",
+    "postcode": "51374",
+    "city": "Leverkusen",
+    "registered_since": "2014-12-27",
+    "residence_type": "Nursing home (Pflegeheim)",
+    "facility_id": "ORG-0097",
+    "phone": "+49 160 92643839",
+    "health_insurance": "KKH Kaufmännische Krankenkasse",
+    "insurance_number": "D778879427",
+    "pension_insurance_number": "78 290364 M 930",
+    "tax_id": "75 315 646 387",
+    "id_card_number": "LF7687795",
+    "id_card_valid_until": "2033-10-15",
+    "pflegegrad": 4,
+    "gdb": 90,
+    "merkzeichen": [
+      "G"
+    ],
+    "aids": [
+      "Incontinence supplies"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Tires quickly; conversations max. 20 minutes.",
+    "wishes": "Wants to return to the own flat.",
+    "profile": "brain_injury",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0033",
+    "ward_id": "BTR-0033",
+    "court_id": "CRT-03",
+    "case_number": "44 XVII 151/14",
+    "judge": "Trude Budig",
+    "rechtspfleger": "Zofia Wesack",
+    "start_date": "2014-05-29",
+    "last_decision": "2021-04-14",
+    "review_due": "2028-04-14",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Dealings with care facilities (Heim- und Wohnvertragsangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "H"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-003",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0033",
+        "guardianship_id": "BTG-0033",
+        "staff_id": "STF-003",
+        "from": "2014-05-29",
+        "to": "",
+        "court_decision": "2014-05-29"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0049",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE07252567717124170077",
+      "holder": "Rosita Mende",
+      "opened": "2019-03-29",
+      "opening_balance": 1375.61,
+      "opening_balance_date": "2025-01-01",
+      "balance": 2279.74,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0050",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE09595973545826304530",
+      "holder": "Rosita Mende",
+      "opened": "2003-07-27",
+      "opening_balance": 5454.24,
+      "opening_balance_date": "2025-01-01",
+      "balance": 5495.15,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0062",
+      "type": "Current account",
+      "description": "Kreissparkasse Köln, DE07252567717124170077",
+      "value_at_start": 1375.61,
+      "value_current": 2279.74,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0049"
+    },
+    {
+      "id": "VRM-0063",
+      "type": "Savings book (Sparbuch)",
+      "description": "Kreissparkasse Köln, DE09595973545826304530",
+      "value_at_start": 5454.24,
+      "value_current": 5495.15,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0050"
+    },
+    {
+      "id": "VRM-0064",
+      "type": "Personal allowance account (Verwahrgeld)",
+      "description": "Held by Seniorenzentrum Am Rheinpark",
+      "value_at_start": 297.29,
+      "value_current": 128.33,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0151",
+      "type": "Full disability pension (Rente wegen voller Erwerbsminderung)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1245.66,
+      "approved_from": "2018-03-30",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "69246/374D",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0152",
+      "type": "Care level 4 (Pflegegrad 4)",
+      "provider": "KKH Kaufmännische Krankenkasse – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2021-08-26",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "65847/783G",
+      "notes": "full inpatient care"
+    },
+    {
+      "id": "LST-0153",
+      "type": "Long-term care assistance (Hilfe zur Pflege, SGB XII)",
+      "provider": "Stadt Leverkusen – Amt für Soziales",
+      "amount_monthly": 2080.99,
+      "approved_from": "2025-01-01",
+      "approved_until": "2025-12-31",
+      "status": "expired – renewed",
+      "file_number": "22587/694B",
+      "notes": "paid directly to the care home"
+    },
+    {
+      "id": "LST-0154",
+      "type": "Long-term care assistance (Hilfe zur Pflege, SGB XII)",
+      "provider": "Stadt Leverkusen – Amt für Soziales",
+      "amount_monthly": 2080.99,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "renewal due",
+      "file_number": "11360/409G",
+      "notes": "paid directly to the care home"
+    },
+    {
+      "id": "LST-0155",
+      "type": "Severe disability pass, degree of disability 90, marks G",
+      "provider": "Stadt Leverkusen – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2025-01-27",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "13002/865H",
+      "notes": ""
+    },
+    {
+      "id": "LST-0156",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "KKH Kaufmännische Krankenkasse",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "37246/979C",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0087",
+      "icd10": "I69.3",
+      "description": "Sequelae of cerebral infarction",
+      "kind": "Primary diagnosis",
+      "since": "2008-09-28",
+      "treated_by": "Praxis Dr. med. Vittorio Thies"
+    },
+    {
+      "id": "DIA-0088",
+      "icd10": "G81.9",
+      "description": "Hemiplegia, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2012-06-09",
+      "treated_by": "Praxis Dr. med. Vittorio Thies"
+    },
+    {
+      "id": "DIA-0089",
+      "icd10": "G40.9",
+      "description": "Epilepsy, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2010-01-23",
+      "treated_by": "Praxis Dr. med. Vittorio Thies"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0077",
+      "drug": "Acetylsalicylic acid",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I69.3",
+      "prescribed_by": "Praxis Dr. med. Vittorio Thies",
+      "since": "2025-09-07",
+      "administered_by": "care home staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0078",
+      "drug": "Atorvastatin",
+      "dose": "40 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "I69.3",
+      "prescribed_by": "Praxis Dr. med. Vittorio Thies",
+      "since": "2018-10-10",
+      "administered_by": "care home staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0079",
+      "drug": "Baclofen",
+      "dose": "10 mg",
+      "schedule": "1-1-1",
+      "indication_icd10": "G81.9",
+      "prescribed_by": "Praxis Dr. med. Vittorio Thies",
+      "since": "2023-12-20",
+      "administered_by": "care home staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0080",
+      "drug": "Levetiracetam",
+      "dose": "500 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "G40.9",
+      "prescribed_by": "Praxis Dr. med. Vittorio Thies",
+      "since": "2024-03-11",
+      "administered_by": "care home staff",
+      "notes": ""
+    }
+  ],
+  "court_approvals": [
+    {
+      "id": "GEN-0004",
+      "guardianship_id": "BTG-0033",
+      "type": "Approval of termination of the ward's tenancy (§ 1833 BGB)",
+      "decided": "2026-05-02",
+      "valid_until": "",
+      "status": "granted",
+      "related_record": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0730",
+      "guardianship_id": "BTG-0033",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-09",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0731",
+      "guardianship_id": "BTG-0033",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-08",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0732",
+      "guardianship_id": "BTG-0033",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-07",
+      "status": "court query",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0733",
+      "guardianship_id": "BTG-0033",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-19",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0734",
+      "guardianship_id": "BTG-0033",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0735",
+      "guardianship_id": "BTG-0033",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0179",
+      "role": "GP",
+      "name": "Praxis Dr. med. Urban Eimer",
+      "relation": "",
+      "organization_id": "ORG-0065",
+      "phone": "+49 214 6650190",
+      "email": "praxis@praxis-dr-med-urban-eimer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0180",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Vittorio Thies",
+      "relation": "",
+      "organization_id": "ORG-0079",
+      "phone": "+49 214 2746552",
+      "email": "praxis@praxis-dr-med-vittorio-thies.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0181",
+      "role": "Facility / key worker",
+      "name": "Bernt Kroker (Seniorenzentrum Am Rheinpark)",
+      "relation": "",
+      "organization_id": "ORG-0097",
+      "phone": "+49 214 7822606",
+      "email": "kontakt@seniorenzentrum-am-rheinpark.example",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0203",
+      "staff_id": "STF-003",
+      "date": "2026-09-04",
+      "time": "12:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Urban Eimer",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0204",
+      "staff_id": "STF-003",
+      "date": "2027-02-26",
+      "time": "08:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Urban Eimer",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0205",
+      "staff_id": "STF-003",
+      "date": "2026-12-16",
+      "time": "16:00",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Vittorio Thies",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0206",
+      "staff_id": "STF-003",
+      "date": "2027-03-01",
+      "time": "09:30",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Vittorio Thies",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0207",
+      "staff_id": "STF-003",
+      "date": "2027-01-22",
+      "time": "11:30",
+      "type": "Home visit by guardian",
+      "location": "Müllergasse 86, Leverkusen",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0124",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0033",
+      "title": "Answer court query on annual report 2025",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0125",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0033",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0126",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0033",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0127",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0033",
+      "title": "Apply for renewal: Long-term care assistance",
+      "category": "Benefits",
+      "due_date": "2026-12-01",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0128",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0033",
+      "title": "Talk to GP about medication",
+      "category": "Other",
+      "due_date": "2026-12-13",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00185",
+      "guardianship_id": "BTG-0033",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-04-21",
+      "status": "paid",
+      "paid_date": "2025-05-21",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00186",
+      "guardianship_id": "BTG-0033",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-07-09",
+      "status": "paid",
+      "paid_date": "2025-08-28",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00187",
+      "guardianship_id": "BTG-0033",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-10-09",
+      "status": "paid",
+      "paid_date": "2025-10-30",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00188",
+      "guardianship_id": "BTG-0033",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-01-12",
+      "status": "paid",
+      "paid_date": "2026-02-02",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00189",
+      "guardianship_id": "BTG-0033",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-04-22",
+      "status": "paid",
+      "paid_date": "2026-05-25",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00190",
+      "guardianship_id": "BTG-0033",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-07-20",
+      "status": "paid",
+      "paid_date": "2026-08-21",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00191",
+      "guardianship_id": "BTG-0033",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-10-13",
+      "status": "paid",
+      "paid_date": "2026-11-23",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-003"
+    }
+  ],
+  "activity_summary": {
+    "count": 75,
+    "home_visits": 15
+  }
+}

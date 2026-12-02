@@ -1,0 +1,637 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0150",
+    "salutation": "Mr",
+    "first_name": "Janos",
+    "last_name": "Söding",
+    "birth_name": "",
+    "birth_date": "1981-01-16",
+    "place_of_birth": "Bonn",
+    "age": 45,
+    "gender": "male",
+    "marital_status": "divorced",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Protestant",
+    "street": "Langeweg 86-37",
+    "postcode": "51008",
+    "city": "Köln",
+    "registered_since": "2015-02-26",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 162 35754840",
+    "health_insurance": "IKK classic",
+    "insurance_number": "G574481237",
+    "pension_insurance_number": "59 160181 S 488",
+    "tax_id": "29 572 577 248",
+    "id_card_number": "LZ9536338",
+    "id_card_valid_until": "2031-01-19",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Distrustful of authorities; announce appointments in writing.",
+    "wishes": "Wishes to live in an own flat without support.",
+    "profile": "psychiatric",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0150",
+    "ward_id": "BTR-0150",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 701/15",
+    "judge": "Dieter Schäfer",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2015-04-09",
+    "last_decision": "2022-02-11",
+    "review_due": "2029-02-11",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Decisions on placement and measures depriving liberty (Unterbringung, § 1831 BGB)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "W",
+      "U"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-007",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0156",
+        "guardianship_id": "BTG-0150",
+        "staff_id": "STF-006",
+        "from": "2015-04-09",
+        "to": "2025-10-13",
+        "court_decision": "2015-04-09"
+      },
+      {
+        "id": "ZUW-0157",
+        "guardianship_id": "BTG-0150",
+        "staff_id": "STF-007",
+        "from": "2025-10-14",
+        "to": "",
+        "court_decision": "2025-10-07"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0230",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE93394863524905536625",
+      "holder": "Janos Söding",
+      "opened": "2010-04-06",
+      "opening_balance": 1745.7,
+      "opening_balance_date": "2025-01-01",
+      "balance": 3980.85,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0303",
+      "type": "Current account",
+      "description": "Volksbank Köln Bonn eG, DE93394863524905536625",
+      "value_at_start": 1745.7,
+      "value_current": 3980.85,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0230"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0760",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 1039.56,
+      "approved_from": "2024-07-01",
+      "approved_until": "2025-06-30",
+      "status": "expired – renewed",
+      "file_number": "84485/260C",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0761",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 1039.56,
+      "approved_from": "2025-07-01",
+      "approved_until": "2026-06-30",
+      "status": "expired – renewed",
+      "file_number": "98567/885E",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0762",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 1039.56,
+      "approved_from": "2026-07-01",
+      "approved_until": "2027-06-30",
+      "status": "approved",
+      "file_number": "85226/863E",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0763",
+      "type": "Broadcasting fee exemption (Rundfunkbeitragsbefreiung)",
+      "provider": "ARD ZDF Deutschlandradio Beitragsservice",
+      "amount_monthly": null,
+      "approved_from": "2026-06-01",
+      "approved_until": "2027-05-31",
+      "status": "approved",
+      "file_number": "29787/653G",
+      "notes": ""
+    },
+    {
+      "id": "LST-0764",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "IKK classic",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "57918/873A",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "debts": [
+    {
+      "id": "SCH-0085",
+      "creditor": "Rhein-Ruhr Inkasso GmbH",
+      "kind": "Debt collection",
+      "original_amount": 779.23,
+      "open_amount": 808.91,
+      "monthly_rate": 0.0,
+      "status": "Unclear – being checked",
+      "since": "2024-01-22",
+      "file_reference": "File 8642560"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0459",
+      "icd10": "F20.0",
+      "description": "Paranoid schizophrenia",
+      "kind": "Primary diagnosis",
+      "since": "2014-02-10",
+      "treated_by": "Praxis Dr. med. Jutta Wähner"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0421",
+      "drug": "Paliperidone palmitate (depot)",
+      "dose": "100 mg",
+      "schedule": "every 4 weeks i.m.",
+      "indication_icd10": "F20.0",
+      "prescribed_by": "Praxis Dr. med. Jutta Wähner",
+      "since": "2022-05-28",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0068",
+      "clinic_id": "ORG-0118",
+      "clinic": "Fachklinik für Psychiatrie und Psychotherapie Am Waldrand",
+      "department": "General psychiatry",
+      "admission": "2026-02-16",
+      "discharge": "2026-03-04",
+      "reason": "Acute exacerbation of the underlying psychiatric illness",
+      "legal_basis": "voluntary"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1388",
+      "guardianship_id": "BTG-0150",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-21",
+      "status": "approved",
+      "prepared_by": "STF-006"
+    },
+    {
+      "id": "BER-1389",
+      "guardianship_id": "BTG-0150",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-12",
+      "status": "approved",
+      "prepared_by": "STF-006"
+    },
+    {
+      "id": "BER-1390",
+      "guardianship_id": "BTG-0150",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "",
+      "status": "overdue",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1391",
+      "guardianship_id": "BTG-0150",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-13",
+      "status": "approved",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1392",
+      "guardianship_id": "BTG-0150",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1393",
+      "guardianship_id": "BTG-0150",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0881",
+      "role": "GP",
+      "name": "Praxis Dr. med. Telse Baum",
+      "relation": "",
+      "organization_id": "ORG-0053",
+      "phone": "+49 152 70008866",
+      "email": "praxis@praxis-dr-med-telse-baum.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0882",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Jutta Wähner",
+      "relation": "",
+      "organization_id": "ORG-0072",
+      "phone": "+49 160 78701200",
+      "email": "praxis@praxis-dr-med-jutta-wahner.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0883",
+      "role": "Relative",
+      "name": "Heinz-Werner Söding",
+      "relation": "Father",
+      "organization_id": "",
+      "phone": "+49 221 6222792",
+      "email": "",
+      "emergency_contact": true,
+      "notes": "lives abroad"
+    },
+    {
+      "id": "KON-0884",
+      "role": "Relative",
+      "name": "Evelyn Söding",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 221 8338463",
+      "email": "evelyn.söding@example.org",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0885",
+      "role": "Relative",
+      "name": "Alwina Söding",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 160 30923412",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0886",
+      "role": "Benefits caseworker",
+      "name": "Karl Hecker (Jobcenter Köln)",
+      "relation": "",
+      "organization_id": "ORG-0001",
+      "phone": "+49 221 1819583",
+      "email": "k.hecker@jobcenter-koln.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0887",
+      "role": "Landlord",
+      "name": "Anthony Wesack (private landlord)",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 221 2202890",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0937",
+      "staff_id": "STF-007",
+      "date": "2026-12-29",
+      "time": "15:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Telse Baum",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0938",
+      "staff_id": "STF-007",
+      "date": "2026-12-21",
+      "time": "08:15",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Jutta Wähner",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0939",
+      "staff_id": "STF-007",
+      "date": "2026-11-09",
+      "time": "16:45",
+      "type": "Depot injection",
+      "location": "Praxis Dr. med. Jutta Wähner",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0940",
+      "staff_id": "STF-007",
+      "date": "2026-12-07",
+      "time": "15:45",
+      "type": "Depot injection",
+      "location": "Praxis Dr. med. Jutta Wähner",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0941",
+      "staff_id": "STF-007",
+      "date": "2027-01-04",
+      "time": "15:45",
+      "type": "Depot injection",
+      "location": "Praxis Dr. med. Jutta Wähner",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0942",
+      "staff_id": "STF-007",
+      "date": "2027-02-01",
+      "time": "15:30",
+      "type": "Depot injection",
+      "location": "Praxis Dr. med. Jutta Wähner",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0943",
+      "staff_id": "STF-007",
+      "date": "2027-03-01",
+      "time": "08:30",
+      "type": "Depot injection",
+      "location": "Praxis Dr. med. Jutta Wähner",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0944",
+      "staff_id": "STF-007",
+      "date": "2027-01-07",
+      "time": "11:30",
+      "type": "Jobcenter appointment",
+      "location": "Jobcenter Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0945",
+      "staff_id": "STF-007",
+      "date": "2027-01-06",
+      "time": "12:30",
+      "type": "Home visit by guardian",
+      "location": "Langeweg 86-37, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0551",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0150",
+      "title": "OVERDUE: Annual report for 2025",
+      "category": "Court",
+      "due_date": "2026-03-31",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0552",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0150",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0553",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0150",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0554",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0150",
+      "title": "Check claim of Rhein-Ruhr Inkasso GmbH (EUR 808.91)",
+      "category": "Debts",
+      "due_date": "2026-12-05",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00901",
+      "guardianship_id": "BTG-0150",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-22",
+      "status": "paid",
+      "paid_date": "2025-07-01",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-00902",
+      "guardianship_id": "BTG-0150",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-14",
+      "status": "paid",
+      "paid_date": "2025-08-05",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-00903",
+      "guardianship_id": "BTG-0150",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-14",
+      "status": "paid",
+      "paid_date": "2025-11-28",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-00904",
+      "guardianship_id": "BTG-0150",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-12",
+      "status": "paid",
+      "paid_date": "2026-03-18",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-00905",
+      "guardianship_id": "BTG-0150",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-20",
+      "status": "paid",
+      "paid_date": "2026-06-23",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-00906",
+      "guardianship_id": "BTG-0150",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-14",
+      "status": "paid",
+      "paid_date": "2026-09-25",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-00907",
+      "guardianship_id": "BTG-0150",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-26",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-007"
+    }
+  ],
+  "activity_summary": {
+    "count": 49,
+    "home_visits": 13
+  }
+}

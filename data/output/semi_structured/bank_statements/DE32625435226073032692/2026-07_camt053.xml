@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08">
+ <BkToCstmrStmt>
+  <GrpHdr><MsgId>STMT202607032692</MsgId><CreDtTm>2026-08-01T06:00:00</CreDtTm></GrpHdr>
+  <Stmt>
+   <Id>STMT202607032692</Id><ElctrncSeqNb>7</ElctrncSeqNb><CreDtTm>2026-08-01T06:00:00</CreDtTm>
+   <FrToDt><FrDtTm>2026-07-01T00:00:00</FrDtTm><ToDtTm>2026-07-31T23:59:59</ToDtTm></FrToDt>
+   <Acct><Id><IBAN>DE32625435226073032692</IBAN></Id><Ccy>EUR</Ccy><Ownr><Nm>Karl-Jürgen Junk</Nm></Ownr><Svcr><FinInstnId><BICFI>GENODED1VBK</BICFI><Nm>Volksbank Köln Bonn eG</Nm></FinInstnId></Svcr></Acct>
+      <Bal><Tp><CdOrPrtry><Cd>OPBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">1426.59</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-07-01</Dt></Dt></Bal>
+      <Bal><Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">1419.66</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-07-31</Dt></Dt></Bal>
+      <Ntry><NtryRef>TRX-015789</NtryRef><Amt Ccy="EUR">733.84</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-07-01</Dt></BookgDt><ValDt><Dt>2026-07-01</Dt></ValDt><BkTxCd><Prtry><Cd>Credit transfer</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Dbtr><Nm>Jobcenter Bergisch Gladbach</Nm></Dbtr></RltdPties><RmtInf><Ustrd>Citizen's income 07/2026</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-015790</NtryRef><Amt Ccy="EUR">120.00</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-07-06</Dt></BookgDt><ValDt><Dt>2026-07-06</Dt></ValDt><BkTxCd><Prtry><Cd>Cash withdrawal</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Cash withdrawal Volksbank Köln Bonn eG</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Weekly allowance week 28</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-015791</NtryRef><Amt Ccy="EUR">170.84</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-07-06</Dt></BookgDt><ValDt><Dt>2026-07-06</Dt></ValDt><BkTxCd><Prtry><Cd>Direct debit</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Stadt Bergisch Gladbach – Wohnungslosenhilfe</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Shelter usage fee 07/2026</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-015792</NtryRef><Amt Ccy="EUR">120.00</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-07-13</Dt></BookgDt><ValDt><Dt>2026-07-13</Dt></ValDt><BkTxCd><Prtry><Cd>Cash withdrawal</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Cash withdrawal Volksbank Köln Bonn eG</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Weekly allowance week 29</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-015793</NtryRef><Amt Ccy="EUR">89.93</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-07-15</Dt></BookgDt><ValDt><Dt>2026-07-15</Dt></ValDt><BkTxCd><Prtry><Cd>Credit transfer</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Deichmann</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Clothing (approved by guardian)</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-015794</NtryRef><Amt Ccy="EUR">120.00</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-07-20</Dt></BookgDt><ValDt><Dt>2026-07-20</Dt></ValDt><BkTxCd><Prtry><Cd>Cash withdrawal</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Cash withdrawal Volksbank Köln Bonn eG</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Weekly allowance week 30</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-015795</NtryRef><Amt Ccy="EUR">120.00</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-07-27</Dt></BookgDt><ValDt><Dt>2026-07-27</Dt></ValDt><BkTxCd><Prtry><Cd>Cash withdrawal</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Cash withdrawal Volksbank Köln Bonn eG</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Weekly allowance week 31</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+  </Stmt>
+ </BkToCstmrStmt>
+</Document>

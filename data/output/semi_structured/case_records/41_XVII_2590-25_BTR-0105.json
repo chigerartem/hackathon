@@ -1,0 +1,737 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0105",
+    "salutation": "Mr",
+    "first_name": "Uwe",
+    "last_name": "Henck",
+    "birth_name": "",
+    "birth_date": "1939-04-09",
+    "place_of_birth": "Aachen",
+    "age": 87,
+    "gender": "male",
+    "marital_status": "married",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "none",
+    "street": "Wulfring 8-9",
+    "postcode": "50677",
+    "city": "Köln",
+    "registered_since": "1985-11-05",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 221 990157",
+    "health_insurance": "DAK-Gesundheit",
+    "insurance_number": "S635120066",
+    "pension_insurance_number": "47 090439 H 955",
+    "tax_id": "76 498 149 284",
+    "id_card_number": "LF7824907",
+    "id_card_valid_until": "2029-04-11",
+    "pflegegrad": 2,
+    "gdb": 90,
+    "merkzeichen": [],
+    "aids": [
+      "Care bed",
+      "Rollator",
+      "Shower chair",
+      "Hearing aid"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Easy to reach by phone but forgets agreements – confirm in writing.",
+    "wishes": "Wants to keep the cat.",
+    "profile": "senior_frail",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0105",
+    "ward_id": "BTR-0105",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 2590/25",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2025-11-13",
+    "last_decision": "2025-11-13",
+    "review_due": "2032-11-13",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "W",
+      "P"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-004",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0105",
+        "guardianship_id": "BTG-0105",
+        "staff_id": "STF-004",
+        "from": "2025-11-13",
+        "to": "",
+        "court_decision": "2025-11-13"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0156",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Postbank",
+      "bic": "PBNKDEFFXXX",
+      "iban": "DE69441512048592956688",
+      "holder": "Uwe Henck",
+      "opened": "2011-03-09",
+      "opening_balance": 1342.38,
+      "opening_balance_date": "2025-11-13",
+      "balance": 3472.51,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0157",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Postbank",
+      "bic": "PBNKDEFFXXX",
+      "iban": "DE03606580055750481894",
+      "holder": "Uwe Henck",
+      "opened": "2009-06-14",
+      "opening_balance": 5185.76,
+      "opening_balance_date": "2025-11-13",
+      "balance": 5224.65,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0199",
+      "type": "Current account",
+      "description": "Postbank, DE69441512048592956688",
+      "value_at_start": 1342.38,
+      "value_current": 3472.51,
+      "valuation_date_start": "2025-11-13",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0156"
+    },
+    {
+      "id": "VRM-0200",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Postbank, DE03606580055750481894",
+      "value_at_start": 5185.76,
+      "value_current": 5224.65,
+      "valuation_date_start": "2025-11-13",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0157"
+    },
+    {
+      "id": "VRM-0201",
+      "type": "Funeral provision (Bestattungsvorsorge)",
+      "description": "Trust agreement with Bestattungshaus Rheinfrieden (protected asset)",
+      "value_at_start": 4843.02,
+      "value_current": 4843.02,
+      "valuation_date_start": "2025-11-13",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0518",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1045.41,
+      "approved_from": "2020-04-01",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "55270/334C",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0519",
+      "type": "Basic income support in old age (Grundsicherung im Alter, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 168.11,
+      "approved_from": "2025-10-01",
+      "approved_until": "2026-09-30",
+      "status": "expired – renewed",
+      "file_number": "80986/690D",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0520",
+      "type": "Basic income support in old age (Grundsicherung im Alter, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 168.11,
+      "approved_from": "2026-10-01",
+      "approved_until": "2027-09-30",
+      "status": "approved",
+      "file_number": "23885/993F",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0521",
+      "type": "Care level 2 (Pflegegrad 2)",
+      "provider": "DAK-Gesundheit – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2023-09-16",
+      "approved_until": "",
+      "status": "application for higher care level pending",
+      "file_number": "16124/434G",
+      "notes": "care in kind via home care service"
+    },
+    {
+      "id": "LST-0522",
+      "type": "Severe disability pass, degree of disability 90",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2019-11-14",
+      "approved_until": "2028-11-25",
+      "status": "valid",
+      "file_number": "81288/313D",
+      "notes": ""
+    },
+    {
+      "id": "LST-0523",
+      "type": "Broadcasting fee exemption (Rundfunkbeitragsbefreiung)",
+      "provider": "ARD ZDF Deutschlandradio Beitragsservice",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "renewal applied for",
+      "file_number": "15827/535H",
+      "notes": ""
+    },
+    {
+      "id": "LST-0524",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "DAK-Gesundheit",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "24269/718B",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0294",
+      "icd10": "I48.9",
+      "description": "Atrial fibrillation, unspecified",
+      "kind": "Primary diagnosis",
+      "since": "2009-09-12",
+      "treated_by": "Praxis Dr. med. Christine Stey"
+    },
+    {
+      "id": "DIA-0295",
+      "icd10": "E11.90",
+      "description": "Type 2 diabetes mellitus without complications",
+      "kind": "Secondary diagnosis",
+      "since": "2021-01-13",
+      "treated_by": "Praxis Dr. med. Thomas Margraf"
+    },
+    {
+      "id": "DIA-0296",
+      "icd10": "H91.9",
+      "description": "Hearing loss, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2016-08-21",
+      "treated_by": "Praxis Dr. med. Thomas Margraf"
+    },
+    {
+      "id": "DIA-0297",
+      "icd10": "I10.90",
+      "description": "Essential hypertension",
+      "kind": "Secondary diagnosis",
+      "since": "2020-05-15",
+      "treated_by": "Praxis Dr. med. Thomas Margraf"
+    },
+    {
+      "id": "DIA-0298",
+      "icd10": "F06.7",
+      "description": "Mild cognitive disorder",
+      "kind": "Secondary diagnosis",
+      "since": "2022-03-13",
+      "treated_by": "Praxis Dr. med. Helmut Seip"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0273",
+      "drug": "Apixaban",
+      "dose": "5 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "I48.9",
+      "prescribed_by": "Praxis Dr. med. Christine Stey",
+      "since": "2017-11-08",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0274",
+      "drug": "Bisoprolol",
+      "dose": "2.5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I48.9",
+      "prescribed_by": "Praxis Dr. med. Christine Stey",
+      "since": "2011-07-18",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0275",
+      "drug": "Metformin",
+      "dose": "1000 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "E11.90",
+      "prescribed_by": "Praxis Dr. med. Thomas Margraf",
+      "since": "2026-04-06",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0276",
+      "drug": "Ramipril",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Thomas Margraf",
+      "since": "2024-08-10",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0277",
+      "drug": "Amlodipine",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Thomas Margraf",
+      "since": "2025-09-08",
+      "administered_by": "home care service",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1131",
+      "guardianship_id": "BTG-0105",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2025-11-13",
+      "period_to": "2025-11-13",
+      "due_date": "2026-02-11",
+      "submitted": "2026-03-08",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1132",
+      "guardianship_id": "BTG-0105",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2025-11-13",
+      "period_to": "2025-11-13",
+      "due_date": "2026-02-11",
+      "submitted": "2026-02-21",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1133",
+      "guardianship_id": "BTG-0105",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-11-13",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-28",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1134",
+      "guardianship_id": "BTG-0105",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-11-13",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-01",
+      "status": "court query",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1135",
+      "guardianship_id": "BTG-0105",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1136",
+      "guardianship_id": "BTG-0105",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0582",
+      "role": "GP",
+      "name": "Praxis Dr. med. Thomas Margraf",
+      "relation": "",
+      "organization_id": "ORG-0060",
+      "phone": "+49 221 2451868",
+      "email": "praxis@praxis-dr-med-thomas-margraf.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0583",
+      "role": "Specialist (Internal medicine)",
+      "name": "Praxis Dr. med. Christine Stey",
+      "relation": "",
+      "organization_id": "ORG-0081",
+      "phone": "+49 221 1837893",
+      "email": "praxis@praxis-dr-med-christine-stey.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0584",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Helmut Seip",
+      "relation": "",
+      "organization_id": "ORG-0077",
+      "phone": "+49 152 10832887",
+      "email": "praxis@praxis-dr-med-helmut-seip.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0585",
+      "role": "Relative",
+      "name": "John Henck",
+      "relation": "Son",
+      "organization_id": "",
+      "phone": "",
+      "email": "",
+      "emergency_contact": true,
+      "notes": "occasional contact"
+    },
+    {
+      "id": "KON-0586",
+      "role": "Relative",
+      "name": "Gordana Henck",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 221 4236067",
+      "email": "",
+      "emergency_contact": false,
+      "notes": "occasional contact"
+    },
+    {
+      "id": "KON-0587",
+      "role": "Relative",
+      "name": "Juliana Henck",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 221 6207442",
+      "email": "",
+      "emergency_contact": false,
+      "notes": "visits weekly"
+    },
+    {
+      "id": "KON-0588",
+      "role": "Home care service",
+      "name": "Häusliche Krankenpflege Hartung",
+      "relation": "",
+      "organization_id": "ORG-0090",
+      "phone": "+49 221 2584601",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0589",
+      "role": "Benefits caseworker",
+      "name": "Rebecca Oestrovsky (Stadt Köln – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0002",
+      "phone": "+49 221 9249732",
+      "email": "r.oestrovsky@stadt-koln-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0590",
+      "role": "Landlord",
+      "name": "Gemeinnützige Wohnstätten Rhein eG",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 221 914856",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0649",
+      "staff_id": "STF-004",
+      "date": "2027-02-22",
+      "time": "13:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Thomas Margraf",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0650",
+      "staff_id": "STF-004",
+      "date": "2027-02-18",
+      "time": "09:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Thomas Margraf",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0651",
+      "staff_id": "STF-004",
+      "date": "2026-12-28",
+      "time": "12:00",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Christine Stey",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0652",
+      "staff_id": "STF-004",
+      "date": "2026-09-28",
+      "time": "11:45",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Christine Stey",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0653",
+      "staff_id": "STF-004",
+      "date": "2027-02-01",
+      "time": "09:15",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Helmut Seip",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0654",
+      "staff_id": "STF-004",
+      "date": "2027-01-15",
+      "time": "09:15",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Helmut Seip",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0655",
+      "staff_id": "STF-004",
+      "date": "2026-12-14",
+      "time": "16:15",
+      "type": "Care level assessment by Medizinischer Dienst",
+      "location": "Wulfring 8-9, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0656",
+      "staff_id": "STF-004",
+      "date": "2026-11-30",
+      "time": "08:00",
+      "type": "Home visit by guardian",
+      "location": "Wulfring 8-9, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0657",
+      "staff_id": "STF-004",
+      "date": "2026-12-21",
+      "time": "08:00",
+      "type": "Home visit by guardian",
+      "location": "Wulfring 8-9, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0658",
+      "staff_id": "STF-004",
+      "date": "2026-12-21",
+      "time": "09:30",
+      "type": "Home visit by guardian",
+      "location": "Wulfring 8-9, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0399",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0105",
+      "title": "Answer court query on annual accounts 2025",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0400",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0105",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0401",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0105",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0402",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0105",
+      "title": "Cancel mobile phone contract",
+      "category": "Other",
+      "due_date": "2026-11-23",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0403",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0105",
+      "title": "Buy winter clothes (release budget)",
+      "category": "Other",
+      "due_date": "2026-12-13",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00617",
+      "guardianship_id": "BTG-0105",
+      "period_from": "2025-11-13",
+      "period_to": "2025-12-31",
+      "months": 1.6,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 851.2,
+      "submitted": "2026-01-13",
+      "status": "paid",
+      "paid_date": "2026-03-23",
+      "amount_paid": 851.2,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00618",
+      "guardianship_id": "BTG-0105",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1334.0,
+      "submitted": "2026-04-13",
+      "status": "paid",
+      "paid_date": "2026-05-25",
+      "amount_paid": 1334.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00619",
+      "guardianship_id": "BTG-0105",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1111.0,
+      "submitted": "2026-07-20",
+      "status": "paid",
+      "paid_date": "2026-08-28",
+      "amount_paid": 1111.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00620",
+      "guardianship_id": "BTG-0105",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1065.0,
+      "submitted": "2026-10-12",
+      "status": "paid",
+      "paid_date": "2026-11-16",
+      "amount_paid": 1065.0,
+      "guardian_id": "STF-004"
+    }
+  ],
+  "activity_summary": {
+    "count": 41,
+    "home_visits": 8
+  }
+}

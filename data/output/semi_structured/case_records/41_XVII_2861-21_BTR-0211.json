@@ -1,0 +1,592 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0211",
+    "salutation": "Ms",
+    "first_name": "Christel",
+    "last_name": "Kohl",
+    "birth_name": "Tlustek",
+    "birth_date": "1992-12-23",
+    "place_of_birth": "Aachen",
+    "age": 33,
+    "gender": "female",
+    "marital_status": "divorced",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Protestant",
+    "street": "Janine-Bruder-Weg 85",
+    "postcode": "50667",
+    "city": "Köln",
+    "registered_since": "2019-03-18",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "DAK-Gesundheit",
+    "insurance_number": "P743718186",
+    "pension_insurance_number": "57 231292 K 245",
+    "tax_id": "73 122 371 116",
+    "id_card_number": "LC3112816",
+    "id_card_valid_until": "2034-09-15",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "In a crisis, contact via the social psychiatric service.",
+    "wishes": "Wishes to live in an own flat without support.",
+    "profile": "psychiatric",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0211",
+    "ward_id": "BTR-0211",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 2861/21",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Alwine Schleich",
+    "start_date": "2021-03-15",
+    "last_decision": "2021-03-15",
+    "review_due": "2028-03-15",
+    "against_declared_will": false,
+    "scope": [
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "B",
+      "P"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-008",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0252",
+        "guardianship_id": "BTG-0211",
+        "staff_id": "STF-008",
+        "from": "2021-03-15",
+        "to": "",
+        "court_decision": "2021-03-15"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0333",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE96819916118643319073",
+      "holder": "Christel Kohl",
+      "opened": "1995-05-23",
+      "opening_balance": 1119.29,
+      "opening_balance_date": "2025-01-01",
+      "balance": 1655.85,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0445",
+      "type": "Current account",
+      "description": "Kreissparkasse Köln, DE96819916118643319073",
+      "value_at_start": 1119.29,
+      "value_current": 1655.85,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0333"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1113",
+      "type": "Full disability pension (Rente wegen voller Erwerbsminderung)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 877.94,
+      "approved_from": "2017-08-17",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "98947/953H",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-1114",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 252.84,
+      "approved_from": "2024-07-01",
+      "approved_until": "2025-06-30",
+      "status": "expired – renewed",
+      "file_number": "31784/443C",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1115",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 252.84,
+      "approved_from": "2025-07-01",
+      "approved_until": "2026-06-30",
+      "status": "expired – renewed",
+      "file_number": "80724/652B",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1116",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 252.84,
+      "approved_from": "2026-07-01",
+      "approved_until": "2027-06-30",
+      "status": "approved",
+      "file_number": "97248/930G",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1117",
+      "type": "Broadcasting fee exemption (Rundfunkbeitragsbefreiung)",
+      "provider": "ARD ZDF Deutschlandradio Beitragsservice",
+      "amount_monthly": null,
+      "approved_from": "2026-11-01",
+      "approved_until": "2027-10-31",
+      "status": "approved",
+      "file_number": "22594/132D",
+      "notes": ""
+    },
+    {
+      "id": "LST-1118",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "DAK-Gesundheit",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "71087/623H",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "debts": [
+    {
+      "id": "SCH-0117",
+      "creditor": "Stadtwerke Köln",
+      "kind": "Energy arrears",
+      "original_amount": 3871.34,
+      "open_amount": 4040.74,
+      "monthly_rate": 0.0,
+      "status": "Consumer insolvency proceedings",
+      "since": "2024-10-05",
+      "file_reference": "Ref. 4210793"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0654",
+      "icd10": "F33.2",
+      "description": "Recurrent depressive disorder, current episode severe",
+      "kind": "Primary diagnosis",
+      "since": "2021-02-18",
+      "treated_by": "Praxis Dr. med. Herwig Kraus"
+    },
+    {
+      "id": "DIA-0655",
+      "icd10": "F17.2",
+      "description": "Tobacco dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2015-12-05",
+      "treated_by": "Praxis Dr. med. Amelie Jessel"
+    },
+    {
+      "id": "DIA-0656",
+      "icd10": "E66.90",
+      "description": "Obesity",
+      "kind": "Secondary diagnosis",
+      "since": "2014-01-28",
+      "treated_by": "Praxis Dr. med. Amelie Jessel"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0628",
+      "drug": "Sertraline",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "F33.2",
+      "prescribed_by": "Praxis Dr. med. Herwig Kraus",
+      "since": "2024-07-26",
+      "administered_by": "facility staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0629",
+      "drug": "Mirtazapine",
+      "dose": "15 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F33.2",
+      "prescribed_by": "Praxis Dr. med. Herwig Kraus",
+      "since": "2023-11-08",
+      "administered_by": "facility staff",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0088",
+      "clinic_id": "ORG-0119",
+      "clinic": "Zentrum für seelische Gesundheit Rhein",
+      "department": "General psychiatry",
+      "admission": "2026-08-12",
+      "discharge": "2026-10-09",
+      "reason": "Acute exacerbation of the underlying psychiatric illness",
+      "legal_basis": "voluntary"
+    },
+    {
+      "id": "KH-0089",
+      "clinic_id": "ORG-0118",
+      "clinic": "Fachklinik für Psychiatrie und Psychotherapie Am Waldrand",
+      "department": "General psychiatry",
+      "admission": "2026-09-13",
+      "discharge": "2026-11-02",
+      "reason": "Acute exacerbation of the underlying psychiatric illness",
+      "legal_basis": "PsychKG NRW (public-law placement)"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1748",
+      "guardianship_id": "BTG-0211",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-19",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1749",
+      "guardianship_id": "BTG-0211",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-15",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1750",
+      "guardianship_id": "BTG-0211",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1265",
+      "role": "GP",
+      "name": "Praxis Dr. med. Amelie Jessel",
+      "relation": "",
+      "organization_id": "ORG-0057",
+      "phone": "+49 221 6997151",
+      "email": "praxis@praxis-dr-med-amelie-jessel.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1266",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Herwig Kraus",
+      "relation": "",
+      "organization_id": "ORG-0069",
+      "phone": "+49 221 9010817",
+      "email": "praxis@praxis-dr-med-herwig-kraus.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1267",
+      "role": "Relative",
+      "name": "Theresa Kohl",
+      "relation": "Mother",
+      "organization_id": "",
+      "phone": "",
+      "email": "theresa.kohl@example.org",
+      "emergency_contact": true,
+      "notes": "visits weekly"
+    },
+    {
+      "id": "KON-1268",
+      "role": "Relative",
+      "name": "Margarita Gehringer",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 221 9152393",
+      "email": "margarita.gehringer@example.org",
+      "emergency_contact": false,
+      "notes": "lives abroad"
+    },
+    {
+      "id": "KON-1269",
+      "role": "Benefits caseworker",
+      "name": "Edit Lübs (Stadt Köln – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0002",
+      "phone": "+49 221 9249732",
+      "email": "e.lübs@stadt-koln-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1270",
+      "role": "Social psychiatric service",
+      "name": "Gerwin Bloch (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1271",
+      "role": "Landlord",
+      "name": "Stadtbau Wohnen GmbH",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 172 55052109",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1337",
+      "staff_id": "STF-008",
+      "date": "2027-02-18",
+      "time": "12:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Amelie Jessel",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1338",
+      "staff_id": "STF-008",
+      "date": "2027-01-14",
+      "time": "16:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Amelie Jessel",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1339",
+      "staff_id": "STF-008",
+      "date": "2027-01-18",
+      "time": "16:00",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Herwig Kraus",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1340",
+      "staff_id": "STF-008",
+      "date": "2026-09-29",
+      "time": "12:30",
+      "type": "Home visit by guardian",
+      "location": "Janine-Bruder-Weg 85, Köln",
+      "guardian_attends": true,
+      "status": "cancelled",
+      "notes": ""
+    },
+    {
+      "id": "TER-1341",
+      "staff_id": "STF-008",
+      "date": "2027-02-22",
+      "time": "16:00",
+      "type": "Home visit by guardian",
+      "location": "Janine-Bruder-Weg 85, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1342",
+      "staff_id": "STF-008",
+      "date": "2027-02-01",
+      "time": "08:15",
+      "type": "Home visit by guardian",
+      "location": "Janine-Bruder-Weg 85, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0783",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0211",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0784",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0211",
+      "title": "Buy winter clothes (release budget)",
+      "category": "Other",
+      "due_date": "2026-12-30",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0785",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0211",
+      "title": "Organise transport for specialist appointment",
+      "category": "Other",
+      "due_date": "2027-01-11",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01308",
+      "guardianship_id": "BTG-0211",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-18",
+      "status": "paid",
+      "paid_date": "2025-06-10",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01309",
+      "guardianship_id": "BTG-0211",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-09",
+      "status": "paid",
+      "paid_date": "2025-07-31",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01310",
+      "guardianship_id": "BTG-0211",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-10",
+      "status": "paid",
+      "paid_date": "2025-11-17",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01311",
+      "guardianship_id": "BTG-0211",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-12",
+      "status": "paid",
+      "paid_date": "2026-02-11",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01312",
+      "guardianship_id": "BTG-0211",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-15",
+      "status": "paid",
+      "paid_date": "2026-05-07",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01313",
+      "guardianship_id": "BTG-0211",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-14",
+      "status": "paid",
+      "paid_date": "2026-08-31",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01314",
+      "guardianship_id": "BTG-0211",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-15",
+      "status": "paid",
+      "paid_date": "2026-11-18",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    }
+  ],
+  "activity_summary": {
+    "count": 84,
+    "home_visits": 21
+  }
+}

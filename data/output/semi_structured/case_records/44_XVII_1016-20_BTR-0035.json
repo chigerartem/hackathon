@@ -1,0 +1,728 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0035",
+    "salutation": "Mr",
+    "first_name": "Gisbert",
+    "last_name": "Dippel",
+    "birth_name": "",
+    "birth_date": "1949-06-17",
+    "place_of_birth": "Düsseldorf",
+    "age": 77,
+    "gender": "male",
+    "marital_status": "divorced",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Orthodox",
+    "street": "Zorbachplatz 804",
+    "postcode": "51375",
+    "city": "Leverkusen",
+    "registered_since": "1989-01-07",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 214 548978",
+    "health_insurance": "KKH Kaufmännische Krankenkasse",
+    "insurance_number": "P587682121",
+    "pension_insurance_number": "58 170649 D 572",
+    "tax_id": "95 336 496 562",
+    "id_card_number": "L51613527",
+    "id_card_valid_until": "2033-03-22",
+    "pflegegrad": 3,
+    "gdb": 90,
+    "merkzeichen": [
+      "G"
+    ],
+    "aids": [
+      "Care bed",
+      "Rollator",
+      "Glasses",
+      "Shower chair"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Very independent, wants to be involved in every decision.",
+    "wishes": "Prefers help with shopping over meals on wheels.",
+    "profile": "senior_frail",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0035",
+    "ward_id": "BTR-0035",
+    "court_id": "CRT-03",
+    "case_number": "44 XVII 1016/20",
+    "judge": "Detlev Wagenknecht",
+    "rechtspfleger": "Zeljko Bohnbach",
+    "start_date": "2020-03-06",
+    "last_decision": "2020-03-06",
+    "review_due": "2027-03-06",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "W"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-003",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0035",
+        "guardianship_id": "BTG-0035",
+        "staff_id": "STF-003",
+        "from": "2020-03-06",
+        "to": "",
+        "court_decision": "2020-03-06"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0052",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE38238993615858490332",
+      "holder": "Gisbert Dippel",
+      "opened": "2014-11-30",
+      "opening_balance": 1541.48,
+      "opening_balance_date": "2025-01-01",
+      "balance": 5616.46,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0053",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE90769931019472988167",
+      "holder": "Gisbert Dippel",
+      "opened": "1998-03-16",
+      "opening_balance": 1700.37,
+      "opening_balance_date": "2025-01-01",
+      "balance": 5620.14,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0068",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE38238993615858490332",
+      "value_at_start": 1541.48,
+      "value_current": 5616.46,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0052"
+    },
+    {
+      "id": "VRM-0069",
+      "type": "Savings book (Sparbuch)",
+      "description": "Sparkasse KölnBonn, DE90769931019472988167",
+      "value_at_start": 1700.37,
+      "value_current": 5620.14,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0053"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0165",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1106.27,
+      "approved_from": "2018-10-08",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "53821/743F",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0166",
+      "type": "Basic income support in old age (Grundsicherung im Alter, SGB XII)",
+      "provider": "Stadt Leverkusen – Amt für Soziales",
+      "amount_monthly": 135.89,
+      "approved_from": "2024-02-01",
+      "approved_until": "2025-01-31",
+      "status": "expired – renewed",
+      "file_number": "24466/687A",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0167",
+      "type": "Basic income support in old age (Grundsicherung im Alter, SGB XII)",
+      "provider": "Stadt Leverkusen – Amt für Soziales",
+      "amount_monthly": 135.89,
+      "approved_from": "2025-02-01",
+      "approved_until": "2026-01-31",
+      "status": "expired – renewed",
+      "file_number": "28701/838A",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0168",
+      "type": "Basic income support in old age (Grundsicherung im Alter, SGB XII)",
+      "provider": "Stadt Leverkusen – Amt für Soziales",
+      "amount_monthly": 135.89,
+      "approved_from": "2026-02-01",
+      "approved_until": "2027-01-31",
+      "status": "approved",
+      "file_number": "49922/170B",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0169",
+      "type": "Care level 3 (Pflegegrad 3)",
+      "provider": "KKH Kaufmännische Krankenkasse – Pflegekasse",
+      "amount_monthly": 599.0,
+      "approved_from": "2024-05-03",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "81352/616A",
+      "notes": "care allowance paid to ward"
+    },
+    {
+      "id": "LST-0170",
+      "type": "Severe disability pass, degree of disability 90, marks G",
+      "provider": "Stadt Leverkusen – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2017-06-24",
+      "approved_until": "2027-05-22",
+      "status": "valid",
+      "file_number": "89533/326D",
+      "notes": ""
+    },
+    {
+      "id": "LST-0171",
+      "type": "Broadcasting fee exemption (Rundfunkbeitragsbefreiung)",
+      "provider": "ARD ZDF Deutschlandradio Beitragsservice",
+      "amount_monthly": null,
+      "approved_from": "2026-09-01",
+      "approved_until": "2027-08-31",
+      "status": "approved",
+      "file_number": "61295/893F",
+      "notes": ""
+    },
+    {
+      "id": "LST-0172",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "KKH Kaufmännische Krankenkasse",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "42481/329G",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0095",
+      "icd10": "J44.99",
+      "description": "Chronic obstructive pulmonary disease",
+      "kind": "Primary diagnosis",
+      "since": "2002-01-24",
+      "treated_by": "Praxis Dr. med. Christine Stey"
+    },
+    {
+      "id": "DIA-0096",
+      "icd10": "E11.90",
+      "description": "Type 2 diabetes mellitus without complications",
+      "kind": "Secondary diagnosis",
+      "since": "2017-10-24",
+      "treated_by": "Praxis Dr. med. Urban Eimer"
+    },
+    {
+      "id": "DIA-0097",
+      "icd10": "M17.1",
+      "description": "Primary bilateral gonarthrosis",
+      "kind": "Secondary diagnosis",
+      "since": "2017-08-13",
+      "treated_by": "Praxis Dr. med. Jasmin Preiß"
+    },
+    {
+      "id": "DIA-0098",
+      "icd10": "E78.0",
+      "description": "Pure hypercholesterolaemia",
+      "kind": "Secondary diagnosis",
+      "since": "2012-05-11",
+      "treated_by": "Praxis Dr. med. Urban Eimer"
+    },
+    {
+      "id": "DIA-0099",
+      "icd10": "I48.9",
+      "description": "Atrial fibrillation, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2014-11-16",
+      "treated_by": "Praxis Dr. med. Christine Stey"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0089",
+      "drug": "Tiotropium (inhaled)",
+      "dose": "18 µg",
+      "schedule": "1-0-0",
+      "indication_icd10": "J44.99",
+      "prescribed_by": "Praxis Dr. med. Christine Stey",
+      "since": "2016-03-23",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0090",
+      "drug": "Metformin",
+      "dose": "1000 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "E11.90",
+      "prescribed_by": "Praxis Dr. med. Urban Eimer",
+      "since": "2026-06-22",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0091",
+      "drug": "Metamizole",
+      "dose": "500 mg",
+      "schedule": "as needed, max. 4x daily",
+      "indication_icd10": "M17.1",
+      "prescribed_by": "Praxis Dr. med. Jasmin Preiß",
+      "since": "2021-01-03",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0092",
+      "drug": "Atorvastatin",
+      "dose": "20 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "E78.0",
+      "prescribed_by": "Praxis Dr. med. Urban Eimer",
+      "since": "2013-07-18",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0093",
+      "drug": "Apixaban",
+      "dose": "5 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "I48.9",
+      "prescribed_by": "Praxis Dr. med. Christine Stey",
+      "since": "2021-03-12",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0094",
+      "drug": "Bisoprolol",
+      "dose": "2.5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I48.9",
+      "prescribed_by": "Praxis Dr. med. Christine Stey",
+      "since": "2017-07-22",
+      "administered_by": "home care service",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0742",
+      "guardianship_id": "BTG-0035",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-01",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0743",
+      "guardianship_id": "BTG-0035",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-17",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0744",
+      "guardianship_id": "BTG-0035",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-04",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0745",
+      "guardianship_id": "BTG-0035",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-15",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0746",
+      "guardianship_id": "BTG-0035",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0747",
+      "guardianship_id": "BTG-0035",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0186",
+      "role": "GP",
+      "name": "Praxis Dr. med. Urban Eimer",
+      "relation": "",
+      "organization_id": "ORG-0065",
+      "phone": "+49 214 6650190",
+      "email": "praxis@praxis-dr-med-urban-eimer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0187",
+      "role": "Specialist (Internal medicine)",
+      "name": "Praxis Dr. med. Christine Stey",
+      "relation": "",
+      "organization_id": "ORG-0081",
+      "phone": "+49 221 1837893",
+      "email": "praxis@praxis-dr-med-christine-stey.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0188",
+      "role": "Specialist (Orthopaedics)",
+      "name": "Praxis Dr. med. Jasmin Preiß",
+      "relation": "",
+      "organization_id": "ORG-0085",
+      "phone": "+49 151 13388090",
+      "email": "praxis@praxis-dr-med-jasmin-preiss.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0189",
+      "role": "Relative",
+      "name": "Ilka Dippel",
+      "relation": "Son",
+      "organization_id": "",
+      "phone": "",
+      "email": "ilka.dippel@example.org",
+      "emergency_contact": true,
+      "notes": "visits weekly"
+    },
+    {
+      "id": "KON-0190",
+      "role": "Home care service",
+      "name": "Häusliche Krankenpflege Hande",
+      "relation": "",
+      "organization_id": "ORG-0093",
+      "phone": "+49 157 32774346",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0191",
+      "role": "Benefits caseworker",
+      "name": "Walfried Meister (Stadt Leverkusen – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0020",
+      "phone": "+49 214 2841438",
+      "email": "w.meister@stadt-leverkusen-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0192",
+      "role": "Landlord",
+      "name": "Rheinblick Immobilien GmbH",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 214 1708802",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0215",
+      "staff_id": "STF-003",
+      "date": "2026-12-29",
+      "time": "12:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Urban Eimer",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0216",
+      "staff_id": "STF-003",
+      "date": "2026-12-09",
+      "time": "13:45",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Christine Stey",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0217",
+      "staff_id": "STF-003",
+      "date": "2026-12-18",
+      "time": "12:15",
+      "type": "Specialist appointment (Orthopaedics)",
+      "location": "Praxis Dr. med. Jasmin Preiß",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0218",
+      "staff_id": "STF-003",
+      "date": "2026-10-26",
+      "time": "14:45",
+      "type": "Specialist appointment (Orthopaedics)",
+      "location": "Praxis Dr. med. Jasmin Preiß",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0219",
+      "staff_id": "STF-003",
+      "date": "2027-02-01",
+      "time": "08:30",
+      "type": "Court hearing on extension of guardianship",
+      "location": "Amtsgericht Leverkusen – Betreuungsgericht",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0220",
+      "staff_id": "STF-003",
+      "date": "2026-09-07",
+      "time": "12:15",
+      "type": "Home visit by guardian",
+      "location": "Zorbachplatz 804, Leverkusen",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0221",
+      "staff_id": "STF-003",
+      "date": "2027-01-29",
+      "time": "12:30",
+      "type": "Home visit by guardian",
+      "location": "Zorbachplatz 804, Leverkusen",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0132",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0035",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0133",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0035",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0134",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0035",
+      "title": "Prepare statement on extension of the guardianship",
+      "category": "Court",
+      "due_date": "2027-01-05",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0135",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0035",
+      "title": "Assets close to protected limit (EUR 10,000) – inform benefits agency?",
+      "category": "Finance",
+      "due_date": "2026-12-16",
+      "priority": "low",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00199",
+      "guardianship_id": "BTG-0035",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-15",
+      "status": "paid",
+      "paid_date": "2025-06-20",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00200",
+      "guardianship_id": "BTG-0035",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-15",
+      "status": "paid",
+      "paid_date": "2025-08-04",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00201",
+      "guardianship_id": "BTG-0035",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-20",
+      "status": "paid",
+      "paid_date": "2025-11-24",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00202",
+      "guardianship_id": "BTG-0035",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-19",
+      "status": "paid",
+      "paid_date": "2026-02-11",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00203",
+      "guardianship_id": "BTG-0035",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-21",
+      "status": "paid",
+      "paid_date": "2026-06-01",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00204",
+      "guardianship_id": "BTG-0035",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-09",
+      "status": "paid",
+      "paid_date": "2026-09-22",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00205",
+      "guardianship_id": "BTG-0035",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-19",
+      "status": "paid",
+      "paid_date": "2026-11-18",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    }
+  ],
+  "activity_summary": {
+    "count": 73,
+    "home_visits": 14
+  }
+}

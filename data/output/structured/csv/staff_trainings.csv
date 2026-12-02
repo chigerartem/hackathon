@@ -1,0 +1,38 @@
+id,staff_id,date,title,provider,cost,hours
+FB-001,STF-001,2025-03-14,Leadership in social organisations,Akademie für soziale Arbeit Köln (fictional),690.0,8
+FB-002,STF-001,2026-07-08,De-escalation in home visits,In-house,160.0,4
+FB-003,STF-001,2025-05-14,Supported decision-making (§ 1821 BGB),Betreuungsgerichtstag e.V. (fictional chapter),210.0,16
+FB-004,STF-002,2025-04-10,New guardianship law – two years on,In-house,240.0,8
+FB-005,STF-002,2026-12-02,Psychiatric crises and placement law,In-house,230.0,16
+FB-006,STF-003,2025-12-23,Psychiatric crises and placement law,LVR Fortbildungszentrum,230.0,4
+FB-007,STF-003,2026-02-20,Supported decision-making (§ 1821 BGB),Betreuungsgerichtstag e.V. (fictional chapter),210.0,8
+FB-008,STF-003,2026-07-24,Debt counselling basics for guardians,Betreuungsgerichtstag e.V. (fictional chapter),180.0,8
+FB-009,STF-004,2025-09-01,Leadership in social organisations,LVR Fortbildungszentrum,690.0,4
+FB-010,STF-004,2026-08-11,Data protection refresher (GDPR),In-house,0.0,4
+FB-011,STF-004,2026-08-31,Online banking security,In-house,0.0,8
+FB-012,STF-005,2026-04-09,Bookkeeping for associations,Akademie für soziale Arbeit Köln (fictional),320.0,16
+FB-013,STF-005,2026-09-23,Social law update 2025 (SGB II/XII),In-house,190.0,6
+FB-014,STF-005,2025-07-30,Supported decision-making (§ 1821 BGB),Akademie für soziale Arbeit Köln (fictional),210.0,8
+FB-015,STF-005,2026-08-07,Online banking security,Akademie für soziale Arbeit Köln (fictional),0.0,16
+FB-016,STF-006,2025-05-01,New guardianship law – two years on,In-house,240.0,16
+FB-017,STF-006,2025-06-12,Debt counselling basics for guardians,In-house,180.0,16
+FB-018,STF-006,2025-07-15,Social law update 2025 (SGB II/XII),In-house,190.0,6
+FB-019,STF-007,2025-11-10,Debt counselling basics for guardians,Betreuungsgerichtstag e.V. (fictional chapter),180.0,4
+FB-020,STF-007,2026-07-29,Supported decision-making (§ 1821 BGB),Betreuungsgerichtstag e.V. (fictional chapter),210.0,6
+FB-021,STF-008,2026-03-11,Data protection refresher (GDPR),Betreuungsgerichtstag e.V. (fictional chapter),0.0,16
+FB-022,STF-008,2025-09-01,De-escalation in home visits,Akademie für soziale Arbeit Köln (fictional),160.0,16
+FB-023,STF-008,2026-07-14,Supported decision-making (§ 1821 BGB),Akademie für soziale Arbeit Köln (fictional),210.0,4
+FB-024,STF-009,2026-09-21,Bookkeeping for associations,Betreuungsgerichtstag e.V. (fictional chapter),320.0,8
+FB-025,STF-009,2026-07-02,New guardianship law – two years on,Betreuungsgerichtstag e.V. (fictional chapter),240.0,16
+FB-026,STF-009,2026-04-10,Online banking security,In-house,0.0,8
+FB-027,STF-009,2026-03-09,Debt counselling basics for guardians,Akademie für soziale Arbeit Köln (fictional),180.0,8
+FB-028,STF-010,2025-10-13,Online banking security,Akademie für soziale Arbeit Köln (fictional),0.0,6
+FB-029,STF-010,2026-09-23,New guardianship law – two years on,Akademie für soziale Arbeit Köln (fictional),240.0,8
+FB-030,STF-011,2026-05-25,Leadership in social organisations,In-house,690.0,16
+FB-031,STF-011,2025-09-01,Supported decision-making (§ 1821 BGB),In-house,210.0,6
+FB-032,STF-012,2025-09-26,De-escalation in home visits,LVR Fortbildungszentrum,160.0,16
+FB-033,STF-012,2025-01-13,Dementia: legal and practical aspects,Akademie für soziale Arbeit Köln (fictional),175.0,16
+FB-034,STF-012,2026-01-27,Leadership in social organisations,Akademie für soziale Arbeit Köln (fictional),690.0,4
+FB-035,STF-012,2025-04-10,Psychiatric crises and placement law,Akademie für soziale Arbeit Köln (fictional),230.0,16
+FB-036,STF-013,2026-06-22,Dementia: legal and practical aspects,Betreuungsgerichtstag e.V. (fictional chapter),175.0,16
+FB-037,STF-013,2025-12-26,New guardianship law – two years on,LVR Fortbildungszentrum,240.0,8

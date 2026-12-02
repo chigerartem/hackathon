@@ -1,0 +1,538 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0224",
+    "salutation": "Mr",
+    "first_name": "Hans-Joachim",
+    "last_name": "Sölzer",
+    "birth_name": "",
+    "birth_date": "1953-02-02",
+    "place_of_birth": "Leverkusen",
+    "age": 73,
+    "gender": "male",
+    "marital_status": "married",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Protestant",
+    "street": "Rudolphstr. 50-72",
+    "postcode": "53141",
+    "city": "Bonn",
+    "registered_since": "1999-10-28",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 228 2891330",
+    "health_insurance": "AOK Rheinland/Hamburg",
+    "insurance_number": "H555378328",
+    "pension_insurance_number": "78 020253 S 247",
+    "tax_id": "60 214 438 258",
+    "id_card_number": "L74974503",
+    "id_card_valid_until": "2029-12-01",
+    "pflegegrad": 2,
+    "gdb": 100,
+    "merkzeichen": [
+      "G"
+    ],
+    "aids": [
+      "Rollator",
+      "Glasses"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Easy to reach by phone but forgets agreements – confirm in writing.",
+    "wishes": "Wants to stay in her/his own flat as long as possible.",
+    "profile": "senior_frail",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0224",
+    "ward_id": "BTR-0224",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 679/26",
+    "judge": "Rolf-Dieter Heuser",
+    "rechtspfleger": "Sigrid Rosenow",
+    "start_date": "2026-08-05",
+    "last_decision": "2026-08-05",
+    "review_due": "2033-08-05",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Health care (Gesundheitssorge)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "W",
+      "G",
+      "P"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-008",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0265",
+        "guardianship_id": "BTG-0224",
+        "staff_id": "STF-008",
+        "from": "2026-08-05",
+        "to": "",
+        "court_decision": "2026-08-05"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0356",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE22534382881093697165",
+      "holder": "Hans-Joachim Sölzer",
+      "opened": "2007-10-06",
+      "opening_balance": 1343.1,
+      "opening_balance_date": "2026-08-05",
+      "balance": 2810.27,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0357",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE56604858546434325108",
+      "holder": "Hans-Joachim Sölzer",
+      "opened": "2003-10-23",
+      "opening_balance": 757.83,
+      "opening_balance_date": "2026-08-05",
+      "balance": 757.83,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0474",
+      "type": "Current account",
+      "description": "Volksbank Köln Bonn eG, DE22534382881093697165",
+      "value_at_start": 1343.1,
+      "value_current": 2810.27,
+      "valuation_date_start": "2026-08-05",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0356"
+    },
+    {
+      "id": "VRM-0475",
+      "type": "Savings book (Sparbuch)",
+      "description": "Volksbank Köln Bonn eG, DE56604858546434325108",
+      "value_at_start": 757.83,
+      "value_current": 757.83,
+      "valuation_date_start": "2026-08-05",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0357"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1180",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 871.88,
+      "approved_from": "2024-12-01",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "32649/746E",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-1181",
+      "type": "Survivor's pension (Witwen-/Witwerrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 796.7,
+      "approved_from": "2007-07-15",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "38343/160H",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-1182",
+      "type": "Care level 2 (Pflegegrad 2)",
+      "provider": "AOK Rheinland/Hamburg – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2023-08-18",
+      "approved_until": "",
+      "status": "application for higher care level pending",
+      "file_number": "75608/619H",
+      "notes": "care in kind via home care service"
+    },
+    {
+      "id": "LST-1183",
+      "type": "Severe disability pass, degree of disability 100, marks G",
+      "provider": "Stadt Bonn – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2017-09-11",
+      "approved_until": "2028-03-07",
+      "status": "valid",
+      "file_number": "63575/595H",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0696",
+      "icd10": "H91.9",
+      "description": "Hearing loss, unspecified",
+      "kind": "Primary diagnosis",
+      "since": "2006-12-22",
+      "treated_by": "Praxis Dr. med. Agatha Kuhl"
+    },
+    {
+      "id": "DIA-0697",
+      "icd10": "J44.99",
+      "description": "Chronic obstructive pulmonary disease",
+      "kind": "Secondary diagnosis",
+      "since": "2018-03-30",
+      "treated_by": "Praxis Dr. med. Nick Reichmann"
+    },
+    {
+      "id": "DIA-0698",
+      "icd10": "E11.90",
+      "description": "Type 2 diabetes mellitus without complications",
+      "kind": "Secondary diagnosis",
+      "since": "2020-01-18",
+      "treated_by": "Praxis Dr. med. Agatha Kuhl"
+    },
+    {
+      "id": "DIA-0699",
+      "icd10": "I48.9",
+      "description": "Atrial fibrillation, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2004-07-05",
+      "treated_by": "Praxis Dr. med. Nick Reichmann"
+    },
+    {
+      "id": "DIA-0700",
+      "icd10": "F06.7",
+      "description": "Mild cognitive disorder",
+      "kind": "Secondary diagnosis",
+      "since": "2023-09-13",
+      "treated_by": "Praxis Dr. med. Johan Kramer"
+    },
+    {
+      "id": "DIA-0701",
+      "icd10": "F33.2",
+      "description": "Recurrent depressive disorder, current episode severe",
+      "kind": "Secondary diagnosis",
+      "since": "2007-03-18",
+      "treated_by": "Praxis Dr. med. Reiner Kallert"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0668",
+      "drug": "Tiotropium (inhaled)",
+      "dose": "18 µg",
+      "schedule": "1-0-0",
+      "indication_icd10": "J44.99",
+      "prescribed_by": "Praxis Dr. med. Nick Reichmann",
+      "since": "2024-03-01",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0669",
+      "drug": "Metformin",
+      "dose": "1000 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "E11.90",
+      "prescribed_by": "Praxis Dr. med. Agatha Kuhl",
+      "since": "2026-04-24",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0670",
+      "drug": "Apixaban",
+      "dose": "5 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "I48.9",
+      "prescribed_by": "Praxis Dr. med. Nick Reichmann",
+      "since": "2015-05-10",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0671",
+      "drug": "Bisoprolol",
+      "dose": "2.5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I48.9",
+      "prescribed_by": "Praxis Dr. med. Nick Reichmann",
+      "since": "2021-12-30",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0672",
+      "drug": "Sertraline",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "F33.2",
+      "prescribed_by": "Praxis Dr. med. Reiner Kallert",
+      "since": "2026-08-28",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0673",
+      "drug": "Mirtazapine",
+      "dose": "15 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F33.2",
+      "prescribed_by": "Praxis Dr. med. Reiner Kallert",
+      "since": "2023-07-06",
+      "administered_by": "home care service",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1818",
+      "guardianship_id": "BTG-0224",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2026-08-05",
+      "period_to": "2026-08-05",
+      "due_date": "2026-11-03",
+      "submitted": "2026-11-06",
+      "status": "submitted",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1819",
+      "guardianship_id": "BTG-0224",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2026-08-05",
+      "period_to": "2026-08-05",
+      "due_date": "2026-11-03",
+      "submitted": "2026-11-18",
+      "status": "submitted",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1820",
+      "guardianship_id": "BTG-0224",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-08-05",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1821",
+      "guardianship_id": "BTG-0224",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-08-05",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1341",
+      "role": "GP",
+      "name": "Praxis Dr. med. Agatha Kuhl",
+      "relation": "",
+      "organization_id": "ORG-0063",
+      "phone": "+49 152 32726318",
+      "email": "praxis@praxis-dr-med-agatha-kuhl.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1342",
+      "role": "Specialist (Internal medicine)",
+      "name": "Praxis Dr. med. Nick Reichmann",
+      "relation": "",
+      "organization_id": "ORG-0083",
+      "phone": "+49 228 3633779",
+      "email": "praxis@praxis-dr-med-nick-reichmann.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1343",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Johan Kramer",
+      "relation": "",
+      "organization_id": "ORG-0075",
+      "phone": "+49 228 2295773",
+      "email": "praxis@praxis-dr-med-johan-kramer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1344",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Reiner Kallert",
+      "relation": "",
+      "organization_id": "ORG-0073",
+      "phone": "+49 228 9892396",
+      "email": "praxis@praxis-dr-med-reiner-kallert.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1345",
+      "role": "Relative",
+      "name": "Ehrentraud Sölzer",
+      "relation": "Niece",
+      "organization_id": "",
+      "phone": "+49 228 6796773",
+      "email": "",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-1346",
+      "role": "Home care service",
+      "name": "Ambulanter Pflegedienst Schenk",
+      "relation": "",
+      "organization_id": "ORG-0088",
+      "phone": "+49 228 9510455",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1347",
+      "role": "Landlord",
+      "name": "Rheinische Wohnungsbau eG",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 228 8181734",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1420",
+      "staff_id": "STF-008",
+      "date": "2027-01-28",
+      "time": "11:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Agatha Kuhl",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1421",
+      "staff_id": "STF-008",
+      "date": "2026-12-22",
+      "time": "13:15",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Nick Reichmann",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1422",
+      "staff_id": "STF-008",
+      "date": "2026-09-22",
+      "time": "12:30",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Johan Kramer",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1423",
+      "staff_id": "STF-008",
+      "date": "2026-11-09",
+      "time": "10:45",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Reiner Kallert",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1424",
+      "staff_id": "STF-008",
+      "date": "2026-12-14",
+      "time": "12:15",
+      "type": "Care level assessment by Medizinischer Dienst",
+      "location": "Rudolphstr. 50-72, Bonn",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1425",
+      "staff_id": "STF-008",
+      "date": "2027-01-15",
+      "time": "13:00",
+      "type": "Home visit by guardian",
+      "location": "Rudolphstr. 50-72, Bonn",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0825",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0224",
+      "title": "Cancel mobile phone contract",
+      "category": "Other",
+      "due_date": "2026-12-05",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01394",
+      "guardianship_id": "BTG-0224",
+      "period_from": "2026-08-05",
+      "period_to": "2026-09-30",
+      "months": 1.87,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 995.35,
+      "submitted": "2026-10-16",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-008"
+    }
+  ],
+  "activity_summary": {
+    "count": 14,
+    "home_visits": 1
+  }
+}

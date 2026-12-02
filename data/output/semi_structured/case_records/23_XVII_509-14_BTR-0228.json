@@ -1,0 +1,392 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0228",
+    "salutation": "Ms",
+    "first_name": "Priska",
+    "last_name": "Pruschke",
+    "birth_name": "",
+    "birth_date": "1983-04-11",
+    "place_of_birth": "Einbeck",
+    "age": 43,
+    "gender": "female",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "none",
+    "street": "Viola-Steuer-Weg 4",
+    "postcode": "53159",
+    "city": "Bonn",
+    "registered_since": "2013-01-18",
+    "residence_type": "Supported housing (besondere Wohnform, Eingliederungshilfe)",
+    "facility_id": "ORG-0111",
+    "phone": "+49 228 4564738",
+    "health_insurance": "DAK-Gesundheit",
+    "insurance_number": "C494325479",
+    "pension_insurance_number": "15 110483 P 357",
+    "tax_id": "84 150 523 960",
+    "id_card_number": "L34419958",
+    "id_card_valid_until": "2033-07-02",
+    "pflegegrad": 0,
+    "gdb": 90,
+    "merkzeichen": [
+      "G",
+      "B"
+    ],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Communicates mostly non-verbally; involve the key worker.",
+    "wishes": "Wants to move in with partner.",
+    "profile": "intellectual_disability",
+    "date_of_death": "2025-03-30"
+  },
+  "guardianship": {
+    "id": "BTG-0228",
+    "ward_id": "BTR-0228",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 509/14",
+    "judge": "Magdalene Jopich",
+    "rechtspfleger": "Celal Hahn",
+    "start_date": "2014-04-21",
+    "last_decision": "2021-02-23",
+    "review_due": "2028-02-23",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Dealings with care facilities (Heim- und Wohnvertragsangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B",
+      "A",
+      "H"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-008",
+    "status": "closed",
+    "end_date": "2025-03-30",
+    "end_reason": "Death of the ward",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0269",
+        "guardianship_id": "BTG-0228",
+        "staff_id": "STF-008",
+        "from": "2014-04-21",
+        "to": "2025-03-30",
+        "court_decision": "2014-04-21"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0364",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE24752776546317876661",
+      "holder": "Priska Pruschke",
+      "opened": "2023-11-19",
+      "opening_balance": 626.18,
+      "opening_balance_date": "2025-01-01",
+      "balance": 627.68,
+      "balance_date": "2025-03-30",
+      "online_banking_by_guardian": true,
+      "closed": "2025-03-30"
+    },
+    {
+      "id": "KTO-0365",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE78802548266458453276",
+      "holder": "Priska Pruschke",
+      "opened": "2013-06-28",
+      "opening_balance": 5376.98,
+      "opening_balance_date": "2025-01-01",
+      "balance": 5376.98,
+      "balance_date": "2025-03-30",
+      "online_banking_by_guardian": true,
+      "closed": "2025-03-30"
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0482",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE24752776546317876661",
+      "value_at_start": 626.18,
+      "value_current": 627.68,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2025-03-30",
+      "account_id": "KTO-0364"
+    },
+    {
+      "id": "VRM-0483",
+      "type": "Savings book (Sparbuch)",
+      "description": "Sparkasse KölnBonn, DE78802548266458453276",
+      "value_at_start": 5376.98,
+      "value_current": 5376.98,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2025-03-30",
+      "account_id": "KTO-0365"
+    },
+    {
+      "id": "VRM-0484",
+      "type": "Life insurance",
+      "description": "Endowment policy, surrender value",
+      "value_at_start": 15060.19,
+      "value_current": 15361.39,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2025-03-30",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1199",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Bonn – Amt für Soziales",
+      "amount_monthly": 960.67,
+      "approved_from": "2024-08-01",
+      "approved_until": "2025-07-31",
+      "status": "expired",
+      "file_number": "90484/268H",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1200",
+      "type": "Integration assistance – support services (Eingliederungshilfe, SGB IX)",
+      "provider": "Landschaftsverband Rheinland (LVR)",
+      "amount_monthly": null,
+      "approved_from": "2026-02-01",
+      "approved_until": "2028-01-31",
+      "status": "approved",
+      "file_number": "85168/247G",
+      "notes": "paid directly to the service provider"
+    },
+    {
+      "id": "LST-1201",
+      "type": "Severe disability pass, degree of disability 90, marks G B",
+      "provider": "Stadt Bonn – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2025-08-05",
+      "approved_until": "2028-05-09",
+      "status": "valid",
+      "file_number": "30488/554H",
+      "notes": ""
+    },
+    {
+      "id": "LST-1202",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "DAK-Gesundheit",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "44140/492G",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "debts": [
+    {
+      "id": "SCH-0123",
+      "creditor": "Rhein-Ruhr Inkasso GmbH",
+      "kind": "Debt collection",
+      "original_amount": 3613.38,
+      "open_amount": 4157.03,
+      "monthly_rate": 0.0,
+      "status": "With debt collector",
+      "since": "2024-10-03",
+      "file_reference": "Cust. no. 8356220"
+    },
+    {
+      "id": "SCH-0124",
+      "creditor": "Credita Forderungsmanagement GmbH",
+      "kind": "Debt collection",
+      "original_amount": 2091.26,
+      "open_amount": 2239.05,
+      "monthly_rate": 0.0,
+      "status": "Enforceable title",
+      "since": "2024-11-02",
+      "file_reference": "Ref. 8730621"
+    },
+    {
+      "id": "SCH-0125",
+      "creditor": "Wohnungsgenossenschaft Am Dom eG",
+      "kind": "Rent arrears",
+      "original_amount": 1354.25,
+      "open_amount": 1644.34,
+      "monthly_rate": 0.0,
+      "status": "Referred to debt counselling",
+      "since": "2020-12-07",
+      "file_reference": "Ref. 602159"
+    },
+    {
+      "id": "SCH-0126",
+      "creditor": "Versandhaus Weststern GmbH",
+      "kind": "Mail-order purchase",
+      "original_amount": 2406.25,
+      "open_amount": 3198.14,
+      "monthly_rate": 0.0,
+      "status": "Referred to debt counselling",
+      "since": "2021-10-17",
+      "file_reference": "Ref. 5268550"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0706",
+      "icd10": "F71.0",
+      "description": "Moderate intellectual disability",
+      "kind": "Primary diagnosis",
+      "since": "1989-04-11",
+      "treated_by": "Praxis Dr. med. Senta Kreusel"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1838",
+      "guardianship_id": "BTG-0228",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-04-01",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1839",
+      "guardianship_id": "BTG-0228",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-05-14",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1840",
+      "guardianship_id": "BTG-0228",
+      "type": "Final report (Schlussbericht, § 1872 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-30",
+      "due_date": "2025-05-11",
+      "submitted": "2025-06-04",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1841",
+      "guardianship_id": "BTG-0228",
+      "type": "Final accounts (Schlussrechnung, § 1872 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-30",
+      "due_date": "2025-05-11",
+      "submitted": "2025-05-20",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1368",
+      "role": "GP",
+      "name": "Praxis Dr. med. Agatha Kuhl",
+      "relation": "",
+      "organization_id": "ORG-0063",
+      "phone": "+49 152 32726318",
+      "email": "praxis@praxis-dr-med-agatha-kuhl.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1369",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Senta Kreusel",
+      "relation": "",
+      "organization_id": "ORG-0074",
+      "phone": "+49 160 90889098",
+      "email": "praxis@praxis-dr-med-senta-kreusel.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1370",
+      "role": "Relative",
+      "name": "Hans-Josef Pruschke",
+      "relation": "Brother",
+      "organization_id": "",
+      "phone": "+49 162 5242441",
+      "email": "",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-1371",
+      "role": "Relative",
+      "name": "Tassilo Gute",
+      "relation": "Brother",
+      "organization_id": "",
+      "phone": "+49 228 1748374",
+      "email": "tassilo.gute@example.org",
+      "emergency_contact": false,
+      "notes": "lives abroad"
+    },
+    {
+      "id": "KON-1372",
+      "role": "Facility / key worker",
+      "name": "Mathilde Bohlander (Wohnverbund Rheinblick)",
+      "relation": "",
+      "organization_id": "ORG-0111",
+      "phone": "+49 228 3019694",
+      "email": "kontakt@wohnverbund-rheinblick.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1373",
+      "role": "Benefits caseworker",
+      "name": "Jacob Beckmann (Stadt Bonn – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0011",
+      "phone": "+49 228 4537923",
+      "email": "j.beckmann@stadt-bonn-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01411",
+      "guardianship_id": "BTG-0228",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-30",
+      "months": 2.97,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 563.87,
+      "submitted": "2025-04-23",
+      "status": "paid",
+      "paid_date": "2025-06-02",
+      "amount_paid": 563.87,
+      "guardian_id": "STF-008"
+    }
+  ],
+  "activity_summary": {
+    "count": 8,
+    "home_visits": 3
+  }
+}

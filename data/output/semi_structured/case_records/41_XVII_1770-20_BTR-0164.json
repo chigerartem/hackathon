@@ -1,0 +1,724 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0164",
+    "salutation": "Mr",
+    "first_name": "Ron",
+    "last_name": "Dobes",
+    "birth_name": "",
+    "birth_date": "1966-02-24",
+    "place_of_birth": "Peine",
+    "age": 60,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "none",
+    "street": "Luis-Koch-Ring 362",
+    "postcode": "50790",
+    "city": "Köln",
+    "registered_since": "2019-11-17",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 221 2762610",
+    "health_insurance": "IKK classic",
+    "insurance_number": "M429839999",
+    "pension_insurance_number": "62 240266 D 500",
+    "tax_id": "29 879 739 693",
+    "id_card_number": "LN9094747",
+    "id_card_valid_until": "2032-06-20",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Best reached in the morning; postpone conversations when under the influence.",
+    "wishes": "Wants to sort out the debts.",
+    "profile": "addiction",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0164",
+    "ward_id": "BTR-0164",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 1770/20",
+    "judge": "Ansgar Davids",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2020-04-20",
+    "last_decision": "2020-04-20",
+    "review_due": "2027-04-20",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)",
+      "Decisions on placement and measures depriving liberty (Unterbringung, § 1831 BGB)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "G",
+      "A",
+      "W",
+      "P",
+      "U"
+    ],
+    "consent_reservation": "Consent reservation for asset management (Einwilligungsvorbehalt, § 1825 BGB)",
+    "current_guardian_id": "STF-007",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0184",
+        "guardianship_id": "BTG-0164",
+        "staff_id": "STF-006",
+        "from": "2020-04-20",
+        "to": "2025-10-13",
+        "court_decision": "2020-04-20"
+      },
+      {
+        "id": "ZUW-0185",
+        "guardianship_id": "BTG-0164",
+        "staff_id": "STF-007",
+        "from": "2025-10-14",
+        "to": "",
+        "court_decision": "2025-10-09"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0250",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE06838405978544319791",
+      "holder": "Ron Dobes",
+      "opened": "2014-02-13",
+      "opening_balance": 1579.39,
+      "opening_balance_date": "2025-01-01",
+      "balance": 2728.93,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0327",
+      "type": "Current account",
+      "description": "Kreissparkasse Köln, DE06838405978544319791",
+      "value_at_start": 1579.39,
+      "value_current": 2728.93,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0250"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0833",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 1272.17,
+      "approved_from": "2025-01-01",
+      "approved_until": "2025-12-31",
+      "status": "expired – renewed",
+      "file_number": "22199/648G",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0834",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 1272.17,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "renewal due",
+      "file_number": "22540/404F",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0835",
+      "type": "Broadcasting fee exemption (Rundfunkbeitragsbefreiung)",
+      "provider": "ARD ZDF Deutschlandradio Beitragsservice",
+      "amount_monthly": null,
+      "approved_from": "2026-12-01",
+      "approved_until": "2027-11-30",
+      "status": "approved",
+      "file_number": "60545/895H",
+      "notes": ""
+    },
+    {
+      "id": "LST-0836",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "IKK classic",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "26905/980G",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "debts": [
+    {
+      "id": "SCH-0098",
+      "creditor": "FitPoint Studios GmbH",
+      "kind": "Gym membership",
+      "original_amount": 3348.78,
+      "open_amount": 4275.72,
+      "monthly_rate": 0.0,
+      "status": "With debt collector",
+      "since": "2021-01-14",
+      "file_reference": "File 9126630"
+    },
+    {
+      "id": "SCH-0099",
+      "creditor": "IKK classic",
+      "kind": "Health insurance contribution arrears",
+      "original_amount": 1379.47,
+      "open_amount": 1435.75,
+      "monthly_rate": 0.0,
+      "status": "Referred to debt counselling",
+      "since": "2021-05-25",
+      "file_reference": "Ref. 3067831"
+    },
+    {
+      "id": "SCH-0100",
+      "creditor": "Stadt Köln – Bußgeldstelle",
+      "kind": "Fine",
+      "original_amount": 1528.99,
+      "open_amount": 1862.82,
+      "monthly_rate": 0.0,
+      "status": "Referred to debt counselling",
+      "since": "2022-12-13",
+      "file_reference": "Cust. no. 8393924"
+    },
+    {
+      "id": "SCH-0101",
+      "creditor": "Stadt Köln – Bußgeldstelle",
+      "kind": "Fine",
+      "original_amount": 3708.53,
+      "open_amount": 2985.22,
+      "monthly_rate": 25.0,
+      "status": "Instalment plan",
+      "since": "2024-03-14",
+      "file_reference": "File 392511"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0497",
+      "icd10": "F10.2",
+      "description": "Alcohol dependence syndrome",
+      "kind": "Primary diagnosis",
+      "since": "2011-03-25",
+      "treated_by": "Praxis Dr. med. Herwig Kraus"
+    },
+    {
+      "id": "DIA-0498",
+      "icd10": "K70.3",
+      "description": "Alcoholic cirrhosis of the liver",
+      "kind": "Secondary diagnosis",
+      "since": "2004-06-02",
+      "treated_by": "Praxis Dr. med. Christine Stey"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0451",
+      "drug": "Thiamine (vitamin B1)",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "F10.2",
+      "prescribed_by": "Praxis Dr. med. Herwig Kraus",
+      "since": "2019-03-10",
+      "administered_by": "relatives",
+      "notes": ""
+    },
+    {
+      "id": "MED-0452",
+      "drug": "Spironolactone",
+      "dose": "50 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "K70.3",
+      "prescribed_by": "Praxis Dr. med. Christine Stey",
+      "since": "2023-06-25",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0453",
+      "drug": "Lactulose",
+      "dose": "10 ml",
+      "schedule": "1-0-1",
+      "indication_icd10": "K70.3",
+      "prescribed_by": "Praxis Dr. med. Christine Stey",
+      "since": "2006-10-02",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0074",
+      "clinic_id": "ORG-0118",
+      "clinic": "Fachklinik für Psychiatrie und Psychotherapie Am Waldrand",
+      "department": "Addiction medicine",
+      "admission": "2025-06-06",
+      "discharge": "2025-06-23",
+      "reason": "Qualified alcohol withdrawal treatment",
+      "legal_basis": "§ 1831 Abs. 1 BGB (placement by guardian, court-approved)"
+    }
+  ],
+  "court_approvals": [
+    {
+      "id": "GEN-0031",
+      "guardianship_id": "BTG-0164",
+      "type": "Approval of placement depriving liberty (§ 1831 Abs. 1 BGB)",
+      "decided": "2025-06-08",
+      "valid_until": "2025-07-20",
+      "status": "expired",
+      "related_record": "KH-0074"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1472",
+      "guardianship_id": "BTG-0164",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-23",
+      "status": "approved",
+      "prepared_by": "STF-006"
+    },
+    {
+      "id": "BER-1473",
+      "guardianship_id": "BTG-0164",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-01",
+      "status": "approved",
+      "prepared_by": "STF-006"
+    },
+    {
+      "id": "BER-1474",
+      "guardianship_id": "BTG-0164",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-12",
+      "status": "approved",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1475",
+      "guardianship_id": "BTG-0164",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-05",
+      "status": "approved",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1476",
+      "guardianship_id": "BTG-0164",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1477",
+      "guardianship_id": "BTG-0164",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0968",
+      "role": "GP",
+      "name": "Praxis Dr. med. Marjan Rogge",
+      "relation": "",
+      "organization_id": "ORG-0066",
+      "phone": "+49 162 57775103",
+      "email": "praxis@praxis-dr-med-marjan-rogge.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0969",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Herwig Kraus",
+      "relation": "",
+      "organization_id": "ORG-0069",
+      "phone": "+49 221 9010817",
+      "email": "praxis@praxis-dr-med-herwig-kraus.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0970",
+      "role": "Specialist (Internal medicine)",
+      "name": "Praxis Dr. med. Christine Stey",
+      "relation": "",
+      "organization_id": "ORG-0081",
+      "phone": "+49 221 1837893",
+      "email": "praxis@praxis-dr-med-christine-stey.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0971",
+      "role": "Benefits caseworker",
+      "name": "Alban Schmidt (Jobcenter Köln)",
+      "relation": "",
+      "organization_id": "ORG-0001",
+      "phone": "+49 221 1819583",
+      "email": "a.schmidt@jobcenter-koln.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0972",
+      "role": "Social psychiatric service",
+      "name": "Gabi Gehringer (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0973",
+      "role": "Landlord",
+      "name": "Siedlungsbau Nord eG",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 162 34901699",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1029",
+      "staff_id": "STF-007",
+      "date": "2026-09-14",
+      "time": "11:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Marjan Rogge",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1030",
+      "staff_id": "STF-007",
+      "date": "2026-12-11",
+      "time": "10:15",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Herwig Kraus",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1031",
+      "staff_id": "STF-007",
+      "date": "2026-11-16",
+      "time": "11:15",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Herwig Kraus",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1032",
+      "staff_id": "STF-007",
+      "date": "2026-09-16",
+      "time": "09:45",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Christine Stey",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1033",
+      "staff_id": "STF-007",
+      "date": "2026-09-07",
+      "time": "13:15",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Christine Stey",
+      "guardian_attends": false,
+      "status": "cancelled",
+      "notes": ""
+    },
+    {
+      "id": "TER-1034",
+      "staff_id": "STF-007",
+      "date": "2027-02-01",
+      "time": "08:45",
+      "type": "Court hearing on extension of guardianship",
+      "location": "Amtsgericht Köln – Betreuungsgericht",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1035",
+      "staff_id": "STF-007",
+      "date": "2026-10-22",
+      "time": "11:00",
+      "type": "Jobcenter appointment",
+      "location": "Jobcenter Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1036",
+      "staff_id": "STF-007",
+      "date": "2027-02-12",
+      "time": "15:45",
+      "type": "Home visit by guardian",
+      "location": "Luis-Koch-Ring 362, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1037",
+      "staff_id": "STF-007",
+      "date": "2026-12-09",
+      "time": "16:30",
+      "type": "Home visit by guardian",
+      "location": "Luis-Koch-Ring 362, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0615",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0164",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0616",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0164",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0617",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0164",
+      "title": "Prepare statement on extension of the guardianship",
+      "category": "Court",
+      "due_date": "2027-02-19",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0618",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0164",
+      "title": "Apply for renewal: Citizen's income",
+      "category": "Benefits",
+      "due_date": "2026-12-01",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0619",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0164",
+      "title": "Check claim of FitPoint Studios GmbH (EUR 4,275.72)",
+      "category": "Debts",
+      "due_date": "2026-12-06",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0620",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0164",
+      "title": "Organise transport for specialist appointment",
+      "category": "Other",
+      "due_date": "2026-11-08",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0621",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0164",
+      "title": "Plan home visit",
+      "category": "Other",
+      "due_date": "2026-12-30",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00996",
+      "guardianship_id": "BTG-0164",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-17",
+      "status": "paid",
+      "paid_date": "2025-05-26",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-00997",
+      "guardianship_id": "BTG-0164",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-17",
+      "status": "paid",
+      "paid_date": "2025-08-11",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-00998",
+      "guardianship_id": "BTG-0164",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-13",
+      "status": "paid",
+      "paid_date": "2025-12-18",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-00999",
+      "guardianship_id": "BTG-0164",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-12",
+      "status": "paid",
+      "paid_date": "2026-03-02",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-01000",
+      "guardianship_id": "BTG-0164",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-09",
+      "status": "paid",
+      "paid_date": "2026-06-23",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-01001",
+      "guardianship_id": "BTG-0164",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-10",
+      "status": "paid",
+      "paid_date": "2026-09-11",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-01002",
+      "guardianship_id": "BTG-0164",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-21",
+      "status": "paid",
+      "paid_date": "2026-11-16",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-007"
+    }
+  ],
+  "activity_summary": {
+    "count": 82,
+    "home_visits": 26
+  }
+}

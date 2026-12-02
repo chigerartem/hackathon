@@ -1,0 +1,562 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0254",
+    "salutation": "Mr",
+    "first_name": "Cornelius",
+    "last_name": "Haering",
+    "birth_name": "",
+    "birth_date": "1967-11-11",
+    "place_of_birth": "Aachen",
+    "age": 59,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Kurt-Linke-Allee 58",
+    "postcode": "51074",
+    "city": "Köln",
+    "registered_since": "1998-01-14",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "AOK Rheinland/Hamburg",
+    "insurance_number": "H564296919",
+    "pension_insurance_number": "56 111167 H 241",
+    "tax_id": "29 345 435 303",
+    "id_card_number": "LC4288287",
+    "id_card_valid_until": "2033-12-16",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Best reached in the morning; postpone conversations when under the influence.",
+    "wishes": "Wishes contact with the daughter.",
+    "profile": "addiction",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0254",
+    "ward_id": "BTR-0254",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 1594/16",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Alwine Schleich",
+    "start_date": "2016-04-24",
+    "last_decision": "2023-04-16",
+    "review_due": "2030-04-16",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "G",
+      "A",
+      "W",
+      "P"
+    ],
+    "consent_reservation": "Consent reservation for asset management (Einwilligungsvorbehalt, § 1825 BGB)",
+    "current_guardian_id": "STF-009",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0295",
+        "guardianship_id": "BTG-0254",
+        "staff_id": "STF-009",
+        "from": "2016-04-24",
+        "to": "",
+        "court_decision": "2016-04-24"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0408",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE54508744269319837828",
+      "holder": "Cornelius Haering",
+      "opened": "2007-04-23",
+      "opening_balance": 647.88,
+      "opening_balance_date": "2025-01-01",
+      "balance": 1688.37,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0550",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE54508744269319837828",
+      "value_at_start": 647.88,
+      "value_current": 1688.37,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0408"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1340",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 1050.1,
+      "approved_from": "2025-01-01",
+      "approved_until": "2025-12-31",
+      "status": "expired – renewed",
+      "file_number": "90668/817H",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1341",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 1050.1,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "renewal applied for",
+      "file_number": "89309/365H",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1342",
+      "type": "Broadcasting fee exemption (Rundfunkbeitragsbefreiung)",
+      "provider": "ARD ZDF Deutschlandradio Beitragsservice",
+      "amount_monthly": null,
+      "approved_from": "2026-04-01",
+      "approved_until": "2027-03-31",
+      "status": "approved",
+      "file_number": "68161/227D",
+      "notes": ""
+    },
+    {
+      "id": "LST-1343",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "AOK Rheinland/Hamburg",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "23256/224C",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "debts": [
+    {
+      "id": "SCH-0140",
+      "creditor": "Stadtwerke Köln",
+      "kind": "Energy arrears",
+      "original_amount": 1115.25,
+      "open_amount": 1053.13,
+      "monthly_rate": 30.0,
+      "status": "Instalment plan",
+      "since": "2024-02-26",
+      "file_reference": "File 625308"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0785",
+      "icd10": "F10.2",
+      "description": "Alcohol dependence syndrome",
+      "kind": "Primary diagnosis",
+      "since": "2008-06-03",
+      "treated_by": "Praxis Dr. med. Jutta Wähner"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0745",
+      "drug": "Thiamine (vitamin B1)",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "F10.2",
+      "prescribed_by": "Praxis Dr. med. Jutta Wähner",
+      "since": "2008-10-26",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1988",
+      "guardianship_id": "BTG-0254",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-14",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1989",
+      "guardianship_id": "BTG-0254",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-03",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1990",
+      "guardianship_id": "BTG-0254",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-14",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1991",
+      "guardianship_id": "BTG-0254",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-24",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1992",
+      "guardianship_id": "BTG-0254",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1993",
+      "guardianship_id": "BTG-0254",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1512",
+      "role": "GP",
+      "name": "Praxis Dr. med. Dina Lübs",
+      "relation": "",
+      "organization_id": "ORG-0054",
+      "phone": "+49 221 9146844",
+      "email": "praxis@praxis-dr-med-dina-lubs.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1513",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Jutta Wähner",
+      "relation": "",
+      "organization_id": "ORG-0072",
+      "phone": "+49 160 78701200",
+      "email": "praxis@praxis-dr-med-jutta-wahner.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1514",
+      "role": "Relative",
+      "name": "Marjan Haering",
+      "relation": "Mother",
+      "organization_id": "",
+      "phone": "",
+      "email": "",
+      "emergency_contact": true,
+      "notes": "visits weekly"
+    },
+    {
+      "id": "KON-1515",
+      "role": "Benefits caseworker",
+      "name": "Roswitha Döhn (Jobcenter Köln)",
+      "relation": "",
+      "organization_id": "ORG-0001",
+      "phone": "+49 221 1819583",
+      "email": "r.döhn@jobcenter-koln.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1516",
+      "role": "Social psychiatric service",
+      "name": "Angelika Tschentscher (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1517",
+      "role": "Landlord",
+      "name": "Rheinische Wohnungsbau eG",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 221 5134595",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1614",
+      "staff_id": "STF-009",
+      "date": "2027-03-01",
+      "time": "14:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Dina Lübs",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1615",
+      "staff_id": "STF-009",
+      "date": "2027-02-15",
+      "time": "12:30",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Jutta Wähner",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1616",
+      "staff_id": "STF-009",
+      "date": "2026-09-15",
+      "time": "16:30",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Jutta Wähner",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1617",
+      "staff_id": "STF-009",
+      "date": "2027-01-05",
+      "time": "13:15",
+      "type": "Jobcenter appointment",
+      "location": "Jobcenter Köln",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1618",
+      "staff_id": "STF-009",
+      "date": "2027-02-26",
+      "time": "16:15",
+      "type": "Home visit by guardian",
+      "location": "Kurt-Linke-Allee 58, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1619",
+      "staff_id": "STF-009",
+      "date": "2026-10-13",
+      "time": "14:00",
+      "type": "Home visit by guardian",
+      "location": "Kurt-Linke-Allee 58, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0898",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0254",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0899",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0254",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0900",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0254",
+      "title": "Cancel mobile phone contract",
+      "category": "Other",
+      "due_date": "2026-12-26",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0901",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0254",
+      "title": "Cancel mobile phone contract",
+      "category": "Other",
+      "due_date": "2026-11-22",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01572",
+      "guardianship_id": "BTG-0254",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-14",
+      "status": "paid",
+      "paid_date": "2025-05-28",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01573",
+      "guardianship_id": "BTG-0254",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-18",
+      "status": "paid",
+      "paid_date": "2025-09-29",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01574",
+      "guardianship_id": "BTG-0254",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-08",
+      "status": "paid",
+      "paid_date": "2025-11-14",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01575",
+      "guardianship_id": "BTG-0254",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-12",
+      "status": "paid",
+      "paid_date": "2026-03-23",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01576",
+      "guardianship_id": "BTG-0254",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-20",
+      "status": "paid",
+      "paid_date": "2026-06-02",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01577",
+      "guardianship_id": "BTG-0254",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-09",
+      "status": "paid",
+      "paid_date": "2026-09-22",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01578",
+      "guardianship_id": "BTG-0254",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-26",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-009"
+    }
+  ],
+  "activity_summary": {
+    "count": 85,
+    "home_visits": 19
+  }
+}

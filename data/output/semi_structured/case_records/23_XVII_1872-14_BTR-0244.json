@@ -1,0 +1,700 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0244",
+    "salutation": "Mr",
+    "first_name": "Günter",
+    "last_name": "Lange",
+    "birth_name": "",
+    "birth_date": "1979-09-20",
+    "place_of_birth": "Bonn",
+    "age": 47,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "c/o emergency shelter, Dorina-Junitz-Straße 1",
+    "postcode": "53146",
+    "city": "Bonn",
+    "registered_since": "2013-12-27",
+    "residence_type": "Homeless – emergency shelter (Notunterkunft)",
+    "facility_id": "",
+    "phone": "+49 228 8310097",
+    "health_insurance": "IKK classic",
+    "insurance_number": "M888685855",
+    "pension_insurance_number": "63 200979 L 859",
+    "tax_id": "35 895 419 343",
+    "id_card_number": "LC1571067",
+    "id_card_valid_until": "2034-01-26",
+    "pflegegrad": 0,
+    "gdb": 60,
+    "merkzeichen": [
+      "G"
+    ],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "No own phone – contact via the facility.",
+    "wishes": "Wants to sort out the debts.",
+    "profile": "addiction",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0244",
+    "ward_id": "BTR-0244",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 1872/14",
+    "judge": "Rolf-Dieter Heuser",
+    "rechtspfleger": "Celal Hahn",
+    "start_date": "2014-02-25",
+    "last_decision": "2025-06-01",
+    "review_due": "2027-06-01",
+    "against_declared_will": true,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "G",
+      "A",
+      "P"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-009",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0285",
+        "guardianship_id": "BTG-0244",
+        "staff_id": "STF-009",
+        "from": "2014-02-25",
+        "to": "",
+        "court_decision": "2014-02-25"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0392",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE29472744569819286869",
+      "holder": "Günter Lange",
+      "opened": "2018-05-24",
+      "opening_balance": 2059.45,
+      "opening_balance_date": "2025-01-01",
+      "balance": 2954.04,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0525",
+      "type": "Current account",
+      "description": "Kreissparkasse Köln, DE29472744569819286869",
+      "value_at_start": 2059.45,
+      "value_current": 2954.04,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0392"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1281",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Bonn",
+      "amount_monthly": 726.48,
+      "approved_from": "2024-02-01",
+      "approved_until": "2025-01-31",
+      "status": "expired – renewed",
+      "file_number": "36094/156F",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1282",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Bonn",
+      "amount_monthly": 726.48,
+      "approved_from": "2025-02-01",
+      "approved_until": "2026-01-31",
+      "status": "expired – renewed",
+      "file_number": "15090/310F",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1283",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Bonn",
+      "amount_monthly": 726.48,
+      "approved_from": "2026-02-01",
+      "approved_until": "2027-01-31",
+      "status": "approved",
+      "file_number": "35031/695E",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1284",
+      "type": "Severe disability pass, degree of disability 60, marks G",
+      "provider": "Stadt Bonn – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2018-02-12",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "14292/369H",
+      "notes": ""
+    },
+    {
+      "id": "LST-1285",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "IKK classic",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "85242/943G",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "debts": [
+    {
+      "id": "SCH-0135",
+      "creditor": "Stadtbau Wohnen GmbH",
+      "kind": "Rent arrears",
+      "original_amount": 4164.24,
+      "open_amount": 1954.52,
+      "monthly_rate": 30.0,
+      "status": "Instalment plan",
+      "since": "2021-06-20",
+      "file_reference": "File 9818244"
+    },
+    {
+      "id": "SCH-0136",
+      "creditor": "Wohnungsgenossenschaft Am Dom eG",
+      "kind": "Rent arrears",
+      "original_amount": 1248.0,
+      "open_amount": 1617.21,
+      "monthly_rate": 0.0,
+      "status": "Unclear – being checked",
+      "since": "2022-10-03",
+      "file_reference": "File 6431839"
+    },
+    {
+      "id": "SCH-0137",
+      "creditor": "FunkNetz Mobil GmbH",
+      "kind": "Mobile phone contract",
+      "original_amount": 801.92,
+      "open_amount": 654.26,
+      "monthly_rate": 25.0,
+      "status": "Instalment plan",
+      "since": "2023-08-07",
+      "file_reference": "Cust. no. 520121"
+    },
+    {
+      "id": "SCH-0138",
+      "creditor": "FunkNetz Mobil GmbH",
+      "kind": "Mobile phone contract",
+      "original_amount": 594.89,
+      "open_amount": 663.54,
+      "monthly_rate": 0.0,
+      "status": "Referred to debt counselling",
+      "since": "2022-08-01",
+      "file_reference": "Ref. 3143725"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0751",
+      "icd10": "F10.2",
+      "description": "Alcohol dependence syndrome",
+      "kind": "Primary diagnosis",
+      "since": "2004-12-18",
+      "treated_by": "Praxis Dr. med. Reiner Kallert"
+    },
+    {
+      "id": "DIA-0752",
+      "icd10": "F10.6",
+      "description": "Alcohol-induced amnesic syndrome (Korsakoff)",
+      "kind": "Secondary diagnosis",
+      "since": "2007-11-02",
+      "treated_by": "Praxis Dr. med. Jann Butte"
+    },
+    {
+      "id": "DIA-0753",
+      "icd10": "I10.90",
+      "description": "Essential hypertension",
+      "kind": "Secondary diagnosis",
+      "since": "2008-12-08",
+      "treated_by": "Praxis Dr. med. Stephanie Renner"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0716",
+      "drug": "Thiamine (vitamin B1)",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "F10.2",
+      "prescribed_by": "Praxis Dr. med. Reiner Kallert",
+      "since": "2012-12-26",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0717",
+      "drug": "Ramipril",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Stephanie Renner",
+      "since": "2015-07-09",
+      "administered_by": "relatives",
+      "notes": ""
+    },
+    {
+      "id": "MED-0718",
+      "drug": "Amlodipine",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Stephanie Renner",
+      "since": "2015-05-05",
+      "administered_by": "relatives",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0103",
+      "clinic_id": "ORG-0119",
+      "clinic": "Zentrum für seelische Gesundheit Rhein",
+      "department": "Addiction medicine",
+      "admission": "2025-02-05",
+      "discharge": "2025-02-11",
+      "reason": "Qualified alcohol withdrawal treatment",
+      "legal_basis": "§ 1831 Abs. 1 BGB (placement by guardian, court-approved)"
+    }
+  ],
+  "court_approvals": [
+    {
+      "id": "GEN-0046",
+      "guardianship_id": "BTG-0244",
+      "type": "Approval of placement depriving liberty (§ 1831 Abs. 1 BGB)",
+      "decided": "2025-02-07",
+      "valid_until": "2025-04-04",
+      "status": "expired",
+      "related_record": "KH-0103"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1930",
+      "guardianship_id": "BTG-0244",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-04-30",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1931",
+      "guardianship_id": "BTG-0244",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-05-09",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1932",
+      "guardianship_id": "BTG-0244",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "",
+      "status": "overdue",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1933",
+      "guardianship_id": "BTG-0244",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-04-20",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1934",
+      "guardianship_id": "BTG-0244",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1935",
+      "guardianship_id": "BTG-0244",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1456",
+      "role": "GP",
+      "name": "Praxis Dr. med. Stephanie Renner",
+      "relation": "",
+      "organization_id": "ORG-0056",
+      "phone": "+49 228 1682524",
+      "email": "praxis@praxis-dr-med-stephanie-renner.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1457",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Reiner Kallert",
+      "relation": "",
+      "organization_id": "ORG-0073",
+      "phone": "+49 228 9892396",
+      "email": "praxis@praxis-dr-med-reiner-kallert.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1458",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Jann Butte",
+      "relation": "",
+      "organization_id": "ORG-0076",
+      "phone": "+49 228 1317071",
+      "email": "praxis@praxis-dr-med-jann-butte.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1459",
+      "role": "Relative",
+      "name": "Maik Lange",
+      "relation": "Mother",
+      "organization_id": "",
+      "phone": "+49 228 2866898",
+      "email": "maik.lange@example.org",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-1460",
+      "role": "Benefits caseworker",
+      "name": "Nelly Trubin (Jobcenter Bonn)",
+      "relation": "",
+      "organization_id": "ORG-0010",
+      "phone": "+49 228 6122674",
+      "email": "n.trubin@jobcenter-bonn.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1461",
+      "role": "Social psychiatric service",
+      "name": "Hans-Adolf Wulff (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1534",
+      "staff_id": "STF-009",
+      "date": "2026-11-13",
+      "time": "08:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Stephanie Renner",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1535",
+      "staff_id": "STF-009",
+      "date": "2026-11-18",
+      "time": "12:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Stephanie Renner",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1536",
+      "staff_id": "STF-009",
+      "date": "2026-09-16",
+      "time": "13:00",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Reiner Kallert",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1537",
+      "staff_id": "STF-009",
+      "date": "2026-12-28",
+      "time": "09:00",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Reiner Kallert",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1538",
+      "staff_id": "STF-009",
+      "date": "2026-12-31",
+      "time": "15:15",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Jann Butte",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1539",
+      "staff_id": "STF-009",
+      "date": "2026-10-30",
+      "time": "09:30",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Jann Butte",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1540",
+      "staff_id": "STF-009",
+      "date": "2027-01-22",
+      "time": "09:45",
+      "type": "Jobcenter appointment",
+      "location": "Jobcenter Bonn",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1541",
+      "staff_id": "STF-009",
+      "date": "2026-11-26",
+      "time": "16:30",
+      "type": "Home visit by guardian",
+      "location": "c/o emergency shelter, Dorina-Junitz-Straße 1, Bonn",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1542",
+      "staff_id": "STF-009",
+      "date": "2026-09-15",
+      "time": "13:00",
+      "type": "Home visit by guardian",
+      "location": "c/o emergency shelter, Dorina-Junitz-Straße 1, Bonn",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1543",
+      "staff_id": "STF-009",
+      "date": "2026-11-18",
+      "time": "08:15",
+      "type": "Home visit by guardian",
+      "location": "c/o emergency shelter, Dorina-Junitz-Straße 1, Bonn",
+      "guardian_attends": true,
+      "status": "no-show",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0873",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0244",
+      "title": "OVERDUE: Annual report for 2025",
+      "category": "Court",
+      "due_date": "2026-04-30",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0874",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0244",
+      "title": "Check claim of Wohnungsgenossenschaft Am Dom eG (EUR 1,617.21)",
+      "category": "Debts",
+      "due_date": "2026-12-23",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0875",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0244",
+      "title": "Plan home visit",
+      "category": "Other",
+      "due_date": "2026-11-20",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01513",
+      "guardianship_id": "BTG-0244",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-09",
+      "status": "paid",
+      "paid_date": "2025-06-09",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01514",
+      "guardianship_id": "BTG-0244",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-25",
+      "status": "paid",
+      "paid_date": "2025-09-24",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01515",
+      "guardianship_id": "BTG-0244",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-27",
+      "status": "paid",
+      "paid_date": "2025-11-24",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01516",
+      "guardianship_id": "BTG-0244",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-12",
+      "status": "paid",
+      "paid_date": "2026-03-10",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01517",
+      "guardianship_id": "BTG-0244",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-17",
+      "status": "paid",
+      "paid_date": "2026-06-08",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01518",
+      "guardianship_id": "BTG-0244",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-20",
+      "status": "paid",
+      "paid_date": "2026-08-10",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01519",
+      "guardianship_id": "BTG-0244",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-19",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-009"
+    }
+  ],
+  "activity_summary": {
+    "count": 47,
+    "home_visits": 11
+  }
+}

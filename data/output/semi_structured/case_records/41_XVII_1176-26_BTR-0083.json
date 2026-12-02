@@ -1,0 +1,545 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0083",
+    "salutation": "Mr",
+    "first_name": "Ladislaus",
+    "last_name": "Döring",
+    "birth_name": "",
+    "birth_date": "1974-10-21",
+    "place_of_birth": "Köln",
+    "age": 52,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "none",
+    "street": "Hölzenbecherstraße 82-58",
+    "postcode": "50737",
+    "city": "Köln",
+    "registered_since": "2003-01-30",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "DAK-Gesundheit",
+    "insurance_number": "H738353569",
+    "pension_insurance_number": "54 211074 D 295",
+    "tax_id": "24 176 886 544",
+    "id_card_number": "LR6423821",
+    "id_card_valid_until": "2033-10-19",
+    "pflegegrad": 3,
+    "gdb": 90,
+    "merkzeichen": [],
+    "aids": [
+      "Shower chair"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Use plain language (Leichte Sprache).",
+    "wishes": "Wants to keep working in the workshop.",
+    "profile": "intellectual_disability",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0083",
+    "ward_id": "BTR-0083",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 1176/26",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2026-01-22",
+    "last_decision": "2026-01-22",
+    "review_due": "2033-01-22",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Housing matters (Wohnungsangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B",
+      "A",
+      "W"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-004",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0083",
+        "guardianship_id": "BTG-0083",
+        "staff_id": "STF-004",
+        "from": "2026-01-22",
+        "to": "",
+        "court_decision": "2026-01-22"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0125",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE95614615382008050253",
+      "holder": "Ladislaus Döring",
+      "opened": "2024-06-25",
+      "opening_balance": 2185.92,
+      "opening_balance_date": "2026-01-22",
+      "balance": 3166.97,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0126",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE21663414711244529491",
+      "holder": "Ladislaus Döring",
+      "opened": "2005-12-01",
+      "opening_balance": 7774.08,
+      "opening_balance_date": "2026-01-22",
+      "balance": 7774.08,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0163",
+      "type": "Current account",
+      "description": "Commerzbank, DE95614615382008050253",
+      "value_at_start": 2185.92,
+      "value_current": 3166.97,
+      "valuation_date_start": "2026-01-22",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0125"
+    },
+    {
+      "id": "VRM-0164",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Commerzbank, DE21663414711244529491",
+      "value_at_start": 7774.08,
+      "value_current": 7774.08,
+      "valuation_date_start": "2026-01-22",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0126"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0409",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 1119.53,
+      "approved_from": "2025-05-01",
+      "approved_until": "2026-04-30",
+      "status": "expired – renewed",
+      "file_number": "92488/968E",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0410",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 1119.53,
+      "approved_from": "2026-05-01",
+      "approved_until": "2027-04-30",
+      "status": "approved",
+      "file_number": "67550/152D",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0411",
+      "type": "Care level 3 (Pflegegrad 3)",
+      "provider": "DAK-Gesundheit – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2025-02-14",
+      "approved_until": "",
+      "status": "application for higher care level pending",
+      "file_number": "74441/681G",
+      "notes": "care in kind via home care service"
+    },
+    {
+      "id": "LST-0412",
+      "type": "Integration assistance – support services (Eingliederungshilfe, SGB IX)",
+      "provider": "Landschaftsverband Rheinland (LVR)",
+      "amount_monthly": null,
+      "approved_from": "2025-12-01",
+      "approved_until": "2027-11-30",
+      "status": "approved",
+      "file_number": "84081/206C",
+      "notes": "paid directly to the service provider"
+    },
+    {
+      "id": "LST-0413",
+      "type": "Severe disability pass, degree of disability 90",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2023-08-02",
+      "approved_until": "2028-03-15",
+      "status": "valid",
+      "file_number": "43147/991E",
+      "notes": ""
+    },
+    {
+      "id": "LST-0414",
+      "type": "Broadcasting fee exemption (Rundfunkbeitragsbefreiung)",
+      "provider": "ARD ZDF Deutschlandradio Beitragsservice",
+      "amount_monthly": null,
+      "approved_from": "2026-03-01",
+      "approved_until": "2027-02-28",
+      "status": "approved",
+      "file_number": "89675/361D",
+      "notes": ""
+    },
+    {
+      "id": "LST-0415",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "DAK-Gesundheit",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "10648/574E",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0238",
+      "icd10": "F71.0",
+      "description": "Moderate intellectual disability",
+      "kind": "Primary diagnosis",
+      "since": "1981-10-21",
+      "treated_by": "Praxis Dr. med. Nadin Wieloch"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1017",
+      "guardianship_id": "BTG-0083",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2026-01-22",
+      "period_to": "2026-01-22",
+      "due_date": "2026-04-22",
+      "submitted": "2026-03-27",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1018",
+      "guardianship_id": "BTG-0083",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2026-01-22",
+      "period_to": "2026-01-22",
+      "due_date": "2026-04-22",
+      "submitted": "2026-05-15",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1019",
+      "guardianship_id": "BTG-0083",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-22",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1020",
+      "guardianship_id": "BTG-0083",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-22",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0455",
+      "role": "GP",
+      "name": "Praxis Dr. med. Hans-Joachim Linke",
+      "relation": "",
+      "organization_id": "ORG-0058",
+      "phone": "+49 221 1751177",
+      "email": "praxis@praxis-dr-med-hans-joachim-linke.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0456",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Nadin Wieloch",
+      "relation": "",
+      "organization_id": "ORG-0071",
+      "phone": "+49 221 4046066",
+      "email": "praxis@praxis-dr-med-nadin-wieloch.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0457",
+      "role": "Relative",
+      "name": "Maxim Döring",
+      "relation": "Mother",
+      "organization_id": "",
+      "phone": "+49 160 8831795",
+      "email": "maxim.döring@example.org",
+      "emergency_contact": true,
+      "notes": "ward does not wish contact"
+    },
+    {
+      "id": "KON-0458",
+      "role": "Relative",
+      "name": "Danny Döring",
+      "relation": "Brother",
+      "organization_id": "",
+      "phone": "+49 151 88724724",
+      "email": "",
+      "emergency_contact": false,
+      "notes": "occasional contact"
+    },
+    {
+      "id": "KON-0459",
+      "role": "Workshop social services",
+      "name": "Janin Mielcarek (Lindenhof-Werkstätten gGmbH)",
+      "relation": "",
+      "organization_id": "ORG-0113",
+      "phone": "+49 221 9830529",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0460",
+      "role": "Home care service",
+      "name": "Ambulanter Pflegedienst Röhricht",
+      "relation": "",
+      "organization_id": "ORG-0089",
+      "phone": "+49 221 2600715",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0461",
+      "role": "Benefits caseworker",
+      "name": "Friederike Hertrampf (Stadt Köln – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0002",
+      "phone": "+49 221 9249732",
+      "email": "f.hertrampf@stadt-koln-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0462",
+      "role": "Landlord",
+      "name": "Rheinische Wohnungsbau eG",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 221 319671",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0514",
+      "staff_id": "STF-004",
+      "date": "2026-12-18",
+      "time": "09:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Hans-Joachim Linke",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0515",
+      "staff_id": "STF-004",
+      "date": "2026-11-02",
+      "time": "11:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Hans-Joachim Linke",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0516",
+      "staff_id": "STF-004",
+      "date": "2026-09-07",
+      "time": "13:15",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Nadin Wieloch",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0517",
+      "staff_id": "STF-004",
+      "date": "2027-01-05",
+      "time": "13:15",
+      "type": "Care level assessment by Medizinischer Dienst",
+      "location": "Hölzenbecherstraße 82-58, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0518",
+      "staff_id": "STF-004",
+      "date": "2026-10-26",
+      "time": "16:30",
+      "type": "Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe)",
+      "location": "Landschaftsverband Rheinland (LVR)",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0519",
+      "staff_id": "STF-004",
+      "date": "2027-03-01",
+      "time": "13:00",
+      "type": "Home visit by guardian",
+      "location": "Hölzenbecherstraße 82-58, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0309",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0083",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0310",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0083",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0311",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0083",
+      "title": "Assets close to protected limit (EUR 10,000) – inform benefits agency?",
+      "category": "Finance",
+      "due_date": "2026-12-16",
+      "priority": "low",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0312",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0083",
+      "title": "Cancel mobile phone contract",
+      "category": "Other",
+      "due_date": "2027-01-14",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0313",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0083",
+      "title": "Organise transport for specialist appointment",
+      "category": "Other",
+      "due_date": "2026-11-04",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00498",
+      "guardianship_id": "BTG-0083",
+      "period_from": "2026-01-22",
+      "period_to": "2026-03-31",
+      "months": 2.32,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1235.61,
+      "submitted": "2026-04-23",
+      "status": "paid",
+      "paid_date": "2026-05-26",
+      "amount_paid": 1235.61,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00499",
+      "guardianship_id": "BTG-0083",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1203.0,
+      "submitted": "2026-07-21",
+      "status": "paid",
+      "paid_date": "2026-09-28",
+      "amount_paid": 1203.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00500",
+      "guardianship_id": "BTG-0083",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1065.0,
+      "submitted": "2026-10-19",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-004"
+    }
+  ],
+  "activity_summary": {
+    "count": 20,
+    "home_visits": 5
+  }
+}

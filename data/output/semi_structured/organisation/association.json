@@ -1,0 +1,35 @@
+{
+  "name": "Rhein-Hilfe Betreuungsverein e.V.",
+  "short_name": "Rhein-Hilfe",
+  "legal_form": "Registered non-profit association (eingetragener Verein, e.V.)",
+  "founded": "1993-05-12",
+  "register_court": "Amtsgericht Köln",
+  "register_number": "VR 11842",
+  "tax_number": "218/5761/2093",
+  "tax_office": "Finanzamt Köln-Altstadt",
+  "charitable_status": "Exempt from corporation tax as a charitable organisation (§ 5 Abs. 1 Nr. 9 KStG); exemption notice of 14 March 2024",
+  "recognition": "Recognised as a guardianship association under § 14 BtOG by the Landschaftsverband Rheinland on 15 March 2023 (ref. 72.11-BtV-0457)",
+  "hq": {
+    "street": "Tibor-Geisel-Allee 1/1",
+    "plz": "50699",
+    "city": "Köln",
+    "label": "Head office Köln"
+  },
+  "branch": {
+    "street": "Blümelring 35/46",
+    "plz": "53164",
+    "city": "Bonn",
+    "label": "Branch office Bonn"
+  },
+  "phone": "+49 221 9203504",
+  "email": "info@rhein-hilfe.example",
+  "website": "https://www.rhein-hilfe.example",
+  "iban": "DE52725353011785736751",
+  "bank": "Sparkasse KölnBonn",
+  "bic": "COLSDE33XXX",
+  "iban_donations": "DE43377608417872207630",
+  "umbrella": "Member of the (fictional) Landesarbeitsgemeinschaft der Betreuungsvereine Rheinland",
+  "service_area": "City of Köln, City of Bonn, Leverkusen, Rheinisch-Bergischer Kreis (Bergisch Gladbach)",
+  "case_management_software": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "dpo": "Datenschutz Rheinland GmbH (external data protection officer), dsb@datenschutz-rheinland.example"
+}

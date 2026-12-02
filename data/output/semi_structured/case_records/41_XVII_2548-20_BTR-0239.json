@@ -1,0 +1,636 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0239",
+    "salutation": "Ms",
+    "first_name": "Helene",
+    "last_name": "Kraushaar",
+    "birth_name": "Walter",
+    "birth_date": "1945-09-05",
+    "place_of_birth": "Köln",
+    "age": 81,
+    "gender": "female",
+    "marital_status": "widowed",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Muslim",
+    "street": "Birgid-Bruder-Platz 6",
+    "postcode": "50972",
+    "city": "Köln",
+    "registered_since": "2018-07-17",
+    "residence_type": "Nursing home (Pflegeheim)",
+    "facility_id": "ORG-0103",
+    "phone": "",
+    "health_insurance": "KKH Kaufmännische Krankenkasse",
+    "insurance_number": "H995028966",
+    "pension_insurance_number": "45 050945 K 759",
+    "tax_id": "19 675 271 596",
+    "id_card_number": "LG3867232",
+    "id_card_valid_until": "2027-11-10",
+    "pflegegrad": 3,
+    "gdb": 50,
+    "merkzeichen": [],
+    "aids": [
+      "Glasses",
+      "Hearing aid",
+      "Incontinence supplies",
+      "Shower chair"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Short-term memory severely impaired; conversations work best in the morning.",
+    "wishes": "Wishes to stay in familiar surroundings; move only if unavoidable.",
+    "profile": "senior_dementia",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0239",
+    "ward_id": "BTR-0239",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 2548/20",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2020-03-18",
+    "last_decision": "2020-03-18",
+    "review_due": "2027-03-18",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Dealings with care facilities (Heim- und Wohnvertragsangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "H"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-009",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "vermögend (has assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0280",
+        "guardianship_id": "BTG-0239",
+        "staff_id": "STF-009",
+        "from": "2020-03-18",
+        "to": "",
+        "court_decision": "2020-03-18"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0382",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE62170366708218133065",
+      "holder": "Helene Kraushaar",
+      "opened": "2015-05-30",
+      "opening_balance": 4762.12,
+      "opening_balance_date": "2025-01-01",
+      "balance": 3587.2,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0383",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE19110365723621298343",
+      "holder": "Helene Kraushaar",
+      "opened": "2002-02-23",
+      "opening_balance": 20265.12,
+      "opening_balance_date": "2025-01-01",
+      "balance": -32068.32,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0509",
+      "type": "Current account",
+      "description": "Kreissparkasse Köln, DE62170366708218133065",
+      "value_at_start": 4762.12,
+      "value_current": 3587.2,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0382"
+    },
+    {
+      "id": "VRM-0510",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Kreissparkasse Köln, DE19110365723621298343",
+      "value_at_start": 20265.12,
+      "value_current": -32068.32,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0383"
+    },
+    {
+      "id": "VRM-0511",
+      "type": "Personal allowance account (Verwahrgeld)",
+      "description": "Held by Seniorenhaus St. Josef",
+      "value_at_start": 125.3,
+      "value_current": 169.99,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1257",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1183.5,
+      "approved_from": "2018-12-23",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "36419/453E",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-1258",
+      "type": "Care level 3 (Pflegegrad 3)",
+      "provider": "KKH Kaufmännische Krankenkasse – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2022-10-01",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "30130/827H",
+      "notes": "full inpatient care"
+    },
+    {
+      "id": "LST-1259",
+      "type": "Severe disability pass, degree of disability 50",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2019-05-18",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "19156/371B",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0737",
+      "icd10": "F01.3",
+      "description": "Mixed cortical and subcortical vascular dementia",
+      "kind": "Primary diagnosis",
+      "since": "2008-10-27",
+      "treated_by": "Praxis Dr. med. Hans-Walter Bärer"
+    },
+    {
+      "id": "DIA-0738",
+      "icd10": "N39.48",
+      "description": "Other specified urinary incontinence",
+      "kind": "Secondary diagnosis",
+      "since": "2013-11-21",
+      "treated_by": "Praxis Dr. med. Andy Oderwald"
+    },
+    {
+      "id": "DIA-0739",
+      "icd10": "E78.0",
+      "description": "Pure hypercholesterolaemia",
+      "kind": "Secondary diagnosis",
+      "since": "2012-06-21",
+      "treated_by": "Praxis Dr. med. Marjan Rogge"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0705",
+      "drug": "Acetylsalicylic acid",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "F01.3",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2021-12-27",
+      "administered_by": "care home staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0706",
+      "drug": "Atorvastatin",
+      "dose": "20 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "E78.0",
+      "prescribed_by": "Praxis Dr. med. Marjan Rogge",
+      "since": "2019-09-29",
+      "administered_by": "care home staff",
+      "notes": ""
+    }
+  ],
+  "court_approvals": [
+    {
+      "id": "GEN-0045",
+      "guardianship_id": "BTG-0239",
+      "type": "Approval of disposal of invested assets (§ 1849 BGB)",
+      "decided": "2026-05-07",
+      "valid_until": "",
+      "status": "granted",
+      "related_record": "KTO-0383"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1900",
+      "guardianship_id": "BTG-0239",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-24",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1901",
+      "guardianship_id": "BTG-0239",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-20",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1902",
+      "guardianship_id": "BTG-0239",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-07",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1903",
+      "guardianship_id": "BTG-0239",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "",
+      "status": "overdue",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1904",
+      "guardianship_id": "BTG-0239",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1905",
+      "guardianship_id": "BTG-0239",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1429",
+      "role": "GP",
+      "name": "Praxis Dr. med. Marjan Rogge",
+      "relation": "",
+      "organization_id": "ORG-0066",
+      "phone": "+49 162 57775103",
+      "email": "praxis@praxis-dr-med-marjan-rogge.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1430",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Hans-Walter Bärer",
+      "relation": "",
+      "organization_id": "ORG-0078",
+      "phone": "+49 221 5955396",
+      "email": "praxis@praxis-dr-med-hans-walter-barer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1431",
+      "role": "Specialist (Urology)",
+      "name": "Praxis Dr. med. Andy Oderwald",
+      "relation": "",
+      "organization_id": "ORG-0087",
+      "phone": "+49 221 4494880",
+      "email": "praxis@praxis-dr-med-andy-oderwald.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1432",
+      "role": "Facility / key worker",
+      "name": "Charlotte Grein Groth (Seniorenhaus St. Josef)",
+      "relation": "",
+      "organization_id": "ORG-0103",
+      "phone": "+49 221 5362632",
+      "email": "kontakt@seniorenhaus-st-josef.example",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1502",
+      "staff_id": "STF-009",
+      "date": "2027-01-18",
+      "time": "13:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Marjan Rogge",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1503",
+      "staff_id": "STF-009",
+      "date": "2026-11-30",
+      "time": "15:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Marjan Rogge",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1504",
+      "staff_id": "STF-009",
+      "date": "2026-11-06",
+      "time": "11:15",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Hans-Walter Bärer",
+      "guardian_attends": false,
+      "status": "cancelled",
+      "notes": ""
+    },
+    {
+      "id": "TER-1505",
+      "staff_id": "STF-009",
+      "date": "2026-11-27",
+      "time": "12:15",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Hans-Walter Bärer",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1506",
+      "staff_id": "STF-009",
+      "date": "2026-12-09",
+      "time": "11:00",
+      "type": "Specialist appointment (Urology)",
+      "location": "Praxis Dr. med. Andy Oderwald",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1507",
+      "staff_id": "STF-009",
+      "date": "2026-11-17",
+      "time": "12:30",
+      "type": "Specialist appointment (Urology)",
+      "location": "Praxis Dr. med. Andy Oderwald",
+      "guardian_attends": false,
+      "status": "no-show",
+      "notes": ""
+    },
+    {
+      "id": "TER-1508",
+      "staff_id": "STF-009",
+      "date": "2027-02-01",
+      "time": "08:00",
+      "type": "Court hearing on extension of guardianship",
+      "location": "Amtsgericht Köln – Betreuungsgericht",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1509",
+      "staff_id": "STF-009",
+      "date": "2027-02-09",
+      "time": "11:00",
+      "type": "Home visit by guardian",
+      "location": "Birgid-Bruder-Platz 6, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1510",
+      "staff_id": "STF-009",
+      "date": "2027-01-07",
+      "time": "14:30",
+      "type": "Home visit by guardian",
+      "location": "Birgid-Bruder-Platz 6, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1511",
+      "staff_id": "STF-009",
+      "date": "2026-12-14",
+      "time": "15:45",
+      "type": "Home visit by guardian",
+      "location": "Birgid-Bruder-Platz 6, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0855",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0239",
+      "title": "OVERDUE: Annual accounts for 2025",
+      "category": "Court",
+      "due_date": "2026-03-31",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0856",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0239",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0857",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0239",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0858",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0239",
+      "title": "Prepare statement on extension of the guardianship",
+      "category": "Court",
+      "due_date": "2027-01-17",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01478",
+      "guardianship_id": "BTG-0239",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 741.0,
+      "submitted": "2025-04-25",
+      "status": "paid",
+      "paid_date": "2025-04-28",
+      "amount_paid": 741.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01479",
+      "guardianship_id": "BTG-0239",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 741.0,
+      "submitted": "2025-07-14",
+      "status": "paid",
+      "paid_date": "2025-07-21",
+      "amount_paid": 741.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01480",
+      "guardianship_id": "BTG-0239",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 741.0,
+      "submitted": "2025-10-21",
+      "status": "paid",
+      "paid_date": "2025-10-28",
+      "amount_paid": 741.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01481",
+      "guardianship_id": "BTG-0239",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 741.0,
+      "submitted": "2026-01-26",
+      "status": "paid",
+      "paid_date": "2026-01-29",
+      "amount_paid": 741.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01482",
+      "guardianship_id": "BTG-0239",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 741.0,
+      "submitted": "2026-04-10",
+      "status": "paid",
+      "paid_date": "2026-04-16",
+      "amount_paid": 741.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01483",
+      "guardianship_id": "BTG-0239",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 741.0,
+      "submitted": "2026-07-10",
+      "status": "paid",
+      "paid_date": "2026-07-20",
+      "amount_paid": 741.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01484",
+      "guardianship_id": "BTG-0239",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 741.0,
+      "submitted": "2026-10-19",
+      "status": "paid",
+      "paid_date": "2026-10-26",
+      "amount_paid": 741.0,
+      "guardian_id": "STF-009"
+    }
+  ],
+  "activity_summary": {
+    "count": 49,
+    "home_visits": 10
+  }
+}

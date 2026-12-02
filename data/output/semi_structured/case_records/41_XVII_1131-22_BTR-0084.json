@@ -1,0 +1,576 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0084",
+    "salutation": "Mr",
+    "first_name": "Oscar",
+    "last_name": "Gotthard",
+    "birth_name": "",
+    "birth_date": "1982-07-11",
+    "place_of_birth": "Köln",
+    "age": 44,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "Italian",
+    "languages": "Italian, German",
+    "religion": "Protestant",
+    "street": "Jennifer-Kallert-Ring 7296",
+    "postcode": "50783",
+    "city": "Köln",
+    "registered_since": "2004-03-06",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 221 888039",
+    "health_insurance": "IKK classic",
+    "insurance_number": "S505639639",
+    "pension_insurance_number": "14 110782 G 431",
+    "tax_id": "95 885 691 472",
+    "id_card_number": "LC9982510",
+    "id_card_valid_until": "2034-01-20",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Responds well to a fixed weekly routine.",
+    "wishes": "Wants the weekly allowance in two instalments.",
+    "profile": "psychiatric",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0084",
+    "ward_id": "BTR-0084",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 1131/22",
+    "judge": "Dieter Schäfer",
+    "rechtspfleger": "Alwine Schleich",
+    "start_date": "2022-12-24",
+    "last_decision": "2022-12-24",
+    "review_due": "2029-12-24",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "W"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-004",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0084",
+        "guardianship_id": "BTG-0084",
+        "staff_id": "STF-004",
+        "from": "2022-12-24",
+        "to": "",
+        "court_decision": "2022-12-24"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0127",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE03256731544191153911",
+      "holder": "Oscar Gotthard",
+      "opened": "2000-03-13",
+      "opening_balance": 798.01,
+      "opening_balance_date": "2025-01-01",
+      "balance": 2482.66,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0165",
+      "type": "Current account",
+      "description": "Kreissparkasse Köln, DE03256731544191153911",
+      "value_at_start": 798.01,
+      "value_current": 2482.66,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0127"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0416",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 1141.18,
+      "approved_from": "2025-01-01",
+      "approved_until": "2025-12-31",
+      "status": "expired – renewed",
+      "file_number": "27271/841B",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0417",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 1141.18,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "renewal applied for",
+      "file_number": "16832/612A",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0418",
+      "type": "Broadcasting fee exemption (Rundfunkbeitragsbefreiung)",
+      "provider": "ARD ZDF Deutschlandradio Beitragsservice",
+      "amount_monthly": null,
+      "approved_from": "2026-06-01",
+      "approved_until": "2027-05-31",
+      "status": "approved",
+      "file_number": "28445/382C",
+      "notes": ""
+    },
+    {
+      "id": "LST-0419",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "IKK classic",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "18129/588F",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "debts": [
+    {
+      "id": "SCH-0045",
+      "creditor": "Sofortkredit Bank AG",
+      "kind": "Consumer loan",
+      "original_amount": 7875.7,
+      "open_amount": 10355.26,
+      "monthly_rate": 0.0,
+      "status": "With debt collector",
+      "since": "2023-08-24",
+      "file_reference": "Ref. 3053043"
+    },
+    {
+      "id": "SCH-0046",
+      "creditor": "IKK classic",
+      "kind": "Health insurance contribution arrears",
+      "original_amount": 2883.31,
+      "open_amount": 2581.84,
+      "monthly_rate": 25.0,
+      "status": "Instalment plan",
+      "since": "2022-02-03",
+      "file_reference": "File 577394"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0239",
+      "icd10": "F20.0",
+      "description": "Paranoid schizophrenia",
+      "kind": "Primary diagnosis",
+      "since": "2023-06-27",
+      "treated_by": "Praxis Dr. med. Inka Hörle"
+    },
+    {
+      "id": "DIA-0240",
+      "icd10": "F17.2",
+      "description": "Tobacco dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2005-04-26",
+      "treated_by": "Praxis Dr. med. Raymond Rust"
+    },
+    {
+      "id": "DIA-0241",
+      "icd10": "F12.2",
+      "description": "Cannabis dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2020-08-20",
+      "treated_by": "Praxis Dr. med. Inka Hörle"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0218",
+      "drug": "Olanzapine",
+      "dose": "10 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F20.0",
+      "prescribed_by": "Praxis Dr. med. Inka Hörle",
+      "since": "2025-12-23",
+      "administered_by": "relatives",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1021",
+      "guardianship_id": "BTG-0084",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-15",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1022",
+      "guardianship_id": "BTG-0084",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-25",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1023",
+      "guardianship_id": "BTG-0084",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-28",
+      "status": "court query",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1024",
+      "guardianship_id": "BTG-0084",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-07",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1025",
+      "guardianship_id": "BTG-0084",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1026",
+      "guardianship_id": "BTG-0084",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0463",
+      "role": "GP",
+      "name": "Praxis Dr. med. Raymond Rust",
+      "relation": "",
+      "organization_id": "ORG-0055",
+      "phone": "+49 176 33614537",
+      "email": "praxis@praxis-dr-med-raymond-rust.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0464",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Inka Hörle",
+      "relation": "",
+      "organization_id": "ORG-0068",
+      "phone": "+49 151 43091325",
+      "email": "praxis@praxis-dr-med-inka-horle.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0465",
+      "role": "Relative",
+      "name": "Hans-Friedrich Gotthard",
+      "relation": "Brother",
+      "organization_id": "",
+      "phone": "+49 221 8858841",
+      "email": "",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-0466",
+      "role": "Relative",
+      "name": "Christoph Müller",
+      "relation": "Brother",
+      "organization_id": "",
+      "phone": "+49 221 851743",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0467",
+      "role": "Benefits caseworker",
+      "name": "Marko Hering (Jobcenter Köln)",
+      "relation": "",
+      "organization_id": "ORG-0001",
+      "phone": "+49 221 1819583",
+      "email": "m.hering@jobcenter-koln.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0468",
+      "role": "Landlord",
+      "name": "Rolf Staude (private landlord)",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 221 4647185",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0520",
+      "staff_id": "STF-004",
+      "date": "2026-09-07",
+      "time": "11:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Raymond Rust",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0521",
+      "staff_id": "STF-004",
+      "date": "2026-10-05",
+      "time": "15:15",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Inka Hörle",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0522",
+      "staff_id": "STF-004",
+      "date": "2026-12-21",
+      "time": "15:00",
+      "type": "Home visit by guardian",
+      "location": "Jennifer-Kallert-Ring 7296, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0523",
+      "staff_id": "STF-004",
+      "date": "2027-01-11",
+      "time": "10:00",
+      "type": "Home visit by guardian",
+      "location": "Jennifer-Kallert-Ring 7296, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0524",
+      "staff_id": "STF-004",
+      "date": "2026-10-27",
+      "time": "13:15",
+      "type": "Home visit by guardian",
+      "location": "Jennifer-Kallert-Ring 7296, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0314",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0084",
+      "title": "Answer court query on annual report 2025",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0315",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0084",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0316",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0084",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0317",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0084",
+      "title": "Check claim of Sofortkredit Bank AG (EUR 10,355.26)",
+      "category": "Debts",
+      "due_date": "2026-12-28",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00501",
+      "guardianship_id": "BTG-0084",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-09",
+      "status": "paid",
+      "paid_date": "2025-04-30",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00502",
+      "guardianship_id": "BTG-0084",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-22",
+      "status": "paid (reduced by court)",
+      "paid_date": "2025-09-15",
+      "amount_paid": 788.25,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00503",
+      "guardianship_id": "BTG-0084",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-22",
+      "status": "paid",
+      "paid_date": "2025-11-26",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00504",
+      "guardianship_id": "BTG-0084",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-12",
+      "status": "paid",
+      "paid_date": "2026-02-09",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00505",
+      "guardianship_id": "BTG-0084",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-09",
+      "status": "paid",
+      "paid_date": "2026-05-25",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00506",
+      "guardianship_id": "BTG-0084",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-20",
+      "status": "paid",
+      "paid_date": "2026-08-10",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00507",
+      "guardianship_id": "BTG-0084",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-26",
+      "status": "paid",
+      "paid_date": "2026-11-16",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    }
+  ],
+  "activity_summary": {
+    "count": 47,
+    "home_visits": 11
+  }
+}

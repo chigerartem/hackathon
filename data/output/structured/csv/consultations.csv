@@ -1,0 +1,551 @@
+id,date,staff_id,client_type,volunteer_id,topic,channel,duration_min
+BER-0001,2025-01-06,STF-010,Volunteer guardian,VOL-014,Conflict with care home,In person,30
+BER-0002,2025-01-28,STF-010,Citizen,,Question about an existing guardianship of a relative,Phone,30
+BER-0003,2025-01-22,STF-009,Authorised representative (Bevollmächtigte:r),,Care directive (Betreuungsverfügung),Email,30
+BER-0004,2025-01-20,STF-010,Volunteer guardian,VOL-044,Debt problems of the ward,Phone,20
+BER-0005,2025-01-09,STF-005,Citizen,,Care directive (Betreuungsverfügung),In person,30
+BER-0006,2025-01-13,STF-010,Relative of a person concerned,,Care directive (Betreuungsverfügung),In person,30
+BER-0007,2025-01-13,STF-010,Citizen,,Care directive (Betreuungsverfügung),Video,15
+BER-0008,2025-01-13,STF-010,Relative of a person concerned,,Question about an existing guardianship of a relative,Phone,45
+BER-0009,2025-01-09,STF-010,Relative of a person concerned,,Advance directive (Patientenverfügung),In person,20
+BER-0010,2025-01-08,STF-010,Volunteer guardian,VOL-034,Nursing home contract and fee increase,Phone,30
+BER-0011,2025-01-13,STF-002,Citizen,,Question about an existing guardianship of a relative,Video,20
+BER-0012,2025-01-14,STF-006,Authorised representative (Bevollmächtigte:r),,Registration in the Central Register of Precautionary Powers (ZVR),Phone,60
+BER-0013,2025-01-02,STF-010,Citizen,,Question about an existing guardianship of a relative,In person,60
+BER-0014,2025-01-28,STF-004,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Video,15
+BER-0015,2025-01-27,STF-006,Volunteer guardian,VOL-032,Application for basic income support,Email,15
+BER-0016,2025-01-10,STF-010,Citizen,,Care directive (Betreuungsverfügung),Video,45
+BER-0017,2025-01-17,STF-010,Citizen,,Emergency representation by spouses (§ 1358 BGB),Phone,15
+BER-0018,2025-01-13,STF-002,Volunteer guardian,VOL-030,Debt problems of the ward,In person,90
+BER-0019,2025-01-10,STF-008,Citizen,,Advance directive (Patientenverfügung),Email,45
+BER-0020,2025-01-13,STF-010,Volunteer guardian,VOL-043,Annual accounts (Rechnungslegung),Phone,30
+BER-0021,2025-01-08,STF-010,Volunteer guardian,VOL-025,Nursing home contract and fee increase,Phone,30
+BER-0022,2025-01-10,STF-005,Citizen,,Care directive (Betreuungsverfügung),Phone,15
+BER-0023,2025-01-15,STF-006,Volunteer guardian,VOL-026,Handling the ward's wishes (§ 1821 BGB),In person,60
+BER-0024,2025-01-10,STF-009,Volunteer guardian,VOL-015,Nursing home contract and fee increase,Phone,60
+BER-0025,2025-01-20,STF-010,Volunteer guardian,VOL-045,Handling the ward's wishes (§ 1821 BGB),Email,90
+BER-0026,2025-01-07,STF-010,Citizen,,Emergency representation by spouses (§ 1358 BGB),In person,15
+BER-0027,2025-01-20,STF-010,Volunteer guardian,VOL-036,Handling the ward's wishes (§ 1821 BGB),In person,20
+BER-0028,2025-01-13,STF-009,Authorised representative (Bevollmächtigte:r),,Drafting a lasting power of attorney,Phone,45
+BER-0029,2025-01-15,STF-010,Authorised representative (Bevollmächtigte:r),,Advance directive (Patientenverfügung),In person,15
+BER-0030,2025-01-20,STF-010,Relative of a person concerned,,Question about an existing guardianship of a relative,Phone,15
+BER-0031,2025-01-24,STF-010,Volunteer guardian,VOL-005,Annual report to the court,In person,45
+BER-0032,2025-02-03,STF-010,Authorised representative (Bevollmächtigte:r),,Drafting a lasting power of attorney,Phone,20
+BER-0033,2025-02-25,STF-008,Authorised representative (Bevollmächtigte:r),,Care directive (Betreuungsverfügung),Phone,30
+BER-0034,2025-02-13,STF-010,Volunteer guardian,VOL-043,Handling the ward's wishes (§ 1821 BGB),Email,15
+BER-0035,2025-02-06,STF-010,Authorised representative (Bevollmächtigte:r),,Emergency representation by spouses (§ 1358 BGB),Video,90
+BER-0036,2025-02-03,STF-010,Relative of a person concerned,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,30
+BER-0037,2025-02-27,STF-010,Volunteer guardian,VOL-030,Approval requirements of the court,Phone,60
+BER-0038,2025-02-25,STF-010,Volunteer guardian,VOL-043,Conflict with care home,Video,15
+BER-0039,2025-02-10,STF-010,Volunteer guardian,VOL-007,Annual report to the court,In person,90
+BER-0040,2025-02-03,STF-010,Volunteer guardian,VOL-003,Conflict with care home,In person,90
+BER-0041,2025-02-28,STF-005,Citizen,,Emergency representation by spouses (§ 1358 BGB),Email,60
+BER-0042,2025-02-19,STF-010,Volunteer guardian,VOL-039,Approval requirements of the court,Email,60
+BER-0043,2025-02-17,STF-010,Volunteer guardian,VOL-020,Debt problems of the ward,Video,60
+BER-0044,2025-02-06,STF-010,Authorised representative (Bevollmächtigte:r),,Emergency representation by spouses (§ 1358 BGB),Video,60
+BER-0045,2025-02-24,STF-010,Volunteer guardian,VOL-034,Approval requirements of the court,Phone,30
+BER-0046,2025-02-13,STF-010,Volunteer guardian,VOL-035,Moving the ward to a nursing home,Phone,90
+BER-0047,2025-02-24,STF-010,Volunteer guardian,VOL-030,Annual report to the court,Video,45
+BER-0048,2025-02-17,STF-010,Volunteer guardian,VOL-016,Debt problems of the ward,In person,30
+BER-0049,2025-02-28,STF-010,Volunteer guardian,VOL-035,Nursing home contract and fee increase,Phone,45
+BER-0050,2025-02-20,STF-010,Volunteer guardian,VOL-005,Nursing home contract and fee increase,Phone,20
+BER-0051,2025-03-10,STF-003,Citizen,,Advance directive (Patientenverfügung),In person,90
+BER-0052,2025-03-17,STF-010,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,30
+BER-0053,2025-03-13,STF-010,Relative of a person concerned,,Care directive (Betreuungsverfügung),In person,30
+BER-0054,2025-03-17,STF-007,Volunteer guardian,VOL-031,Approval requirements of the court,Phone,15
+BER-0055,2025-03-19,STF-010,Citizen,,Drafting a lasting power of attorney,Video,45
+BER-0056,2025-03-24,STF-010,Volunteer guardian,VOL-010,Nursing home contract and fee increase,Phone,90
+BER-0057,2025-03-10,STF-009,Relative of a person concerned,,Care directive (Betreuungsverfügung),Video,60
+BER-0058,2025-03-24,STF-004,Citizen,,Question about an existing guardianship of a relative,Phone,45
+BER-0059,2025-03-17,STF-010,Volunteer guardian,VOL-035,Annual report to the court,Email,15
+BER-0060,2025-03-27,STF-010,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),In person,15
+BER-0061,2025-03-24,STF-010,Volunteer guardian,VOL-014,Handling the ward's wishes (§ 1821 BGB),Phone,60
+BER-0062,2025-03-24,STF-010,Authorised representative (Bevollmächtigte:r),,Question about an existing guardianship of a relative,Phone,45
+BER-0063,2025-03-14,STF-010,Volunteer guardian,VOL-034,Debt problems of the ward,Phone,45
+BER-0064,2025-03-27,STF-010,Authorised representative (Bevollmächtigte:r),,Advance directive (Patientenverfügung),Phone,20
+BER-0065,2025-03-10,STF-006,Volunteer guardian,VOL-034,Debt problems of the ward,In person,15
+BER-0066,2025-03-12,STF-010,Authorised representative (Bevollmächtigte:r),,Emergency representation by spouses (§ 1358 BGB),In person,30
+BER-0067,2025-03-24,STF-002,Citizen,,Question about an existing guardianship of a relative,Phone,30
+BER-0068,2025-03-13,STF-010,Citizen,,Question about an existing guardianship of a relative,Phone,30
+BER-0069,2025-03-28,STF-002,Volunteer guardian,VOL-022,Annual accounts (Rechnungslegung),Phone,90
+BER-0070,2025-03-24,STF-010,Authorised representative (Bevollmächtigte:r),,Care directive (Betreuungsverfügung),Phone,30
+BER-0071,2025-03-18,STF-007,Citizen,,Advance directive (Patientenverfügung),Phone,20
+BER-0072,2025-03-19,STF-006,Volunteer guardian,VOL-046,Conflict with care home,Phone,20
+BER-0073,2025-03-19,STF-007,Authorised representative (Bevollmächtigte:r),,Question about an existing guardianship of a relative,Phone,60
+BER-0074,2025-03-05,STF-007,Citizen,,Emergency representation by spouses (§ 1358 BGB),Phone,30
+BER-0075,2025-03-10,STF-008,Relative of a person concerned,,Emergency representation by spouses (§ 1358 BGB),Video,30
+BER-0076,2025-03-03,STF-010,Authorised representative (Bevollmächtigte:r),,Registration in the Central Register of Precautionary Powers (ZVR),In person,30
+BER-0077,2025-03-14,STF-010,Volunteer guardian,VOL-038,Conflict with care home,In person,90
+BER-0078,2025-03-10,STF-010,Citizen,,Care directive (Betreuungsverfügung),In person,60
+BER-0079,2025-04-24,STF-010,Volunteer guardian,VOL-024,Annual accounts (Rechnungslegung),Video,30
+BER-0080,2025-04-14,STF-010,Citizen,,Advance directive (Patientenverfügung),Phone,45
+BER-0081,2025-04-18,STF-010,Citizen,,Drafting a lasting power of attorney,In person,45
+BER-0082,2025-04-21,STF-010,Authorised representative (Bevollmächtigte:r),,Drafting a lasting power of attorney,Phone,15
+BER-0083,2025-04-24,STF-010,Citizen,,Emergency representation by spouses (§ 1358 BGB),In person,20
+BER-0084,2025-04-07,STF-010,Volunteer guardian,VOL-018,Moving the ward to a nursing home,Phone,30
+BER-0085,2025-04-14,STF-010,Volunteer guardian,VOL-005,Approval requirements of the court,Phone,60
+BER-0086,2025-04-16,STF-010,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,30
+BER-0087,2025-04-11,STF-010,Authorised representative (Bevollmächtigte:r),,Care directive (Betreuungsverfügung),Phone,90
+BER-0088,2025-04-28,STF-010,Citizen,,Care directive (Betreuungsverfügung),Video,20
+BER-0089,2025-04-16,STF-010,Volunteer guardian,VOL-026,Approval requirements of the court,In person,30
+BER-0090,2025-04-21,STF-010,Relative of a person concerned,,Registration in the Central Register of Precautionary Powers (ZVR),In person,30
+BER-0091,2025-04-04,STF-004,Citizen,,Emergency representation by spouses (§ 1358 BGB),In person,45
+BER-0092,2025-04-01,STF-010,Authorised representative (Bevollmächtigte:r),,Question about an existing guardianship of a relative,In person,90
+BER-0093,2025-04-23,STF-010,Volunteer guardian,VOL-027,Moving the ward to a nursing home,Phone,30
+BER-0094,2025-04-22,STF-010,Volunteer guardian,VOL-028,Conflict with care home,Video,30
+BER-0095,2025-04-21,STF-010,Volunteer guardian,VOL-033,Conflict with care home,In person,30
+BER-0096,2025-04-23,STF-007,Citizen,,Drafting a lasting power of attorney,Phone,45
+BER-0097,2025-04-02,STF-008,Authorised representative (Bevollmächtigte:r),,Care directive (Betreuungsverfügung),Phone,15
+BER-0098,2025-04-09,STF-010,Volunteer guardian,VOL-034,Handling the ward's wishes (§ 1821 BGB),In person,30
+BER-0099,2025-04-14,STF-010,Volunteer guardian,VOL-044,Handling the ward's wishes (§ 1821 BGB),Video,30
+BER-0100,2025-04-04,STF-004,Volunteer guardian,VOL-006,Annual accounts (Rechnungslegung),Phone,30
+BER-0101,2025-05-26,STF-010,Volunteer guardian,VOL-031,Approval requirements of the court,Phone,60
+BER-0102,2025-05-15,STF-003,Volunteer guardian,VOL-020,Annual report to the court,Phone,30
+BER-0103,2025-05-21,STF-010,Volunteer guardian,VOL-011,Nursing home contract and fee increase,In person,30
+BER-0104,2025-05-19,STF-004,Volunteer guardian,VOL-030,Nursing home contract and fee increase,Phone,60
+BER-0105,2025-05-14,STF-010,Volunteer guardian,VOL-040,Nursing home contract and fee increase,Phone,15
+BER-0106,2025-05-23,STF-010,Volunteer guardian,VOL-018,Annual accounts (Rechnungslegung),In person,45
+BER-0107,2025-05-06,STF-010,Volunteer guardian,VOL-013,Moving the ward to a nursing home,In person,30
+BER-0108,2025-05-19,STF-010,Relative of a person concerned,,Emergency representation by spouses (§ 1358 BGB),Phone,15
+BER-0109,2025-05-12,STF-006,Volunteer guardian,VOL-030,Application for basic income support,Email,45
+BER-0110,2025-05-05,STF-010,Relative of a person concerned,,Drafting a lasting power of attorney,Phone,30
+BER-0111,2025-05-23,STF-010,Volunteer guardian,VOL-025,Conflict with care home,In person,30
+BER-0112,2025-05-06,STF-010,Citizen,,Emergency representation by spouses (§ 1358 BGB),Phone,20
+BER-0113,2025-05-12,STF-009,Citizen,,Care directive (Betreuungsverfügung),Phone,90
+BER-0114,2025-05-13,STF-008,Authorised representative (Bevollmächtigte:r),,Registration in the Central Register of Precautionary Powers (ZVR),In person,30
+BER-0115,2025-05-16,STF-005,Volunteer guardian,VOL-037,Annual report to the court,Phone,30
+BER-0116,2025-05-08,STF-010,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),In person,30
+BER-0117,2025-05-19,STF-007,Citizen,,Care directive (Betreuungsverfügung),In person,90
+BER-0118,2025-05-02,STF-010,Authorised representative (Bevollmächtigte:r),,Emergency representation by spouses (§ 1358 BGB),Phone,60
+BER-0119,2025-05-27,STF-002,Citizen,,Care directive (Betreuungsverfügung),Phone,30
+BER-0120,2025-05-28,STF-005,Authorised representative (Bevollmächtigte:r),,Drafting a lasting power of attorney,Phone,60
+BER-0121,2025-05-19,STF-005,Authorised representative (Bevollmächtigte:r),,Advance directive (Patientenverfügung),Email,90
+BER-0122,2025-05-02,STF-010,Relative of a person concerned,,Emergency representation by spouses (§ 1358 BGB),Phone,60
+BER-0123,2025-05-12,STF-003,Volunteer guardian,VOL-018,Handling the ward's wishes (§ 1821 BGB),Phone,90
+BER-0124,2025-05-26,STF-004,Volunteer guardian,VOL-004,Debt problems of the ward,In person,20
+BER-0125,2025-05-08,STF-008,Volunteer guardian,VOL-021,Nursing home contract and fee increase,In person,45
+BER-0126,2025-05-21,STF-010,Volunteer guardian,VOL-027,Conflict with care home,In person,90
+BER-0127,2025-05-05,STF-010,Volunteer guardian,VOL-018,Approval requirements of the court,In person,45
+BER-0128,2025-05-01,STF-007,Citizen,,Question about an existing guardianship of a relative,Email,90
+BER-0129,2025-05-19,STF-010,Volunteer guardian,VOL-028,Nursing home contract and fee increase,Phone,30
+BER-0130,2025-05-12,STF-007,Citizen,,Emergency representation by spouses (§ 1358 BGB),Email,90
+BER-0131,2025-05-02,STF-010,Volunteer guardian,VOL-041,Moving the ward to a nursing home,Video,20
+BER-0132,2025-05-15,STF-004,Authorised representative (Bevollmächtigte:r),,Advance directive (Patientenverfügung),Email,30
+BER-0133,2025-06-30,STF-006,Relative of a person concerned,,Drafting a lasting power of attorney,Phone,60
+BER-0134,2025-06-23,STF-005,Volunteer guardian,VOL-026,Debt problems of the ward,Phone,15
+BER-0135,2025-06-23,STF-010,Volunteer guardian,VOL-014,Moving the ward to a nursing home,In person,45
+BER-0136,2025-06-23,STF-008,Volunteer guardian,VOL-001,Approval requirements of the court,In person,30
+BER-0137,2025-06-03,STF-010,Volunteer guardian,VOL-006,Annual accounts (Rechnungslegung),Phone,30
+BER-0138,2025-06-05,STF-010,Volunteer guardian,VOL-009,Application for basic income support,In person,45
+BER-0139,2025-06-23,STF-010,Volunteer guardian,VOL-023,Nursing home contract and fee increase,Phone,30
+BER-0140,2025-06-20,STF-004,Citizen,,Drafting a lasting power of attorney,In person,45
+BER-0141,2025-06-24,STF-005,Volunteer guardian,VOL-028,Approval requirements of the court,Phone,15
+BER-0142,2025-06-09,STF-010,Relative of a person concerned,,Question about an existing guardianship of a relative,Email,30
+BER-0143,2025-06-09,STF-010,Citizen,,Question about an existing guardianship of a relative,In person,90
+BER-0144,2025-06-26,STF-010,Authorised representative (Bevollmächtigte:r),,Registration in the Central Register of Precautionary Powers (ZVR),In person,45
+BER-0145,2025-06-03,STF-004,Citizen,,Care directive (Betreuungsverfügung),Phone,90
+BER-0146,2025-06-19,STF-003,Volunteer guardian,VOL-035,Application for basic income support,Phone,15
+BER-0147,2025-06-02,STF-008,Volunteer guardian,VOL-003,Annual report to the court,In person,60
+BER-0148,2025-06-23,STF-003,Authorised representative (Bevollmächtigte:r),,Registration in the Central Register of Precautionary Powers (ZVR),In person,45
+BER-0149,2025-06-20,STF-010,Volunteer guardian,VOL-006,Debt problems of the ward,Video,90
+BER-0150,2025-06-05,STF-003,Authorised representative (Bevollmächtigte:r),,Emergency representation by spouses (§ 1358 BGB),Phone,30
+BER-0151,2025-06-24,STF-010,Citizen,,Drafting a lasting power of attorney,Video,15
+BER-0152,2025-06-16,STF-004,Citizen,,Care directive (Betreuungsverfügung),Phone,60
+BER-0153,2025-06-05,STF-010,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),In person,90
+BER-0154,2025-06-24,STF-006,Volunteer guardian,VOL-024,Application for basic income support,In person,15
+BER-0155,2025-06-25,STF-010,Relative of a person concerned,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,60
+BER-0156,2025-07-16,STF-010,Relative of a person concerned,,Drafting a lasting power of attorney,In person,30
+BER-0157,2025-07-07,STF-010,Volunteer guardian,VOL-007,Annual accounts (Rechnungslegung),In person,15
+BER-0158,2025-07-28,STF-010,Citizen,,Drafting a lasting power of attorney,Phone,20
+BER-0159,2025-07-07,STF-008,Citizen,,Emergency representation by spouses (§ 1358 BGB),Phone,20
+BER-0160,2025-07-14,STF-007,Relative of a person concerned,,Care directive (Betreuungsverfügung),Phone,60
+BER-0161,2025-07-02,STF-003,Volunteer guardian,VOL-034,Annual report to the court,Email,90
+BER-0162,2025-07-10,STF-010,Relative of a person concerned,,Care directive (Betreuungsverfügung),In person,30
+BER-0163,2025-07-07,STF-010,Volunteer guardian,VOL-020,Nursing home contract and fee increase,In person,30
+BER-0164,2025-07-25,STF-010,Citizen,,Advance directive (Patientenverfügung),Phone,20
+BER-0165,2025-07-18,STF-002,Volunteer guardian,VOL-045,Annual report to the court,In person,30
+BER-0166,2025-07-28,STF-010,Relative of a person concerned,,Drafting a lasting power of attorney,Video,30
+BER-0167,2025-07-16,STF-010,Citizen,,Question about an existing guardianship of a relative,Phone,20
+BER-0168,2025-07-28,STF-003,Relative of a person concerned,,Registration in the Central Register of Precautionary Powers (ZVR),In person,45
+BER-0169,2025-07-07,STF-010,Authorised representative (Bevollmächtigte:r),,Drafting a lasting power of attorney,Phone,60
+BER-0170,2025-07-07,STF-008,Volunteer guardian,VOL-017,Approval requirements of the court,In person,60
+BER-0171,2025-07-11,STF-010,Volunteer guardian,VOL-018,Nursing home contract and fee increase,Phone,90
+BER-0172,2025-07-25,STF-010,Citizen,,Drafting a lasting power of attorney,In person,30
+BER-0173,2025-07-04,STF-010,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,15
+BER-0174,2025-07-03,STF-002,Volunteer guardian,VOL-044,Debt problems of the ward,Phone,90
+BER-0175,2025-07-11,STF-008,Volunteer guardian,VOL-046,Nursing home contract and fee increase,In person,60
+BER-0176,2025-08-11,STF-009,Citizen,,Drafting a lasting power of attorney,In person,45
+BER-0177,2025-08-08,STF-010,Volunteer guardian,VOL-007,Application for basic income support,Phone,90
+BER-0178,2025-08-08,STF-010,Volunteer guardian,VOL-026,Approval requirements of the court,Video,15
+BER-0179,2025-08-19,STF-005,Citizen,,Drafting a lasting power of attorney,Email,30
+BER-0180,2025-08-26,STF-010,Volunteer guardian,VOL-022,Annual accounts (Rechnungslegung),In person,20
+BER-0181,2025-08-19,STF-010,Volunteer guardian,VOL-026,Moving the ward to a nursing home,In person,20
+BER-0182,2025-08-12,STF-010,Volunteer guardian,VOL-012,Debt problems of the ward,Email,15
+BER-0183,2025-08-20,STF-010,Citizen,,Question about an existing guardianship of a relative,Phone,45
+BER-0184,2025-08-18,STF-010,Volunteer guardian,VOL-018,Conflict with care home,Phone,90
+BER-0185,2025-08-18,STF-007,Volunteer guardian,VOL-035,Annual report to the court,In person,90
+BER-0186,2025-08-18,STF-010,Volunteer guardian,VOL-037,Handling the ward's wishes (§ 1821 BGB),Phone,15
+BER-0187,2025-08-11,STF-010,Citizen,,Care directive (Betreuungsverfügung),Video,45
+BER-0188,2025-08-12,STF-010,Citizen,,Advance directive (Patientenverfügung),In person,30
+BER-0189,2025-08-18,STF-010,Citizen,,Advance directive (Patientenverfügung),Video,30
+BER-0190,2025-08-12,STF-010,Citizen,,Advance directive (Patientenverfügung),Phone,60
+BER-0191,2025-08-25,STF-007,Volunteer guardian,VOL-038,Annual report to the court,Video,45
+BER-0192,2025-08-05,STF-010,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,15
+BER-0193,2025-08-04,STF-010,Volunteer guardian,VOL-039,Nursing home contract and fee increase,In person,30
+BER-0194,2025-08-20,STF-007,Volunteer guardian,VOL-009,Approval requirements of the court,Phone,20
+BER-0195,2025-08-19,STF-007,Citizen,,Drafting a lasting power of attorney,Video,30
+BER-0196,2025-08-25,STF-010,Authorised representative (Bevollmächtigte:r),,Emergency representation by spouses (§ 1358 BGB),Phone,20
+BER-0197,2025-08-06,STF-007,Authorised representative (Bevollmächtigte:r),,Question about an existing guardianship of a relative,Phone,45
+BER-0198,2025-08-25,STF-004,Relative of a person concerned,,Advance directive (Patientenverfügung),Phone,60
+BER-0199,2025-08-25,STF-008,Volunteer guardian,VOL-012,Annual report to the court,Email,90
+BER-0200,2025-08-19,STF-005,Volunteer guardian,VOL-039,Approval requirements of the court,In person,15
+BER-0201,2025-08-18,STF-010,Volunteer guardian,VOL-005,Nursing home contract and fee increase,Phone,60
+BER-0202,2025-08-04,STF-010,Relative of a person concerned,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,60
+BER-0203,2025-09-12,STF-010,Volunteer guardian,VOL-007,Annual report to the court,Phone,30
+BER-0204,2025-09-08,STF-010,Authorised representative (Bevollmächtigte:r),,Registration in the Central Register of Precautionary Powers (ZVR),Phone,90
+BER-0205,2025-09-16,STF-010,Citizen,,Advance directive (Patientenverfügung),In person,15
+BER-0206,2025-09-10,STF-010,Volunteer guardian,VOL-017,Annual accounts (Rechnungslegung),Phone,30
+BER-0207,2025-09-08,STF-010,Citizen,,Care directive (Betreuungsverfügung),In person,30
+BER-0208,2025-09-23,STF-010,Volunteer guardian,VOL-042,Application for basic income support,Phone,15
+BER-0209,2025-09-04,STF-010,Volunteer guardian,VOL-013,Conflict with care home,In person,60
+BER-0210,2025-09-18,STF-010,Volunteer guardian,VOL-019,Debt problems of the ward,Phone,45
+BER-0211,2025-09-18,STF-010,Citizen,,Drafting a lasting power of attorney,Phone,30
+BER-0212,2025-09-29,STF-010,Authorised representative (Bevollmächtigte:r),,Advance directive (Patientenverfügung),Phone,60
+BER-0213,2025-09-10,STF-010,Authorised representative (Bevollmächtigte:r),,Drafting a lasting power of attorney,Phone,30
+BER-0214,2025-09-22,STF-010,Volunteer guardian,VOL-042,Handling the ward's wishes (§ 1821 BGB),Phone,30
+BER-0215,2025-09-12,STF-010,Volunteer guardian,VOL-003,Debt problems of the ward,Phone,90
+BER-0216,2025-09-09,STF-003,Citizen,,Question about an existing guardianship of a relative,In person,90
+BER-0217,2025-09-18,STF-010,Volunteer guardian,VOL-038,Nursing home contract and fee increase,Email,90
+BER-0218,2025-09-17,STF-010,Volunteer guardian,VOL-035,Moving the ward to a nursing home,Phone,30
+BER-0219,2025-09-03,STF-010,Volunteer guardian,VOL-046,Annual report to the court,Email,90
+BER-0220,2025-09-19,STF-009,Citizen,,Drafting a lasting power of attorney,Phone,20
+BER-0221,2025-09-08,STF-010,Citizen,,Drafting a lasting power of attorney,Video,30
+BER-0222,2025-09-08,STF-010,Citizen,,Emergency representation by spouses (§ 1358 BGB),Email,90
+BER-0223,2025-10-03,STF-010,Volunteer guardian,VOL-026,Handling the ward's wishes (§ 1821 BGB),Phone,30
+BER-0224,2025-10-28,STF-003,Volunteer guardian,VOL-045,Handling the ward's wishes (§ 1821 BGB),Phone,20
+BER-0225,2025-10-20,STF-010,Citizen,,Drafting a lasting power of attorney,Phone,30
+BER-0226,2025-10-28,STF-010,Relative of a person concerned,,Registration in the Central Register of Precautionary Powers (ZVR),In person,45
+BER-0227,2025-10-20,STF-010,Citizen,,Care directive (Betreuungsverfügung),In person,60
+BER-0228,2025-10-23,STF-010,Volunteer guardian,VOL-026,Approval requirements of the court,Phone,30
+BER-0229,2025-10-09,STF-006,Citizen,,Care directive (Betreuungsverfügung),Phone,90
+BER-0230,2025-10-16,STF-010,Citizen,,Advance directive (Patientenverfügung),Video,30
+BER-0231,2025-10-27,STF-010,Relative of a person concerned,,Question about an existing guardianship of a relative,In person,20
+BER-0232,2025-10-15,STF-007,Volunteer guardian,VOL-027,Moving the ward to a nursing home,Email,45
+BER-0233,2025-10-27,STF-010,Volunteer guardian,VOL-020,Handling the ward's wishes (§ 1821 BGB),In person,45
+BER-0234,2025-10-20,STF-005,Volunteer guardian,VOL-013,Nursing home contract and fee increase,Phone,15
+BER-0235,2025-10-13,STF-010,Relative of a person concerned,,Care directive (Betreuungsverfügung),Phone,15
+BER-0236,2025-10-22,STF-010,Volunteer guardian,VOL-024,Moving the ward to a nursing home,Phone,90
+BER-0237,2025-10-16,STF-010,Relative of a person concerned,,Care directive (Betreuungsverfügung),Email,60
+BER-0238,2025-10-27,STF-010,Relative of a person concerned,,Drafting a lasting power of attorney,Phone,45
+BER-0239,2025-10-27,STF-010,Citizen,,Question about an existing guardianship of a relative,Phone,60
+BER-0240,2025-10-14,STF-004,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),In person,15
+BER-0241,2025-10-08,STF-010,Volunteer guardian,VOL-020,Debt problems of the ward,Phone,30
+BER-0242,2025-10-15,STF-010,Volunteer guardian,VOL-030,Debt problems of the ward,Email,30
+BER-0243,2025-11-03,STF-006,Relative of a person concerned,,Emergency representation by spouses (§ 1358 BGB),Phone,15
+BER-0244,2025-11-17,STF-006,Volunteer guardian,VOL-018,Approval requirements of the court,In person,60
+BER-0245,2025-11-10,STF-008,Volunteer guardian,VOL-034,Nursing home contract and fee increase,In person,60
+BER-0246,2025-11-05,STF-010,Authorised representative (Bevollmächtigte:r),,Care directive (Betreuungsverfügung),Phone,30
+BER-0247,2025-11-24,STF-010,Volunteer guardian,VOL-046,Nursing home contract and fee increase,In person,60
+BER-0248,2025-11-18,STF-010,Authorised representative (Bevollmächtigte:r),,Question about an existing guardianship of a relative,Phone,20
+BER-0249,2025-11-27,STF-010,Citizen,,Care directive (Betreuungsverfügung),Phone,30
+BER-0250,2025-11-24,STF-003,Citizen,,Question about an existing guardianship of a relative,Phone,20
+BER-0251,2025-11-24,STF-010,Authorised representative (Bevollmächtigte:r),,Care directive (Betreuungsverfügung),In person,30
+BER-0252,2025-11-28,STF-010,Volunteer guardian,VOL-004,Annual accounts (Rechnungslegung),Phone,15
+BER-0253,2025-11-28,STF-010,Relative of a person concerned,,Registration in the Central Register of Precautionary Powers (ZVR),Email,20
+BER-0254,2025-11-07,STF-010,Volunteer guardian,VOL-037,Moving the ward to a nursing home,Email,20
+BER-0255,2025-11-25,STF-010,Volunteer guardian,VOL-022,Application for basic income support,Phone,30
+BER-0256,2025-11-10,STF-010,Volunteer guardian,VOL-011,Application for basic income support,In person,15
+BER-0257,2025-11-05,STF-010,Authorised representative (Bevollmächtigte:r),,Registration in the Central Register of Precautionary Powers (ZVR),In person,15
+BER-0258,2025-11-03,STF-010,Relative of a person concerned,,Drafting a lasting power of attorney,Phone,60
+BER-0259,2025-11-03,STF-007,Citizen,,Advance directive (Patientenverfügung),Phone,15
+BER-0260,2025-11-13,STF-010,Relative of a person concerned,,Advance directive (Patientenverfügung),Phone,30
+BER-0261,2025-11-17,STF-004,Relative of a person concerned,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,30
+BER-0262,2025-11-12,STF-010,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,20
+BER-0263,2025-11-07,STF-010,Citizen,,Drafting a lasting power of attorney,In person,15
+BER-0264,2025-12-22,STF-010,Volunteer guardian,VOL-035,Annual report to the court,Phone,15
+BER-0265,2025-12-22,STF-010,Citizen,,Question about an existing guardianship of a relative,Phone,15
+BER-0266,2025-12-18,STF-010,Volunteer guardian,VOL-045,Application for basic income support,In person,15
+BER-0267,2025-12-10,STF-010,Volunteer guardian,VOL-007,Handling the ward's wishes (§ 1821 BGB),In person,20
+BER-0268,2025-12-15,STF-003,Citizen,,Emergency representation by spouses (§ 1358 BGB),Phone,90
+BER-0269,2025-12-04,STF-005,Citizen,,Care directive (Betreuungsverfügung),Phone,30
+BER-0270,2025-12-10,STF-009,Volunteer guardian,VOL-036,Moving the ward to a nursing home,Phone,15
+BER-0271,2025-12-01,STF-004,Citizen,,Emergency representation by spouses (§ 1358 BGB),Video,90
+BER-0272,2025-12-17,STF-010,Volunteer guardian,VOL-007,Debt problems of the ward,In person,30
+BER-0273,2025-12-09,STF-006,Citizen,,Advance directive (Patientenverfügung),Phone,60
+BER-0274,2025-12-11,STF-002,Volunteer guardian,VOL-008,Annual accounts (Rechnungslegung),Phone,20
+BER-0275,2025-12-22,STF-006,Relative of a person concerned,,Care directive (Betreuungsverfügung),Email,15
+BER-0276,2025-12-12,STF-010,Citizen,,Drafting a lasting power of attorney,Video,30
+BER-0277,2025-12-29,STF-010,Volunteer guardian,VOL-031,Conflict with care home,In person,15
+BER-0278,2025-12-05,STF-010,Citizen,,Advance directive (Patientenverfügung),Email,30
+BER-0279,2025-12-26,STF-007,Authorised representative (Bevollmächtigte:r),,Advance directive (Patientenverfügung),In person,90
+BER-0280,2025-12-22,STF-003,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Email,30
+BER-0281,2025-12-02,STF-010,Volunteer guardian,VOL-042,Approval requirements of the court,Email,45
+BER-0282,2025-12-25,STF-010,Citizen,,Question about an existing guardianship of a relative,In person,60
+BER-0283,2025-12-22,STF-010,Volunteer guardian,VOL-043,Nursing home contract and fee increase,In person,60
+BER-0284,2025-12-15,STF-010,Volunteer guardian,VOL-036,Annual report to the court,Video,45
+BER-0285,2025-12-29,STF-010,Authorised representative (Bevollmächtigte:r),,Advance directive (Patientenverfügung),In person,20
+BER-0286,2025-12-11,STF-010,Citizen,,Emergency representation by spouses (§ 1358 BGB),In person,30
+BER-0287,2025-12-29,STF-009,Volunteer guardian,VOL-030,Moving the ward to a nursing home,Phone,30
+BER-0288,2025-12-15,STF-010,Volunteer guardian,VOL-032,Annual report to the court,Phone,45
+BER-0289,2025-12-18,STF-010,Volunteer guardian,VOL-006,Debt problems of the ward,Phone,60
+BER-0290,2025-12-15,STF-009,Relative of a person concerned,,Drafting a lasting power of attorney,Phone,90
+BER-0291,2025-12-22,STF-010,Relative of a person concerned,,Question about an existing guardianship of a relative,Phone,60
+BER-0292,2025-12-08,STF-010,Volunteer guardian,VOL-023,Debt problems of the ward,Phone,15
+BER-0293,2025-12-02,STF-008,Authorised representative (Bevollmächtigte:r),,Advance directive (Patientenverfügung),Phone,45
+BER-0294,2026-01-07,STF-010,Volunteer guardian,VOL-026,Nursing home contract and fee increase,In person,60
+BER-0295,2026-01-12,STF-003,Volunteer guardian,VOL-027,Annual report to the court,In person,30
+BER-0296,2026-01-15,STF-010,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),In person,45
+BER-0297,2026-01-14,STF-004,Authorised representative (Bevollmächtigte:r),,Emergency representation by spouses (§ 1358 BGB),In person,20
+BER-0298,2026-01-26,STF-007,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),In person,30
+BER-0299,2026-01-14,STF-010,Citizen,,Care directive (Betreuungsverfügung),Phone,30
+BER-0300,2026-01-15,STF-010,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,60
+BER-0301,2026-01-19,STF-010,Citizen,,Advance directive (Patientenverfügung),In person,60
+BER-0302,2026-01-12,STF-004,Citizen,,Question about an existing guardianship of a relative,In person,60
+BER-0303,2026-01-21,STF-010,Volunteer guardian,VOL-008,Approval requirements of the court,In person,60
+BER-0304,2026-01-23,STF-008,Volunteer guardian,VOL-035,Debt problems of the ward,Email,45
+BER-0305,2026-01-05,STF-010,Volunteer guardian,VOL-010,Annual report to the court,Phone,90
+BER-0306,2026-01-26,STF-010,Volunteer guardian,VOL-019,Debt problems of the ward,Phone,90
+BER-0307,2026-01-12,STF-010,Volunteer guardian,VOL-035,Annual report to the court,In person,45
+BER-0308,2026-01-28,STF-008,Citizen,,Question about an existing guardianship of a relative,Phone,90
+BER-0309,2026-01-26,STF-008,Relative of a person concerned,,Question about an existing guardianship of a relative,Phone,90
+BER-0310,2026-01-22,STF-010,Volunteer guardian,VOL-036,Annual report to the court,Phone,45
+BER-0311,2026-01-28,STF-007,Authorised representative (Bevollmächtigte:r),,Advance directive (Patientenverfügung),In person,45
+BER-0312,2026-01-26,STF-010,Citizen,,Care directive (Betreuungsverfügung),Video,15
+BER-0313,2026-01-06,STF-010,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,30
+BER-0314,2026-01-05,STF-010,Volunteer guardian,VOL-017,Annual report to the court,In person,20
+BER-0315,2026-01-02,STF-006,Volunteer guardian,VOL-021,Annual report to the court,In person,45
+BER-0316,2026-01-19,STF-010,Volunteer guardian,VOL-046,Approval requirements of the court,Video,45
+BER-0317,2026-01-05,STF-010,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,30
+BER-0318,2026-02-09,STF-010,Relative of a person concerned,,Care directive (Betreuungsverfügung),Video,45
+BER-0319,2026-02-17,STF-009,Citizen,,Drafting a lasting power of attorney,Phone,60
+BER-0320,2026-02-20,STF-007,Citizen,,Drafting a lasting power of attorney,Phone,90
+BER-0321,2026-02-04,STF-010,Volunteer guardian,VOL-035,Debt problems of the ward,In person,90
+BER-0322,2026-02-12,STF-010,Authorised representative (Bevollmächtigte:r),,Registration in the Central Register of Precautionary Powers (ZVR),Email,20
+BER-0323,2026-02-11,STF-010,Citizen,,Advance directive (Patientenverfügung),In person,60
+BER-0324,2026-02-03,STF-008,Volunteer guardian,VOL-041,Nursing home contract and fee increase,Email,20
+BER-0325,2026-02-18,STF-003,Authorised representative (Bevollmächtigte:r),,Question about an existing guardianship of a relative,In person,20
+BER-0326,2026-02-02,STF-010,Relative of a person concerned,,Drafting a lasting power of attorney,Phone,90
+BER-0327,2026-02-09,STF-010,Citizen,,Care directive (Betreuungsverfügung),In person,30
+BER-0328,2026-02-16,STF-010,Volunteer guardian,VOL-025,Annual accounts (Rechnungslegung),In person,45
+BER-0329,2026-02-03,STF-007,Citizen,,Question about an existing guardianship of a relative,Video,15
+BER-0330,2026-02-10,STF-010,Relative of a person concerned,,Emergency representation by spouses (§ 1358 BGB),In person,30
+BER-0331,2026-02-13,STF-010,Volunteer guardian,VOL-043,Annual report to the court,In person,20
+BER-0332,2026-02-24,STF-004,Volunteer guardian,VOL-035,Debt problems of the ward,Phone,90
+BER-0333,2026-03-02,STF-010,Relative of a person concerned,,Drafting a lasting power of attorney,In person,15
+BER-0334,2026-02-02,STF-010,Volunteer guardian,VOL-039,Conflict with care home,Video,30
+BER-0335,2026-02-09,STF-010,Relative of a person concerned,,Advance directive (Patientenverfügung),In person,45
+BER-0336,2026-02-05,STF-010,Volunteer guardian,VOL-015,Debt problems of the ward,Phone,90
+BER-0337,2026-02-19,STF-010,Authorised representative (Bevollmächtigte:r),,Question about an existing guardianship of a relative,Phone,15
+BER-0338,2026-02-09,STF-007,Volunteer guardian,VOL-038,Moving the ward to a nursing home,Phone,60
+BER-0339,2026-02-09,STF-007,Volunteer guardian,VOL-040,Annual accounts (Rechnungslegung),In person,30
+BER-0340,2026-02-20,STF-010,Citizen,,Emergency representation by spouses (§ 1358 BGB),Email,30
+BER-0341,2026-02-06,STF-008,Volunteer guardian,VOL-016,Nursing home contract and fee increase,Phone,30
+BER-0342,2026-02-05,STF-010,Relative of a person concerned,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,30
+BER-0343,2026-03-18,STF-004,Volunteer guardian,VOL-042,Annual accounts (Rechnungslegung),Email,20
+BER-0344,2026-03-09,STF-010,Citizen,,Question about an existing guardianship of a relative,Phone,45
+BER-0345,2026-03-23,STF-005,Volunteer guardian,VOL-038,Conflict with care home,Email,45
+BER-0346,2026-03-09,STF-007,Authorised representative (Bevollmächtigte:r),,Question about an existing guardianship of a relative,Phone,90
+BER-0347,2026-03-19,STF-010,Relative of a person concerned,,Advance directive (Patientenverfügung),In person,30
+BER-0348,2026-03-12,STF-010,Citizen,,Emergency representation by spouses (§ 1358 BGB),Phone,20
+BER-0349,2026-03-06,STF-007,Citizen,,Question about an existing guardianship of a relative,Phone,90
+BER-0350,2026-03-16,STF-010,Volunteer guardian,VOL-017,Approval requirements of the court,In person,45
+BER-0351,2026-03-26,STF-002,Volunteer guardian,VOL-031,Moving the ward to a nursing home,Video,30
+BER-0352,2026-03-04,STF-010,Relative of a person concerned,,Question about an existing guardianship of a relative,In person,20
+BER-0353,2026-03-13,STF-003,Relative of a person concerned,,Emergency representation by spouses (§ 1358 BGB),In person,30
+BER-0354,2026-03-09,STF-010,Relative of a person concerned,,Care directive (Betreuungsverfügung),In person,45
+BER-0355,2026-03-02,STF-010,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,60
+BER-0356,2026-03-09,STF-010,Volunteer guardian,VOL-012,Application for basic income support,In person,15
+BER-0357,2026-03-23,STF-010,Volunteer guardian,VOL-022,Annual accounts (Rechnungslegung),In person,20
+BER-0358,2026-03-19,STF-010,Volunteer guardian,VOL-027,Annual report to the court,Phone,45
+BER-0359,2026-03-06,STF-004,Volunteer guardian,VOL-033,Annual report to the court,Phone,30
+BER-0360,2026-03-06,STF-002,Authorised representative (Bevollmächtigte:r),,Emergency representation by spouses (§ 1358 BGB),Email,60
+BER-0361,2026-03-23,STF-010,Citizen,,Advance directive (Patientenverfügung),Video,90
+BER-0362,2026-03-16,STF-004,Volunteer guardian,VOL-027,Application for basic income support,In person,45
+BER-0363,2026-03-09,STF-003,Volunteer guardian,VOL-044,Approval requirements of the court,Phone,30
+BER-0364,2026-03-05,STF-010,Volunteer guardian,VOL-013,Handling the ward's wishes (§ 1821 BGB),In person,90
+BER-0365,2026-03-05,STF-002,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Email,45
+BER-0366,2026-03-17,STF-010,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Email,90
+BER-0367,2026-03-23,STF-010,Authorised representative (Bevollmächtigte:r),,Care directive (Betreuungsverfügung),Phone,90
+BER-0368,2026-03-16,STF-010,Authorised representative (Bevollmächtigte:r),,Care directive (Betreuungsverfügung),In person,90
+BER-0369,2026-03-27,STF-010,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),In person,20
+BER-0370,2026-03-30,STF-010,Volunteer guardian,VOL-039,Handling the ward's wishes (§ 1821 BGB),Phone,60
+BER-0371,2026-03-24,STF-010,Citizen,,Emergency representation by spouses (§ 1358 BGB),In person,60
+BER-0372,2026-03-26,STF-010,Volunteer guardian,VOL-024,Annual accounts (Rechnungslegung),In person,30
+BER-0373,2026-03-09,STF-010,Authorised representative (Bevollmächtigte:r),,Emergency representation by spouses (§ 1358 BGB),Phone,60
+BER-0374,2026-03-13,STF-009,Authorised representative (Bevollmächtigte:r),,Emergency representation by spouses (§ 1358 BGB),Phone,45
+BER-0375,2026-03-18,STF-010,Relative of a person concerned,,Emergency representation by spouses (§ 1358 BGB),In person,60
+BER-0376,2026-04-28,STF-010,Citizen,,Question about an existing guardianship of a relative,In person,20
+BER-0377,2026-04-06,STF-002,Volunteer guardian,VOL-026,Approval requirements of the court,Phone,60
+BER-0378,2026-04-01,STF-008,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,30
+BER-0379,2026-04-08,STF-008,Volunteer guardian,VOL-039,Annual report to the court,In person,45
+BER-0380,2026-04-10,STF-009,Citizen,,Advance directive (Patientenverfügung),Phone,90
+BER-0381,2026-04-22,STF-010,Relative of a person concerned,,Advance directive (Patientenverfügung),In person,45
+BER-0382,2026-04-23,STF-010,Volunteer guardian,VOL-011,Annual report to the court,In person,20
+BER-0383,2026-04-03,STF-008,Authorised representative (Bevollmächtigte:r),,Care directive (Betreuungsverfügung),In person,45
+BER-0384,2026-04-01,STF-010,Citizen,,Drafting a lasting power of attorney,In person,45
+BER-0385,2026-04-20,STF-010,Volunteer guardian,VOL-018,Nursing home contract and fee increase,Phone,30
+BER-0386,2026-04-20,STF-010,Volunteer guardian,VOL-012,Conflict with care home,In person,45
+BER-0387,2026-04-10,STF-010,Volunteer guardian,VOL-008,Handling the ward's wishes (§ 1821 BGB),Email,45
+BER-0388,2026-04-09,STF-010,Authorised representative (Bevollmächtigte:r),,Emergency representation by spouses (§ 1358 BGB),Phone,30
+BER-0389,2026-04-27,STF-009,Authorised representative (Bevollmächtigte:r),,Emergency representation by spouses (§ 1358 BGB),Phone,15
+BER-0390,2026-04-13,STF-007,Citizen,,Question about an existing guardianship of a relative,Phone,30
+BER-0391,2026-04-17,STF-010,Relative of a person concerned,,Advance directive (Patientenverfügung),Phone,60
+BER-0392,2026-04-27,STF-010,Volunteer guardian,VOL-036,Application for basic income support,Phone,45
+BER-0393,2026-04-09,STF-010,Volunteer guardian,VOL-044,Nursing home contract and fee increase,Phone,60
+BER-0394,2026-04-08,STF-010,Citizen,,Advance directive (Patientenverfügung),Phone,45
+BER-0395,2026-04-13,STF-009,Volunteer guardian,VOL-007,Annual accounts (Rechnungslegung),In person,90
+BER-0396,2026-04-28,STF-010,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,45
+BER-0397,2026-04-28,STF-010,Volunteer guardian,VOL-012,Handling the ward's wishes (§ 1821 BGB),Phone,45
+BER-0398,2026-05-04,STF-002,Authorised representative (Bevollmächtigte:r),,Registration in the Central Register of Precautionary Powers (ZVR),In person,30
+BER-0399,2026-05-28,STF-010,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),In person,60
+BER-0400,2026-05-01,STF-010,Volunteer guardian,VOL-014,Conflict with care home,Phone,45
+BER-0401,2026-05-28,STF-010,Volunteer guardian,VOL-036,Debt problems of the ward,In person,45
+BER-0402,2026-05-11,STF-010,Volunteer guardian,VOL-032,Conflict with care home,In person,30
+BER-0403,2026-05-12,STF-010,Relative of a person concerned,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,45
+BER-0404,2026-05-22,STF-010,Volunteer guardian,VOL-007,Debt problems of the ward,Phone,30
+BER-0405,2026-05-07,STF-004,Volunteer guardian,VOL-010,Moving the ward to a nursing home,Phone,20
+BER-0406,2026-05-28,STF-010,Relative of a person concerned,,Registration in the Central Register of Precautionary Powers (ZVR),In person,45
+BER-0407,2026-05-04,STF-010,Volunteer guardian,VOL-045,Application for basic income support,Email,30
+BER-0408,2026-05-27,STF-010,Authorised representative (Bevollmächtigte:r),,Question about an existing guardianship of a relative,Phone,45
+BER-0409,2026-05-18,STF-010,Relative of a person concerned,,Care directive (Betreuungsverfügung),Phone,90
+BER-0410,2026-05-22,STF-010,Citizen,,Emergency representation by spouses (§ 1358 BGB),In person,20
+BER-0411,2026-05-25,STF-010,Volunteer guardian,VOL-021,Handling the ward's wishes (§ 1821 BGB),In person,15
+BER-0412,2026-05-13,STF-004,Authorised representative (Bevollmächtigte:r),,Question about an existing guardianship of a relative,In person,30
+BER-0413,2026-05-14,STF-010,Authorised representative (Bevollmächtigte:r),,Drafting a lasting power of attorney,Phone,30
+BER-0414,2026-05-11,STF-006,Relative of a person concerned,,Emergency representation by spouses (§ 1358 BGB),Email,90
+BER-0415,2026-05-28,STF-010,Authorised representative (Bevollmächtigte:r),,Registration in the Central Register of Precautionary Powers (ZVR),Email,20
+BER-0416,2026-05-25,STF-010,Volunteer guardian,VOL-017,Annual accounts (Rechnungslegung),Phone,15
+BER-0417,2026-05-04,STF-010,Authorised representative (Bevollmächtigte:r),,Emergency representation by spouses (§ 1358 BGB),In person,45
+BER-0418,2026-05-25,STF-003,Citizen,,Care directive (Betreuungsverfügung),In person,30
+BER-0419,2026-05-11,STF-010,Volunteer guardian,VOL-019,Moving the ward to a nursing home,Phone,90
+BER-0420,2026-06-01,STF-009,Volunteer guardian,VOL-023,Approval requirements of the court,Video,45
+BER-0421,2026-06-09,STF-010,Citizen,,Question about an existing guardianship of a relative,In person,30
+BER-0422,2026-06-22,STF-010,Authorised representative (Bevollmächtigte:r),,Emergency representation by spouses (§ 1358 BGB),Phone,30
+BER-0423,2026-06-16,STF-010,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,20
+BER-0424,2026-06-10,STF-010,Volunteer guardian,VOL-034,Application for basic income support,In person,15
+BER-0425,2026-06-23,STF-010,Authorised representative (Bevollmächtigte:r),,Care directive (Betreuungsverfügung),Phone,30
+BER-0426,2026-06-22,STF-010,Volunteer guardian,VOL-001,Handling the ward's wishes (§ 1821 BGB),Phone,45
+BER-0427,2026-06-15,STF-005,Volunteer guardian,VOL-011,Conflict with care home,Phone,30
+BER-0428,2026-06-22,STF-010,Volunteer guardian,VOL-040,Debt problems of the ward,In person,90
+BER-0429,2026-06-09,STF-010,Volunteer guardian,VOL-005,Application for basic income support,Phone,30
+BER-0430,2026-06-22,STF-010,Authorised representative (Bevollmächtigte:r),,Advance directive (Patientenverfügung),Phone,45
+BER-0431,2026-06-01,STF-010,Volunteer guardian,VOL-007,Debt problems of the ward,In person,60
+BER-0432,2026-06-01,STF-010,Volunteer guardian,VOL-010,Annual report to the court,Phone,30
+BER-0433,2026-06-26,STF-002,Relative of a person concerned,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,90
+BER-0434,2026-06-25,STF-003,Citizen,,Care directive (Betreuungsverfügung),In person,20
+BER-0435,2026-06-08,STF-003,Relative of a person concerned,,Registration in the Central Register of Precautionary Powers (ZVR),Video,60
+BER-0436,2026-06-08,STF-002,Volunteer guardian,VOL-029,Nursing home contract and fee increase,Phone,60
+BER-0437,2026-06-25,STF-010,Volunteer guardian,VOL-043,Nursing home contract and fee increase,In person,30
+BER-0438,2026-06-11,STF-010,Volunteer guardian,VOL-003,Handling the ward's wishes (§ 1821 BGB),Phone,60
+BER-0439,2026-06-10,STF-005,Volunteer guardian,VOL-004,Nursing home contract and fee increase,In person,30
+BER-0440,2026-06-01,STF-010,Volunteer guardian,VOL-018,Annual accounts (Rechnungslegung),Phone,15
+BER-0441,2026-06-19,STF-010,Authorised representative (Bevollmächtigte:r),,Question about an existing guardianship of a relative,Phone,15
+BER-0442,2026-06-08,STF-002,Volunteer guardian,VOL-006,Approval requirements of the court,Phone,60
+BER-0443,2026-07-23,STF-010,Citizen,,Advance directive (Patientenverfügung),Phone,45
+BER-0444,2026-07-27,STF-002,Relative of a person concerned,,Registration in the Central Register of Precautionary Powers (ZVR),In person,30
+BER-0445,2026-07-24,STF-010,Volunteer guardian,VOL-003,Moving the ward to a nursing home,Phone,60
+BER-0446,2026-07-16,STF-010,Volunteer guardian,VOL-012,Handling the ward's wishes (§ 1821 BGB),In person,30
+BER-0447,2026-07-28,STF-010,Citizen,,Drafting a lasting power of attorney,Phone,90
+BER-0448,2026-07-09,STF-010,Authorised representative (Bevollmächtigte:r),,Drafting a lasting power of attorney,Phone,20
+BER-0449,2026-07-01,STF-010,Relative of a person concerned,,Emergency representation by spouses (§ 1358 BGB),In person,60
+BER-0450,2026-07-20,STF-010,Citizen,,Emergency representation by spouses (§ 1358 BGB),Phone,30
+BER-0451,2026-07-13,STF-010,Volunteer guardian,VOL-021,Annual accounts (Rechnungslegung),In person,15
+BER-0452,2026-07-27,STF-010,Citizen,,Drafting a lasting power of attorney,In person,15
+BER-0453,2026-07-02,STF-010,Authorised representative (Bevollmächtigte:r),,Question about an existing guardianship of a relative,In person,45
+BER-0454,2026-07-09,STF-010,Volunteer guardian,VOL-015,Annual accounts (Rechnungslegung),Video,60
+BER-0455,2026-07-16,STF-002,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,60
+BER-0456,2026-07-14,STF-010,Citizen,,Emergency representation by spouses (§ 1358 BGB),Phone,15
+BER-0457,2026-07-27,STF-010,Volunteer guardian,VOL-014,Handling the ward's wishes (§ 1821 BGB),In person,45
+BER-0458,2026-07-13,STF-010,Volunteer guardian,VOL-034,Nursing home contract and fee increase,Video,45
+BER-0459,2026-07-24,STF-010,Citizen,,Question about an existing guardianship of a relative,In person,60
+BER-0460,2026-07-22,STF-010,Volunteer guardian,VOL-007,Application for basic income support,Phone,30
+BER-0461,2026-07-22,STF-007,Volunteer guardian,VOL-039,Moving the ward to a nursing home,In person,30
+BER-0462,2026-07-28,STF-007,Volunteer guardian,VOL-041,Conflict with care home,In person,45
+BER-0463,2026-07-20,STF-010,Volunteer guardian,VOL-036,Debt problems of the ward,In person,30
+BER-0464,2026-07-01,STF-010,Relative of a person concerned,,Emergency representation by spouses (§ 1358 BGB),Phone,30
+BER-0465,2026-08-10,STF-010,Citizen,,Care directive (Betreuungsverfügung),Email,60
+BER-0466,2026-08-27,STF-010,Volunteer guardian,VOL-036,Handling the ward's wishes (§ 1821 BGB),Video,20
+BER-0467,2026-08-04,STF-010,Volunteer guardian,VOL-023,Application for basic income support,Phone,45
+BER-0468,2026-08-10,STF-010,Volunteer guardian,VOL-020,Annual accounts (Rechnungslegung),In person,20
+BER-0469,2026-08-24,STF-010,Volunteer guardian,VOL-021,Moving the ward to a nursing home,Email,60
+BER-0470,2026-08-24,STF-002,Citizen,,Emergency representation by spouses (§ 1358 BGB),In person,45
+BER-0471,2026-08-13,STF-010,Volunteer guardian,VOL-004,Approval requirements of the court,Email,30
+BER-0472,2026-08-28,STF-010,Volunteer guardian,VOL-015,Annual report to the court,In person,15
+BER-0473,2026-08-10,STF-010,Relative of a person concerned,,Emergency representation by spouses (§ 1358 BGB),Phone,60
+BER-0474,2026-08-10,STF-010,Volunteer guardian,VOL-044,Conflict with care home,Phone,30
+BER-0475,2026-08-10,STF-010,Citizen,,Advance directive (Patientenverfügung),In person,60
+BER-0476,2026-08-03,STF-010,Relative of a person concerned,,Drafting a lasting power of attorney,Phone,60
+BER-0477,2026-08-05,STF-010,Authorised representative (Bevollmächtigte:r),,Emergency representation by spouses (§ 1358 BGB),Phone,45
+BER-0478,2026-08-07,STF-010,Citizen,,Advance directive (Patientenverfügung),In person,30
+BER-0479,2026-08-24,STF-008,Citizen,,Drafting a lasting power of attorney,Phone,20
+BER-0480,2026-08-11,STF-004,Volunteer guardian,VOL-042,Annual report to the court,Video,45
+BER-0481,2026-08-27,STF-010,Authorised representative (Bevollmächtigte:r),,Emergency representation by spouses (§ 1358 BGB),Phone,90
+BER-0482,2026-08-10,STF-003,Volunteer guardian,VOL-024,Application for basic income support,Phone,15
+BER-0483,2026-09-21,STF-010,Relative of a person concerned,,Drafting a lasting power of attorney,Email,30
+BER-0484,2026-09-15,STF-005,Relative of a person concerned,,Advance directive (Patientenverfügung),Phone,45
+BER-0485,2026-09-25,STF-010,Volunteer guardian,VOL-031,Application for basic income support,In person,30
+BER-0486,2026-09-21,STF-010,Citizen,,Care directive (Betreuungsverfügung),Phone,90
+BER-0487,2026-09-23,STF-002,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,60
+BER-0488,2026-09-09,STF-010,Relative of a person concerned,,Drafting a lasting power of attorney,Email,60
+BER-0489,2026-09-14,STF-003,Volunteer guardian,VOL-025,Handling the ward's wishes (§ 1821 BGB),Email,30
+BER-0490,2026-09-28,STF-010,Citizen,,Advance directive (Patientenverfügung),Video,45
+BER-0491,2026-09-23,STF-010,Volunteer guardian,VOL-016,Handling the ward's wishes (§ 1821 BGB),In person,60
+BER-0492,2026-09-07,STF-010,Volunteer guardian,VOL-044,Approval requirements of the court,Phone,45
+BER-0493,2026-09-09,STF-002,Relative of a person concerned,,Registration in the Central Register of Precautionary Powers (ZVR),Video,30
+BER-0494,2026-09-08,STF-010,Volunteer guardian,VOL-026,Application for basic income support,Phone,60
+BER-0495,2026-09-21,STF-010,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,30
+BER-0496,2026-09-21,STF-010,Volunteer guardian,VOL-035,Application for basic income support,Phone,45
+BER-0497,2026-09-22,STF-010,Citizen,,Care directive (Betreuungsverfügung),Email,30
+BER-0498,2026-09-25,STF-010,Volunteer guardian,VOL-037,Application for basic income support,In person,60
+BER-0499,2026-09-04,STF-008,Volunteer guardian,VOL-010,Annual report to the court,Video,30
+BER-0500,2026-09-15,STF-003,Relative of a person concerned,,Advance directive (Patientenverfügung),Phone,15
+BER-0501,2026-09-25,STF-010,Relative of a person concerned,,Emergency representation by spouses (§ 1358 BGB),Phone,20
+BER-0502,2026-09-08,STF-009,Relative of a person concerned,,Drafting a lasting power of attorney,Phone,90
+BER-0503,2026-09-21,STF-009,Relative of a person concerned,,Advance directive (Patientenverfügung),In person,20
+BER-0504,2026-09-07,STF-008,Volunteer guardian,VOL-027,Annual report to the court,Phone,60
+BER-0505,2026-09-07,STF-009,Citizen,,Advance directive (Patientenverfügung),Email,30
+BER-0506,2026-09-23,STF-010,Volunteer guardian,VOL-030,Nursing home contract and fee increase,In person,45
+BER-0507,2026-09-24,STF-010,Relative of a person concerned,,Registration in the Central Register of Precautionary Powers (ZVR),In person,60
+BER-0508,2026-10-19,STF-005,Volunteer guardian,VOL-030,Annual report to the court,In person,30
+BER-0509,2026-10-26,STF-002,Volunteer guardian,VOL-025,Handling the ward's wishes (§ 1821 BGB),Phone,30
+BER-0510,2026-10-13,STF-010,Relative of a person concerned,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,15
+BER-0511,2026-10-23,STF-009,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,45
+BER-0512,2026-10-05,STF-010,Volunteer guardian,VOL-038,Handling the ward's wishes (§ 1821 BGB),Phone,30
+BER-0513,2026-10-01,STF-003,Volunteer guardian,VOL-038,Nursing home contract and fee increase,Phone,60
+BER-0514,2026-10-21,STF-003,Citizen,,Question about an existing guardianship of a relative,Phone,30
+BER-0515,2026-10-21,STF-010,Volunteer guardian,VOL-034,Conflict with care home,In person,20
+BER-0516,2026-10-13,STF-004,Citizen,,Advance directive (Patientenverfügung),Phone,20
+BER-0517,2026-10-06,STF-010,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),In person,30
+BER-0518,2026-10-12,STF-002,Citizen,,Advance directive (Patientenverfügung),In person,30
+BER-0519,2026-10-01,STF-009,Authorised representative (Bevollmächtigte:r),,Emergency representation by spouses (§ 1358 BGB),Phone,45
+BER-0520,2026-10-22,STF-010,Authorised representative (Bevollmächtigte:r),,Registration in the Central Register of Precautionary Powers (ZVR),In person,20
+BER-0521,2026-10-19,STF-005,Volunteer guardian,VOL-041,Handling the ward's wishes (§ 1821 BGB),Phone,20
+BER-0522,2026-10-02,STF-006,Citizen,,Advance directive (Patientenverfügung),Phone,15
+BER-0523,2026-10-02,STF-010,Volunteer guardian,VOL-012,Application for basic income support,In person,60
+BER-0524,2026-10-23,STF-007,Citizen,,Registration in the Central Register of Precautionary Powers (ZVR),Video,15
+BER-0525,2026-10-26,STF-008,Volunteer guardian,VOL-024,Conflict with care home,Email,15
+BER-0526,2026-10-12,STF-007,Citizen,,Question about an existing guardianship of a relative,In person,45
+BER-0527,2026-11-23,STF-010,Volunteer guardian,VOL-004,Annual accounts (Rechnungslegung),Video,45
+BER-0528,2026-11-03,STF-007,Relative of a person concerned,,Registration in the Central Register of Precautionary Powers (ZVR),Phone,45
+BER-0529,2026-11-20,STF-010,Volunteer guardian,VOL-009,Moving the ward to a nursing home,In person,30
+BER-0530,2026-11-26,STF-005,Volunteer guardian,VOL-040,Nursing home contract and fee increase,Phone,15
+BER-0531,2026-11-16,STF-008,Citizen,,Question about an existing guardianship of a relative,Phone,30
+BER-0532,2026-11-12,STF-006,Citizen,,Drafting a lasting power of attorney,Phone,15
+BER-0533,2026-11-10,STF-003,Volunteer guardian,VOL-036,Approval requirements of the court,In person,30
+BER-0534,2026-11-13,STF-010,Citizen,,Advance directive (Patientenverfügung),Email,60
+BER-0535,2026-11-16,STF-010,Citizen,,Question about an existing guardianship of a relative,Phone,30
+BER-0536,2026-11-30,STF-008,Relative of a person concerned,,Registration in the Central Register of Precautionary Powers (ZVR),Video,15
+BER-0537,2026-11-27,STF-010,Relative of a person concerned,,Emergency representation by spouses (§ 1358 BGB),Phone,60
+BER-0538,2026-11-11,STF-006,Relative of a person concerned,,Drafting a lasting power of attorney,Email,30
+BER-0539,2026-11-13,STF-004,Citizen,,Emergency representation by spouses (§ 1358 BGB),In person,90
+BER-0540,2026-11-26,STF-010,Relative of a person concerned,,Question about an existing guardianship of a relative,Phone,30
+BER-0541,2026-11-09,STF-010,Volunteer guardian,VOL-020,Nursing home contract and fee increase,Phone,30
+BER-0542,2026-11-26,STF-010,Volunteer guardian,VOL-013,Annual accounts (Rechnungslegung),Phone,30
+BER-0543,2026-11-17,STF-010,Volunteer guardian,VOL-022,Moving the ward to a nursing home,Phone,30
+BER-0544,2026-11-05,STF-004,Citizen,,Emergency representation by spouses (§ 1358 BGB),Phone,15
+BER-0545,2026-11-16,STF-010,Volunteer guardian,VOL-034,Annual accounts (Rechnungslegung),Video,60
+BER-0546,2026-11-30,STF-010,Citizen,,Care directive (Betreuungsverfügung),Phone,45
+BER-0547,2026-11-25,STF-010,Relative of a person concerned,,Drafting a lasting power of attorney,Phone,20
+BER-0548,2026-11-11,STF-010,Volunteer guardian,VOL-019,Debt problems of the ward,In person,60
+BER-0549,2026-11-04,STF-010,Volunteer guardian,VOL-011,Debt problems of the ward,Video,45
+BER-0550,2026-11-17,STF-010,Volunteer guardian,VOL-035,Approval requirements of the court,Phone,60

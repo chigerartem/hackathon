@@ -1,0 +1,675 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0187",
+    "salutation": "Ms",
+    "first_name": "Annette",
+    "last_name": "Salz",
+    "birth_name": "",
+    "birth_date": "1958-08-23",
+    "place_of_birth": "Essen",
+    "age": 68,
+    "gender": "female",
+    "marital_status": "married",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Amalia-Eimer-Allee 2-1",
+    "postcode": "53224",
+    "city": "Bonn",
+    "registered_since": "1989-04-05",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "BARMER",
+    "insurance_number": "P562791662",
+    "pension_insurance_number": "17 230858 S 926",
+    "tax_id": "86 981 308 750",
+    "id_card_number": "LH4430699",
+    "id_card_valid_until": "2027-12-31",
+    "pflegegrad": 1,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Very independent, wants to be involved in every decision.",
+    "wishes": "Wants to keep the cat.",
+    "profile": "senior_frail",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0187",
+    "ward_id": "BTR-0187",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 1367/21",
+    "judge": "Marie Beckmann",
+    "rechtspfleger": "Sigrid Rosenow",
+    "start_date": "2021-04-08",
+    "last_decision": "2021-04-08",
+    "review_due": "2028-04-08",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "W",
+      "P"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-008",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0228",
+        "guardianship_id": "BTG-0187",
+        "staff_id": "STF-008",
+        "from": "2021-04-08",
+        "to": "",
+        "court_decision": "2021-04-08"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0289",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE53613189372073234093",
+      "holder": "Annette Salz",
+      "opened": "2000-10-14",
+      "opening_balance": 2084.94,
+      "opening_balance_date": "2025-01-01",
+      "balance": 5304.85,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0290",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE48260210653542099343",
+      "holder": "Annette Salz",
+      "opened": "2024-07-03",
+      "opening_balance": 5562.93,
+      "opening_balance_date": "2025-01-01",
+      "balance": 5604.65,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0385",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE53613189372073234093",
+      "value_at_start": 2084.94,
+      "value_current": 5304.85,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0289"
+    },
+    {
+      "id": "VRM-0386",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Sparkasse KölnBonn, DE48260210653542099343",
+      "value_at_start": 5562.93,
+      "value_current": 5604.65,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0290"
+    },
+    {
+      "id": "VRM-0387",
+      "type": "Funeral provision (Bestattungsvorsorge)",
+      "description": "Trust agreement with Bestattungshaus Rheinfrieden (protected asset)",
+      "value_at_start": 6950.76,
+      "value_current": 6950.76,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0975",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1523.4,
+      "approved_from": "2012-12-24",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "40189/333D",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0976",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Bonn – Wohngeldstelle",
+      "amount_monthly": 120.53,
+      "approved_from": "2024-03-01",
+      "approved_until": "2025-02-28",
+      "status": "expired – renewed",
+      "file_number": "10321/576A",
+      "notes": ""
+    },
+    {
+      "id": "LST-0977",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Bonn – Wohngeldstelle",
+      "amount_monthly": 120.53,
+      "approved_from": "2025-03-01",
+      "approved_until": "2026-02-28",
+      "status": "expired – renewed",
+      "file_number": "10185/946F",
+      "notes": ""
+    },
+    {
+      "id": "LST-0978",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Bonn – Wohngeldstelle",
+      "amount_monthly": 120.53,
+      "approved_from": "2026-03-01",
+      "approved_until": "2027-02-28",
+      "status": "approved",
+      "file_number": "34318/934A",
+      "notes": ""
+    },
+    {
+      "id": "LST-0979",
+      "type": "Care level 1 (Pflegegrad 1)",
+      "provider": "BARMER – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2026-03-08",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "69062/579C",
+      "notes": "care in kind via home care service"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0565",
+      "icd10": "I10.90",
+      "description": "Essential hypertension",
+      "kind": "Primary diagnosis",
+      "since": "2019-01-30",
+      "treated_by": "Praxis Dr. med. Stephanie Renner"
+    },
+    {
+      "id": "DIA-0566",
+      "icd10": "E11.90",
+      "description": "Type 2 diabetes mellitus without complications",
+      "kind": "Secondary diagnosis",
+      "since": "2013-05-15",
+      "treated_by": "Praxis Dr. med. Stephanie Renner"
+    },
+    {
+      "id": "DIA-0567",
+      "icd10": "H91.9",
+      "description": "Hearing loss, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2020-10-03",
+      "treated_by": "Praxis Dr. med. Stephanie Renner"
+    },
+    {
+      "id": "DIA-0568",
+      "icd10": "J44.99",
+      "description": "Chronic obstructive pulmonary disease",
+      "kind": "Secondary diagnosis",
+      "since": "2020-02-03",
+      "treated_by": "Praxis Dr. med. Nick Reichmann"
+    },
+    {
+      "id": "DIA-0569",
+      "icd10": "I48.9",
+      "description": "Atrial fibrillation, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2014-07-15",
+      "treated_by": "Praxis Dr. med. Nick Reichmann"
+    },
+    {
+      "id": "DIA-0570",
+      "icd10": "F06.7",
+      "description": "Mild cognitive disorder",
+      "kind": "Secondary diagnosis",
+      "since": "2013-02-10",
+      "treated_by": "Praxis Dr. med. Johan Kramer"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0527",
+      "drug": "Ramipril",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Stephanie Renner",
+      "since": "2025-12-07",
+      "administered_by": "facility staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0528",
+      "drug": "Amlodipine",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Stephanie Renner",
+      "since": "2026-11-16",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0529",
+      "drug": "Metformin",
+      "dose": "1000 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "E11.90",
+      "prescribed_by": "Praxis Dr. med. Stephanie Renner",
+      "since": "2021-06-04",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0530",
+      "drug": "Tiotropium (inhaled)",
+      "dose": "18 µg",
+      "schedule": "1-0-0",
+      "indication_icd10": "J44.99",
+      "prescribed_by": "Praxis Dr. med. Nick Reichmann",
+      "since": "2023-04-06",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0531",
+      "drug": "Apixaban",
+      "dose": "5 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "I48.9",
+      "prescribed_by": "Praxis Dr. med. Nick Reichmann",
+      "since": "2014-08-09",
+      "administered_by": "facility staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0532",
+      "drug": "Bisoprolol",
+      "dose": "2.5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I48.9",
+      "prescribed_by": "Praxis Dr. med. Nick Reichmann",
+      "since": "2019-02-16",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1608",
+      "guardianship_id": "BTG-0187",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-04-28",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1609",
+      "guardianship_id": "BTG-0187",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-04-04",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1610",
+      "guardianship_id": "BTG-0187",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-04-20",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1611",
+      "guardianship_id": "BTG-0187",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-04-10",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1612",
+      "guardianship_id": "BTG-0187",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1613",
+      "guardianship_id": "BTG-0187",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1115",
+      "role": "GP",
+      "name": "Praxis Dr. med. Stephanie Renner",
+      "relation": "",
+      "organization_id": "ORG-0056",
+      "phone": "+49 228 1682524",
+      "email": "praxis@praxis-dr-med-stephanie-renner.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1116",
+      "role": "Specialist (Internal medicine)",
+      "name": "Praxis Dr. med. Nick Reichmann",
+      "relation": "",
+      "organization_id": "ORG-0083",
+      "phone": "+49 228 3633779",
+      "email": "praxis@praxis-dr-med-nick-reichmann.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1117",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Johan Kramer",
+      "relation": "",
+      "organization_id": "ORG-0075",
+      "phone": "+49 228 2295773",
+      "email": "praxis@praxis-dr-med-johan-kramer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1118",
+      "role": "Relative",
+      "name": "Hugo Salz",
+      "relation": "Son",
+      "organization_id": "",
+      "phone": "+49 228 8552136",
+      "email": "",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-1119",
+      "role": "Landlord",
+      "name": "Waldtraut Ehlert (private landlord)",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 228 3855181",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1166",
+      "staff_id": "STF-008",
+      "date": "2026-11-18",
+      "time": "16:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Stephanie Renner",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1167",
+      "staff_id": "STF-008",
+      "date": "2026-12-14",
+      "time": "12:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Stephanie Renner",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1168",
+      "staff_id": "STF-008",
+      "date": "2026-11-11",
+      "time": "15:45",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Nick Reichmann",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1169",
+      "staff_id": "STF-008",
+      "date": "2026-12-17",
+      "time": "15:15",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Nick Reichmann",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1170",
+      "staff_id": "STF-008",
+      "date": "2027-02-01",
+      "time": "13:45",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Johan Kramer",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1171",
+      "staff_id": "STF-008",
+      "date": "2027-01-06",
+      "time": "15:00",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Johan Kramer",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1172",
+      "staff_id": "STF-008",
+      "date": "2026-09-22",
+      "time": "11:45",
+      "type": "Home visit by guardian",
+      "location": "Amalia-Eimer-Allee 2-1, Bonn",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1173",
+      "staff_id": "STF-008",
+      "date": "2026-12-31",
+      "time": "09:15",
+      "type": "Home visit by guardian",
+      "location": "Amalia-Eimer-Allee 2-1, Bonn",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0715",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0187",
+      "title": "Cancel mobile phone contract",
+      "category": "Other",
+      "due_date": "2026-12-28",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0716",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0187",
+      "title": "Buy winter clothes (release budget)",
+      "category": "Other",
+      "due_date": "2026-12-09",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01150",
+      "guardianship_id": "BTG-0187",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-14",
+      "status": "paid",
+      "paid_date": "2025-06-05",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01151",
+      "guardianship_id": "BTG-0187",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-10",
+      "status": "paid",
+      "paid_date": "2025-08-12",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01152",
+      "guardianship_id": "BTG-0187",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-20",
+      "status": "paid",
+      "paid_date": "2025-11-10",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01153",
+      "guardianship_id": "BTG-0187",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-12",
+      "status": "paid",
+      "paid_date": "2026-02-02",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01154",
+      "guardianship_id": "BTG-0187",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-24",
+      "status": "paid",
+      "paid_date": "2026-05-18",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01155",
+      "guardianship_id": "BTG-0187",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-13",
+      "status": "paid",
+      "paid_date": "2026-09-14",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01156",
+      "guardianship_id": "BTG-0187",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-23",
+      "status": "paid",
+      "paid_date": "2026-11-16",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    }
+  ],
+  "activity_summary": {
+    "count": 93,
+    "home_visits": 16
+  }
+}

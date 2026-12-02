@@ -1,0 +1,20 @@
+**Amtsgericht Köln – Betreuungsgericht**  
+Andrei-Weihmann-Ring 9321 · 50994 Köln  
+Phone +49 221 4714226 · betreuung@ag-koln.example
+
+---
+
+To the guardian Ludmilla Stoll
+
+**Date:** 8 April 2026  
+**Reference:** 41 XVII 2580/23
+
+## Decision (Beschluss) – court approval
+
+In the guardianship matter concerning Berta Aumann, the court grants the following: **Approval of disposal of invested assets (§ 1849 BGB)**.
+
+ The guardian must end the measure as soon as its conditions no longer exist and inform the court.
+
+**Reasons:** Based on the medical statement and the personal hearing of the person concerned, the measure is necessary to avert a significant risk to health; less restrictive alternatives were examined and are not sufficient.
+
+Sigfried Beckmann

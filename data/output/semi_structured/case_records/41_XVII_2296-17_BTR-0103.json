@@ -1,0 +1,623 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0103",
+    "salutation": "Mr",
+    "first_name": "Karl-Hermann",
+    "last_name": "Harloff",
+    "birth_name": "",
+    "birth_date": "1981-07-17",
+    "place_of_birth": "Köln",
+    "age": 45,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Protestant",
+    "street": "Strohring 5-9",
+    "postcode": "51101",
+    "city": "Köln",
+    "registered_since": "2015-10-29",
+    "residence_type": "Supported housing (besondere Wohnform, Eingliederungshilfe)",
+    "facility_id": "ORG-0108",
+    "phone": "",
+    "health_insurance": "KKH Kaufmännische Krankenkasse",
+    "insurance_number": "G460011753",
+    "pension_insurance_number": "32 170781 H 238",
+    "tax_id": "87 940 332 881",
+    "id_card_number": "LM7673860",
+    "id_card_valid_until": "2028-07-17",
+    "pflegegrad": 0,
+    "gdb": 60,
+    "merkzeichen": [
+      "G"
+    ],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Cannot read – explain important content verbally.",
+    "wishes": "Wants to move in with partner.",
+    "profile": "intellectual_disability",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0103",
+    "ward_id": "BTR-0103",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 2296/17",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2017-03-24",
+    "last_decision": "2024-03-14",
+    "review_due": "2031-03-14",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Dealings with care facilities (Heim- und Wohnvertragsangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B",
+      "A",
+      "H"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-004",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0103",
+        "guardianship_id": "BTG-0103",
+        "staff_id": "STF-004",
+        "from": "2017-03-24",
+        "to": "",
+        "court_decision": "2017-03-24"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0153",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Postbank",
+      "bic": "PBNKDEFFXXX",
+      "iban": "DE52232580160930543635",
+      "holder": "Karl-Hermann Harloff",
+      "opened": "2009-09-03",
+      "opening_balance": 149.53,
+      "opening_balance_date": "2025-01-01",
+      "balance": 2870.45,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0154",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Postbank",
+      "bic": "PBNKDEFFXXX",
+      "iban": "DE81738848327155933664",
+      "holder": "Karl-Hermann Harloff",
+      "opened": "2020-01-15",
+      "opening_balance": 4250.23,
+      "opening_balance_date": "2025-01-01",
+      "balance": 4282.11,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0195",
+      "type": "Current account",
+      "description": "Postbank, DE52232580160930543635",
+      "value_at_start": 149.53,
+      "value_current": 2870.45,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0153"
+    },
+    {
+      "id": "VRM-0196",
+      "type": "Savings book (Sparbuch)",
+      "description": "Postbank, DE81738848327155933664",
+      "value_at_start": 4250.23,
+      "value_current": 4282.11,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0154"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0506",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 844.69,
+      "approved_from": "2024-10-01",
+      "approved_until": "2025-09-30",
+      "status": "expired – renewed",
+      "file_number": "57673/854D",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0507",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 844.69,
+      "approved_from": "2025-10-01",
+      "approved_until": "2026-09-30",
+      "status": "expired – renewed",
+      "file_number": "55005/837B",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0508",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 844.69,
+      "approved_from": "2026-10-01",
+      "approved_until": "2027-09-30",
+      "status": "approved",
+      "file_number": "10247/148G",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0509",
+      "type": "Integration assistance – support services (Eingliederungshilfe, SGB IX)",
+      "provider": "Landschaftsverband Rheinland (LVR)",
+      "amount_monthly": null,
+      "approved_from": "2025-07-01",
+      "approved_until": "2027-06-30",
+      "status": "approved",
+      "file_number": "14379/909H",
+      "notes": "paid directly to the service provider"
+    },
+    {
+      "id": "LST-0510",
+      "type": "Severe disability pass, degree of disability 60, marks G",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2019-09-07",
+      "approved_until": "2026-12-22",
+      "status": "extension required",
+      "file_number": "99905/371F",
+      "notes": ""
+    },
+    {
+      "id": "LST-0511",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "KKH Kaufmännische Krankenkasse",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "39111/119A",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0287",
+      "icd10": "F72.0",
+      "description": "Severe intellectual disability",
+      "kind": "Primary diagnosis",
+      "since": "1989-07-17",
+      "treated_by": "Praxis Dr. med. Nadin Wieloch"
+    },
+    {
+      "id": "DIA-0288",
+      "icd10": "Q90.9",
+      "description": "Down syndrome, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2008-03-20",
+      "treated_by": "Praxis Dr. med. Leyla Löffler"
+    },
+    {
+      "id": "DIA-0289",
+      "icd10": "E03.9",
+      "description": "Hypothyroidism, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2009-12-26",
+      "treated_by": "Praxis Dr. med. Leyla Löffler"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0269",
+      "drug": "Levothyroxine",
+      "dose": "50 µg",
+      "schedule": "1-0-0 (fasting)",
+      "indication_icd10": "E03.9",
+      "prescribed_by": "Praxis Dr. med. Leyla Löffler",
+      "since": "2013-06-17",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1119",
+      "guardianship_id": "BTG-0103",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-03",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1120",
+      "guardianship_id": "BTG-0103",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-18",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1121",
+      "guardianship_id": "BTG-0103",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-04",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1122",
+      "guardianship_id": "BTG-0103",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-15",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1123",
+      "guardianship_id": "BTG-0103",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1124",
+      "guardianship_id": "BTG-0103",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0570",
+      "role": "GP",
+      "name": "Praxis Dr. med. Leyla Löffler",
+      "relation": "",
+      "organization_id": "ORG-0064",
+      "phone": "+49 221 6828339",
+      "email": "praxis@praxis-dr-med-leyla-loffler.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0571",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Nadin Wieloch",
+      "relation": "",
+      "organization_id": "ORG-0071",
+      "phone": "+49 221 4046066",
+      "email": "praxis@praxis-dr-med-nadin-wieloch.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0572",
+      "role": "Relative",
+      "name": "Olga Harloff",
+      "relation": "Mother",
+      "organization_id": "",
+      "phone": "+49 221 1092415",
+      "email": "",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-0573",
+      "role": "Facility / key worker",
+      "name": "Senta Kade (Wohnheim Am Mühlenbach)",
+      "relation": "",
+      "organization_id": "ORG-0108",
+      "phone": "+49 221 5138571",
+      "email": "kontakt@wohnheim-am-muhlenbach.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0574",
+      "role": "Workshop social services",
+      "name": "Laszlo Austermühle (Lindenhof-Werkstätten gGmbH)",
+      "relation": "",
+      "organization_id": "ORG-0113",
+      "phone": "+49 221 9830529",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0575",
+      "role": "Benefits caseworker",
+      "name": "Heiner Grein Groth (Stadt Köln – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0002",
+      "phone": "+49 221 9249732",
+      "email": "h.groth@stadt-koln-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0576",
+      "role": "Social psychiatric service",
+      "name": "Violetta Weihmann (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0638",
+      "staff_id": "STF-004",
+      "date": "2026-12-17",
+      "time": "15:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Leyla Löffler",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0639",
+      "staff_id": "STF-004",
+      "date": "2026-10-08",
+      "time": "10:15",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Nadin Wieloch",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0640",
+      "staff_id": "STF-004",
+      "date": "2026-12-03",
+      "time": "11:00",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Nadin Wieloch",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0641",
+      "staff_id": "STF-004",
+      "date": "2027-01-18",
+      "time": "12:30",
+      "type": "Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe)",
+      "location": "Wohnheim Am Mühlenbach",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0642",
+      "staff_id": "STF-004",
+      "date": "2027-03-02",
+      "time": "14:00",
+      "type": "Home visit by guardian",
+      "location": "Strohring 5-9, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0643",
+      "staff_id": "STF-004",
+      "date": "2026-11-18",
+      "time": "11:30",
+      "type": "Home visit by guardian",
+      "location": "Strohring 5-9, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0390",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0103",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0391",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0103",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0392",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0103",
+      "title": "Apply for renewal: Severe disability pass, degree of disability 60, marks G",
+      "category": "Benefits",
+      "due_date": "2026-11-22",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0393",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0103",
+      "title": "Buy winter clothes (release budget)",
+      "category": "Other",
+      "due_date": "2026-12-08",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00603",
+      "guardianship_id": "BTG-0103",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-04-18",
+      "status": "paid",
+      "paid_date": "2025-05-26",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00604",
+      "guardianship_id": "BTG-0103",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-07-23",
+      "status": "paid",
+      "paid_date": "2025-09-23",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00605",
+      "guardianship_id": "BTG-0103",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-10-16",
+      "status": "paid",
+      "paid_date": "2025-12-29",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00606",
+      "guardianship_id": "BTG-0103",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-01-21",
+      "status": "paid",
+      "paid_date": "2026-03-13",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00607",
+      "guardianship_id": "BTG-0103",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-04-17",
+      "status": "paid",
+      "paid_date": "2026-06-18",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00608",
+      "guardianship_id": "BTG-0103",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-07-20",
+      "status": "paid",
+      "paid_date": "2026-08-14",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00609",
+      "guardianship_id": "BTG-0103",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-10-19",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-004"
+    }
+  ],
+  "activity_summary": {
+    "count": 51,
+    "home_visits": 19
+  }
+}

@@ -1,0 +1,800 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0161",
+    "salutation": "Mr",
+    "first_name": "Renato",
+    "last_name": "Mies",
+    "birth_name": "",
+    "birth_date": "1950-08-20",
+    "place_of_birth": "Essen",
+    "age": 76,
+    "gender": "male",
+    "marital_status": "widowed",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Protestant",
+    "street": "Falko-Franke-Straße 40-36",
+    "postcode": "50931",
+    "city": "Köln",
+    "registered_since": "2023-08-10",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "Techniker Krankenkasse",
+    "insurance_number": "C190982341",
+    "pension_insurance_number": "39 200850 M 267",
+    "tax_id": "83 629 665 316",
+    "id_card_number": "L64673157",
+    "id_card_valid_until": "2031-06-16",
+    "pflegegrad": 3,
+    "gdb": 100,
+    "merkzeichen": [],
+    "aids": [
+      "Home emergency call system"
+    ],
+    "advance_directive": true,
+    "communication_notes": "Visually impaired – letters in large print.",
+    "wishes": "Wants to stay in her/his own flat as long as possible.",
+    "profile": "senior_frail",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0161",
+    "ward_id": "BTR-0161",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 182/23",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2023-09-16",
+    "last_decision": "2023-09-16",
+    "review_due": "2030-09-16",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Health care (Gesundheitssorge)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "W",
+      "G",
+      "P"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-007",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0178",
+        "guardianship_id": "BTG-0161",
+        "staff_id": "STF-006",
+        "from": "2023-09-16",
+        "to": "2025-10-13",
+        "court_decision": "2023-09-16"
+      },
+      {
+        "id": "ZUW-0179",
+        "guardianship_id": "BTG-0161",
+        "staff_id": "STF-007",
+        "from": "2025-10-14",
+        "to": "",
+        "court_decision": "2025-10-10"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0245",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE65721495860134502095",
+      "holder": "Renato Mies",
+      "opened": "2015-01-28",
+      "opening_balance": 1778.86,
+      "opening_balance_date": "2025-01-01",
+      "balance": 3230.69,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0246",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE68364809836541577205",
+      "holder": "Renato Mies",
+      "opened": "2019-10-11",
+      "opening_balance": 1690.41,
+      "opening_balance_date": "2025-01-01",
+      "balance": 1703.09,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0321",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE65721495860134502095",
+      "value_at_start": 1778.86,
+      "value_current": 3230.69,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0245"
+    },
+    {
+      "id": "VRM-0322",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Sparkasse KölnBonn, DE68364809836541577205",
+      "value_at_start": 1690.41,
+      "value_current": 1703.09,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0246"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0820",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1352.94,
+      "approved_from": "2017-11-21",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "70473/940H",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0821",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Köln – Wohngeldstelle",
+      "amount_monthly": 96.12,
+      "approved_from": "2024-04-01",
+      "approved_until": "2025-09-30",
+      "status": "expired – renewed",
+      "file_number": "50416/495C",
+      "notes": ""
+    },
+    {
+      "id": "LST-0822",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Köln – Wohngeldstelle",
+      "amount_monthly": 96.12,
+      "approved_from": "2025-10-01",
+      "approved_until": "2027-03-31",
+      "status": "approved",
+      "file_number": "95134/106G",
+      "notes": ""
+    },
+    {
+      "id": "LST-0823",
+      "type": "Care level 3 (Pflegegrad 3)",
+      "provider": "Techniker Krankenkasse – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2021-06-04",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "20535/103A",
+      "notes": "care in kind via home care service"
+    },
+    {
+      "id": "LST-0824",
+      "type": "Severe disability pass, degree of disability 100",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2023-07-17",
+      "approved_until": "2030-04-22",
+      "status": "valid",
+      "file_number": "56449/656F",
+      "notes": ""
+    }
+  ],
+  "debts": [
+    {
+      "id": "SCH-0094",
+      "creditor": "Credita Forderungsmanagement GmbH",
+      "kind": "Debt collection",
+      "original_amount": 1280.64,
+      "open_amount": 1535.8,
+      "monthly_rate": 0.0,
+      "status": "Unclear – being checked",
+      "since": "2022-02-12",
+      "file_reference": "File 297460"
+    },
+    {
+      "id": "SCH-0095",
+      "creditor": "Stadtwerke Köln",
+      "kind": "Energy arrears",
+      "original_amount": 2645.13,
+      "open_amount": 3381.52,
+      "monthly_rate": 0.0,
+      "status": "Deferred",
+      "since": "2022-01-17",
+      "file_reference": "Ref. 1974456"
+    },
+    {
+      "id": "SCH-0096",
+      "creditor": "Versandhaus Weststern GmbH",
+      "kind": "Mail-order purchase",
+      "original_amount": 2251.25,
+      "open_amount": 2981.94,
+      "monthly_rate": 0.0,
+      "status": "With debt collector",
+      "since": "2021-07-08",
+      "file_reference": "Ref. 662695"
+    },
+    {
+      "id": "SCH-0097",
+      "creditor": "Credita Forderungsmanagement GmbH",
+      "kind": "Debt collection",
+      "original_amount": 562.24,
+      "open_amount": 565.95,
+      "monthly_rate": 0.0,
+      "status": "Enforceable title",
+      "since": "2023-02-09",
+      "file_reference": "Cust. no. 9626305"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0488",
+      "icd10": "H91.9",
+      "description": "Hearing loss, unspecified",
+      "kind": "Primary diagnosis",
+      "since": "2003-11-18",
+      "treated_by": "Praxis Dr. med. Nina Bohnbach"
+    },
+    {
+      "id": "DIA-0489",
+      "icd10": "N39.48",
+      "description": "Other specified urinary incontinence",
+      "kind": "Secondary diagnosis",
+      "since": "2009-03-23",
+      "treated_by": "Praxis Dr. med. Andy Oderwald"
+    },
+    {
+      "id": "DIA-0490",
+      "icd10": "E11.90",
+      "description": "Type 2 diabetes mellitus without complications",
+      "kind": "Secondary diagnosis",
+      "since": "2006-06-08",
+      "treated_by": "Praxis Dr. med. Nina Bohnbach"
+    },
+    {
+      "id": "DIA-0491",
+      "icd10": "M17.1",
+      "description": "Primary bilateral gonarthrosis",
+      "kind": "Secondary diagnosis",
+      "since": "2010-07-22",
+      "treated_by": "Praxis Dr. med. Jasmin Preiß"
+    },
+    {
+      "id": "DIA-0492",
+      "icd10": "J44.99",
+      "description": "Chronic obstructive pulmonary disease",
+      "kind": "Secondary diagnosis",
+      "since": "2006-08-07",
+      "treated_by": "Praxis Dr. med. Leonore Fröhlich"
+    },
+    {
+      "id": "DIA-0493",
+      "icd10": "F06.7",
+      "description": "Mild cognitive disorder",
+      "kind": "Secondary diagnosis",
+      "since": "2018-09-04",
+      "treated_by": "Praxis Dr. med. Hans-Walter Bärer"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0445",
+      "drug": "Metformin",
+      "dose": "1000 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "E11.90",
+      "prescribed_by": "Praxis Dr. med. Nina Bohnbach",
+      "since": "2009-10-28",
+      "administered_by": "facility staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0446",
+      "drug": "Metamizole",
+      "dose": "500 mg",
+      "schedule": "as needed, max. 4x daily",
+      "indication_icd10": "M17.1",
+      "prescribed_by": "Praxis Dr. med. Jasmin Preiß",
+      "since": "2025-01-29",
+      "administered_by": "facility staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0447",
+      "drug": "Tiotropium (inhaled)",
+      "dose": "18 µg",
+      "schedule": "1-0-0",
+      "indication_icd10": "J44.99",
+      "prescribed_by": "Praxis Dr. med. Leonore Fröhlich",
+      "since": "2013-06-20",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1454",
+      "guardianship_id": "BTG-0161",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-28",
+      "status": "approved",
+      "prepared_by": "STF-006"
+    },
+    {
+      "id": "BER-1455",
+      "guardianship_id": "BTG-0161",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-05",
+      "status": "approved",
+      "prepared_by": "STF-006"
+    },
+    {
+      "id": "BER-1456",
+      "guardianship_id": "BTG-0161",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-18",
+      "status": "approved",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1457",
+      "guardianship_id": "BTG-0161",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-17",
+      "status": "approved",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1458",
+      "guardianship_id": "BTG-0161",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1459",
+      "guardianship_id": "BTG-0161",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0949",
+      "role": "GP",
+      "name": "Praxis Dr. med. Nina Bohnbach",
+      "relation": "",
+      "organization_id": "ORG-0052",
+      "phone": "+49 221 3941005",
+      "email": "praxis@praxis-dr-med-nina-bohnbach.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0950",
+      "role": "Specialist (Urology)",
+      "name": "Praxis Dr. med. Andy Oderwald",
+      "relation": "",
+      "organization_id": "ORG-0087",
+      "phone": "+49 221 4494880",
+      "email": "praxis@praxis-dr-med-andy-oderwald.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0951",
+      "role": "Specialist (Orthopaedics)",
+      "name": "Praxis Dr. med. Jasmin Preiß",
+      "relation": "",
+      "organization_id": "ORG-0085",
+      "phone": "+49 151 13388090",
+      "email": "praxis@praxis-dr-med-jasmin-preiss.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0952",
+      "role": "Specialist (Internal medicine)",
+      "name": "Praxis Dr. med. Leonore Fröhlich",
+      "relation": "",
+      "organization_id": "ORG-0080",
+      "phone": "+49 221 8974152",
+      "email": "praxis@praxis-dr-med-leonore-frohlich.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0953",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Hans-Walter Bärer",
+      "relation": "",
+      "organization_id": "ORG-0078",
+      "phone": "+49 221 5955396",
+      "email": "praxis@praxis-dr-med-hans-walter-barer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0954",
+      "role": "Relative",
+      "name": "Domenico Mies",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 221 7814741",
+      "email": "domenico.mies@example.org",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-0955",
+      "role": "Relative",
+      "name": "Margit Klingelhöfer",
+      "relation": "Niece",
+      "organization_id": "",
+      "phone": "+49 221 6777654",
+      "email": "margit.klingelhöfer@example.org",
+      "emergency_contact": false,
+      "notes": "occasional contact"
+    },
+    {
+      "id": "KON-0956",
+      "role": "Relative",
+      "name": "Fatih Mies",
+      "relation": "Son",
+      "organization_id": "",
+      "phone": "+49 151 7679103",
+      "email": "",
+      "emergency_contact": false,
+      "notes": "visits weekly"
+    },
+    {
+      "id": "KON-0957",
+      "role": "Landlord",
+      "name": "Patrizia Höfig (private landlord)",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 221 5927416",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1009",
+      "staff_id": "STF-007",
+      "date": "2026-12-03",
+      "time": "12:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Nina Bohnbach",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1010",
+      "staff_id": "STF-007",
+      "date": "2027-01-19",
+      "time": "15:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Nina Bohnbach",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1011",
+      "staff_id": "STF-007",
+      "date": "2026-09-21",
+      "time": "09:15",
+      "type": "Specialist appointment (Urology)",
+      "location": "Praxis Dr. med. Andy Oderwald",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1012",
+      "staff_id": "STF-007",
+      "date": "2026-12-15",
+      "time": "16:15",
+      "type": "Specialist appointment (Urology)",
+      "location": "Praxis Dr. med. Andy Oderwald",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1013",
+      "staff_id": "STF-007",
+      "date": "2026-12-07",
+      "time": "11:45",
+      "type": "Specialist appointment (Orthopaedics)",
+      "location": "Praxis Dr. med. Jasmin Preiß",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1014",
+      "staff_id": "STF-007",
+      "date": "2026-12-28",
+      "time": "11:30",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Leonore Fröhlich",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1015",
+      "staff_id": "STF-007",
+      "date": "2027-01-01",
+      "time": "10:45",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Leonore Fröhlich",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1016",
+      "staff_id": "STF-007",
+      "date": "2026-12-16",
+      "time": "14:00",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Hans-Walter Bärer",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1017",
+      "staff_id": "STF-007",
+      "date": "2026-10-05",
+      "time": "10:15",
+      "type": "Home visit by guardian",
+      "location": "Falko-Franke-Straße 40-36, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1018",
+      "staff_id": "STF-007",
+      "date": "2026-11-19",
+      "time": "09:00",
+      "type": "Home visit by guardian",
+      "location": "Falko-Franke-Straße 40-36, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0601",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0161",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0602",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0161",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0603",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0161",
+      "title": "Check claim of Credita Forderungsmanagement GmbH (EUR 1,535.80)",
+      "category": "Debts",
+      "due_date": "2026-12-23",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0604",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0161",
+      "title": "Check claim of Versandhaus Weststern GmbH (EUR 2,981.94)",
+      "category": "Debts",
+      "due_date": "2026-12-29",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0605",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0161",
+      "title": "Check claim of Credita Forderungsmanagement GmbH (EUR 565.95)",
+      "category": "Debts",
+      "due_date": "2026-12-25",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0606",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0161",
+      "title": "Organise transport for specialist appointment",
+      "category": "Other",
+      "due_date": "2026-11-23",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00975",
+      "guardianship_id": "BTG-0161",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 897.0,
+      "submitted": "2025-04-14",
+      "status": "paid",
+      "paid_date": "2025-06-05",
+      "amount_paid": 897.0,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-00976",
+      "guardianship_id": "BTG-0161",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 897.0,
+      "submitted": "2025-07-15",
+      "status": "paid",
+      "paid_date": "2025-09-03",
+      "amount_paid": 897.0,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-00977",
+      "guardianship_id": "BTG-0161",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 877.0,
+      "submitted": "2025-10-17",
+      "status": "paid",
+      "paid_date": "2025-11-05",
+      "amount_paid": 877.0,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-00978",
+      "guardianship_id": "BTG-0161",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-26",
+      "status": "paid",
+      "paid_date": "2026-02-26",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-00979",
+      "guardianship_id": "BTG-0161",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-21",
+      "status": "paid",
+      "paid_date": "2026-05-28",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-00980",
+      "guardianship_id": "BTG-0161",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-10",
+      "status": "paid",
+      "paid_date": "2026-08-03",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-00981",
+      "guardianship_id": "BTG-0161",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-08",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-007"
+    }
+  ],
+  "activity_summary": {
+    "count": 60,
+    "home_visits": 20
+  }
+}

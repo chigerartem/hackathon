@@ -1,0 +1,508 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0061",
+    "salutation": "Mr",
+    "first_name": "Hans-Georg",
+    "last_name": "Pieper",
+    "birth_name": "",
+    "birth_date": "1962-03-09",
+    "place_of_birth": "Bonn",
+    "age": 64,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Protestant",
+    "street": "Mareile-Rose-Ring 23",
+    "postcode": "50765",
+    "city": "Köln",
+    "registered_since": "2021-11-22",
+    "residence_type": "Nursing home (Pflegeheim)",
+    "facility_id": "ORG-0099",
+    "phone": "+49 157 1837102",
+    "health_insurance": "KKH Kaufmännische Krankenkasse",
+    "insurance_number": "K213631047",
+    "pension_insurance_number": "16 090362 P 335",
+    "tax_id": "91 598 234 620",
+    "id_card_number": "LX2133621",
+    "id_card_valid_until": "2027-04-15",
+    "pflegegrad": 4,
+    "gdb": 80,
+    "merkzeichen": [
+      "G",
+      "aG"
+    ],
+    "aids": [
+      "Glasses",
+      "Care bed"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Tires quickly; conversations max. 20 minutes.",
+    "wishes": "Wishes to continue occupational therapy.",
+    "profile": "brain_injury",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0061",
+    "ward_id": "BTR-0061",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 1563/20",
+    "judge": "Dieter Schäfer",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2020-11-03",
+    "last_decision": "2020-11-03",
+    "review_due": "2027-11-03",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Dealings with care facilities (Heim- und Wohnvertragsangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "H",
+      "P"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-003",
+    "status": "closed",
+    "end_date": "2026-03-18",
+    "end_reason": "Guardianship lifted by the court (Aufhebung)",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0061",
+        "guardianship_id": "BTG-0061",
+        "staff_id": "STF-003",
+        "from": "2020-11-03",
+        "to": "2026-03-18",
+        "court_decision": "2020-11-03"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0090",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Postbank",
+      "bic": "PBNKDEFFXXX",
+      "iban": "DE02383944039482635660",
+      "holder": "Hans-Georg Pieper",
+      "opened": "1996-01-14",
+      "opening_balance": 1316.0,
+      "opening_balance_date": "2025-01-01",
+      "balance": 527.75,
+      "balance_date": "2026-03-18",
+      "online_banking_by_guardian": true,
+      "closed": "2026-03-18"
+    },
+    {
+      "id": "KTO-0091",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Postbank",
+      "bic": "PBNKDEFFXXX",
+      "iban": "DE71676353452624900821",
+      "holder": "Hans-Georg Pieper",
+      "opened": "1995-04-19",
+      "opening_balance": 785.8,
+      "opening_balance_date": "2025-01-01",
+      "balance": 791.69,
+      "balance_date": "2026-03-18",
+      "online_banking_by_guardian": true,
+      "closed": "2026-03-18"
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0114",
+      "type": "Current account",
+      "description": "Postbank, DE02383944039482635660",
+      "value_at_start": 1316.0,
+      "value_current": 527.75,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-03-18",
+      "account_id": "KTO-0090"
+    },
+    {
+      "id": "VRM-0115",
+      "type": "Savings book (Sparbuch)",
+      "description": "Postbank, DE71676353452624900821",
+      "value_at_start": 785.8,
+      "value_current": 791.69,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-03-18",
+      "account_id": "KTO-0091"
+    },
+    {
+      "id": "VRM-0116",
+      "type": "Vehicle",
+      "description": "VW Golf, built 2012",
+      "value_at_start": 5066.25,
+      "value_current": 4458.3,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-03-18",
+      "account_id": ""
+    },
+    {
+      "id": "VRM-0117",
+      "type": "Personal allowance account (Verwahrgeld)",
+      "description": "Held by Seniorenresidenz Sonnenhof",
+      "value_at_start": 281.68,
+      "value_current": 174.75,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-03-18",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0297",
+      "type": "Full disability pension (Rente wegen voller Erwerbsminderung)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1050.76,
+      "approved_from": "2007-01-26",
+      "approved_until": "",
+      "status": "ended (case closed)",
+      "file_number": "92322/499D",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0298",
+      "type": "Care level 4 (Pflegegrad 4)",
+      "provider": "KKH Kaufmännische Krankenkasse – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2026-08-10",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "34056/616F",
+      "notes": "full inpatient care"
+    },
+    {
+      "id": "LST-0299",
+      "type": "Long-term care assistance (Hilfe zur Pflege, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 2394.23,
+      "approved_from": "2025-01-01",
+      "approved_until": "2025-12-31",
+      "status": "expired – renewed",
+      "file_number": "48764/204G",
+      "notes": "paid directly to the care home"
+    },
+    {
+      "id": "LST-0300",
+      "type": "Long-term care assistance (Hilfe zur Pflege, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 2394.23,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "ended (case closed)",
+      "file_number": "28640/881H",
+      "notes": "paid directly to the care home"
+    },
+    {
+      "id": "LST-0301",
+      "type": "Severe disability pass, degree of disability 80, marks G aG",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2026-07-21",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "92528/754C",
+      "notes": ""
+    },
+    {
+      "id": "LST-0302",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "KKH Kaufmännische Krankenkasse",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "13617/754C",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0174",
+      "icd10": "I69.3",
+      "description": "Sequelae of cerebral infarction",
+      "kind": "Primary diagnosis",
+      "since": "2005-11-02",
+      "treated_by": "Praxis Dr. med. Hans-Walter Bärer"
+    },
+    {
+      "id": "DIA-0175",
+      "icd10": "G81.9",
+      "description": "Hemiplegia, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2014-07-03",
+      "treated_by": "Praxis Dr. med. Hans-Walter Bärer"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0155",
+      "drug": "Acetylsalicylic acid",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I69.3",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2008-04-20",
+      "administered_by": "care home staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0156",
+      "drug": "Atorvastatin",
+      "dose": "40 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "I69.3",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2009-12-21",
+      "administered_by": "care home staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0157",
+      "drug": "Baclofen",
+      "dose": "10 mg",
+      "schedule": "1-1-1",
+      "indication_icd10": "G81.9",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2014-10-13",
+      "administered_by": "care home staff",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0026",
+      "clinic_id": "ORG-0117",
+      "clinic": "Evangelisches Klinikum Domblick",
+      "department": "Geriatrics",
+      "admission": "2025-05-25",
+      "discharge": "2025-06-04",
+      "reason": "Urinary tract infection with delirium",
+      "legal_basis": "voluntary"
+    },
+    {
+      "id": "KH-0027",
+      "clinic_id": "ORG-0116",
+      "clinic": "St.-Elisabeth-Krankenhaus",
+      "department": "Cardiology",
+      "admission": "2026-03-08",
+      "discharge": "2026-03-14",
+      "reason": "Hypertensive crisis",
+      "legal_basis": "voluntary"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0891",
+      "guardianship_id": "BTG-0061",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-07",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0892",
+      "guardianship_id": "BTG-0061",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-10",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0893",
+      "guardianship_id": "BTG-0061",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-12",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0894",
+      "guardianship_id": "BTG-0061",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-22",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0895",
+      "guardianship_id": "BTG-0061",
+      "type": "Final report (Schlussbericht, § 1872 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-18",
+      "due_date": "2026-04-29",
+      "submitted": "2026-05-04",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0896",
+      "guardianship_id": "BTG-0061",
+      "type": "Final accounts (Schlussrechnung, § 1872 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-18",
+      "due_date": "2026-04-29",
+      "submitted": "2026-05-03",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0342",
+      "role": "GP",
+      "name": "Praxis Dr. med. Dina Lübs",
+      "relation": "",
+      "organization_id": "ORG-0054",
+      "phone": "+49 221 9146844",
+      "email": "praxis@praxis-dr-med-dina-lubs.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0343",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Hans-Walter Bärer",
+      "relation": "",
+      "organization_id": "ORG-0078",
+      "phone": "+49 221 5955396",
+      "email": "praxis@praxis-dr-med-hans-walter-barer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0344",
+      "role": "Relative",
+      "name": "Immo Pieper",
+      "relation": "Son",
+      "organization_id": "",
+      "phone": "",
+      "email": "immo.pieper@example.org",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-0345",
+      "role": "Facility / key worker",
+      "name": "Vlado Eberhardt (Seniorenresidenz Sonnenhof)",
+      "relation": "",
+      "organization_id": "ORG-0099",
+      "phone": "+49 221 4774183",
+      "email": "kontakt@seniorenresidenz-sonnenhof.example",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00362",
+      "guardianship_id": "BTG-0061",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-04-21",
+      "status": "paid",
+      "paid_date": "2025-05-26",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00363",
+      "guardianship_id": "BTG-0061",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-07-10",
+      "status": "paid",
+      "paid_date": "2025-08-04",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00364",
+      "guardianship_id": "BTG-0061",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-10-08",
+      "status": "paid",
+      "paid_date": "2025-11-17",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00365",
+      "guardianship_id": "BTG-0061",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-01-19",
+      "status": "paid",
+      "paid_date": "2026-03-04",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00366",
+      "guardianship_id": "BTG-0061",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-18",
+      "months": 2.58,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 490.32,
+      "submitted": "2026-03-26",
+      "status": "paid",
+      "paid_date": "2026-05-04",
+      "amount_paid": 490.32,
+      "guardian_id": "STF-003"
+    }
+  ],
+  "activity_summary": {
+    "count": 55,
+    "home_visits": 18
+  }
+}

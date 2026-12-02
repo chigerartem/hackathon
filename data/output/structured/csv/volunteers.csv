@@ -1,0 +1,47 @@
+id,first_name,last_name,city,relationship_to_ward,ward_initials,ward_age_group,court,guardian_since,support_agreement_15_btog,introductory_course_completed,contact_person,phone,email,status
+VOL-001,Pedro,Vogt,Köln,Daughter,G. L.,80+,Amtsgericht Köln – Betreuungsgericht,2019-01-23,,False,STF-010,+49 170 13120246,pedro.vogt@example.org,active
+VOL-002,Margit,Dippel,Köln,Mother,M. N.,80+,Amtsgericht Köln – Betreuungsgericht,2019-11-18,,False,STF-010,+49 152 91575029,margit.dippel@example.org,active
+VOL-003,Louise,Ladeck,Bonn,Unrelated volunteer (Fremdbetreuer:in),T. H.,18-39,Amtsgericht Bonn – Betreuungsgericht,2018-12-19,2019-05-30,False,STF-010,+49 162 88139443,louise.ladeck@example.org,active
+VOL-004,Alwina,Stumpf,Köln,Unrelated volunteer (Fremdbetreuer:in),P. H.,18-39,Amtsgericht Köln – Betreuungsgericht,2025-01-18,2025-02-11,True,STF-010,+49 157 53163160,alwina.stumpf@example.org,active
+VOL-005,Helfried,Martin,Bergisch Gladbach,Unrelated volunteer (Fremdbetreuer:in),U. H.,40-64,Amtsgericht Bergisch Gladbach – Betreuungsgericht,2023-05-27,2023-09-10,True,STF-010,+49 176 83631441,helfried.martin@example.org,active
+VOL-006,Stanislaus,Klotz,Köln,Spouse,E. S.,40-64,Amtsgericht Köln – Betreuungsgericht,2023-12-22,,True,STF-010,+49 170 74076970,stanislaus.klotz@example.org,active
+VOL-007,Hans-Eberhard,Ring,Köln,Spouse,S. S.,80+,Amtsgericht Köln – Betreuungsgericht,2016-09-27,2016-11-20,True,STF-010,+49 151 7788532,hans-eberhard.ring@example.org,active
+VOL-008,Gloria,Bolander,Köln,Father,R. H.,40-64,Amtsgericht Köln – Betreuungsgericht,2026-06-07,2026-08-05,True,STF-010,+49 157 80991301,gloria.bolander@example.org,active
+VOL-009,Donald,Eberhardt,Köln,Son,T. M.,18-39,Amtsgericht Köln – Betreuungsgericht,2017-11-30,,True,STF-010,+49 151 49082464,donald.eberhardt@example.org,active
+VOL-010,Antoinette,Spieß,Köln,Son,H. S.,80+,Amtsgericht Köln – Betreuungsgericht,2016-11-04,2017-05-13,True,STF-010,+49 176 49592048,antoinette.spiess@example.org,active
+VOL-011,Mandy,Schenk,Köln,Father,W. B.,65-79,Amtsgericht Köln – Betreuungsgericht,2025-09-11,2025-09-18,True,STF-010,+49 176 54904155,mandy.schenk@example.org,active
+VOL-012,Anika,Zimmer,Köln,Unrelated volunteer (Fremdbetreuer:in),M. H.,65-79,Amtsgericht Köln – Betreuungsgericht,2015-10-24,2016-03-27,True,STF-010,+49 157 37912022,anika.zimmer@example.org,active
+VOL-013,Calogero,Zimmer,Köln,Unrelated volunteer (Fremdbetreuer:in),C. H.,65-79,Amtsgericht Köln – Betreuungsgericht,2025-11-25,2026-03-21,True,STF-010,+49 172 14311507,calogero.zimmer@example.org,active
+VOL-014,Annedore,Wieloch,Bonn,Niece/Nephew,B. H.,80+,Amtsgericht Bonn – Betreuungsgericht,2018-10-28,2018-12-25,True,STF-010,+49 176 54516659,annedore.wieloch@example.org,active
+VOL-015,Liesa,Hande,Köln,Sibling,M. H.,80+,Amtsgericht Köln – Betreuungsgericht,2017-06-04,2017-06-25,True,STF-010,+49 152 51015814,liesa.hande@example.org,active
+VOL-016,Gregor,Wohlgemut,Bonn,Father,G. Z.,80+,Amtsgericht Bonn – Betreuungsgericht,2016-09-28,2017-03-17,False,STF-010,+49 172 97779126,gregor.wohlgemut@example.org,active
+VOL-017,Tatjana,Schenk,Bonn,Daughter,A. H.,40-64,Amtsgericht Bonn – Betreuungsgericht,2018-10-09,,True,STF-010,+49 152 47991504,tatjana.schenk@example.org,active
+VOL-018,Sina,Fiebig,Bonn,Unrelated volunteer (Fremdbetreuer:in),F. R.,18-39,Amtsgericht Bonn – Betreuungsgericht,2023-08-17,2024-01-19,False,STF-010,+49 162 4886030,sina.fiebig@example.org,active
+VOL-019,Fatih,Gertz,Köln,Spouse,E. S.,40-64,Amtsgericht Köln – Betreuungsgericht,2018-01-26,2018-05-08,True,STF-010,+49 151 13315507,fatih.gertz@example.org,active
+VOL-020,Sonja,Bauer,Köln,Spouse,F. A.,65-79,Amtsgericht Köln – Betreuungsgericht,2020-12-27,,True,STF-010,+49 152 8061037,sonja.bauer@example.org,active
+VOL-021,Hans Jörg,Zobel,Köln,Daughter,L. H.,80+,Amtsgericht Köln – Betreuungsgericht,2023-07-06,,True,STF-010,+49 160 69765957,hans-jorg.zobel@example.org,active
+VOL-022,Lieschen,Junitz,Bonn,Sibling,A. G.,65-79,Amtsgericht Bonn – Betreuungsgericht,2025-10-26,2026-02-04,False,STF-010,+49 151 2031743,lieschen.junitz@example.org,active
+VOL-023,Franjo,Birnbaum,Bonn,Unrelated volunteer (Fremdbetreuer:in),F. W.,65-79,Amtsgericht Bonn – Betreuungsgericht,2020-06-29,2020-07-29,True,STF-010,+49 172 24581357,franjo.birnbaum@example.org,active
+VOL-024,Heiko,Putz,Leverkusen,Father,E. W.,18-39,Amtsgericht Leverkusen – Betreuungsgericht,2021-12-11,2022-06-18,True,STF-010,+49 151 62707170,heiko.putz@example.org,inactive
+VOL-025,Anton,Mülichen,Köln,Father,T. W.,65-79,Amtsgericht Köln – Betreuungsgericht,2023-05-15,2023-05-20,False,STF-010,+49 157 83963368,anton.mulichen@example.org,active
+VOL-026,Hans-Albert,Peukert,Leverkusen,Mother,D. D.,80+,Amtsgericht Leverkusen – Betreuungsgericht,2019-06-17,2019-10-29,True,STF-010,+49 162 46568701,hans-albert.peukert@example.org,active
+VOL-027,Henner,Paffrath,Köln,Sibling,H. S.,40-64,Amtsgericht Köln – Betreuungsgericht,2025-06-09,,True,STF-010,+49 157 32711468,henner.paffrath@example.org,active
+VOL-028,Anette,Vogt,Bonn,Son,L. S.,40-64,Amtsgericht Bonn – Betreuungsgericht,2015-09-10,,True,STF-010,+49 176 76663295,anette.vogt@example.org,active
+VOL-029,Karina,Jacobi Jäckel,Bonn,Unrelated volunteer (Fremdbetreuer:in),V. S.,65-79,Amtsgericht Bonn – Betreuungsgericht,2021-04-01,2021-05-09,True,STF-010,+49 176 60352161,karina.jacobi-jackel@example.org,active
+VOL-030,Wolfram,Becker,Köln,Spouse,B. N.,80+,Amtsgericht Köln – Betreuungsgericht,2020-12-17,2020-12-31,True,STF-010,+49 162 11298660,wolfram.becker@example.org,active
+VOL-031,Sigmund,Kühnert,Köln,Father,S. S.,18-39,Amtsgericht Köln – Betreuungsgericht,2024-05-18,2024-10-11,True,STF-010,+49 170 82202508,sigmund.kuhnert@example.org,active
+VOL-032,Babett,Noack,Bonn,Daughter,I. M.,18-39,Amtsgericht Bonn – Betreuungsgericht,2021-09-14,2021-10-28,True,STF-010,+49 176 59978194,babett.noack@example.org,active
+VOL-033,Arndt,Butte,Köln,Spouse,M. S.,18-39,Amtsgericht Köln – Betreuungsgericht,2021-08-03,,True,STF-010,+49 152 45250344,arndt.butte@example.org,active
+VOL-034,Claus-Peter,Bolzmann,Leverkusen,Sibling,F. H.,65-79,Amtsgericht Leverkusen – Betreuungsgericht,2017-05-16,2017-11-01,True,STF-010,+49 170 42638598,claus-peter.bolzmann@example.org,inactive
+VOL-035,Ludwig,Schulz,Bonn,Father,C. R.,65-79,Amtsgericht Bonn – Betreuungsgericht,2015-11-26,2016-05-08,False,STF-010,+49 157 90941500,ludwig.schulz@example.org,active
+VOL-036,Nuri,Junk,Bergisch Gladbach,Unrelated volunteer (Fremdbetreuer:in),R. S.,80+,Amtsgericht Bergisch Gladbach – Betreuungsgericht,2016-02-05,2016-06-14,True,STF-010,+49 170 42455302,nuri.junk@example.org,active
+VOL-037,Katerina,Hornig,Köln,Unrelated volunteer (Fremdbetreuer:in),U. P.,40-64,Amtsgericht Köln – Betreuungsgericht,2019-01-30,2019-03-10,True,STF-010,+49 152 69140959,katerina.hornig@example.org,active
+VOL-038,Lars,Losekann,Köln,Unrelated volunteer (Fremdbetreuer:in),E. T.,40-64,Amtsgericht Köln – Betreuungsgericht,2021-07-21,2021-12-20,True,STF-010,+49 157 25272734,lars.losekann@example.org,active
+VOL-039,Bodo,Sölzer,Köln,Unrelated volunteer (Fremdbetreuer:in),G. W.,18-39,Amtsgericht Köln – Betreuungsgericht,2023-10-26,2024-02-08,True,STF-010,+49 160 60619341,bodo.solzer@example.org,active
+VOL-040,Karl-August,Ullmann,Köln,Unrelated volunteer (Fremdbetreuer:in),N. H.,65-79,Amtsgericht Köln – Betreuungsgericht,2019-05-14,2019-11-30,True,STF-010,+49 160 50370777,karl-august.ullmann@example.org,active
+VOL-041,Heinz-Dieter,Mentzel,Köln,Niece/Nephew,R. H.,80+,Amtsgericht Köln – Betreuungsgericht,2022-07-26,,False,STF-010,+49 157 34554863,heinz-dieter.mentzel@example.org,active
+VOL-042,Henrike,Kambs,Bonn,Daughter,M. M.,18-39,Amtsgericht Bonn – Betreuungsgericht,2025-07-28,2026-02-08,True,STF-010,+49 176 69901038,henrike.kambs@example.org,active
+VOL-043,Heiderose,Liebelt,Köln,Unrelated volunteer (Fremdbetreuer:in),J. D.,65-79,Amtsgericht Köln – Betreuungsgericht,2024-02-13,2024-02-19,True,STF-010,+49 172 68378254,heiderose.liebelt@example.org,active
+VOL-044,Frauke,Loos,Köln,Son,L. S.,65-79,Amtsgericht Köln – Betreuungsgericht,2016-03-22,,True,STF-010,+49 162 64411827,frauke.loos@example.org,active
+VOL-045,Elise,Köster,Köln,Unrelated volunteer (Fremdbetreuer:in),U. F.,18-39,Amtsgericht Köln – Betreuungsgericht,2014-02-13,2014-02-17,True,STF-010,+49 157 74659258,elise.koster@example.org,inactive
+VOL-046,Mohammad,Mühle,Köln,Niece/Nephew,C. C.,18-39,Amtsgericht Köln – Betreuungsgericht,2020-10-03,2021-01-18,True,STF-010,+49 176 9429833,mohammad.muhle@example.org,active

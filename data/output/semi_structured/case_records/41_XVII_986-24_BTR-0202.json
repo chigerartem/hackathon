@@ -1,0 +1,607 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0202",
+    "salutation": "Ms",
+    "first_name": "Christl",
+    "last_name": "Hellwig",
+    "birth_name": "Rose",
+    "birth_date": "1931-11-19",
+    "place_of_birth": "Essen",
+    "age": 95,
+    "gender": "female",
+    "marital_status": "married",
+    "nationality": "Turkish",
+    "languages": "Turkish, German",
+    "religion": "Roman Catholic",
+    "street": "Walterweg 69/30",
+    "postcode": "50872",
+    "city": "Köln",
+    "registered_since": "1995-01-17",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "AOK Rheinland/Hamburg",
+    "insurance_number": "A976468386",
+    "pension_insurance_number": "55 191131 H 375",
+    "tax_id": "77 308 184 837",
+    "id_card_number": "L53533624",
+    "id_card_valid_until": "2032-12-25",
+    "pflegegrad": 3,
+    "gdb": 80,
+    "merkzeichen": [],
+    "aids": [
+      "Glasses",
+      "Wheelchair",
+      "Home emergency call system",
+      "Rollator"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Short-term memory severely impaired; conversations work best in the morning.",
+    "wishes": "No life-prolonging measures (see advance directive).",
+    "profile": "senior_dementia",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0202",
+    "ward_id": "BTR-0202",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 986/24",
+    "judge": "Dieter Schäfer",
+    "rechtspfleger": "Alwine Schleich",
+    "start_date": "2024-08-05",
+    "last_decision": "2024-08-05",
+    "review_due": "2031-08-05",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)",
+      "Decisions on placement and measures depriving liberty (Unterbringung, § 1831 BGB)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "W",
+      "P",
+      "U"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-008",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "vermögend (has assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0243",
+        "guardianship_id": "BTG-0202",
+        "staff_id": "STF-008",
+        "from": "2024-08-05",
+        "to": "",
+        "court_decision": "2024-08-05"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0315",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE79186433093270533285",
+      "holder": "Christl Hellwig",
+      "opened": "2006-11-24",
+      "opening_balance": 1306.35,
+      "opening_balance_date": "2025-01-01",
+      "balance": 4041.7,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0316",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE50886176241149945042",
+      "holder": "Christl Hellwig",
+      "opened": "2017-09-08",
+      "opening_balance": 31707.74,
+      "opening_balance_date": "2025-01-01",
+      "balance": 39234.68,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0419",
+      "type": "Current account",
+      "description": "Commerzbank, DE79186433093270533285",
+      "value_at_start": 1306.35,
+      "value_current": 4041.7,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0315"
+    },
+    {
+      "id": "VRM-0420",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Commerzbank, DE50886176241149945042",
+      "value_at_start": 31707.74,
+      "value_current": 39234.68,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0316"
+    },
+    {
+      "id": "VRM-0421",
+      "type": "Life insurance",
+      "description": "Endowment policy, surrender value",
+      "value_at_start": 9990.45,
+      "value_current": 10190.26,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1059",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 2133.54,
+      "approved_from": "2016-11-19",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "97996/210G",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-1060",
+      "type": "Care level 3 (Pflegegrad 3)",
+      "provider": "AOK Rheinland/Hamburg – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2021-03-31",
+      "approved_until": "",
+      "status": "application for higher care level pending",
+      "file_number": "63968/271A",
+      "notes": "care in kind via home care service"
+    },
+    {
+      "id": "LST-1061",
+      "type": "Severe disability pass, degree of disability 80",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2022-07-17",
+      "approved_until": "2029-10-09",
+      "status": "valid",
+      "file_number": "53506/224H",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0621",
+      "icd10": "G30.1",
+      "description": "Alzheimer's disease with late onset",
+      "kind": "Primary diagnosis",
+      "since": "2018-11-27",
+      "treated_by": "Praxis Dr. med. Hans-Walter Bärer"
+    },
+    {
+      "id": "DIA-0622",
+      "icd10": "E11.90",
+      "description": "Type 2 diabetes mellitus without complications",
+      "kind": "Secondary diagnosis",
+      "since": "2019-10-04",
+      "treated_by": "Praxis Dr. med. Leyla Löffler"
+    },
+    {
+      "id": "DIA-0623",
+      "icd10": "J44.99",
+      "description": "Chronic obstructive pulmonary disease",
+      "kind": "Secondary diagnosis",
+      "since": "2021-09-20",
+      "treated_by": "Praxis Dr. med. Leonore Fröhlich"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0585",
+      "drug": "Donepezil",
+      "dose": "10 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "G30.1",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2021-01-22",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0586",
+      "drug": "Memantine",
+      "dose": "20 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "G30.1",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2020-11-03",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0587",
+      "drug": "Metformin",
+      "dose": "1000 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "E11.90",
+      "prescribed_by": "Praxis Dr. med. Leyla Löffler",
+      "since": "2024-03-30",
+      "administered_by": "facility staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0588",
+      "drug": "Tiotropium (inhaled)",
+      "dose": "18 µg",
+      "schedule": "1-0-0",
+      "indication_icd10": "J44.99",
+      "prescribed_by": "Praxis Dr. med. Leonore Fröhlich",
+      "since": "2026-05-19",
+      "administered_by": "relatives",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1694",
+      "guardianship_id": "BTG-0202",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-08-05",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-18",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1695",
+      "guardianship_id": "BTG-0202",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-08-05",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-07",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1696",
+      "guardianship_id": "BTG-0202",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-30",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1697",
+      "guardianship_id": "BTG-0202",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-10",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1698",
+      "guardianship_id": "BTG-0202",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1699",
+      "guardianship_id": "BTG-0202",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1209",
+      "role": "GP",
+      "name": "Praxis Dr. med. Leyla Löffler",
+      "relation": "",
+      "organization_id": "ORG-0064",
+      "phone": "+49 221 6828339",
+      "email": "praxis@praxis-dr-med-leyla-loffler.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1210",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Hans-Walter Bärer",
+      "relation": "",
+      "organization_id": "ORG-0078",
+      "phone": "+49 221 5955396",
+      "email": "praxis@praxis-dr-med-hans-walter-barer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1211",
+      "role": "Specialist (Internal medicine)",
+      "name": "Praxis Dr. med. Leonore Fröhlich",
+      "relation": "",
+      "organization_id": "ORG-0080",
+      "phone": "+49 221 8974152",
+      "email": "praxis@praxis-dr-med-leonore-frohlich.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1212",
+      "role": "Landlord",
+      "name": "Babett Jessel (private landlord)",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 221 2864953",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1280",
+      "staff_id": "STF-008",
+      "date": "2026-09-21",
+      "time": "11:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Leyla Löffler",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1281",
+      "staff_id": "STF-008",
+      "date": "2026-12-04",
+      "time": "08:15",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Hans-Walter Bärer",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1282",
+      "staff_id": "STF-008",
+      "date": "2027-01-06",
+      "time": "09:30",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Leonore Fröhlich",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1283",
+      "staff_id": "STF-008",
+      "date": "2026-12-14",
+      "time": "08:00",
+      "type": "Care level assessment by Medizinischer Dienst",
+      "location": "Walterweg 69/30, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1284",
+      "staff_id": "STF-008",
+      "date": "2026-10-02",
+      "time": "10:30",
+      "type": "Home visit by guardian",
+      "location": "Walterweg 69/30, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1285",
+      "staff_id": "STF-008",
+      "date": "2027-02-15",
+      "time": "10:00",
+      "type": "Home visit by guardian",
+      "location": "Walterweg 69/30, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0746",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0202",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0747",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0202",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0748",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0202",
+      "title": "Plan home visit",
+      "category": "Other",
+      "due_date": "2026-11-11",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0749",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0202",
+      "title": "Plan home visit",
+      "category": "Other",
+      "due_date": "2026-12-08",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01245",
+      "guardianship_id": "BTG-0202",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1514.0,
+      "submitted": "2025-04-16",
+      "status": "paid",
+      "paid_date": "2025-04-22",
+      "amount_paid": 1514.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01246",
+      "guardianship_id": "BTG-0202",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1446.0,
+      "submitted": "2025-07-22",
+      "status": "paid",
+      "paid_date": "2025-07-24",
+      "amount_paid": 1446.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01247",
+      "guardianship_id": "BTG-0202",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1286.0,
+      "submitted": "2025-10-22",
+      "status": "paid",
+      "paid_date": "2025-10-30",
+      "amount_paid": 1286.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01248",
+      "guardianship_id": "BTG-0202",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1206.0,
+      "submitted": "2026-01-22",
+      "status": "paid",
+      "paid_date": "2026-01-30",
+      "amount_paid": 1206.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01249",
+      "guardianship_id": "BTG-0202",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1206.0,
+      "submitted": "2026-04-10",
+      "status": "paid",
+      "paid_date": "2026-04-13",
+      "amount_paid": 1206.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01250",
+      "guardianship_id": "BTG-0202",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1206.0,
+      "submitted": "2026-07-17",
+      "status": "paid",
+      "paid_date": "2026-07-20",
+      "amount_paid": 1206.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01251",
+      "guardianship_id": "BTG-0202",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1164.0,
+      "submitted": "2026-10-09",
+      "status": "paid",
+      "paid_date": "2026-10-19",
+      "amount_paid": 1164.0,
+      "guardian_id": "STF-008"
+    }
+  ],
+  "activity_summary": {
+    "count": 52,
+    "home_visits": 17
+  }
+}

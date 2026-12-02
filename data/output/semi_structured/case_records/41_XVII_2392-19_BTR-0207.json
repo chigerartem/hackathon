@@ -1,0 +1,787 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0207",
+    "salutation": "Ms",
+    "first_name": "Rotraud",
+    "last_name": "Trommler",
+    "birth_name": "",
+    "birth_date": "1935-08-10",
+    "place_of_birth": "Essen",
+    "age": 91,
+    "gender": "female",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Protestant",
+    "street": "Emmy-Hahn-Ring 42",
+    "postcode": "50800",
+    "city": "Köln",
+    "registered_since": "2018-04-23",
+    "residence_type": "Nursing home (Pflegeheim)",
+    "facility_id": "ORG-0102",
+    "phone": "+49 221 1707969",
+    "health_insurance": "BARMER",
+    "insurance_number": "M557897305",
+    "pension_insurance_number": "56 100835 T 692",
+    "tax_id": "57 559 811 475",
+    "id_card_number": "LG2954147",
+    "id_card_valid_until": "2029-10-09",
+    "pflegegrad": 3,
+    "gdb": 100,
+    "merkzeichen": [],
+    "aids": [
+      "Glasses",
+      "Wheelchair",
+      "Shower chair",
+      "Care bed"
+    ],
+    "advance_directive": true,
+    "communication_notes": "Short-term memory severely impaired; conversations work best in the morning.",
+    "wishes": "Values the Sunday service in the home.",
+    "profile": "senior_dementia",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0207",
+    "ward_id": "BTR-0207",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 2392/19",
+    "judge": "Dieter Schäfer",
+    "rechtspfleger": "Alwine Schleich",
+    "start_date": "2019-08-10",
+    "last_decision": "2026-07-03",
+    "review_due": "2033-07-03",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Dealings with care facilities (Heim- und Wohnvertragsangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "H"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-008",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0248",
+        "guardianship_id": "BTG-0207",
+        "staff_id": "STF-008",
+        "from": "2019-08-10",
+        "to": "",
+        "court_decision": "2019-08-10"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0325",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE43354536551630401453",
+      "holder": "Rotraud Trommler",
+      "opened": "2001-11-16",
+      "opening_balance": 2054.83,
+      "opening_balance_date": "2025-01-01",
+      "balance": 3500.07,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0326",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE48678942071921068911",
+      "holder": "Rotraud Trommler",
+      "opened": "2005-10-20",
+      "opening_balance": 7134.73,
+      "opening_balance_date": "2025-01-01",
+      "balance": 7188.24,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0435",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE43354536551630401453",
+      "value_at_start": 2054.83,
+      "value_current": 3500.07,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0325"
+    },
+    {
+      "id": "VRM-0436",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Sparkasse KölnBonn, DE48678942071921068911",
+      "value_at_start": 7134.73,
+      "value_current": 7188.24,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0326"
+    },
+    {
+      "id": "VRM-0437",
+      "type": "Personal allowance account (Verwahrgeld)",
+      "description": "Held by Haus Rosengarten",
+      "value_at_start": 107.51,
+      "value_current": 299.74,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1086",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1562.85,
+      "approved_from": "2021-07-20",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "29725/196A",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-1087",
+      "type": "Survivor's pension (Witwen-/Witwerrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 455.0,
+      "approved_from": "2007-09-28",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "99460/329F",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-1088",
+      "type": "Care level 3 (Pflegegrad 3)",
+      "provider": "BARMER – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2023-08-04",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "69226/353C",
+      "notes": "full inpatient care"
+    },
+    {
+      "id": "LST-1089",
+      "type": "Long-term care assistance (Hilfe zur Pflege, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 710.89,
+      "approved_from": "2024-07-01",
+      "approved_until": "2025-06-30",
+      "status": "expired – renewed",
+      "file_number": "28991/468C",
+      "notes": "paid directly to the care home"
+    },
+    {
+      "id": "LST-1090",
+      "type": "Long-term care assistance (Hilfe zur Pflege, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 710.89,
+      "approved_from": "2025-07-01",
+      "approved_until": "2026-06-30",
+      "status": "expired – renewed",
+      "file_number": "81391/501H",
+      "notes": "paid directly to the care home"
+    },
+    {
+      "id": "LST-1091",
+      "type": "Long-term care assistance (Hilfe zur Pflege, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 710.89,
+      "approved_from": "2026-07-01",
+      "approved_until": "2027-06-30",
+      "status": "approved",
+      "file_number": "13049/905E",
+      "notes": "paid directly to the care home"
+    },
+    {
+      "id": "LST-1092",
+      "type": "Severe disability pass, degree of disability 100",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2022-09-14",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "27888/759G",
+      "notes": ""
+    },
+    {
+      "id": "LST-1093",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "BARMER",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "63577/969B",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0637",
+      "icd10": "G30.1",
+      "description": "Alzheimer's disease with late onset",
+      "kind": "Primary diagnosis",
+      "since": "2010-05-19",
+      "treated_by": "Praxis Dr. med. Hans-Walter Bärer"
+    },
+    {
+      "id": "DIA-0638",
+      "icd10": "I48.9",
+      "description": "Atrial fibrillation, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2011-08-08",
+      "treated_by": "Praxis Dr. med. Christine Stey"
+    },
+    {
+      "id": "DIA-0639",
+      "icd10": "N39.48",
+      "description": "Other specified urinary incontinence",
+      "kind": "Secondary diagnosis",
+      "since": "2006-03-29",
+      "treated_by": "Praxis Dr. med. Andy Oderwald"
+    },
+    {
+      "id": "DIA-0640",
+      "icd10": "E11.90",
+      "description": "Type 2 diabetes mellitus without complications",
+      "kind": "Secondary diagnosis",
+      "since": "2015-12-16",
+      "treated_by": "Praxis Dr. med. Raymond Rust"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0605",
+      "drug": "Donepezil",
+      "dose": "10 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "G30.1",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2015-04-30",
+      "administered_by": "care home staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0606",
+      "drug": "Memantine",
+      "dose": "20 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "G30.1",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2014-08-24",
+      "administered_by": "care home staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0607",
+      "drug": "Apixaban",
+      "dose": "5 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "I48.9",
+      "prescribed_by": "Praxis Dr. med. Christine Stey",
+      "since": "2015-10-22",
+      "administered_by": "care home staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0608",
+      "drug": "Bisoprolol",
+      "dose": "2.5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I48.9",
+      "prescribed_by": "Praxis Dr. med. Christine Stey",
+      "since": "2025-12-05",
+      "administered_by": "care home staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0609",
+      "drug": "Metformin",
+      "dose": "1000 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "E11.90",
+      "prescribed_by": "Praxis Dr. med. Raymond Rust",
+      "since": "2019-04-21",
+      "administered_by": "care home staff",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0085",
+      "clinic_id": "ORG-0115",
+      "clinic": "Klinikum Rheinufer",
+      "department": "Internal medicine",
+      "admission": "2025-07-22",
+      "discharge": "2025-08-02",
+      "reason": "Pneumonia",
+      "legal_basis": "voluntary"
+    },
+    {
+      "id": "KH-0086",
+      "clinic_id": "ORG-0116",
+      "clinic": "St.-Elisabeth-Krankenhaus",
+      "department": "Trauma surgery",
+      "admission": "2025-01-03",
+      "discharge": "2025-01-14",
+      "reason": "Fall with femoral neck fracture",
+      "legal_basis": "voluntary"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1724",
+      "guardianship_id": "BTG-0207",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-16",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1725",
+      "guardianship_id": "BTG-0207",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-21",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1726",
+      "guardianship_id": "BTG-0207",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-15",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1727",
+      "guardianship_id": "BTG-0207",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-25",
+      "status": "court query",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1728",
+      "guardianship_id": "BTG-0207",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1729",
+      "guardianship_id": "BTG-0207",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1238",
+      "role": "GP",
+      "name": "Praxis Dr. med. Raymond Rust",
+      "relation": "",
+      "organization_id": "ORG-0055",
+      "phone": "+49 176 33614537",
+      "email": "praxis@praxis-dr-med-raymond-rust.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1239",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Hans-Walter Bärer",
+      "relation": "",
+      "organization_id": "ORG-0078",
+      "phone": "+49 221 5955396",
+      "email": "praxis@praxis-dr-med-hans-walter-barer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1240",
+      "role": "Specialist (Internal medicine)",
+      "name": "Praxis Dr. med. Christine Stey",
+      "relation": "",
+      "organization_id": "ORG-0081",
+      "phone": "+49 221 1837893",
+      "email": "praxis@praxis-dr-med-christine-stey.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1241",
+      "role": "Specialist (Urology)",
+      "name": "Praxis Dr. med. Andy Oderwald",
+      "relation": "",
+      "organization_id": "ORG-0087",
+      "phone": "+49 221 4494880",
+      "email": "praxis@praxis-dr-med-andy-oderwald.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1242",
+      "role": "Relative",
+      "name": "Aleksandar Trommler",
+      "relation": "Husband",
+      "organization_id": "",
+      "phone": "+49 221 1533894",
+      "email": "aleksandar.trommler@example.org",
+      "emergency_contact": true,
+      "notes": "occasional contact"
+    },
+    {
+      "id": "KON-1243",
+      "role": "Relative",
+      "name": "Franjo Trommler",
+      "relation": "Husband",
+      "organization_id": "",
+      "phone": "+49 221 5612821",
+      "email": "",
+      "emergency_contact": false,
+      "notes": "visits weekly"
+    },
+    {
+      "id": "KON-1244",
+      "role": "Relative",
+      "name": "Eggert Trommler",
+      "relation": "Nephew",
+      "organization_id": "",
+      "phone": "+49 170 63993796",
+      "email": "eggert.trommler@example.org",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1245",
+      "role": "Facility / key worker",
+      "name": "Jakob Süßebier (Haus Rosengarten)",
+      "relation": "",
+      "organization_id": "ORG-0102",
+      "phone": "+49 221 4553786",
+      "email": "kontakt@haus-rosengarten.example",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1310",
+      "staff_id": "STF-008",
+      "date": "2026-12-02",
+      "time": "10:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Raymond Rust",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1311",
+      "staff_id": "STF-008",
+      "date": "2026-11-09",
+      "time": "12:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Raymond Rust",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1312",
+      "staff_id": "STF-008",
+      "date": "2026-12-28",
+      "time": "11:45",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Hans-Walter Bärer",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1313",
+      "staff_id": "STF-008",
+      "date": "2026-10-20",
+      "time": "13:00",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Hans-Walter Bärer",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1314",
+      "staff_id": "STF-008",
+      "date": "2027-02-04",
+      "time": "12:45",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Christine Stey",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1315",
+      "staff_id": "STF-008",
+      "date": "2027-01-07",
+      "time": "13:00",
+      "type": "Specialist appointment (Urology)",
+      "location": "Praxis Dr. med. Andy Oderwald",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1316",
+      "staff_id": "STF-008",
+      "date": "2026-09-28",
+      "time": "16:30",
+      "type": "Specialist appointment (Urology)",
+      "location": "Praxis Dr. med. Andy Oderwald",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1317",
+      "staff_id": "STF-008",
+      "date": "2026-10-28",
+      "time": "15:00",
+      "type": "Home visit by guardian",
+      "location": "Emmy-Hahn-Ring 42, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1318",
+      "staff_id": "STF-008",
+      "date": "2027-02-26",
+      "time": "16:30",
+      "type": "Home visit by guardian",
+      "location": "Emmy-Hahn-Ring 42, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0766",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0207",
+      "title": "Answer court query on annual accounts 2025",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0767",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0207",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0768",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0207",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0769",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0207",
+      "title": "Buy winter clothes (release budget)",
+      "category": "Other",
+      "due_date": "2026-12-12",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0770",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0207",
+      "title": "Plan home visit",
+      "category": "Other",
+      "due_date": "2026-11-23",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01280",
+      "guardianship_id": "BTG-0207",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-04-21",
+      "status": "paid",
+      "paid_date": "2025-05-12",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01281",
+      "guardianship_id": "BTG-0207",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-07-18",
+      "status": "paid",
+      "paid_date": "2025-08-05",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01282",
+      "guardianship_id": "BTG-0207",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-10-13",
+      "status": "paid",
+      "paid_date": "2025-11-26",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01283",
+      "guardianship_id": "BTG-0207",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-01-09",
+      "status": "paid",
+      "paid_date": "2026-03-23",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01284",
+      "guardianship_id": "BTG-0207",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-04-27",
+      "status": "paid",
+      "paid_date": "2026-05-26",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01285",
+      "guardianship_id": "BTG-0207",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-07-24",
+      "status": "paid",
+      "paid_date": "2026-09-23",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01286",
+      "guardianship_id": "BTG-0207",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-10-12",
+      "status": "paid",
+      "paid_date": "2026-11-09",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-008"
+    }
+  ],
+  "activity_summary": {
+    "count": 52,
+    "home_visits": 12
+  }
+}

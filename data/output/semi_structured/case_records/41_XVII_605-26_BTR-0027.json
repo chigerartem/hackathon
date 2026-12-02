@@ -1,0 +1,457 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0027",
+    "salutation": "Mr",
+    "first_name": "Charles",
+    "last_name": "Förster",
+    "birth_name": "",
+    "birth_date": "1973-06-26",
+    "place_of_birth": "Köln",
+    "age": 53,
+    "gender": "male",
+    "marital_status": "divorced",
+    "nationality": "Polish",
+    "languages": "Polish, German",
+    "religion": "Orthodox",
+    "street": "Guenther-Zorbach-Ring 8/2",
+    "postcode": "50702",
+    "city": "Köln",
+    "registered_since": "2026-06-10",
+    "residence_type": "Supported housing (besondere Wohnform, Eingliederungshilfe)",
+    "facility_id": "ORG-0107",
+    "phone": "",
+    "health_insurance": "AOK Rheinland/Hamburg",
+    "insurance_number": "T792749155",
+    "pension_insurance_number": "11 260673 F 334",
+    "tax_id": "48 233 444 933",
+    "id_card_number": "LT2920868",
+    "id_card_valid_until": "2034-07-31",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Responds well to a fixed weekly routine.",
+    "wishes": "Wants the weekly allowance in two instalments.",
+    "profile": "psychiatric",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0027",
+    "ward_id": "BTR-0027",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 605/26",
+    "judge": "Ansgar Davids",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2026-10-06",
+    "last_decision": "2026-10-06",
+    "review_due": "2028-10-06",
+    "against_declared_will": true,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B"
+    ],
+    "consent_reservation": "Consent reservation for asset management (Einwilligungsvorbehalt, § 1825 BGB)",
+    "current_guardian_id": "STF-003",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0027",
+        "guardianship_id": "BTG-0027",
+        "staff_id": "STF-003",
+        "from": "2026-10-06",
+        "to": "",
+        "court_decision": "2026-10-06"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0041",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE31723504254099480454",
+      "holder": "Charles Förster",
+      "opened": "2015-09-28",
+      "opening_balance": 1180.89,
+      "opening_balance_date": "2026-10-06",
+      "balance": 1892.05,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0051",
+      "type": "Current account",
+      "description": "Volksbank Köln Bonn eG, DE31723504254099480454",
+      "value_at_start": 1180.89,
+      "value_current": 1892.05,
+      "valuation_date_start": "2026-10-06",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0041"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0118",
+      "type": "Full disability pension (Rente wegen voller Erwerbsminderung)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 767.68,
+      "approved_from": "2013-02-11",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "77423/110C",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0119",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 298.17,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "renewal due",
+      "file_number": "58241/658D",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0120",
+      "type": "Integration assistance – support services (Eingliederungshilfe, SGB IX)",
+      "provider": "Landschaftsverband Rheinland (LVR)",
+      "amount_monthly": null,
+      "approved_from": "2025-06-01",
+      "approved_until": "2027-05-31",
+      "status": "approved",
+      "file_number": "49065/296B",
+      "notes": "paid directly to the service provider"
+    },
+    {
+      "id": "LST-0121",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "AOK Rheinland/Hamburg",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "10558/518F",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0072",
+      "icd10": "F31.6",
+      "description": "Bipolar affective disorder, current episode mixed",
+      "kind": "Primary diagnosis",
+      "since": "2016-07-21",
+      "treated_by": "Praxis Dr. med. Herwig Kraus"
+    },
+    {
+      "id": "DIA-0073",
+      "icd10": "F12.2",
+      "description": "Cannabis dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2018-11-06",
+      "treated_by": "Praxis Dr. med. Herwig Kraus"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0063",
+      "drug": "Lithium carbonate",
+      "dose": "450 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "F31.6",
+      "prescribed_by": "Praxis Dr. med. Herwig Kraus",
+      "since": "2026-02-05",
+      "administered_by": "self",
+      "notes": "serum level check every 3 months"
+    },
+    {
+      "id": "MED-0064",
+      "drug": "Quetiapine",
+      "dose": "100 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F31.6",
+      "prescribed_by": "Praxis Dr. med. Herwig Kraus",
+      "since": "2020-01-17",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0696",
+      "guardianship_id": "BTG-0027",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2026-10-06",
+      "period_to": "2026-10-06",
+      "due_date": "2027-01-04",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0697",
+      "guardianship_id": "BTG-0027",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2026-10-06",
+      "period_to": "2026-10-06",
+      "due_date": "2027-01-04",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0698",
+      "guardianship_id": "BTG-0027",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-10-06",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0699",
+      "guardianship_id": "BTG-0027",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-10-06",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0141",
+      "role": "GP",
+      "name": "Praxis Dr. med. Thomas Margraf",
+      "relation": "",
+      "organization_id": "ORG-0060",
+      "phone": "+49 221 2451868",
+      "email": "praxis@praxis-dr-med-thomas-margraf.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0142",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Herwig Kraus",
+      "relation": "",
+      "organization_id": "ORG-0069",
+      "phone": "+49 221 9010817",
+      "email": "praxis@praxis-dr-med-herwig-kraus.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0143",
+      "role": "Relative",
+      "name": "Michaela Förster",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 221 1467132",
+      "email": "michaela.förster@example.org",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-0144",
+      "role": "Relative",
+      "name": "Rebecca Förster",
+      "relation": "Mother",
+      "organization_id": "",
+      "phone": "+49 221 5643511",
+      "email": "rebecca.förster@example.org",
+      "emergency_contact": false,
+      "notes": "lives abroad"
+    },
+    {
+      "id": "KON-0145",
+      "role": "Relative",
+      "name": "Bernard Förster",
+      "relation": "Brother",
+      "organization_id": "",
+      "phone": "",
+      "email": "bernard.förster@example.org",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0146",
+      "role": "Facility / key worker",
+      "name": "Ana Winkler (Wohngemeinschaft Brücke)",
+      "relation": "",
+      "organization_id": "ORG-0107",
+      "phone": "+49 170 84638503",
+      "email": "kontakt@wohngemeinschaft-brucke.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0147",
+      "role": "Benefits caseworker",
+      "name": "Aurelia Warmer (Stadt Köln – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0002",
+      "phone": "+49 221 9249732",
+      "email": "a.warmer@stadt-koln-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0161",
+      "staff_id": "STF-003",
+      "date": "2027-02-12",
+      "time": "13:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Thomas Margraf",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0162",
+      "staff_id": "STF-003",
+      "date": "2026-12-28",
+      "time": "12:00",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Herwig Kraus",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0163",
+      "staff_id": "STF-003",
+      "date": "2027-01-25",
+      "time": "15:45",
+      "type": "Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe)",
+      "location": "Wohngemeinschaft Brücke",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0164",
+      "staff_id": "STF-003",
+      "date": "2026-12-30",
+      "time": "14:00",
+      "type": "Home visit by guardian",
+      "location": "Guenther-Zorbach-Ring 8/2, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0165",
+      "staff_id": "STF-003",
+      "date": "2026-09-07",
+      "time": "11:30",
+      "type": "Home visit by guardian",
+      "location": "Guenther-Zorbach-Ring 8/2, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0100",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0027",
+      "title": "Prepare initial report for 2026",
+      "category": "Court",
+      "due_date": "2027-01-04",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0101",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0027",
+      "title": "Prepare asset inventory for 2026",
+      "category": "Court",
+      "due_date": "2027-01-04",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0102",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0027",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0103",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0027",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0104",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0027",
+      "title": "Apply for renewal: Basic income support for reduced earning capacity",
+      "category": "Benefits",
+      "due_date": "2026-12-01",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0105",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0027",
+      "title": "Organise transport for specialist appointment",
+      "category": "Other",
+      "due_date": "2027-01-16",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "activity_summary": {
+    "count": 5,
+    "home_visits": 2
+  }
+}

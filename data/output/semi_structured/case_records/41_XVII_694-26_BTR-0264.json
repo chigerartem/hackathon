@@ -1,0 +1,470 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0264",
+    "salutation": "Mr",
+    "first_name": "Jonas",
+    "last_name": "Wilms",
+    "birth_name": "",
+    "birth_date": "1989-03-15",
+    "place_of_birth": "Bonn",
+    "age": 37,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Birgid-Bruder-Platz 6",
+    "postcode": "50972",
+    "city": "Köln",
+    "registered_since": "2026-02-18",
+    "residence_type": "Nursing home (Pflegeheim)",
+    "facility_id": "ORG-0103",
+    "phone": "+49 170 19405086",
+    "health_insurance": "BARMER",
+    "insurance_number": "A128010618",
+    "pension_insurance_number": "13 150389 W 468",
+    "tax_id": "86 698 133 146",
+    "id_card_number": "LG9381261",
+    "id_card_valid_until": "2034-05-30",
+    "pflegegrad": 3,
+    "gdb": 60,
+    "merkzeichen": [
+      "B"
+    ],
+    "aids": [
+      "Glasses",
+      "Wheelchair",
+      "Hearing aid"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Rarely keeps appointments; reminder the day before.",
+    "wishes": "Wishes contact with the daughter.",
+    "profile": "addiction",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0264",
+    "ward_id": "BTR-0264",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 694/26",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2026-11-12",
+    "last_decision": "2026-11-12",
+    "review_due": "2028-11-12",
+    "against_declared_will": true,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Health care (Gesundheitssorge)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "G",
+      "P"
+    ],
+    "consent_reservation": "Consent reservation for asset management (Einwilligungsvorbehalt, § 1825 BGB)",
+    "current_guardian_id": "STF-007",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0305",
+        "guardianship_id": "BTG-0264",
+        "staff_id": "STF-007",
+        "from": "2026-11-12",
+        "to": "",
+        "court_decision": "2026-11-12"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0425",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE74844199300320192021",
+      "holder": "Jonas Wilms",
+      "opened": "2021-11-24",
+      "opening_balance": 454.02,
+      "opening_balance_date": "2026-11-12",
+      "balance": 327.66,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0573",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE74844199300320192021",
+      "value_at_start": 454.02,
+      "value_current": 327.66,
+      "valuation_date_start": "2026-11-12",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0425"
+    },
+    {
+      "id": "VRM-0574",
+      "type": "Personal allowance account (Verwahrgeld)",
+      "description": "Held by Seniorenhaus St. Josef",
+      "value_at_start": 177.68,
+      "value_current": 377.15,
+      "valuation_date_start": "2026-11-12",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1390",
+      "type": "Care level 3 (Pflegegrad 3)",
+      "provider": "BARMER – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2022-09-11",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "36005/136G",
+      "notes": "full inpatient care"
+    },
+    {
+      "id": "LST-1391",
+      "type": "Long-term care assistance (Hilfe zur Pflege, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 2872.83,
+      "approved_from": "2025-12-01",
+      "approved_until": "2026-11-30",
+      "status": "expired – renewed",
+      "file_number": "63281/851F",
+      "notes": "paid directly to the care home"
+    },
+    {
+      "id": "LST-1392",
+      "type": "Long-term care assistance (Hilfe zur Pflege, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 2872.83,
+      "approved_from": "2026-12-01",
+      "approved_until": "2027-11-30",
+      "status": "approved",
+      "file_number": "79092/570E",
+      "notes": "paid directly to the care home"
+    },
+    {
+      "id": "LST-1393",
+      "type": "Severe disability pass, degree of disability 60, marks B",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2023-06-03",
+      "approved_until": "2028-06-28",
+      "status": "valid",
+      "file_number": "80564/835B",
+      "notes": ""
+    },
+    {
+      "id": "LST-1394",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "BARMER",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "62594/164E",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0817",
+      "icd10": "F10.2",
+      "description": "Alcohol dependence syndrome",
+      "kind": "Primary diagnosis",
+      "since": "2008-04-27",
+      "treated_by": "Praxis Dr. med. Jutta Wähner"
+    },
+    {
+      "id": "DIA-0818",
+      "icd10": "F17.2",
+      "description": "Tobacco dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2016-05-20",
+      "treated_by": "Praxis Dr. med. Gina Schulz"
+    },
+    {
+      "id": "DIA-0819",
+      "icd10": "F10.6",
+      "description": "Alcohol-induced amnesic syndrome (Korsakoff)",
+      "kind": "Secondary diagnosis",
+      "since": "2022-06-13",
+      "treated_by": "Praxis Dr. med. Helmut Seip"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0785",
+      "drug": "Thiamine (vitamin B1)",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "F10.2",
+      "prescribed_by": "Praxis Dr. med. Jutta Wähner",
+      "since": "2010-07-23",
+      "administered_by": "care home staff",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-2046",
+      "guardianship_id": "BTG-0264",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2026-11-12",
+      "period_to": "2026-11-12",
+      "due_date": "2027-02-10",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-2047",
+      "guardianship_id": "BTG-0264",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2026-11-12",
+      "period_to": "2026-11-12",
+      "due_date": "2027-02-10",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-2048",
+      "guardianship_id": "BTG-0264",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-11-12",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-2049",
+      "guardianship_id": "BTG-0264",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-11-12",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1575",
+      "role": "GP",
+      "name": "Praxis Dr. med. Gina Schulz",
+      "relation": "",
+      "organization_id": "ORG-0061",
+      "phone": "+49 221 1364748",
+      "email": "praxis@praxis-dr-med-gina-schulz.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1576",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Jutta Wähner",
+      "relation": "",
+      "organization_id": "ORG-0072",
+      "phone": "+49 160 78701200",
+      "email": "praxis@praxis-dr-med-jutta-wahner.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1577",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Helmut Seip",
+      "relation": "",
+      "organization_id": "ORG-0077",
+      "phone": "+49 152 10832887",
+      "email": "praxis@praxis-dr-med-helmut-seip.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1578",
+      "role": "Relative",
+      "name": "Pascale Wilms",
+      "relation": "Ex-wife",
+      "organization_id": "",
+      "phone": "+49 176 7786948",
+      "email": "pascale.wilms@example.org",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-1579",
+      "role": "Facility / key worker",
+      "name": "Mijo Pohl (Seniorenhaus St. Josef)",
+      "relation": "",
+      "organization_id": "ORG-0103",
+      "phone": "+49 221 5362632",
+      "email": "kontakt@seniorenhaus-st-josef.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1580",
+      "role": "Social psychiatric service",
+      "name": "Annegret Stroh (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1662",
+      "staff_id": "STF-007",
+      "date": "2026-10-14",
+      "time": "13:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Gina Schulz",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1663",
+      "staff_id": "STF-007",
+      "date": "2026-11-30",
+      "time": "13:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Gina Schulz",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1664",
+      "staff_id": "STF-007",
+      "date": "2026-11-18",
+      "time": "09:00",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Jutta Wähner",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1665",
+      "staff_id": "STF-007",
+      "date": "2026-12-28",
+      "time": "13:00",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Helmut Seip",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1666",
+      "staff_id": "STF-007",
+      "date": "2026-10-13",
+      "time": "13:45",
+      "type": "Home visit by guardian",
+      "location": "Birgid-Bruder-Platz 6, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1667",
+      "staff_id": "STF-007",
+      "date": "2026-10-12",
+      "time": "11:15",
+      "type": "Home visit by guardian",
+      "location": "Birgid-Bruder-Platz 6, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1668",
+      "staff_id": "STF-007",
+      "date": "2026-09-21",
+      "time": "12:30",
+      "type": "Home visit by guardian",
+      "location": "Birgid-Bruder-Platz 6, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0924",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0264",
+      "title": "Prepare initial report for 2026",
+      "category": "Court",
+      "due_date": "2027-02-10",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0925",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0264",
+      "title": "Prepare asset inventory for 2026",
+      "category": "Court",
+      "due_date": "2027-02-10",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0926",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0264",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0927",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0264",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "activity_summary": {
+    "count": 1,
+    "home_visits": 0
+  }
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08">
+ <BkToCstmrStmt>
+  <GrpHdr><MsgId>STMT202606109270</MsgId><CreDtTm>2026-07-01T06:00:00</CreDtTm></GrpHdr>
+  <Stmt>
+   <Id>STMT202606109270</Id><ElctrncSeqNb>6</ElctrncSeqNb><CreDtTm>2026-07-01T06:00:00</CreDtTm>
+   <FrToDt><FrDtTm>2026-06-01T00:00:00</FrDtTm><ToDtTm>2026-06-30T23:59:59</ToDtTm></FrToDt>
+   <Acct><Id><IBAN>DE35346891785714109270</IBAN></Id><Ccy>EUR</Ccy><Ownr><Nm>Werner Seifert</Nm></Ownr><Svcr><FinInstnId><BICFI>GENODED1VBK</BICFI><Nm>Volksbank Köln Bonn eG</Nm></FinInstnId></Svcr></Acct>
+      <Bal><Tp><CdOrPrtry><Cd>OPBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">1468.97</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-06-01</Dt></Dt></Bal>
+      <Bal><Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">1504.18</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-06-30</Dt></Dt></Bal>
+      <Ntry><NtryRef>TRX-021337</NtryRef><Amt Ccy="EUR">120.00</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-06-01</Dt></BookgDt><ValDt><Dt>2026-06-01</Dt></ValDt><BkTxCd><Prtry><Cd>Cash withdrawal</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Cash withdrawal Volksbank Köln Bonn eG</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Weekly allowance week 23</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-021338</NtryRef><Amt Ccy="EUR">263.95</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-06-03</Dt></BookgDt><ValDt><Dt>2026-06-03</Dt></ValDt><BkTxCd><Prtry><Cd>Standing order</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Katharine Seifert</Nm></Cdtr><CdtrAcct><Id><IBAN>DE86393322966233098161</IBAN></Id></CdtrAcct></RltdPties><RmtInf><Ustrd>Board and lodging 06/2026</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-021339</NtryRef><Amt Ccy="EUR">120.00</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-06-08</Dt></BookgDt><ValDt><Dt>2026-06-08</Dt></ValDt><BkTxCd><Prtry><Cd>Cash withdrawal</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Cash withdrawal Volksbank Köln Bonn eG</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Weekly allowance week 24</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-021340</NtryRef><Amt Ccy="EUR">120.00</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-06-15</Dt></BookgDt><ValDt><Dt>2026-06-15</Dt></ValDt><BkTxCd><Prtry><Cd>Cash withdrawal</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Cash withdrawal Volksbank Köln Bonn eG</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Weekly allowance week 25</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-021341</NtryRef><Amt Ccy="EUR">120.00</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-06-22</Dt></BookgDt><ValDt><Dt>2026-06-22</Dt></ValDt><BkTxCd><Prtry><Cd>Cash withdrawal</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Cash withdrawal Volksbank Köln Bonn eG</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Weekly allowance week 26</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-021342</NtryRef><Amt Ccy="EUR">120.00</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-06-29</Dt></BookgDt><ValDt><Dt>2026-06-29</Dt></ValDt><BkTxCd><Prtry><Cd>Cash withdrawal</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Cash withdrawal Volksbank Köln Bonn eG</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Weekly allowance week 27</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-021343</NtryRef><Amt Ccy="EUR">899.16</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-06-30</Dt></BookgDt><ValDt><Dt>2026-06-30</Dt></ValDt><BkTxCd><Prtry><Cd>Credit transfer</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Dbtr><Nm>Deutsche Rentenversicherung Rheinland</Nm></Dbtr></RltdPties><RmtInf><Ustrd>Full disability pension (Rente wegen voller Erwerbsminderung) 07/2026 pension no. 36 060478 S 996</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+  </Stmt>
+ </BkToCstmrStmt>
+</Document>

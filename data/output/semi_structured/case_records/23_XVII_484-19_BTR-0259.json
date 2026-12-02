@@ -1,0 +1,733 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0259",
+    "salutation": "Mr",
+    "first_name": "Heino",
+    "last_name": "Warmer",
+    "birth_name": "",
+    "birth_date": "1945-09-12",
+    "place_of_birth": "Köln",
+    "age": 81,
+    "gender": "male",
+    "marital_status": "divorced",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "none",
+    "street": "Donald-Werner-Gasse 2",
+    "postcode": "53177",
+    "city": "Bonn",
+    "registered_since": "2005-07-15",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 228 3525400",
+    "health_insurance": "IKK classic",
+    "insurance_number": "A450211441",
+    "pension_insurance_number": "32 120945 W 453",
+    "tax_id": "24 446 510 313",
+    "id_card_number": "L96385560",
+    "id_card_valid_until": "2026-11-10",
+    "pflegegrad": 2,
+    "gdb": 70,
+    "merkzeichen": [],
+    "aids": [
+      "Rollator"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Visually impaired – letters in large print.",
+    "wishes": "Wants to stay in her/his own flat as long as possible.",
+    "profile": "senior_frail",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0259",
+    "ward_id": "BTR-0259",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 484/19",
+    "judge": "Magdalene Jopich",
+    "rechtspfleger": "Celal Hahn",
+    "start_date": "2019-08-15",
+    "last_decision": "2026-08-10",
+    "review_due": "2033-08-10",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Health care (Gesundheitssorge)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "W",
+      "G"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-009",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0300",
+        "guardianship_id": "BTG-0259",
+        "staff_id": "STF-009",
+        "from": "2019-08-15",
+        "to": "",
+        "court_decision": "2019-08-15"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0415",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE04749954782364299176",
+      "holder": "Heino Warmer",
+      "opened": "2006-05-05",
+      "opening_balance": 2198.74,
+      "opening_balance_date": "2025-01-01",
+      "balance": 9830.19,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0416",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE88593023974388916067",
+      "holder": "Heino Warmer",
+      "opened": "1997-06-11",
+      "opening_balance": 5177.35,
+      "opening_balance_date": "2025-01-01",
+      "balance": 24011.78,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0561",
+      "type": "Current account",
+      "description": "Commerzbank, DE04749954782364299176",
+      "value_at_start": 2198.74,
+      "value_current": 9830.19,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0415"
+    },
+    {
+      "id": "VRM-0562",
+      "type": "Savings book (Sparbuch)",
+      "description": "Commerzbank, DE88593023974388916067",
+      "value_at_start": 5177.35,
+      "value_current": 24011.78,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0416"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1368",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1553.9,
+      "approved_from": "2010-08-26",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "71551/644D",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-1369",
+      "type": "Survivor's pension (Witwen-/Witwerrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 759.14,
+      "approved_from": "2022-10-28",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "55295/116B",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-1370",
+      "type": "Care level 2 (Pflegegrad 2)",
+      "provider": "IKK classic – Pflegekasse",
+      "amount_monthly": 347.0,
+      "approved_from": "2026-09-01",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "49550/898F",
+      "notes": "care allowance paid to ward"
+    },
+    {
+      "id": "LST-1371",
+      "type": "Severe disability pass, degree of disability 70",
+      "provider": "Stadt Bonn – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2019-01-26",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "10243/107F",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0798",
+      "icd10": "E11.90",
+      "description": "Type 2 diabetes mellitus without complications",
+      "kind": "Primary diagnosis",
+      "since": "2009-06-12",
+      "treated_by": "Praxis Dr. med. Kreszenz Wulff"
+    },
+    {
+      "id": "DIA-0799",
+      "icd10": "M17.1",
+      "description": "Primary bilateral gonarthrosis",
+      "kind": "Secondary diagnosis",
+      "since": "2011-02-09",
+      "treated_by": "Praxis Dr. med. Aleksandr Linke"
+    },
+    {
+      "id": "DIA-0800",
+      "icd10": "E78.0",
+      "description": "Pure hypercholesterolaemia",
+      "kind": "Secondary diagnosis",
+      "since": "2010-09-04",
+      "treated_by": "Praxis Dr. med. Kreszenz Wulff"
+    },
+    {
+      "id": "DIA-0801",
+      "icd10": "J44.99",
+      "description": "Chronic obstructive pulmonary disease",
+      "kind": "Secondary diagnosis",
+      "since": "2009-04-11",
+      "treated_by": "Praxis Dr. med. Nick Reichmann"
+    },
+    {
+      "id": "DIA-0802",
+      "icd10": "I48.9",
+      "description": "Atrial fibrillation, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2011-08-21",
+      "treated_by": "Praxis Dr. med. Nick Reichmann"
+    },
+    {
+      "id": "DIA-0803",
+      "icd10": "F33.2",
+      "description": "Recurrent depressive disorder, current episode severe",
+      "kind": "Secondary diagnosis",
+      "since": "2004-04-07",
+      "treated_by": "Praxis Dr. med. Reiner Kallert"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0762",
+      "drug": "Metformin",
+      "dose": "1000 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "E11.90",
+      "prescribed_by": "Praxis Dr. med. Kreszenz Wulff",
+      "since": "2014-04-16",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0763",
+      "drug": "Metamizole",
+      "dose": "500 mg",
+      "schedule": "as needed, max. 4x daily",
+      "indication_icd10": "M17.1",
+      "prescribed_by": "Praxis Dr. med. Aleksandr Linke",
+      "since": "2022-03-13",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0764",
+      "drug": "Atorvastatin",
+      "dose": "20 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "E78.0",
+      "prescribed_by": "Praxis Dr. med. Kreszenz Wulff",
+      "since": "2014-10-09",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0765",
+      "drug": "Tiotropium (inhaled)",
+      "dose": "18 µg",
+      "schedule": "1-0-0",
+      "indication_icd10": "J44.99",
+      "prescribed_by": "Praxis Dr. med. Nick Reichmann",
+      "since": "2022-04-13",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0766",
+      "drug": "Apixaban",
+      "dose": "5 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "I48.9",
+      "prescribed_by": "Praxis Dr. med. Nick Reichmann",
+      "since": "2023-06-28",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0767",
+      "drug": "Bisoprolol",
+      "dose": "2.5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I48.9",
+      "prescribed_by": "Praxis Dr. med. Nick Reichmann",
+      "since": "2022-04-25",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0768",
+      "drug": "Sertraline",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "F33.2",
+      "prescribed_by": "Praxis Dr. med. Reiner Kallert",
+      "since": "2004-11-22",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0769",
+      "drug": "Mirtazapine",
+      "dose": "15 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F33.2",
+      "prescribed_by": "Praxis Dr. med. Reiner Kallert",
+      "since": "2018-08-20",
+      "administered_by": "home care service",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-2018",
+      "guardianship_id": "BTG-0259",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-04-02",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-2019",
+      "guardianship_id": "BTG-0259",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-04-22",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-2020",
+      "guardianship_id": "BTG-0259",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-05-17",
+      "status": "court query",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-2021",
+      "guardianship_id": "BTG-0259",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-05-25",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-2022",
+      "guardianship_id": "BTG-0259",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-2023",
+      "guardianship_id": "BTG-0259",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1544",
+      "role": "GP",
+      "name": "Praxis Dr. med. Kreszenz Wulff",
+      "relation": "",
+      "organization_id": "ORG-0067",
+      "phone": "+49 176 21776478",
+      "email": "praxis@praxis-dr-med-kreszenz-wulff.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1545",
+      "role": "Specialist (Orthopaedics)",
+      "name": "Praxis Dr. med. Aleksandr Linke",
+      "relation": "",
+      "organization_id": "ORG-0084",
+      "phone": "+49 228 4528914",
+      "email": "praxis@praxis-dr-med-aleksandr-linke.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1546",
+      "role": "Specialist (Internal medicine)",
+      "name": "Praxis Dr. med. Nick Reichmann",
+      "relation": "",
+      "organization_id": "ORG-0083",
+      "phone": "+49 228 3633779",
+      "email": "praxis@praxis-dr-med-nick-reichmann.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1547",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Reiner Kallert",
+      "relation": "",
+      "organization_id": "ORG-0073",
+      "phone": "+49 228 9892396",
+      "email": "praxis@praxis-dr-med-reiner-kallert.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1548",
+      "role": "Relative",
+      "name": "Oliver Warmer",
+      "relation": "Niece",
+      "organization_id": "",
+      "phone": "+49 228 844321",
+      "email": "oliver.warmer@example.org",
+      "emergency_contact": true,
+      "notes": "ward does not wish contact"
+    },
+    {
+      "id": "KON-1549",
+      "role": "Home care service",
+      "name": "Ambulanter Pflegedienst Schenk",
+      "relation": "",
+      "organization_id": "ORG-0088",
+      "phone": "+49 228 9510455",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1550",
+      "role": "Landlord",
+      "name": "Siedlungsbau Nord eG",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 228 5564778",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1644",
+      "staff_id": "STF-009",
+      "date": "2026-12-18",
+      "time": "10:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Kreszenz Wulff",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1645",
+      "staff_id": "STF-009",
+      "date": "2026-09-14",
+      "time": "14:15",
+      "type": "Specialist appointment (Orthopaedics)",
+      "location": "Praxis Dr. med. Aleksandr Linke",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1646",
+      "staff_id": "STF-009",
+      "date": "2026-11-30",
+      "time": "13:30",
+      "type": "Specialist appointment (Orthopaedics)",
+      "location": "Praxis Dr. med. Aleksandr Linke",
+      "guardian_attends": false,
+      "status": "cancelled",
+      "notes": ""
+    },
+    {
+      "id": "TER-1647",
+      "staff_id": "STF-009",
+      "date": "2026-10-15",
+      "time": "10:30",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Nick Reichmann",
+      "guardian_attends": false,
+      "status": "no-show",
+      "notes": ""
+    },
+    {
+      "id": "TER-1648",
+      "staff_id": "STF-009",
+      "date": "2027-01-07",
+      "time": "09:00",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Nick Reichmann",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1649",
+      "staff_id": "STF-009",
+      "date": "2026-11-18",
+      "time": "11:15",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Reiner Kallert",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1650",
+      "staff_id": "STF-009",
+      "date": "2026-09-17",
+      "time": "16:45",
+      "type": "Home visit by guardian",
+      "location": "Donald-Werner-Gasse 2, Bonn",
+      "guardian_attends": true,
+      "status": "no-show",
+      "notes": ""
+    },
+    {
+      "id": "TER-1651",
+      "staff_id": "STF-009",
+      "date": "2026-09-21",
+      "time": "14:30",
+      "type": "Home visit by guardian",
+      "location": "Donald-Werner-Gasse 2, Bonn",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1652",
+      "staff_id": "STF-009",
+      "date": "2027-02-17",
+      "time": "14:30",
+      "type": "Home visit by guardian",
+      "location": "Donald-Werner-Gasse 2, Bonn",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0914",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0259",
+      "title": "Answer court query on annual report 2025",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0915",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0259",
+      "title": "Renew identity card (book appointment at Bürgeramt)",
+      "category": "Authorities",
+      "due_date": "2026-11-10",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0916",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0259",
+      "title": "Talk to GP about medication",
+      "category": "Other",
+      "due_date": "2026-12-23",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0917",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0259",
+      "title": "Organise transport for specialist appointment",
+      "category": "Other",
+      "due_date": "2026-11-05",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01607",
+      "guardianship_id": "BTG-0259",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-14",
+      "status": "paid",
+      "paid_date": "2025-06-23",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01608",
+      "guardianship_id": "BTG-0259",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-22",
+      "status": "paid",
+      "paid_date": "2025-10-03",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01609",
+      "guardianship_id": "BTG-0259",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-23",
+      "status": "paid",
+      "paid_date": "2025-11-26",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01610",
+      "guardianship_id": "BTG-0259",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-23",
+      "status": "paid",
+      "paid_date": "2026-02-20",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01611",
+      "guardianship_id": "BTG-0259",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-13",
+      "status": "paid",
+      "paid_date": "2026-06-15",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01612",
+      "guardianship_id": "BTG-0259",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-08",
+      "status": "paid",
+      "paid_date": "2026-07-31",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01613",
+      "guardianship_id": "BTG-0259",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-19",
+      "status": "paid",
+      "paid_date": "2026-11-09",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    }
+  ],
+  "activity_summary": {
+    "count": 66,
+    "home_visits": 13
+  }
+}

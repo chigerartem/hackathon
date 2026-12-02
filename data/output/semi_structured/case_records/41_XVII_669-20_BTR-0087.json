@@ -1,0 +1,688 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0087",
+    "salutation": "Mr",
+    "first_name": "Hansjörg",
+    "last_name": "Striebitz",
+    "birth_name": "",
+    "birth_date": "1943-02-07",
+    "place_of_birth": "Düsseldorf",
+    "age": 83,
+    "gender": "male",
+    "marital_status": "married",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "none",
+    "street": "Stumpfgasse 6/4",
+    "postcode": "50797",
+    "city": "Köln",
+    "registered_since": "2021-09-09",
+    "residence_type": "Assisted living (Betreutes Wohnen)",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "DAK-Gesundheit",
+    "insurance_number": "P763310299",
+    "pension_insurance_number": "23 070243 S 804",
+    "tax_id": "18 835 836 583",
+    "id_card_number": "LZ2356931",
+    "id_card_valid_until": "2032-04-17",
+    "pflegegrad": 3,
+    "gdb": 50,
+    "merkzeichen": [],
+    "aids": [
+      "Shower chair",
+      "Home emergency call system",
+      "Wheelchair",
+      "Rollator"
+    ],
+    "advance_directive": true,
+    "communication_notes": "Short-term memory severely impaired; conversations work best in the morning.",
+    "wishes": "No life-prolonging measures (see advance directive).",
+    "profile": "senior_dementia",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0087",
+    "ward_id": "BTR-0087",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 669/20",
+    "judge": "Dieter Schäfer",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2020-06-27",
+    "last_decision": "2020-06-27",
+    "review_due": "2027-06-27",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "W",
+      "P"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-004",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "vermögend (has assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0087",
+        "guardianship_id": "BTG-0087",
+        "staff_id": "STF-004",
+        "from": "2020-06-27",
+        "to": "",
+        "court_decision": "2020-06-27"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0130",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Postbank",
+      "bic": "PBNKDEFFXXX",
+      "iban": "DE36639947883769970180",
+      "holder": "Hansjörg Striebitz",
+      "opened": "1999-10-06",
+      "opening_balance": 2061.34,
+      "opening_balance_date": "2025-01-01",
+      "balance": 2309.45,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0131",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Postbank",
+      "bic": "PBNKDEFFXXX",
+      "iban": "DE27682790237111001852",
+      "holder": "Hansjörg Striebitz",
+      "opened": "2009-06-09",
+      "opening_balance": 51576.12,
+      "opening_balance_date": "2025-01-01",
+      "balance": 51962.94,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0168",
+      "type": "Current account",
+      "description": "Postbank, DE36639947883769970180",
+      "value_at_start": 2061.34,
+      "value_current": 2309.45,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0130"
+    },
+    {
+      "id": "VRM-0169",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Postbank, DE27682790237111001852",
+      "value_at_start": 51576.12,
+      "value_current": 51962.94,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0131"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0429",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1545.28,
+      "approved_from": "2023-10-05",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "56696/857D",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0430",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Köln – Wohngeldstelle",
+      "amount_monthly": 196.47,
+      "approved_from": "2025-01-01",
+      "approved_until": "2026-06-30",
+      "status": "expired – renewed",
+      "file_number": "10071/382F",
+      "notes": ""
+    },
+    {
+      "id": "LST-0431",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Köln – Wohngeldstelle",
+      "amount_monthly": 196.47,
+      "approved_from": "2026-07-01",
+      "approved_until": "2027-12-31",
+      "status": "approved",
+      "file_number": "49821/450H",
+      "notes": ""
+    },
+    {
+      "id": "LST-0432",
+      "type": "Care level 3 (Pflegegrad 3)",
+      "provider": "DAK-Gesundheit – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2022-06-27",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "75042/982F",
+      "notes": "care in kind via home care service"
+    },
+    {
+      "id": "LST-0433",
+      "type": "Severe disability pass, degree of disability 50",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2019-04-30",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "69604/312C",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0248",
+      "icd10": "G30.1",
+      "description": "Alzheimer's disease with late onset",
+      "kind": "Primary diagnosis",
+      "since": "2006-06-06",
+      "treated_by": "Praxis Dr. med. Hans-Walter Bärer"
+    },
+    {
+      "id": "DIA-0249",
+      "icd10": "J44.99",
+      "description": "Chronic obstructive pulmonary disease",
+      "kind": "Secondary diagnosis",
+      "since": "2008-12-03",
+      "treated_by": "Praxis Dr. med. Christine Stey"
+    },
+    {
+      "id": "DIA-0250",
+      "icd10": "I10.90",
+      "description": "Essential hypertension",
+      "kind": "Secondary diagnosis",
+      "since": "2012-08-07",
+      "treated_by": "Praxis Dr. med. Rudi Rogge"
+    },
+    {
+      "id": "DIA-0251",
+      "icd10": "H91.9",
+      "description": "Hearing loss, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2010-05-22",
+      "treated_by": "Praxis Dr. med. Rudi Rogge"
+    },
+    {
+      "id": "DIA-0252",
+      "icd10": "M17.1",
+      "description": "Primary bilateral gonarthrosis",
+      "kind": "Secondary diagnosis",
+      "since": "2003-07-23",
+      "treated_by": "Praxis Dr. med. Jasmin Preiß"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0226",
+      "drug": "Donepezil",
+      "dose": "10 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "G30.1",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2016-07-17",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0227",
+      "drug": "Memantine",
+      "dose": "20 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "G30.1",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2009-09-24",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0228",
+      "drug": "Tiotropium (inhaled)",
+      "dose": "18 µg",
+      "schedule": "1-0-0",
+      "indication_icd10": "J44.99",
+      "prescribed_by": "Praxis Dr. med. Christine Stey",
+      "since": "2015-01-25",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0229",
+      "drug": "Ramipril",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Rudi Rogge",
+      "since": "2015-04-20",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0230",
+      "drug": "Amlodipine",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Rudi Rogge",
+      "since": "2016-04-06",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0231",
+      "drug": "Metamizole",
+      "dose": "500 mg",
+      "schedule": "as needed, max. 4x daily",
+      "indication_icd10": "M17.1",
+      "prescribed_by": "Praxis Dr. med. Jasmin Preiß",
+      "since": "2016-07-27",
+      "administered_by": "home care service",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1039",
+      "guardianship_id": "BTG-0087",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-02",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1040",
+      "guardianship_id": "BTG-0087",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-25",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1041",
+      "guardianship_id": "BTG-0087",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-04",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1042",
+      "guardianship_id": "BTG-0087",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-02",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1043",
+      "guardianship_id": "BTG-0087",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1044",
+      "guardianship_id": "BTG-0087",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0482",
+      "role": "GP",
+      "name": "Praxis Dr. med. Rudi Rogge",
+      "relation": "",
+      "organization_id": "ORG-0059",
+      "phone": "+49 221 1933230",
+      "email": "praxis@praxis-dr-med-rudi-rogge.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0483",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Hans-Walter Bärer",
+      "relation": "",
+      "organization_id": "ORG-0078",
+      "phone": "+49 221 5955396",
+      "email": "praxis@praxis-dr-med-hans-walter-barer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0484",
+      "role": "Specialist (Internal medicine)",
+      "name": "Praxis Dr. med. Christine Stey",
+      "relation": "",
+      "organization_id": "ORG-0081",
+      "phone": "+49 221 1837893",
+      "email": "praxis@praxis-dr-med-christine-stey.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0485",
+      "role": "Specialist (Orthopaedics)",
+      "name": "Praxis Dr. med. Jasmin Preiß",
+      "relation": "",
+      "organization_id": "ORG-0085",
+      "phone": "+49 151 13388090",
+      "email": "praxis@praxis-dr-med-jasmin-preiss.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0486",
+      "role": "Relative",
+      "name": "Wojciech Striebitz",
+      "relation": "Husband",
+      "organization_id": "",
+      "phone": "+49 151 78818289",
+      "email": "wojciech.striebitz@example.org",
+      "emergency_contact": true,
+      "notes": "lives abroad"
+    },
+    {
+      "id": "KON-0487",
+      "role": "Home care service",
+      "name": "Ambulanter Pflegedienst Röhricht",
+      "relation": "",
+      "organization_id": "ORG-0089",
+      "phone": "+49 221 2600715",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0488",
+      "role": "Landlord",
+      "name": "Betreutes Wohnen Rheinaue GmbH",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 221 5903610",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0535",
+      "staff_id": "STF-004",
+      "date": "2026-12-31",
+      "time": "11:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Rudi Rogge",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0536",
+      "staff_id": "STF-004",
+      "date": "2026-11-19",
+      "time": "08:30",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Hans-Walter Bärer",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0537",
+      "staff_id": "STF-004",
+      "date": "2026-11-02",
+      "time": "12:45",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Christine Stey",
+      "guardian_attends": false,
+      "status": "no-show",
+      "notes": ""
+    },
+    {
+      "id": "TER-0538",
+      "staff_id": "STF-004",
+      "date": "2026-09-07",
+      "time": "09:45",
+      "type": "Specialist appointment (Orthopaedics)",
+      "location": "Praxis Dr. med. Jasmin Preiß",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0539",
+      "staff_id": "STF-004",
+      "date": "2027-01-21",
+      "time": "14:15",
+      "type": "Specialist appointment (Orthopaedics)",
+      "location": "Praxis Dr. med. Jasmin Preiß",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0540",
+      "staff_id": "STF-004",
+      "date": "2026-12-08",
+      "time": "12:00",
+      "type": "Home visit by guardian",
+      "location": "Stumpfgasse 6/4, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0541",
+      "staff_id": "STF-004",
+      "date": "2027-02-11",
+      "time": "13:30",
+      "type": "Home visit by guardian",
+      "location": "Stumpfgasse 6/4, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0542",
+      "staff_id": "STF-004",
+      "date": "2027-01-11",
+      "time": "16:00",
+      "type": "Home visit by guardian",
+      "location": "Stumpfgasse 6/4, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0324",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0087",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0325",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0087",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00522",
+      "guardianship_id": "BTG-0087",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2025-04-14",
+      "status": "paid",
+      "paid_date": "2025-04-21",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00523",
+      "guardianship_id": "BTG-0087",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2025-07-09",
+      "status": "paid",
+      "paid_date": "2025-07-17",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00524",
+      "guardianship_id": "BTG-0087",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2025-10-23",
+      "status": "paid",
+      "paid_date": "2025-10-27",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00525",
+      "guardianship_id": "BTG-0087",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2026-01-13",
+      "status": "paid",
+      "paid_date": "2026-01-20",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00526",
+      "guardianship_id": "BTG-0087",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2026-04-17",
+      "status": "paid",
+      "paid_date": "2026-04-23",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00527",
+      "guardianship_id": "BTG-0087",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2026-07-13",
+      "status": "paid",
+      "paid_date": "2026-07-17",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00528",
+      "guardianship_id": "BTG-0087",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2026-10-12",
+      "status": "paid",
+      "paid_date": "2026-10-14",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-004"
+    }
+  ],
+  "activity_summary": {
+    "count": 71,
+    "home_visits": 20
+  }
+}

@@ -1,0 +1,141 @@
+id,ward_id,creditor,kind,original_amount,open_amount,monthly_rate,status,since,file_reference
+SCH-0001,BTR-0005,KKH Kaufmännische Krankenkasse,Health insurance contribution arrears,3490.73,3774.4,0.0,Enforceable title,2023-05-18,Cust. no. 2194878
+SCH-0002,BTR-0005,KKH Kaufmännische Krankenkasse,Health insurance contribution arrears,2776.36,1587.79,50.0,Instalment plan,2022-06-12,Ref. 6500536
+SCH-0003,BTR-0007,Versandhaus Weststern GmbH,Mail-order purchase,1196.21,1536.64,0.0,Referred to debt counselling,2023-02-15,Ref. 1216463
+SCH-0004,BTR-0007,Credita Forderungsmanagement GmbH,Debt collection,3669.0,2368.69,25.0,Instalment plan,2024-01-03,File 4748826
+SCH-0005,BTR-0007,IKK classic,Health insurance contribution arrears,2588.15,2557.16,10.0,Instalment plan,2024-06-10,Cust. no. 1913267
+SCH-0006,BTR-0007,Rheinblick Immobilien GmbH,Rent arrears,2012.3,941.19,15.0,Instalment plan,2022-12-12,Ref. 788446
+SCH-0007,BTR-0008,Versandhaus Weststern GmbH,Mail-order purchase,1328.54,965.22,20.0,Instalment plan,2024-12-12,Cust. no. 7403706
+SCH-0008,BTR-0019,DAK-Gesundheit,Health insurance contribution arrears,3438.88,4411.8,0.0,Unclear – being checked,2021-03-07,Cust. no. 7997508
+SCH-0009,BTR-0022,FunkNetz Mobil GmbH,Mobile phone contract,406.7,166.44,30.0,Instalment plan,2023-03-02,Ref. 4846706
+SCH-0010,BTR-0023,FunkNetz Mobil GmbH,Mobile phone contract,2164.97,1771.11,30.0,Instalment plan,2021-08-08,Cust. no. 2806798
+SCH-0011,BTR-0025,Stadt Köln – Bußgeldstelle,Fine,3071.18,3768.27,0.0,Unclear – being checked,2024-11-07,Cust. no. 4219360
+SCH-0012,BTR-0025,Stadtwerke Köln,Energy arrears,2733.03,3221.14,0.0,With debt collector,2024-11-17,Cust. no. 8255269
+SCH-0013,BTR-0025,Stadtwerke Köln,Energy arrears,2211.07,1282.05,10.0,Instalment plan,2021-05-16,Cust. no. 1773076
+SCH-0014,BTR-0025,FunkNetz Mobil GmbH,Mobile phone contract,4352.03,5047.76,0.0,Referred to debt counselling,2023-05-09,Ref. 4612974
+SCH-0015,BTR-0026,Stadt Köln – Bußgeldstelle,Fine,2473.42,3056.0,0.0,With debt collector,2022-04-16,File 5742917
+SCH-0016,BTR-0026,ARD ZDF Deutschlandradio Beitragsservice,Broadcasting fee arrears,2601.01,1644.73,25.0,Instalment plan,2023-01-17,Cust. no. 9870193
+SCH-0017,BTR-0032,FunkNetz Mobil GmbH,Mobile phone contract,2577.02,2970.93,0.0,Consumer insolvency proceedings,2021-12-11,Cust. no. 6372755
+SCH-0018,BTR-0032,Credita Forderungsmanagement GmbH,Debt collection,1482.63,1864.89,0.0,Consumer insolvency proceedings,2021-07-13,Ref. 2055552
+SCH-0019,BTR-0036,Sofortkredit Bank AG,Consumer loan,6580.56,8061.57,0.0,With debt collector,2023-03-25,Cust. no. 2807365
+SCH-0020,BTR-0038,Rhein-Ruhr Inkasso GmbH,Debt collection,2373.18,2640.69,0.0,Referred to debt counselling,2024-04-11,File 4684551
+SCH-0021,BTR-0038,Evi Kraushaar (private landlord),Rent arrears,4390.76,5462.7,0.0,Unclear – being checked,2022-02-11,Cust. no. 8553083
+SCH-0022,BTR-0039,Credita Forderungsmanagement GmbH,Debt collection,3670.38,1699.22,15.0,Instalment plan,2020-12-26,Cust. no. 3263564
+SCH-0023,BTR-0039,FitPoint Studios GmbH,Gym membership,1923.93,1114.55,50.0,Instalment plan,2023-06-21,Cust. no. 6669838
+SCH-0024,BTR-0045,Sofortkredit Bank AG,Consumer loan,4944.24,2567.02,0.0,Consumer insolvency proceedings,2024-06-26,Cust. no. 1524735
+SCH-0025,BTR-0045,FitPoint Studios GmbH,Gym membership,4160.72,4772.09,0.0,Consumer insolvency proceedings,2025-05-23,Cust. no. 261392
+SCH-0026,BTR-0045,Stadt Köln – Bußgeldstelle,Fine,3558.82,2155.98,0.0,Consumer insolvency proceedings,2023-09-18,Cust. no. 4172407
+SCH-0027,BTR-0047,Gemeinnützige Wohnstätten Rhein eG,Rent arrears,250.1,229.78,25.0,Instalment plan,2022-10-22,File 892982
+SCH-0028,BTR-0047,ARD ZDF Deutschlandradio Beitragsservice,Broadcasting fee arrears,3254.75,3512.75,0.0,With debt collector,2025-02-01,Cust. no. 6001257
+SCH-0029,BTR-0049,Stadtwerke Köln,Energy arrears,2973.0,3729.67,0.0,Deferred,2024-07-26,File 2721790
+SCH-0030,BTR-0049,FunkNetz Mobil GmbH,Mobile phone contract,4108.1,1786.39,50.0,Instalment plan,2024-08-25,File 9326179
+SCH-0031,BTR-0065,Credita Forderungsmanagement GmbH,Debt collection,3139.59,3975.13,0.0,With debt collector,2024-02-16,Cust. no. 5388180
+SCH-0032,BTR-0065,FitPoint Studios GmbH,Gym membership,4357.23,5033.62,0.0,Enforceable title,2021-06-20,Cust. no. 9664857
+SCH-0033,BTR-0066,FitPoint Studios GmbH,Gym membership,3369.78,3866.36,0.0,With debt collector,2022-05-25,File 9354682
+SCH-0034,BTR-0066,Versandhaus Weststern GmbH,Mail-order purchase,2501.85,1842.0,10.0,Instalment plan,2022-04-11,File 7278453
+SCH-0035,BTR-0066,FitPoint Studios GmbH,Gym membership,4456.05,5426.45,0.0,With debt collector,2021-12-19,Cust. no. 963083
+SCH-0036,BTR-0066,ARD ZDF Deutschlandradio Beitragsservice,Broadcasting fee arrears,4291.8,2355.92,25.0,Instalment plan,2023-07-26,Ref. 5741378
+SCH-0037,BTR-0070,Credita Forderungsmanagement GmbH,Debt collection,1042.92,1230.53,0.0,Enforceable title,2023-05-19,File 9502930
+SCH-0038,BTR-0071,Stadt Köln – Bußgeldstelle,Fine,1963.24,947.15,50.0,Instalment plan,2022-03-16,File 2370109
+SCH-0039,BTR-0071,Stadt Köln – Bußgeldstelle,Fine,3119.69,3840.74,0.0,With debt collector,2024-06-11,Cust. no. 1348359
+SCH-0040,BTR-0077,Sofortkredit Bank AG,Consumer loan,11511.91,14252.62,0.0,Unclear – being checked,2023-06-25,Ref. 5501235
+SCH-0041,BTR-0077,Sofortkredit Bank AG,Consumer loan,6684.72,2919.33,30.0,Instalment plan,2022-06-03,Cust. no. 5592580
+SCH-0042,BTR-0077,Rhein-Ruhr Inkasso GmbH,Debt collection,2675.4,3346.64,0.0,With debt collector,2022-04-30,Cust. no. 1958478
+SCH-0043,BTR-0077,BARMER,Health insurance contribution arrears,2750.53,3426.01,0.0,Referred to debt counselling,2023-03-21,File 830211
+SCH-0044,BTR-0081,Rhein-Ruhr Inkasso GmbH,Debt collection,1057.61,1356.91,0.0,Unclear – being checked,2023-12-04,File 3272570
+SCH-0045,BTR-0084,Sofortkredit Bank AG,Consumer loan,7875.7,10355.26,0.0,With debt collector,2023-08-24,Ref. 3053043
+SCH-0046,BTR-0084,IKK classic,Health insurance contribution arrears,2883.31,2581.84,25.0,Instalment plan,2022-02-03,File 577394
+SCH-0047,BTR-0088,ARD ZDF Deutschlandradio Beitragsservice,Broadcasting fee arrears,1777.87,1321.33,25.0,Instalment plan,2021-04-08,File 5428741
+SCH-0048,BTR-0088,Credita Forderungsmanagement GmbH,Debt collection,1231.92,1367.6,0.0,With debt collector,2025-02-07,Cust. no. 5092100
+SCH-0049,BTR-0088,DAK-Gesundheit,Health insurance contribution arrears,1222.65,1324.06,0.0,Referred to debt counselling,2024-03-25,Cust. no. 4809493
+SCH-0050,BTR-0090,Maja Jäntsch (private landlord),Rent arrears,4278.78,2724.06,10.0,Instalment plan,2021-05-31,Cust. no. 9421025
+SCH-0051,BTR-0090,FunkNetz Mobil GmbH,Mobile phone contract,2452.54,2933.8,0.0,With debt collector,2022-06-07,Ref. 4214431
+SCH-0052,BTR-0094,Rheinblick Immobilien GmbH,Rent arrears,4010.99,4631.86,0.0,Deferred,2023-03-11,Cust. no. 2475327
+SCH-0053,BTR-0099,Versandhaus Weststern GmbH,Mail-order purchase,4379.76,1990.77,10.0,Instalment plan,2023-07-07,Cust. no. 7466644
+SCH-0054,BTR-0099,FunkNetz Mobil GmbH,Mobile phone contract,3529.57,2606.19,10.0,Instalment plan,2025-03-06,Ref. 5473503
+SCH-0055,BTR-0099,Rheinblick Immobilien GmbH,Rent arrears,1961.5,2021.09,0.0,Unclear – being checked,2026-04-25,Ref. 6529180
+SCH-0056,BTR-0102,ARD ZDF Deutschlandradio Beitragsservice,Broadcasting fee arrears,1975.32,2596.41,0.0,Unclear – being checked,2023-01-01,Ref. 6371234
+SCH-0057,BTR-0102,FunkNetz Mobil GmbH,Mobile phone contract,708.73,943.29,0.0,With debt collector,2022-10-30,File 9498128
+SCH-0058,BTR-0102,Rhein-Ruhr Inkasso GmbH,Debt collection,459.96,186.23,20.0,Instalment plan,2023-03-18,Ref. 8683879
+SCH-0059,BTR-0108,FunkNetz Mobil GmbH,Mobile phone contract,1823.92,1477.0,30.0,Instalment plan,2023-02-26,Ref. 4597112
+SCH-0060,BTR-0108,FunkNetz Mobil GmbH,Mobile phone contract,2326.73,2241.73,15.0,Instalment plan,2022-02-16,File 979231
+SCH-0061,BTR-0108,FunkNetz Mobil GmbH,Mobile phone contract,3058.01,1530.0,15.0,Instalment plan,2022-09-22,Ref. 9464983
+SCH-0062,BTR-0117,KKH Kaufmännische Krankenkasse,Health insurance contribution arrears,4087.07,5012.55,0.0,With debt collector,2021-06-11,Cust. no. 3247190
+SCH-0063,BTR-0117,Stadt Köln – Bußgeldstelle,Fine,3245.98,4042.55,0.0,Referred to debt counselling,2022-01-24,Ref. 4407387
+SCH-0064,BTR-0119,ARD ZDF Deutschlandradio Beitragsservice,Broadcasting fee arrears,4471.95,4682.14,0.0,With debt collector,2024-04-10,File 5416091
+SCH-0065,BTR-0119,Sofortkredit Bank AG,Consumer loan,11034.71,11361.95,0.0,With debt collector,2021-10-07,Ref. 5122424
+SCH-0066,BTR-0119,Siedlungsbau Nord eG,Rent arrears,3479.91,2872.34,10.0,Instalment plan,2022-03-28,File 2440362
+SCH-0067,BTR-0124,Credita Forderungsmanagement GmbH,Debt collection,187.07,69.38,30.0,Instalment plan,2021-11-23,File 1493474
+SCH-0068,BTR-0124,Credita Forderungsmanagement GmbH,Debt collection,2770.63,2131.6,10.0,Instalment plan,2022-06-30,Ref. 6652013
+SCH-0069,BTR-0124,Credita Forderungsmanagement GmbH,Debt collection,1038.43,698.88,25.0,Instalment plan,2021-01-11,Ref. 1840375
+SCH-0070,BTR-0127,Credita Forderungsmanagement GmbH,Debt collection,2999.46,3682.37,0.0,Deferred,2024-09-28,Ref. 7274230
+SCH-0071,BTR-0131,Versandhaus Weststern GmbH,Mail-order purchase,2747.39,1177.71,50.0,Instalment plan,2023-07-13,Ref. 8991127
+SCH-0072,BTR-0131,Versandhaus Weststern GmbH,Mail-order purchase,344.6,459.46,0.0,Enforceable title,2025-03-09,Cust. no. 4539035
+SCH-0073,BTR-0131,Stadtwerke Köln,Energy arrears,1482.34,1316.94,50.0,Instalment plan,2024-01-22,Ref. 7254872
+SCH-0074,BTR-0131,FitPoint Studios GmbH,Gym membership,674.67,370.55,10.0,Instalment plan,2023-01-29,Ref. 2236481
+SCH-0075,BTR-0134,Rhein-Ruhr Inkasso GmbH,Debt collection,422.34,541.29,0.0,Consumer insolvency proceedings,2021-10-01,File 9066027
+SCH-0076,BTR-0134,Sofortkredit Bank AG,Consumer loan,4047.59,3046.02,0.0,Consumer insolvency proceedings,2024-08-25,Ref. 3351636
+SCH-0077,BTR-0134,FitPoint Studios GmbH,Gym membership,1768.65,1594.3,0.0,Consumer insolvency proceedings,2024-04-18,File 7185817
+SCH-0078,BTR-0139,Versandhaus Weststern GmbH,Mail-order purchase,1655.35,1680.08,0.0,With debt collector,2024-04-13,Ref. 4501913
+SCH-0079,BTR-0143,Credita Forderungsmanagement GmbH,Debt collection,620.33,293.6,30.0,Instalment plan,2023-01-13,Ref. 6041688
+SCH-0080,BTR-0144,Wohnungsgenossenschaft Am Dom eG,Rent arrears,2821.44,3161.36,0.0,Unclear – being checked,2020-12-21,File 9244051
+SCH-0081,BTR-0145,FunkNetz Mobil GmbH,Mobile phone contract,2859.1,3432.79,0.0,Deferred,2021-01-16,Cust. no. 806957
+SCH-0082,BTR-0145,FunkNetz Mobil GmbH,Mobile phone contract,4051.31,4420.61,0.0,Unclear – being checked,2024-01-11,Ref. 7848721
+SCH-0083,BTR-0145,Stadtwerke Köln,Energy arrears,4264.88,3029.35,10.0,Instalment plan,2022-02-22,File 7993015
+SCH-0084,BTR-0145,ARD ZDF Deutschlandradio Beitragsservice,Broadcasting fee arrears,219.65,243.76,0.0,Unclear – being checked,2023-04-18,File 8625585
+SCH-0085,BTR-0150,Rhein-Ruhr Inkasso GmbH,Debt collection,779.23,808.91,0.0,Unclear – being checked,2024-01-22,File 8642560
+SCH-0086,BTR-0153,Credita Forderungsmanagement GmbH,Debt collection,4073.57,4550.18,0.0,Unclear – being checked,2024-07-10,File 1988973
+SCH-0087,BTR-0154,Stadtwerke Köln,Energy arrears,3837.14,2941.48,25.0,Instalment plan,2024-03-24,Ref. 8011799
+SCH-0088,BTR-0154,Siedlungsbau Nord eG,Rent arrears,1228.81,1550.28,0.0,Referred to debt counselling,2021-01-26,File 9792802
+SCH-0089,BTR-0155,Versandhaus Weststern GmbH,Mail-order purchase,207.78,260.05,0.0,Referred to debt counselling,2021-07-18,Cust. no. 4063372
+SCH-0090,BTR-0155,Sofortkredit Bank AG,Consumer loan,2744.47,1173.87,20.0,Instalment plan,2022-01-15,Cust. no. 2878168
+SCH-0091,BTR-0155,Rhein-Ruhr Inkasso GmbH,Debt collection,3634.87,4523.98,0.0,Unclear – being checked,2022-06-15,Ref. 9166321
+SCH-0092,BTR-0155,Stadt Köln – Bußgeldstelle,Fine,600.23,218.5,25.0,Instalment plan,2022-11-03,Ref. 7656780
+SCH-0093,BTR-0156,Stadtwerke Köln,Energy arrears,3631.84,3685.8,0.0,With debt collector,2023-03-06,File 1356451
+SCH-0094,BTR-0161,Credita Forderungsmanagement GmbH,Debt collection,1280.64,1535.8,0.0,Unclear – being checked,2022-02-12,File 297460
+SCH-0095,BTR-0161,Stadtwerke Köln,Energy arrears,2645.13,3381.52,0.0,Deferred,2022-01-17,Ref. 1974456
+SCH-0096,BTR-0161,Versandhaus Weststern GmbH,Mail-order purchase,2251.25,2981.94,0.0,With debt collector,2021-07-08,Ref. 662695
+SCH-0097,BTR-0161,Credita Forderungsmanagement GmbH,Debt collection,562.24,565.95,0.0,Enforceable title,2023-02-09,Cust. no. 9626305
+SCH-0098,BTR-0164,FitPoint Studios GmbH,Gym membership,3348.78,4275.72,0.0,With debt collector,2021-01-14,File 9126630
+SCH-0099,BTR-0164,IKK classic,Health insurance contribution arrears,1379.47,1435.75,0.0,Referred to debt counselling,2021-05-25,Ref. 3067831
+SCH-0100,BTR-0164,Stadt Köln – Bußgeldstelle,Fine,1528.99,1862.82,0.0,Referred to debt counselling,2022-12-13,Cust. no. 8393924
+SCH-0101,BTR-0164,Stadt Köln – Bußgeldstelle,Fine,3708.53,2985.22,25.0,Instalment plan,2024-03-14,File 392511
+SCH-0102,BTR-0166,Dennis Hering (private landlord),Rent arrears,3618.91,2538.87,10.0,Instalment plan,2023-01-13,Ref. 8332184
+SCH-0103,BTR-0166,FitPoint Studios GmbH,Gym membership,1381.84,1766.41,0.0,Deferred,2022-04-25,File 7825338
+SCH-0104,BTR-0166,Rhein-Ruhr Inkasso GmbH,Debt collection,2054.45,2459.45,0.0,Enforceable title,2022-12-09,File 9069372
+SCH-0105,BTR-0166,Credita Forderungsmanagement GmbH,Debt collection,1146.73,1322.4,0.0,Referred to debt counselling,2021-11-11,Cust. no. 1626997
+SCH-0106,BTR-0183,Credita Forderungsmanagement GmbH,Debt collection,210.43,231.21,0.0,With debt collector,2024-02-07,Ref. 9654902
+SCH-0107,BTR-0183,FitPoint Studios GmbH,Gym membership,835.49,333.24,20.0,Instalment plan,2021-03-23,File 2241385
+SCH-0108,BTR-0184,FunkNetz Mobil GmbH,Mobile phone contract,1450.67,1109.08,10.0,Instalment plan,2021-11-04,Ref. 9033340
+SCH-0109,BTR-0184,Stadtwerke Köln,Energy arrears,1043.87,1147.96,0.0,With debt collector,2022-09-23,Cust. no. 8644990
+SCH-0110,BTR-0199,Rheinblick Immobilien GmbH,Rent arrears,2258.6,2423.2,0.0,With debt collector,2022-11-11,Cust. no. 5040200
+SCH-0111,BTR-0199,Versandhaus Weststern GmbH,Mail-order purchase,3230.41,3713.23,0.0,With debt collector,2022-12-20,Cust. no. 1161283
+SCH-0112,BTR-0199,Rhein-Ruhr Inkasso GmbH,Debt collection,1943.14,1790.66,25.0,Instalment plan,2022-07-24,Cust. no. 9449567
+SCH-0113,BTR-0200,Stadt Bonn – Bußgeldstelle,Fine,3867.14,4243.17,0.0,Deferred,2021-12-07,Cust. no. 3777584
+SCH-0114,BTR-0200,FitPoint Studios GmbH,Gym membership,4231.88,4957.37,0.0,With debt collector,2022-08-06,File 5775977
+SCH-0115,BTR-0206,Versandhaus Weststern GmbH,Mail-order purchase,1775.36,1793.07,0.0,With debt collector,2022-07-14,File 7153966
+SCH-0116,BTR-0206,Rhein-Ruhr Inkasso GmbH,Debt collection,3760.58,4936.7,0.0,With debt collector,2024-01-17,Cust. no. 2196200
+SCH-0117,BTR-0211,Stadtwerke Köln,Energy arrears,3871.34,4040.74,0.0,Consumer insolvency proceedings,2024-10-05,Ref. 4210793
+SCH-0118,BTR-0214,Sofortkredit Bank AG,Consumer loan,7501.13,8618.48,0.0,Unclear – being checked,2021-10-01,File 5951906
+SCH-0119,BTR-0220,Rheinblick Immobilien GmbH,Rent arrears,2158.11,2183.1,0.0,With debt collector,2025-11-08,Ref. 1522692
+SCH-0120,BTR-0220,Stadt Bonn – Bußgeldstelle,Fine,3663.04,2164.27,10.0,Instalment plan,2021-03-24,Ref. 9139560
+SCH-0121,BTR-0220,Versandhaus Weststern GmbH,Mail-order purchase,888.3,1193.98,0.0,Unclear – being checked,2021-05-29,Cust. no. 5247010
+SCH-0122,BTR-0220,FunkNetz Mobil GmbH,Mobile phone contract,1436.11,1650.71,0.0,With debt collector,2023-11-01,File 9859684
+SCH-0123,BTR-0228,Rhein-Ruhr Inkasso GmbH,Debt collection,3613.38,4157.03,0.0,With debt collector,2024-10-03,Cust. no. 8356220
+SCH-0124,BTR-0228,Credita Forderungsmanagement GmbH,Debt collection,2091.26,2239.05,0.0,Enforceable title,2024-11-02,Ref. 8730621
+SCH-0125,BTR-0228,Wohnungsgenossenschaft Am Dom eG,Rent arrears,1354.25,1644.34,0.0,Referred to debt counselling,2020-12-07,Ref. 602159
+SCH-0126,BTR-0228,Versandhaus Weststern GmbH,Mail-order purchase,2406.25,3198.14,0.0,Referred to debt counselling,2021-10-17,Ref. 5268550
+SCH-0127,BTR-0232,DAK-Gesundheit,Health insurance contribution arrears,2943.56,3025.65,0.0,With debt collector,2021-11-01,Cust. no. 6812528
+SCH-0128,BTR-0232,ARD ZDF Deutschlandradio Beitragsservice,Broadcasting fee arrears,325.23,407.45,0.0,Unclear – being checked,2023-10-07,Ref. 3245401
+SCH-0129,BTR-0232,Versandhaus Weststern GmbH,Mail-order purchase,4051.44,4824.56,0.0,Unclear – being checked,2021-09-12,Cust. no. 7923842
+SCH-0130,BTR-0232,Stadt Köln – Bußgeldstelle,Fine,1685.18,2017.97,0.0,Unclear – being checked,2023-01-13,File 3321708
+SCH-0131,BTR-0234,Stadtwerke Bonn,Energy arrears,3648.2,2981.96,50.0,Instalment plan,2024-01-19,Cust. no. 845798
+SCH-0132,BTR-0235,Versandhaus Weststern GmbH,Mail-order purchase,2524.88,1027.76,15.0,Instalment plan,2024-09-17,Ref. 9402228
+SCH-0133,BTR-0235,Versandhaus Weststern GmbH,Mail-order purchase,649.41,485.73,25.0,Instalment plan,2024-01-20,Cust. no. 9035770
+SCH-0134,BTR-0242,FunkNetz Mobil GmbH,Mobile phone contract,888.1,986.96,0.0,With debt collector,2022-07-19,File 1290756
+SCH-0135,BTR-0244,Stadtbau Wohnen GmbH,Rent arrears,4164.24,1954.52,30.0,Instalment plan,2021-06-20,File 9818244
+SCH-0136,BTR-0244,Wohnungsgenossenschaft Am Dom eG,Rent arrears,1248.0,1617.21,0.0,Unclear – being checked,2022-10-03,File 6431839
+SCH-0137,BTR-0244,FunkNetz Mobil GmbH,Mobile phone contract,801.92,654.26,25.0,Instalment plan,2023-08-07,Cust. no. 520121
+SCH-0138,BTR-0244,FunkNetz Mobil GmbH,Mobile phone contract,594.89,663.54,0.0,Referred to debt counselling,2022-08-01,Ref. 3143725
+SCH-0139,BTR-0251,ARD ZDF Deutschlandradio Beitragsservice,Broadcasting fee arrears,2711.89,1014.76,15.0,Instalment plan,2021-05-29,Ref. 4883695
+SCH-0140,BTR-0254,Stadtwerke Köln,Energy arrears,1115.25,1053.13,30.0,Instalment plan,2024-02-26,File 625308

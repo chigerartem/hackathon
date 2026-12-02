@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.08">
+ <BkToCstmrStmt>
+  <GrpHdr><MsgId>STMT202609796264</MsgId><CreDtTm>2026-10-01T06:00:00</CreDtTm></GrpHdr>
+  <Stmt>
+   <Id>STMT202609796264</Id><ElctrncSeqNb>9</ElctrncSeqNb><CreDtTm>2026-10-01T06:00:00</CreDtTm>
+   <FrToDt><FrDtTm>2026-09-01T00:00:00</FrDtTm><ToDtTm>2026-09-30T23:59:59</ToDtTm></FrToDt>
+   <Acct><Id><IBAN>DE51788553982652796264</IBAN></Id><Ccy>EUR</Ccy><Ownr><Nm>Ruth Ruppert</Nm></Ownr><Svcr><FinInstnId><BICFI>PBNKDEFFXXX</BICFI><Nm>Postbank</Nm></FinInstnId></Svcr></Acct>
+      <Bal><Tp><CdOrPrtry><Cd>OPBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">844.61</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-09-01</Dt></Dt></Bal>
+      <Bal><Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp><Amt Ccy="EUR">855.42</Amt><CdtDbtInd>CRDT</CdtDbtInd><Dt><Dt>2026-09-30</Dt></Dt></Bal>
+      <Ntry><NtryRef>TRX-011635</NtryRef><Amt Ccy="EUR">757.25</Amt><CdtDbtInd>CRDT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-09-01</Dt></BookgDt><ValDt><Dt>2026-09-01</Dt></ValDt><BkTxCd><Prtry><Cd>Credit transfer</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Dbtr><Nm>Jobcenter Köln</Nm></Dbtr></RltdPties><RmtInf><Ustrd>Citizen's income 09/2026</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-011636</NtryRef><Amt Ccy="EUR">82.20</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-09-02</Dt></BookgDt><ValDt><Dt>2026-09-02</Dt></ValDt><BkTxCd><Prtry><Cd>Credit transfer</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Takko Fashion</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Clothing (approved by guardian)</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-011637</NtryRef><Amt Ccy="EUR">194.25</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-09-03</Dt></BookgDt><ValDt><Dt>2026-09-03</Dt></ValDt><BkTxCd><Prtry><Cd>Standing order</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Polina Ruppert</Nm></Cdtr><CdtrAcct><Id><IBAN>DE69268271318003666735</IBAN></Id></CdtrAcct></RltdPties><RmtInf><Ustrd>Board and lodging 09/2026</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-011638</NtryRef><Amt Ccy="EUR">29.99</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-09-07</Dt></BookgDt><ValDt><Dt>2026-09-07</Dt></ValDt><BkTxCd><Prtry><Cd>Direct debit</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>FunkNetz Mobil GmbH</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Mobile phone bill 09/2026</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-011639</NtryRef><Amt Ccy="EUR">110.00</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-09-07</Dt></BookgDt><ValDt><Dt>2026-09-07</Dt></ValDt><BkTxCd><Prtry><Cd>Cash withdrawal</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Cash withdrawal Postbank</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Weekly allowance week 37</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-011640</NtryRef><Amt Ccy="EUR">110.00</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-09-14</Dt></BookgDt><ValDt><Dt>2026-09-14</Dt></ValDt><BkTxCd><Prtry><Cd>Cash withdrawal</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Cash withdrawal Postbank</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Weekly allowance week 38</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-011641</NtryRef><Amt Ccy="EUR">110.00</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-09-21</Dt></BookgDt><ValDt><Dt>2026-09-21</Dt></ValDt><BkTxCd><Prtry><Cd>Cash withdrawal</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Cash withdrawal Postbank</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Weekly allowance week 39</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+      <Ntry><NtryRef>TRX-011642</NtryRef><Amt Ccy="EUR">110.00</Amt><CdtDbtInd>DBIT</CdtDbtInd><Sts><Cd>BOOK</Cd></Sts><BookgDt><Dt>2026-09-28</Dt></BookgDt><ValDt><Dt>2026-09-28</Dt></ValDt><BkTxCd><Prtry><Cd>Cash withdrawal</Cd></Prtry></BkTxCd><NtryDtls><TxDtls><RltdPties><Cdtr><Nm>Cash withdrawal Postbank</Nm></Cdtr></RltdPties><RmtInf><Ustrd>Weekly allowance week 40</Ustrd></RmtInf></TxDtls></NtryDtls></Ntry>
+  </Stmt>
+ </BkToCstmrStmt>
+</Document>

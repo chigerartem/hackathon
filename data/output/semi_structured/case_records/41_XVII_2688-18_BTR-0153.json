@@ -1,0 +1,563 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0153",
+    "salutation": "Ms",
+    "first_name": "Rosel",
+    "last_name": "Hellwig",
+    "birth_name": "Häring",
+    "birth_date": "1980-08-03",
+    "place_of_birth": "Wanzleben",
+    "age": 46,
+    "gender": "female",
+    "marital_status": "divorced",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Protestant",
+    "street": "Guenther-Zorbach-Ring 8/2",
+    "postcode": "50702",
+    "city": "Köln",
+    "registered_since": "2019-02-20",
+    "residence_type": "Supported housing (besondere Wohnform, Eingliederungshilfe)",
+    "facility_id": "ORG-0107",
+    "phone": "+49 221 8420592",
+    "health_insurance": "KKH Kaufmännische Krankenkasse",
+    "insurance_number": "M125492180",
+    "pension_insurance_number": "74 030880 H 628",
+    "tax_id": "27 940 373 486",
+    "id_card_number": "L52843691",
+    "id_card_valid_until": "2031-07-17",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Responds well to a fixed weekly routine.",
+    "wishes": "Wants the weekly allowance in two instalments.",
+    "profile": "psychiatric",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0153",
+    "ward_id": "BTR-0153",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 2688/18",
+    "judge": "Ansgar Davids",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2018-07-12",
+    "last_decision": "2025-07-04",
+    "review_due": "2032-07-04",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-007",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0162",
+        "guardianship_id": "BTG-0153",
+        "staff_id": "STF-006",
+        "from": "2018-07-12",
+        "to": "2025-10-13",
+        "court_decision": "2018-07-12"
+      },
+      {
+        "id": "ZUW-0163",
+        "guardianship_id": "BTG-0153",
+        "staff_id": "STF-007",
+        "from": "2025-10-14",
+        "to": "",
+        "court_decision": "2025-10-06"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0235",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE24844369755030099278",
+      "holder": "Rosel Hellwig",
+      "opened": "2013-01-02",
+      "opening_balance": 765.4,
+      "opening_balance_date": "2025-01-01",
+      "balance": 2518.95,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0308",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE24844369755030099278",
+      "value_at_start": 765.4,
+      "value_current": 2518.95,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0235"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0776",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 954.57,
+      "approved_from": "2024-07-01",
+      "approved_until": "2025-06-30",
+      "status": "expired – renewed",
+      "file_number": "11394/860D",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0777",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 954.57,
+      "approved_from": "2025-07-01",
+      "approved_until": "2026-06-30",
+      "status": "expired – renewed",
+      "file_number": "90877/788D",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0778",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 954.57,
+      "approved_from": "2026-07-01",
+      "approved_until": "2027-06-30",
+      "status": "approved",
+      "file_number": "29836/254D",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0779",
+      "type": "Integration assistance – support services (Eingliederungshilfe, SGB IX)",
+      "provider": "Landschaftsverband Rheinland (LVR)",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2027-12-31",
+      "status": "approved",
+      "file_number": "84945/898H",
+      "notes": "paid directly to the service provider"
+    },
+    {
+      "id": "LST-0780",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "KKH Kaufmännische Krankenkasse",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "31997/561A",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "debts": [
+    {
+      "id": "SCH-0086",
+      "creditor": "Credita Forderungsmanagement GmbH",
+      "kind": "Debt collection",
+      "original_amount": 4073.57,
+      "open_amount": 4550.18,
+      "monthly_rate": 0.0,
+      "status": "Unclear – being checked",
+      "since": "2024-07-10",
+      "file_reference": "File 1988973"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0466",
+      "icd10": "F20.0",
+      "description": "Paranoid schizophrenia",
+      "kind": "Primary diagnosis",
+      "since": "2007-08-01",
+      "treated_by": "Praxis Dr. med. Herwig Kraus"
+    },
+    {
+      "id": "DIA-0467",
+      "icd10": "F17.2",
+      "description": "Tobacco dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2002-02-11",
+      "treated_by": "Praxis Dr. med. Gina Schulz"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0425",
+      "drug": "Olanzapine",
+      "dose": "10 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F20.0",
+      "prescribed_by": "Praxis Dr. med. Herwig Kraus",
+      "since": "2018-07-01",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1406",
+      "guardianship_id": "BTG-0153",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-16",
+      "status": "approved",
+      "prepared_by": "STF-006"
+    },
+    {
+      "id": "BER-1407",
+      "guardianship_id": "BTG-0153",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-16",
+      "status": "approved",
+      "prepared_by": "STF-006"
+    },
+    {
+      "id": "BER-1408",
+      "guardianship_id": "BTG-0153",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-14",
+      "status": "approved",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1409",
+      "guardianship_id": "BTG-0153",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-02",
+      "status": "approved",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1410",
+      "guardianship_id": "BTG-0153",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1411",
+      "guardianship_id": "BTG-0153",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0903",
+      "role": "GP",
+      "name": "Praxis Dr. med. Gina Schulz",
+      "relation": "",
+      "organization_id": "ORG-0061",
+      "phone": "+49 221 1364748",
+      "email": "praxis@praxis-dr-med-gina-schulz.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0904",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Herwig Kraus",
+      "relation": "",
+      "organization_id": "ORG-0069",
+      "phone": "+49 221 9010817",
+      "email": "praxis@praxis-dr-med-herwig-kraus.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0905",
+      "role": "Relative",
+      "name": "Elena Hellwig",
+      "relation": "Father",
+      "organization_id": "",
+      "phone": "+49 157 5615992",
+      "email": "",
+      "emergency_contact": true,
+      "notes": "lives abroad"
+    },
+    {
+      "id": "KON-0906",
+      "role": "Facility / key worker",
+      "name": "Evamaria Lorch (Wohngemeinschaft Brücke)",
+      "relation": "",
+      "organization_id": "ORG-0107",
+      "phone": "+49 170 84638503",
+      "email": "kontakt@wohngemeinschaft-brucke.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0907",
+      "role": "Benefits caseworker",
+      "name": "Guenther Schmiedt (Jobcenter Köln)",
+      "relation": "",
+      "organization_id": "ORG-0001",
+      "phone": "+49 221 1819583",
+      "email": "g.schmiedt@jobcenter-koln.example",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0958",
+      "staff_id": "STF-007",
+      "date": "2027-02-10",
+      "time": "09:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Gina Schulz",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0959",
+      "staff_id": "STF-007",
+      "date": "2026-10-20",
+      "time": "09:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Gina Schulz",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0960",
+      "staff_id": "STF-007",
+      "date": "2026-12-31",
+      "time": "12:00",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Herwig Kraus",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0961",
+      "staff_id": "STF-007",
+      "date": "2026-11-16",
+      "time": "09:00",
+      "type": "Jobcenter appointment",
+      "location": "Jobcenter Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0962",
+      "staff_id": "STF-007",
+      "date": "2027-02-24",
+      "time": "08:00",
+      "type": "Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe)",
+      "location": "Wohngemeinschaft Brücke",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0963",
+      "staff_id": "STF-007",
+      "date": "2026-10-05",
+      "time": "09:30",
+      "type": "Home visit by guardian",
+      "location": "Guenther-Zorbach-Ring 8/2, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0566",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0153",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0567",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0153",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0568",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0153",
+      "title": "Check claim of Credita Forderungsmanagement GmbH (EUR 4,550.18)",
+      "category": "Debts",
+      "due_date": "2026-12-09",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00922",
+      "guardianship_id": "BTG-0153",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-04-24",
+      "status": "paid",
+      "paid_date": "2025-06-09",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-00923",
+      "guardianship_id": "BTG-0153",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-07-14",
+      "status": "paid (reduced by court)",
+      "paid_date": "2025-09-22",
+      "amount_paid": 530.56,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-00924",
+      "guardianship_id": "BTG-0153",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-10-17",
+      "status": "paid",
+      "paid_date": "2025-11-14",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-00925",
+      "guardianship_id": "BTG-0153",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-01-13",
+      "status": "paid",
+      "paid_date": "2026-03-23",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-00926",
+      "guardianship_id": "BTG-0153",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-04-09",
+      "status": "paid",
+      "paid_date": "2026-06-01",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-00927",
+      "guardianship_id": "BTG-0153",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-07-13",
+      "status": "paid",
+      "paid_date": "2026-08-25",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-00928",
+      "guardianship_id": "BTG-0153",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-10-26",
+      "status": "paid",
+      "paid_date": "2026-11-16",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-007"
+    }
+  ],
+  "activity_summary": {
+    "count": 48,
+    "home_visits": 17
+  }
+}

@@ -1,0 +1,666 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0111",
+    "salutation": "Ms",
+    "first_name": "Karolin",
+    "last_name": "Beer",
+    "birth_name": "",
+    "birth_date": "1944-06-01",
+    "place_of_birth": "Leverkusen",
+    "age": 82,
+    "gender": "female",
+    "marital_status": "widowed",
+    "nationality": "Turkish",
+    "languages": "Turkish, German",
+    "religion": "Roman Catholic",
+    "street": "Traude-Staude-Gasse 6",
+    "postcode": "51381",
+    "city": "Leverkusen",
+    "registered_since": "1997-10-17",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 172 47852200",
+    "health_insurance": "KKH Kaufmännische Krankenkasse",
+    "insurance_number": "D699510836",
+    "pension_insurance_number": "42 010644 B 125",
+    "tax_id": "35 507 777 944",
+    "id_card_number": "LW5381759",
+    "id_card_valid_until": "2027-03-06",
+    "pflegegrad": 4,
+    "gdb": 50,
+    "merkzeichen": [
+      "G",
+      "B"
+    ],
+    "aids": [
+      "Care bed",
+      "Hearing aid"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Hard of hearing – speak loudly, slowly and face to face.",
+    "wishes": "Wishes regular visits from the family.",
+    "profile": "senior_dementia",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0111",
+    "ward_id": "BTR-0111",
+    "court_id": "CRT-03",
+    "case_number": "44 XVII 864/21",
+    "judge": "Trude Budig",
+    "rechtspfleger": "Zeljko Bohnbach",
+    "start_date": "2021-01-03",
+    "last_decision": "2021-01-03",
+    "review_due": "2028-01-03",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Decisions on placement and measures depriving liberty (Unterbringung, § 1831 BGB)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "W",
+      "U"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-005",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "vermögend (has assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0111",
+        "guardianship_id": "BTG-0111",
+        "staff_id": "STF-005",
+        "from": "2021-01-03",
+        "to": "",
+        "court_decision": "2021-01-03"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0166",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE19545399171593160889",
+      "holder": "Karolin Beer",
+      "opened": "2009-05-28",
+      "opening_balance": 1023.99,
+      "opening_balance_date": "2025-01-01",
+      "balance": 6592.14,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0167",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE67819070927015110009",
+      "holder": "Karolin Beer",
+      "opened": "1996-05-04",
+      "opening_balance": 22751.01,
+      "opening_balance_date": "2025-01-01",
+      "balance": 33527.08,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0213",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE19545399171593160889",
+      "value_at_start": 1023.99,
+      "value_current": 6592.14,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0166"
+    },
+    {
+      "id": "VRM-0214",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Sparkasse KölnBonn, DE67819070927015110009",
+      "value_at_start": 22751.01,
+      "value_current": 33527.08,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0167"
+    },
+    {
+      "id": "VRM-0215",
+      "type": "Funeral provision (Bestattungsvorsorge)",
+      "description": "Trust agreement with Bestattungshaus Rheinfrieden (protected asset)",
+      "value_at_start": 3950.79,
+      "value_current": 3950.79,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0554",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1590.46,
+      "approved_from": "2023-06-19",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "63070/757D",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0555",
+      "type": "Care level 4 (Pflegegrad 4)",
+      "provider": "KKH Kaufmännische Krankenkasse – Pflegekasse",
+      "amount_monthly": 800.0,
+      "approved_from": "2024-08-02",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "48803/707H",
+      "notes": "care allowance paid to ward"
+    },
+    {
+      "id": "LST-0556",
+      "type": "Severe disability pass, degree of disability 50, marks G B",
+      "provider": "Stadt Leverkusen – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2024-08-12",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "53063/956H",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0316",
+      "icd10": "F03",
+      "description": "Unspecified dementia",
+      "kind": "Primary diagnosis",
+      "since": "2008-12-14",
+      "treated_by": "Praxis Dr. med. Vittorio Thies"
+    },
+    {
+      "id": "DIA-0317",
+      "icd10": "J44.99",
+      "description": "Chronic obstructive pulmonary disease",
+      "kind": "Secondary diagnosis",
+      "since": "2016-04-20",
+      "treated_by": "Praxis Dr. med. Nick Reichmann"
+    },
+    {
+      "id": "DIA-0318",
+      "icd10": "E11.90",
+      "description": "Type 2 diabetes mellitus without complications",
+      "kind": "Secondary diagnosis",
+      "since": "2011-01-02",
+      "treated_by": "Praxis Dr. med. Urban Eimer"
+    },
+    {
+      "id": "DIA-0319",
+      "icd10": "N39.48",
+      "description": "Other specified urinary incontinence",
+      "kind": "Secondary diagnosis",
+      "since": "2018-07-17",
+      "treated_by": "Praxis Dr. med. Mona Henschel"
+    },
+    {
+      "id": "DIA-0320",
+      "icd10": "I10.90",
+      "description": "Essential hypertension",
+      "kind": "Secondary diagnosis",
+      "since": "2003-07-01",
+      "treated_by": "Praxis Dr. med. Urban Eimer"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0291",
+      "drug": "Melperone",
+      "dose": "25 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F03",
+      "prescribed_by": "Praxis Dr. med. Vittorio Thies",
+      "since": "2020-05-18",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0292",
+      "drug": "Tiotropium (inhaled)",
+      "dose": "18 µg",
+      "schedule": "1-0-0",
+      "indication_icd10": "J44.99",
+      "prescribed_by": "Praxis Dr. med. Nick Reichmann",
+      "since": "2022-11-08",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0293",
+      "drug": "Metformin",
+      "dose": "1000 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "E11.90",
+      "prescribed_by": "Praxis Dr. med. Urban Eimer",
+      "since": "2012-03-08",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0294",
+      "drug": "Ramipril",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Urban Eimer",
+      "since": "2023-03-11",
+      "administered_by": "facility staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0295",
+      "drug": "Amlodipine",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Urban Eimer",
+      "since": "2026-10-24",
+      "administered_by": "facility staff",
+      "notes": ""
+    }
+  ],
+  "court_approvals": [
+    {
+      "id": "GEN-0021",
+      "guardianship_id": "BTG-0111",
+      "type": "Approval of disposal of invested assets (§ 1849 BGB)",
+      "decided": "2026-02-22",
+      "valid_until": "",
+      "status": "granted",
+      "related_record": "KTO-0167"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1163",
+      "guardianship_id": "BTG-0111",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-24",
+      "status": "approved",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1164",
+      "guardianship_id": "BTG-0111",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-14",
+      "status": "approved",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1165",
+      "guardianship_id": "BTG-0111",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-22",
+      "status": "approved",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1166",
+      "guardianship_id": "BTG-0111",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-11",
+      "status": "approved",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1167",
+      "guardianship_id": "BTG-0111",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1168",
+      "guardianship_id": "BTG-0111",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-005"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0618",
+      "role": "GP",
+      "name": "Praxis Dr. med. Urban Eimer",
+      "relation": "",
+      "organization_id": "ORG-0065",
+      "phone": "+49 214 6650190",
+      "email": "praxis@praxis-dr-med-urban-eimer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0619",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Vittorio Thies",
+      "relation": "",
+      "organization_id": "ORG-0079",
+      "phone": "+49 214 2746552",
+      "email": "praxis@praxis-dr-med-vittorio-thies.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0620",
+      "role": "Specialist (Internal medicine)",
+      "name": "Praxis Dr. med. Nick Reichmann",
+      "relation": "",
+      "organization_id": "ORG-0083",
+      "phone": "+49 228 3633779",
+      "email": "praxis@praxis-dr-med-nick-reichmann.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0621",
+      "role": "Specialist (Urology)",
+      "name": "Praxis Dr. med. Mona Henschel",
+      "relation": "",
+      "organization_id": "ORG-0086",
+      "phone": "+49 228 159486",
+      "email": "praxis@praxis-dr-med-mona-henschel.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0622",
+      "role": "Relative",
+      "name": "Herwig Beer",
+      "relation": "Niece",
+      "organization_id": "",
+      "phone": "+49 214 4184820",
+      "email": "",
+      "emergency_contact": true,
+      "notes": "lives abroad"
+    },
+    {
+      "id": "KON-0623",
+      "role": "Relative",
+      "name": "Antonius Beer",
+      "relation": "Son",
+      "organization_id": "",
+      "phone": "+49 214 9509109",
+      "email": "antonius.beer@example.org",
+      "emergency_contact": false,
+      "notes": "occasional contact"
+    },
+    {
+      "id": "KON-0624",
+      "role": "Landlord",
+      "name": "Wohnungsgenossenschaft Am Dom eG",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 214 2049887",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0676",
+      "staff_id": "STF-005",
+      "date": "2027-02-12",
+      "time": "15:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Urban Eimer",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0677",
+      "staff_id": "STF-005",
+      "date": "2026-12-28",
+      "time": "09:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Urban Eimer",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0678",
+      "staff_id": "STF-005",
+      "date": "2026-09-25",
+      "time": "16:15",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Vittorio Thies",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0679",
+      "staff_id": "STF-005",
+      "date": "2027-01-19",
+      "time": "12:15",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Nick Reichmann",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0680",
+      "staff_id": "STF-005",
+      "date": "2027-02-15",
+      "time": "10:00",
+      "type": "Specialist appointment (Urology)",
+      "location": "Praxis Dr. med. Mona Henschel",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0681",
+      "staff_id": "STF-005",
+      "date": "2026-11-02",
+      "time": "14:30",
+      "type": "Specialist appointment (Urology)",
+      "location": "Praxis Dr. med. Mona Henschel",
+      "guardian_attends": false,
+      "status": "no-show",
+      "notes": ""
+    },
+    {
+      "id": "TER-0682",
+      "staff_id": "STF-005",
+      "date": "2026-11-23",
+      "time": "14:45",
+      "type": "Home visit by guardian",
+      "location": "Traude-Staude-Gasse 6, Leverkusen",
+      "guardian_attends": true,
+      "status": "cancelled",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0415",
+      "staff_id": "STF-005",
+      "guardianship_id": "BTG-0111",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0416",
+      "staff_id": "STF-005",
+      "guardianship_id": "BTG-0111",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00646",
+      "guardianship_id": "BTG-0111",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2025-04-15",
+      "status": "paid",
+      "paid_date": "2025-04-23",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00647",
+      "guardianship_id": "BTG-0111",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2025-07-21",
+      "status": "paid",
+      "paid_date": "2025-07-23",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00648",
+      "guardianship_id": "BTG-0111",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2025-10-20",
+      "status": "paid",
+      "paid_date": "2025-10-27",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00649",
+      "guardianship_id": "BTG-0111",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2026-01-19",
+      "status": "paid",
+      "paid_date": "2026-01-26",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00650",
+      "guardianship_id": "BTG-0111",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2026-04-20",
+      "status": "paid",
+      "paid_date": "2026-04-22",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00651",
+      "guardianship_id": "BTG-0111",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2026-07-20",
+      "status": "paid",
+      "paid_date": "2026-07-27",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00652",
+      "guardianship_id": "BTG-0111",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2026-10-09",
+      "status": "paid",
+      "paid_date": "2026-10-14",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-005"
+    }
+  ],
+  "activity_summary": {
+    "count": 68,
+    "home_visits": 21
+  }
+}

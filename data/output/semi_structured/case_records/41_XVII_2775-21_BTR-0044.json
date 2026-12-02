@@ -1,0 +1,593 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0044",
+    "salutation": "Ms",
+    "first_name": "Kirstin",
+    "last_name": "Hornig",
+    "birth_name": "",
+    "birth_date": "1979-05-15",
+    "place_of_birth": "Köln",
+    "age": 47,
+    "gender": "female",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "none",
+    "street": "Mangoldgasse 6",
+    "postcode": "51008",
+    "city": "Köln",
+    "registered_since": "2021-02-13",
+    "residence_type": "Supported housing (besondere Wohnform, Eingliederungshilfe)",
+    "facility_id": "ORG-0109",
+    "phone": "",
+    "health_insurance": "BARMER",
+    "insurance_number": "K723294415",
+    "pension_insurance_number": "50 150579 H 109",
+    "tax_id": "65 134 897 431",
+    "id_card_number": "LR5831714",
+    "id_card_valid_until": "2027-10-31",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "In a crisis, contact via the social psychiatric service.",
+    "wishes": "Wants to work again (supported employment).",
+    "profile": "psychiatric",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0044",
+    "ward_id": "BTR-0044",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 2775/21",
+    "judge": "Dieter Schäfer",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2021-09-23",
+    "last_decision": "2021-09-23",
+    "review_due": "2028-09-23",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-003",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0044",
+        "guardianship_id": "BTG-0044",
+        "staff_id": "STF-003",
+        "from": "2021-09-23",
+        "to": "",
+        "court_decision": "2021-09-23"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0066",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE24115947458360064116",
+      "holder": "Kirstin Hornig",
+      "opened": "2019-05-16",
+      "opening_balance": 1252.81,
+      "opening_balance_date": "2025-01-01",
+      "balance": 1993.67,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0086",
+      "type": "Current account",
+      "description": "Volksbank Köln Bonn eG, DE24115947458360064116",
+      "value_at_start": 1252.81,
+      "value_current": 1993.67,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0066"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0209",
+      "type": "Full disability pension (Rente wegen voller Erwerbsminderung)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1184.87,
+      "approved_from": "2011-09-21",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "78039/971F",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0210",
+      "type": "Integration assistance – support services (Eingliederungshilfe, SGB IX)",
+      "provider": "Landschaftsverband Rheinland (LVR)",
+      "amount_monthly": null,
+      "approved_from": "2025-09-01",
+      "approved_until": "2027-08-31",
+      "status": "approved",
+      "file_number": "26159/534C",
+      "notes": "paid directly to the service provider"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0124",
+      "icd10": "F20.0",
+      "description": "Paranoid schizophrenia",
+      "kind": "Primary diagnosis",
+      "since": "2017-08-08",
+      "treated_by": "Praxis Dr. med. Nadin Wieloch"
+    },
+    {
+      "id": "DIA-0125",
+      "icd10": "F17.2",
+      "description": "Tobacco dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2019-08-31",
+      "treated_by": "Praxis Dr. med. Marjan Rogge"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0113",
+      "drug": "Paliperidone palmitate (depot)",
+      "dose": "100 mg",
+      "schedule": "every 4 weeks i.m.",
+      "indication_icd10": "F20.0",
+      "prescribed_by": "Praxis Dr. med. Nadin Wieloch",
+      "since": "2020-07-12",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0016",
+      "clinic_id": "ORG-0118",
+      "clinic": "Fachklinik für Psychiatrie und Psychotherapie Am Waldrand",
+      "department": "General psychiatry",
+      "admission": "2025-05-28",
+      "discharge": "2025-06-14",
+      "reason": "Acute exacerbation of the underlying psychiatric illness",
+      "legal_basis": "§ 1831 Abs. 1 BGB (placement by guardian, court-approved)"
+    },
+    {
+      "id": "KH-0017",
+      "clinic_id": "ORG-0119",
+      "clinic": "Zentrum für seelische Gesundheit Rhein",
+      "department": "General psychiatry",
+      "admission": "2025-07-04",
+      "discharge": "2025-08-28",
+      "reason": "Acute exacerbation of the underlying psychiatric illness",
+      "legal_basis": "PsychKG NRW (public-law placement)"
+    }
+  ],
+  "court_approvals": [
+    {
+      "id": "GEN-0005",
+      "guardianship_id": "BTG-0044",
+      "type": "Approval of placement depriving liberty (§ 1831 Abs. 1 BGB)",
+      "decided": "2025-05-30",
+      "valid_until": "2025-07-25",
+      "status": "expired",
+      "related_record": "KH-0016"
+    },
+    {
+      "id": "GEN-0006",
+      "guardianship_id": "BTG-0044",
+      "type": "Approval of consent to coercive medical treatment (§ 1832 BGB)",
+      "decided": "2025-06-06",
+      "valid_until": "2025-07-11",
+      "status": "expired",
+      "related_record": "KH-0016"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0796",
+      "guardianship_id": "BTG-0044",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-05",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0797",
+      "guardianship_id": "BTG-0044",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-09",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0798",
+      "guardianship_id": "BTG-0044",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-22",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0799",
+      "guardianship_id": "BTG-0044",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-22",
+      "status": "court query",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0800",
+      "guardianship_id": "BTG-0044",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0801",
+      "guardianship_id": "BTG-0044",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0238",
+      "role": "GP",
+      "name": "Praxis Dr. med. Marjan Rogge",
+      "relation": "",
+      "organization_id": "ORG-0066",
+      "phone": "+49 162 57775103",
+      "email": "praxis@praxis-dr-med-marjan-rogge.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0239",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Nadin Wieloch",
+      "relation": "",
+      "organization_id": "ORG-0071",
+      "phone": "+49 221 4046066",
+      "email": "praxis@praxis-dr-med-nadin-wieloch.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0240",
+      "role": "Relative",
+      "name": "Daniel Hornig",
+      "relation": "Father",
+      "organization_id": "",
+      "phone": "+49 221 8172328",
+      "email": "daniel.hornig@example.org",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-0241",
+      "role": "Facility / key worker",
+      "name": "Matthias Speer (Haus Lebensweg)",
+      "relation": "",
+      "organization_id": "ORG-0109",
+      "phone": "+49 221 6851158",
+      "email": "kontakt@haus-lebensweg.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0242",
+      "role": "Social psychiatric service",
+      "name": "Knud Jäkel (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0285",
+      "staff_id": "STF-003",
+      "date": "2026-11-09",
+      "time": "15:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Marjan Rogge",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0286",
+      "staff_id": "STF-003",
+      "date": "2026-09-07",
+      "time": "11:00",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Nadin Wieloch",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0287",
+      "staff_id": "STF-003",
+      "date": "2026-12-18",
+      "time": "16:15",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Nadin Wieloch",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0288",
+      "staff_id": "STF-003",
+      "date": "2026-12-01",
+      "time": "12:30",
+      "type": "Depot injection",
+      "location": "Praxis Dr. med. Nadin Wieloch",
+      "guardian_attends": false,
+      "status": "cancelled",
+      "notes": ""
+    },
+    {
+      "id": "TER-0289",
+      "staff_id": "STF-003",
+      "date": "2026-12-29",
+      "time": "16:15",
+      "type": "Depot injection",
+      "location": "Praxis Dr. med. Nadin Wieloch",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0290",
+      "staff_id": "STF-003",
+      "date": "2027-01-26",
+      "time": "08:45",
+      "type": "Depot injection",
+      "location": "Praxis Dr. med. Nadin Wieloch",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0291",
+      "staff_id": "STF-003",
+      "date": "2027-02-23",
+      "time": "10:00",
+      "type": "Depot injection",
+      "location": "Praxis Dr. med. Nadin Wieloch",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0292",
+      "staff_id": "STF-003",
+      "date": "2026-12-14",
+      "time": "10:30",
+      "type": "Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe)",
+      "location": "Haus Lebensweg",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0293",
+      "staff_id": "STF-003",
+      "date": "2027-03-01",
+      "time": "12:15",
+      "type": "Home visit by guardian",
+      "location": "Mangoldgasse 6, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0294",
+      "staff_id": "STF-003",
+      "date": "2026-11-18",
+      "time": "12:45",
+      "type": "Home visit by guardian",
+      "location": "Mangoldgasse 6, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0162",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0044",
+      "title": "Answer court query on annual accounts 2025",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0163",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0044",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0164",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0044",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00262",
+      "guardianship_id": "BTG-0044",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-04-08",
+      "status": "paid",
+      "paid_date": "2025-05-28",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00263",
+      "guardianship_id": "BTG-0044",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-07-09",
+      "status": "paid",
+      "paid_date": "2025-08-21",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00264",
+      "guardianship_id": "BTG-0044",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2025-10-14",
+      "status": "paid",
+      "paid_date": "2025-11-06",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00265",
+      "guardianship_id": "BTG-0044",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-01-12",
+      "status": "paid",
+      "paid_date": "2026-03-13",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00266",
+      "guardianship_id": "BTG-0044",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-04-22",
+      "status": "paid",
+      "paid_date": "2026-06-16",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00267",
+      "guardianship_id": "BTG-0044",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-07-13",
+      "status": "paid",
+      "paid_date": "2026-09-25",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00268",
+      "guardianship_id": "BTG-0044",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 570.0,
+      "submitted": "2026-10-13",
+      "status": "paid",
+      "paid_date": "2026-11-13",
+      "amount_paid": 570.0,
+      "guardian_id": "STF-003"
+    }
+  ],
+  "activity_summary": {
+    "count": 48,
+    "home_visits": 14
+  }
+}

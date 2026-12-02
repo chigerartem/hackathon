@@ -1,0 +1,493 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0004",
+    "salutation": "Ms",
+    "first_name": "Sieglinde",
+    "last_name": "Röhricht",
+    "birth_name": "Rörricht",
+    "birth_date": "1940-11-05",
+    "place_of_birth": "Bonn",
+    "age": 86,
+    "gender": "female",
+    "marital_status": "divorced",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Drewesallee 4/7",
+    "postcode": "50938",
+    "city": "Köln",
+    "registered_since": "2019-08-30",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 221 5687015",
+    "health_insurance": "KKH Kaufmännische Krankenkasse",
+    "insurance_number": "G827641329",
+    "pension_insurance_number": "43 051140 R 361",
+    "tax_id": "87 865 123 243",
+    "id_card_number": "L37891727",
+    "id_card_valid_until": "2031-06-19",
+    "pflegegrad": 1,
+    "gdb": 50,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": true,
+    "communication_notes": "Very independent, wants to be involved in every decision.",
+    "wishes": "Wants to stay in her/his own flat as long as possible.",
+    "profile": "senior_frail",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0004",
+    "ward_id": "BTR-0004",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 2264/26",
+    "judge": "Dieter Schäfer",
+    "rechtspfleger": "Alwine Schleich",
+    "start_date": "2026-08-13",
+    "last_decision": "2026-08-13",
+    "review_due": "2033-08-13",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Health care (Gesundheitssorge)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "W",
+      "G"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-002",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0004",
+        "guardianship_id": "BTG-0004",
+        "staff_id": "STF-002",
+        "from": "2026-08-13",
+        "to": "",
+        "court_decision": "2026-08-13"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0007",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE35190072813154369191",
+      "holder": "Sieglinde Röhricht",
+      "opened": "2020-05-10",
+      "opening_balance": 1837.06,
+      "opening_balance_date": "2026-08-13",
+      "balance": 2526.14,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0008",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE29870309418257061242",
+      "holder": "Sieglinde Röhricht",
+      "opened": "2017-05-13",
+      "opening_balance": 4987.64,
+      "opening_balance_date": "2026-08-13",
+      "balance": 5893.69,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0009",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE35190072813154369191",
+      "value_at_start": 1837.06,
+      "value_current": 2526.14,
+      "valuation_date_start": "2026-08-13",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0007"
+    },
+    {
+      "id": "VRM-0010",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Sparkasse KölnBonn, DE29870309418257061242",
+      "value_at_start": 4987.64,
+      "value_current": 5893.69,
+      "valuation_date_start": "2026-08-13",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0008"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0013",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1505.42,
+      "approved_from": "2009-11-14",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "52984/532F",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0014",
+      "type": "Survivor's pension (Witwen-/Witwerrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 568.86,
+      "approved_from": "2021-09-30",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "29034/693A",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0015",
+      "type": "Care level 1 (Pflegegrad 1)",
+      "provider": "KKH Kaufmännische Krankenkasse – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2025-03-28",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "92821/149D",
+      "notes": "care in kind via home care service"
+    },
+    {
+      "id": "LST-0016",
+      "type": "Severe disability pass, degree of disability 50",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2018-07-10",
+      "approved_until": "2026-12-01",
+      "status": "extension required",
+      "file_number": "93182/134D",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0012",
+      "icd10": "E11.90",
+      "description": "Type 2 diabetes mellitus without complications",
+      "kind": "Primary diagnosis",
+      "since": "2016-05-21",
+      "treated_by": "Praxis Dr. med. Dina Lübs"
+    },
+    {
+      "id": "DIA-0013",
+      "icd10": "I10.90",
+      "description": "Essential hypertension",
+      "kind": "Secondary diagnosis",
+      "since": "2017-05-06",
+      "treated_by": "Praxis Dr. med. Dina Lübs"
+    },
+    {
+      "id": "DIA-0014",
+      "icd10": "E78.0",
+      "description": "Pure hypercholesterolaemia",
+      "kind": "Secondary diagnosis",
+      "since": "2022-03-14",
+      "treated_by": "Praxis Dr. med. Dina Lübs"
+    },
+    {
+      "id": "DIA-0015",
+      "icd10": "F06.7",
+      "description": "Mild cognitive disorder",
+      "kind": "Secondary diagnosis",
+      "since": "2026-05-28",
+      "treated_by": "Praxis Dr. med. Hans-Walter Bärer"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0013",
+      "drug": "Metformin",
+      "dose": "1000 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "E11.90",
+      "prescribed_by": "Praxis Dr. med. Dina Lübs",
+      "since": "2016-07-07",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0014",
+      "drug": "Ramipril",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Dina Lübs",
+      "since": "2019-06-14",
+      "administered_by": "facility staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0015",
+      "drug": "Amlodipine",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Dina Lübs",
+      "since": "2026-07-04",
+      "administered_by": "relatives",
+      "notes": ""
+    },
+    {
+      "id": "MED-0016",
+      "drug": "Atorvastatin",
+      "dose": "20 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "E78.0",
+      "prescribed_by": "Praxis Dr. med. Dina Lübs",
+      "since": "2023-05-27",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0569",
+      "guardianship_id": "BTG-0004",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2026-08-13",
+      "period_to": "2026-08-13",
+      "due_date": "2026-11-11",
+      "submitted": "2026-10-19",
+      "status": "submitted",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0570",
+      "guardianship_id": "BTG-0004",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2026-08-13",
+      "period_to": "2026-08-13",
+      "due_date": "2026-11-11",
+      "submitted": "2026-10-30",
+      "status": "submitted",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0571",
+      "guardianship_id": "BTG-0004",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-08-13",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0572",
+      "guardianship_id": "BTG-0004",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-08-13",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-002"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0015",
+      "role": "GP",
+      "name": "Praxis Dr. med. Dina Lübs",
+      "relation": "",
+      "organization_id": "ORG-0054",
+      "phone": "+49 221 9146844",
+      "email": "praxis@praxis-dr-med-dina-lubs.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0016",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Hans-Walter Bärer",
+      "relation": "",
+      "organization_id": "ORG-0078",
+      "phone": "+49 221 5955396",
+      "email": "praxis@praxis-dr-med-hans-walter-barer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0017",
+      "role": "Relative",
+      "name": "Suse Röhricht",
+      "relation": "Niece",
+      "organization_id": "",
+      "phone": "+49 170 26007366",
+      "email": "suse.röhricht@example.org",
+      "emergency_contact": true,
+      "notes": "ward does not wish contact"
+    },
+    {
+      "id": "KON-0018",
+      "role": "Relative",
+      "name": "Frank-Michael Baum",
+      "relation": "Nephew",
+      "organization_id": "",
+      "phone": "+49 221 5844099",
+      "email": "",
+      "emergency_contact": false,
+      "notes": "visits weekly"
+    },
+    {
+      "id": "KON-0019",
+      "role": "Relative",
+      "name": "Claire Röhricht",
+      "relation": "Niece",
+      "organization_id": "",
+      "phone": "+49 221 9215376",
+      "email": "claire.röhricht@example.org",
+      "emergency_contact": false,
+      "notes": "occasional contact"
+    },
+    {
+      "id": "KON-0020",
+      "role": "Landlord",
+      "name": "Rheinische Wohnungsbau eG",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 221 7774459",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0025",
+      "staff_id": "STF-002",
+      "date": "2026-12-07",
+      "time": "10:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Dina Lübs",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0026",
+      "staff_id": "STF-002",
+      "date": "2027-01-19",
+      "time": "14:15",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Hans-Walter Bärer",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0027",
+      "staff_id": "STF-002",
+      "date": "2026-09-15",
+      "time": "14:30",
+      "type": "Home visit by guardian",
+      "location": "Drewesallee 4/7, Köln",
+      "guardian_attends": true,
+      "status": "no-show",
+      "notes": ""
+    },
+    {
+      "id": "TER-0028",
+      "staff_id": "STF-002",
+      "date": "2026-12-11",
+      "time": "16:45",
+      "type": "Home visit by guardian",
+      "location": "Drewesallee 4/7, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0013",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0004",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0014",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0004",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0015",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0004",
+      "title": "Apply for renewal: Severe disability pass, degree of disability 50",
+      "category": "Benefits",
+      "due_date": "2026-11-01",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0016",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0004",
+      "title": "Birthday card",
+      "category": "Other",
+      "due_date": "2026-12-13",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00022",
+      "guardianship_id": "BTG-0004",
+      "period_from": "2026-08-13",
+      "period_to": "2026-09-30",
+      "months": 1.61,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 858.06,
+      "submitted": "2026-10-20",
+      "status": "paid",
+      "paid_date": "2026-11-25",
+      "amount_paid": 858.06,
+      "guardian_id": "STF-002"
+    }
+  ],
+  "activity_summary": {
+    "count": 7,
+    "home_visits": 1
+  }
+}

@@ -1,0 +1,519 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0073",
+    "salutation": "Ms",
+    "first_name": "Danica",
+    "last_name": "Langern",
+    "birth_name": "Otto",
+    "birth_date": "1930-02-10",
+    "place_of_birth": "Leverkusen",
+    "age": 96,
+    "gender": "female",
+    "marital_status": "widowed",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "none",
+    "street": "Strohstr. 44-50",
+    "postcode": "50928",
+    "city": "Köln",
+    "registered_since": "2025-08-19",
+    "residence_type": "Nursing home (Pflegeheim)",
+    "facility_id": "ORG-0104",
+    "phone": "+49 170 52315452",
+    "health_insurance": "DAK-Gesundheit",
+    "insurance_number": "M120755002",
+    "pension_insurance_number": "51 100230 L 865",
+    "tax_id": "76 387 673 407",
+    "id_card_number": "L25551462",
+    "id_card_valid_until": "2033-01-26",
+    "pflegegrad": 5,
+    "gdb": 70,
+    "merkzeichen": [
+      "G",
+      "B",
+      "aG"
+    ],
+    "aids": [
+      "Incontinence supplies",
+      "Wheelchair"
+    ],
+    "advance_directive": true,
+    "communication_notes": "Usually no longer recognises the guardian; involve the key nurse.",
+    "wishes": "No life-prolonging measures (see advance directive).",
+    "profile": "senior_dementia",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0073",
+    "ward_id": "BTR-0073",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 239/26",
+    "judge": "Ansgar Davids",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2026-09-13",
+    "last_decision": "2026-09-13",
+    "review_due": "2033-09-13",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Dealings with care facilities (Heim- und Wohnvertragsangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "H"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-004",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0073",
+        "guardianship_id": "BTG-0073",
+        "staff_id": "STF-004",
+        "from": "2026-09-13",
+        "to": "",
+        "court_decision": "2026-09-13"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0110",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE79502739147021162265",
+      "holder": "Danica Langern",
+      "opened": "2003-06-30",
+      "opening_balance": 997.42,
+      "opening_balance_date": "2026-09-13",
+      "balance": 3109.26,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0144",
+      "type": "Current account",
+      "description": "Kreissparkasse Köln, DE79502739147021162265",
+      "value_at_start": 997.42,
+      "value_current": 3109.26,
+      "valuation_date_start": "2026-09-13",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0110"
+    },
+    {
+      "id": "VRM-0145",
+      "type": "Funeral provision (Bestattungsvorsorge)",
+      "description": "Trust agreement with Bestattungshaus Rheinfrieden (protected asset)",
+      "value_at_start": 6177.13,
+      "value_current": 6177.13,
+      "valuation_date_start": "2026-09-13",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    },
+    {
+      "id": "VRM-0146",
+      "type": "Personal allowance account (Verwahrgeld)",
+      "description": "Held by Pflegeheim Kastanienhof",
+      "value_at_start": 251.3,
+      "value_current": 204.81,
+      "valuation_date_start": "2026-09-13",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0351",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1960.57,
+      "approved_from": "2014-06-07",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "76274/933F",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0352",
+      "type": "Care level 5 (Pflegegrad 5)",
+      "provider": "DAK-Gesundheit – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2023-02-06",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "71963/704H",
+      "notes": "full inpatient care"
+    },
+    {
+      "id": "LST-0353",
+      "type": "Long-term care assistance (Hilfe zur Pflege, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 784.43,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "renewal applied for",
+      "file_number": "20658/536G",
+      "notes": "paid directly to the care home"
+    },
+    {
+      "id": "LST-0354",
+      "type": "Severe disability pass, degree of disability 70, marks G B aG",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2017-05-27",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "91774/514F",
+      "notes": ""
+    },
+    {
+      "id": "LST-0355",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "DAK-Gesundheit",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "20230/207H",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0215",
+      "icd10": "G30.1",
+      "description": "Alzheimer's disease with late onset",
+      "kind": "Primary diagnosis",
+      "since": "2023-03-20",
+      "treated_by": "Praxis Dr. med. Hans-Walter Bärer"
+    },
+    {
+      "id": "DIA-0216",
+      "icd10": "N39.48",
+      "description": "Other specified urinary incontinence",
+      "kind": "Secondary diagnosis",
+      "since": "2023-03-19",
+      "treated_by": "Praxis Dr. med. Andy Oderwald"
+    },
+    {
+      "id": "DIA-0217",
+      "icd10": "H91.9",
+      "description": "Hearing loss, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2022-03-22",
+      "treated_by": "Praxis Dr. med. Amelie Jessel"
+    },
+    {
+      "id": "DIA-0218",
+      "icd10": "E78.0",
+      "description": "Pure hypercholesterolaemia",
+      "kind": "Secondary diagnosis",
+      "since": "2016-05-28",
+      "treated_by": "Praxis Dr. med. Amelie Jessel"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0203",
+      "drug": "Donepezil",
+      "dose": "10 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "G30.1",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2024-04-20",
+      "administered_by": "care home staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0204",
+      "drug": "Memantine",
+      "dose": "20 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "G30.1",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2024-03-24",
+      "administered_by": "care home staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0205",
+      "drug": "Atorvastatin",
+      "dose": "20 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "E78.0",
+      "prescribed_by": "Praxis Dr. med. Amelie Jessel",
+      "since": "2019-09-11",
+      "administered_by": "care home staff",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0959",
+      "guardianship_id": "BTG-0073",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2026-09-13",
+      "period_to": "2026-09-13",
+      "due_date": "2026-12-12",
+      "submitted": "2026-12-01",
+      "status": "submitted",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-0960",
+      "guardianship_id": "BTG-0073",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2026-09-13",
+      "period_to": "2026-09-13",
+      "due_date": "2026-12-12",
+      "submitted": "2026-12-01",
+      "status": "submitted",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-0961",
+      "guardianship_id": "BTG-0073",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-09-13",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-0962",
+      "guardianship_id": "BTG-0073",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-09-13",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0404",
+      "role": "GP",
+      "name": "Praxis Dr. med. Amelie Jessel",
+      "relation": "",
+      "organization_id": "ORG-0057",
+      "phone": "+49 221 6997151",
+      "email": "praxis@praxis-dr-med-amelie-jessel.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0405",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Hans-Walter Bärer",
+      "relation": "",
+      "organization_id": "ORG-0078",
+      "phone": "+49 221 5955396",
+      "email": "praxis@praxis-dr-med-hans-walter-barer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0406",
+      "role": "Specialist (Urology)",
+      "name": "Praxis Dr. med. Andy Oderwald",
+      "relation": "",
+      "organization_id": "ORG-0087",
+      "phone": "+49 221 4494880",
+      "email": "praxis@praxis-dr-med-andy-oderwald.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0407",
+      "role": "Relative",
+      "name": "Iwona Langern",
+      "relation": "Nephew",
+      "organization_id": "",
+      "phone": "+49 221 5835618",
+      "email": "",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-0408",
+      "role": "Relative",
+      "name": "Anthony Langern",
+      "relation": "Son",
+      "organization_id": "",
+      "phone": "",
+      "email": "anthony.langern@example.org",
+      "emergency_contact": false,
+      "notes": "occasional contact"
+    },
+    {
+      "id": "KON-0409",
+      "role": "Relative",
+      "name": "Nikolaos Etzler",
+      "relation": "Son",
+      "organization_id": "",
+      "phone": "+49 221 1290026",
+      "email": "",
+      "emergency_contact": false,
+      "notes": "visits weekly"
+    },
+    {
+      "id": "KON-0410",
+      "role": "Facility / key worker",
+      "name": "Anna-Marie Hänel (Pflegeheim Kastanienhof)",
+      "relation": "",
+      "organization_id": "ORG-0104",
+      "phone": "+49 221 9773542",
+      "email": "kontakt@pflegeheim-kastanienhof.example",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0453",
+      "staff_id": "STF-004",
+      "date": "2026-12-21",
+      "time": "12:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Amelie Jessel",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0454",
+      "staff_id": "STF-004",
+      "date": "2026-12-14",
+      "time": "14:30",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Hans-Walter Bärer",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0455",
+      "staff_id": "STF-004",
+      "date": "2026-10-14",
+      "time": "16:15",
+      "type": "Specialist appointment (Urology)",
+      "location": "Praxis Dr. med. Andy Oderwald",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0456",
+      "staff_id": "STF-004",
+      "date": "2027-01-14",
+      "time": "11:15",
+      "type": "Home visit by guardian",
+      "location": "Strohstr. 44-50, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0457",
+      "staff_id": "STF-004",
+      "date": "2026-11-02",
+      "time": "12:15",
+      "type": "Home visit by guardian",
+      "location": "Strohstr. 44-50, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0458",
+      "staff_id": "STF-004",
+      "date": "2027-02-16",
+      "time": "10:30",
+      "type": "Home visit by guardian",
+      "location": "Strohstr. 44-50, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0271",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0073",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0272",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0073",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0273",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0073",
+      "title": "Talk to GP about medication",
+      "category": "Other",
+      "due_date": "2026-12-13",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00435",
+      "guardianship_id": "BTG-0073",
+      "period_from": "2026-09-13",
+      "period_to": "2026-09-30",
+      "months": 0.6,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 233.4,
+      "submitted": "2026-10-20",
+      "status": "paid",
+      "paid_date": "2026-11-19",
+      "amount_paid": 233.4,
+      "guardian_id": "STF-004"
+    }
+  ],
+  "activity_summary": {
+    "count": 5,
+    "home_visits": 2
+  }
+}

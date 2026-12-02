@@ -1,0 +1,418 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0062",
+    "salutation": "Mr",
+    "first_name": "Frank-Michael",
+    "last_name": "Mende",
+    "birth_name": "",
+    "birth_date": "1989-03-05",
+    "place_of_birth": "Essen",
+    "age": 37,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "none",
+    "street": "Friedbert-Dietz-Gasse 7/7",
+    "postcode": "50932",
+    "city": "Köln",
+    "registered_since": "2009-05-16",
+    "residence_type": "Living with relatives",
+    "facility_id": "",
+    "phone": "+49 221 676938",
+    "health_insurance": "KKH Kaufmännische Krankenkasse",
+    "insurance_number": "L251645775",
+    "pension_insurance_number": "53 050389 M 737",
+    "tax_id": "85 117 115 820",
+    "id_card_number": "LY4126898",
+    "id_card_valid_until": "2032-05-27",
+    "pflegegrad": 4,
+    "gdb": 60,
+    "merkzeichen": [
+      "B"
+    ],
+    "aids": [
+      "Incontinence supplies",
+      "Care bed",
+      "Glasses"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Tires quickly; conversations max. 20 minutes.",
+    "wishes": "Wants to drive a car again.",
+    "profile": "brain_injury",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0062",
+    "ward_id": "BTR-0062",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 2993/22",
+    "judge": "Dieter Schäfer",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2022-02-28",
+    "last_decision": "2022-02-28",
+    "review_due": "2029-02-28",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-003",
+    "status": "closed",
+    "end_date": "2026-01-27",
+    "end_reason": "Ward moved out of the service area – guardian replaced",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0062",
+        "guardianship_id": "BTG-0062",
+        "staff_id": "STF-003",
+        "from": "2022-02-28",
+        "to": "2026-01-27",
+        "court_decision": "2022-02-28"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0092",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE98179562697901139744",
+      "holder": "Frank-Michael Mende",
+      "opened": "2016-03-20",
+      "opening_balance": 939.32,
+      "opening_balance_date": "2025-01-01",
+      "balance": 4380.1,
+      "balance_date": "2026-01-27",
+      "online_banking_by_guardian": true,
+      "closed": "2026-01-27"
+    },
+    {
+      "id": "KTO-0093",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE96412247130696873011",
+      "holder": "Frank-Michael Mende",
+      "opened": "1993-08-31",
+      "opening_balance": 1859.12,
+      "opening_balance_date": "2025-01-01",
+      "balance": 14472.75,
+      "balance_date": "2026-01-27",
+      "online_banking_by_guardian": true,
+      "closed": "2026-01-27"
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0118",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE98179562697901139744",
+      "value_at_start": 939.32,
+      "value_current": 4380.1,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-01-27",
+      "account_id": "KTO-0092"
+    },
+    {
+      "id": "VRM-0119",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Sparkasse KölnBonn, DE96412247130696873011",
+      "value_at_start": 1859.12,
+      "value_current": 14472.75,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-01-27",
+      "account_id": "KTO-0093"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0303",
+      "type": "Full disability pension (Rente wegen voller Erwerbsminderung)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1290.92,
+      "approved_from": "2007-04-21",
+      "approved_until": "",
+      "status": "ended (case closed)",
+      "file_number": "83434/725D",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0304",
+      "type": "Care level 4 (Pflegegrad 4)",
+      "provider": "KKH Kaufmännische Krankenkasse – Pflegekasse",
+      "amount_monthly": 800.0,
+      "approved_from": "2021-03-13",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "42768/343B",
+      "notes": "care allowance paid to ward"
+    },
+    {
+      "id": "LST-0305",
+      "type": "Severe disability pass, degree of disability 60, marks B",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2023-03-06",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "48501/258B",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0176",
+      "icd10": "I69.3",
+      "description": "Sequelae of cerebral infarction",
+      "kind": "Primary diagnosis",
+      "since": "2012-03-11",
+      "treated_by": "Praxis Dr. med. Helmut Seip"
+    },
+    {
+      "id": "DIA-0177",
+      "icd10": "R47.0",
+      "description": "Dysphasia and aphasia",
+      "kind": "Secondary diagnosis",
+      "since": "2013-01-07",
+      "treated_by": "Praxis Dr. med. Helmut Seip"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0158",
+      "drug": "Acetylsalicylic acid",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I69.3",
+      "prescribed_by": "Praxis Dr. med. Helmut Seip",
+      "since": "2021-12-27",
+      "administered_by": "facility staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0159",
+      "drug": "Atorvastatin",
+      "dose": "40 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "I69.3",
+      "prescribed_by": "Praxis Dr. med. Helmut Seip",
+      "since": "2026-01-15",
+      "administered_by": "relatives",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0897",
+      "guardianship_id": "BTG-0062",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "",
+      "status": "overdue",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0898",
+      "guardianship_id": "BTG-0062",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-20",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0899",
+      "guardianship_id": "BTG-0062",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-14",
+      "status": "court query",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0900",
+      "guardianship_id": "BTG-0062",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-18",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0901",
+      "guardianship_id": "BTG-0062",
+      "type": "Final report (Schlussbericht, § 1872 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-01-27",
+      "due_date": "2026-03-10",
+      "submitted": "2026-03-10",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0902",
+      "guardianship_id": "BTG-0062",
+      "type": "Final accounts (Schlussrechnung, § 1872 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-01-27",
+      "due_date": "2026-03-10",
+      "submitted": "2026-04-04",
+      "status": "court query",
+      "prepared_by": "STF-003"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0346",
+      "role": "GP",
+      "name": "Praxis Dr. med. Raymond Rust",
+      "relation": "",
+      "organization_id": "ORG-0055",
+      "phone": "+49 176 33614537",
+      "email": "praxis@praxis-dr-med-raymond-rust.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0347",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Helmut Seip",
+      "relation": "",
+      "organization_id": "ORG-0077",
+      "phone": "+49 152 10832887",
+      "email": "praxis@praxis-dr-med-helmut-seip.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0348",
+      "role": "Relative",
+      "name": "Margarete Mende",
+      "relation": "Husband",
+      "organization_id": "",
+      "phone": "+49 221 2323095",
+      "email": "",
+      "emergency_contact": true,
+      "notes": "ward lives with this relative"
+    },
+    {
+      "id": "KON-0349",
+      "role": "Relative",
+      "name": "Gottlob Rust",
+      "relation": "Father",
+      "organization_id": "",
+      "phone": "+49 221 4418214",
+      "email": "gottlob.rust@example.org",
+      "emergency_contact": false,
+      "notes": "occasional contact"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00367",
+      "guardianship_id": "BTG-0062",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-17",
+      "status": "paid",
+      "paid_date": "2025-05-21",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00368",
+      "guardianship_id": "BTG-0062",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-21",
+      "status": "paid",
+      "paid_date": "2025-09-08",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00369",
+      "guardianship_id": "BTG-0062",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-10",
+      "status": "paid",
+      "paid_date": "2025-12-18",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00370",
+      "guardianship_id": "BTG-0062",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-19",
+      "status": "paid",
+      "paid_date": "2026-02-16",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00371",
+      "guardianship_id": "BTG-0062",
+      "period_from": "2026-01-01",
+      "period_to": "2026-01-27",
+      "months": 0.87,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 243.0,
+      "submitted": "2026-02-20",
+      "status": "paid",
+      "paid_date": "2026-04-27",
+      "amount_paid": 243.0,
+      "guardian_id": "STF-003"
+    }
+  ],
+  "activity_summary": {
+    "count": 49,
+    "home_visits": 19
+  }
+}

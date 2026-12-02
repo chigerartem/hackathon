@@ -1,0 +1,649 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0056",
+    "salutation": "Ms",
+    "first_name": "Violetta",
+    "last_name": "Pohl",
+    "birth_name": "Schmiedecke",
+    "birth_date": "1944-06-07",
+    "place_of_birth": "Leverkusen",
+    "age": 82,
+    "gender": "female",
+    "marital_status": "married",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "none",
+    "street": "Budigring 5842",
+    "postcode": "50704",
+    "city": "Köln",
+    "registered_since": "1991-10-06",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 221 3921230",
+    "health_insurance": "KKH Kaufmännische Krankenkasse",
+    "insurance_number": "N202348383",
+    "pension_insurance_number": "70 070644 P 233",
+    "tax_id": "93 302 784 490",
+    "id_card_number": "LL7138042",
+    "id_card_valid_until": "2027-02-28",
+    "pflegegrad": 2,
+    "gdb": 60,
+    "merkzeichen": [
+      "G",
+      "H"
+    ],
+    "aids": [
+      "Wheelchair",
+      "Glasses",
+      "Incontinence supplies"
+    ],
+    "advance_directive": true,
+    "communication_notes": "Easy to reach by phone but forgets agreements – confirm in writing.",
+    "wishes": "Wants to keep the cat.",
+    "profile": "senior_frail",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0056",
+    "ward_id": "BTR-0056",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 680/19",
+    "judge": "Ansgar Davids",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2019-08-02",
+    "last_decision": "2026-06-10",
+    "review_due": "2033-06-10",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Health care (Gesundheitssorge)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "W",
+      "G"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-003",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0056",
+        "guardianship_id": "BTG-0056",
+        "staff_id": "STF-003",
+        "from": "2019-08-02",
+        "to": "",
+        "court_decision": "2019-08-02"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0082",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE04644395563843436362",
+      "holder": "Violetta Pohl",
+      "opened": "2000-03-14",
+      "opening_balance": 1215.86,
+      "opening_balance_date": "2025-01-01",
+      "balance": 5112.48,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0083",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE49363497801150869943",
+      "holder": "Violetta Pohl",
+      "opened": "2012-09-21",
+      "opening_balance": 3433.69,
+      "opening_balance_date": "2025-01-01",
+      "balance": 6538.93,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0104",
+      "type": "Current account",
+      "description": "Volksbank Köln Bonn eG, DE04644395563843436362",
+      "value_at_start": 1215.86,
+      "value_current": 5112.48,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0082"
+    },
+    {
+      "id": "VRM-0105",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Volksbank Köln Bonn eG, DE49363497801150869943",
+      "value_at_start": 3433.69,
+      "value_current": 6538.93,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0083"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0263",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 857.74,
+      "approved_from": "2007-06-07",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "19922/467A",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0264",
+      "type": "Survivor's pension (Witwen-/Witwerrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 370.24,
+      "approved_from": "2018-06-25",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "93529/920D",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0265",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Köln – Wohngeldstelle",
+      "amount_monthly": 256.58,
+      "approved_from": "2024-09-01",
+      "approved_until": "2025-08-31",
+      "status": "expired – renewed",
+      "file_number": "51776/172C",
+      "notes": ""
+    },
+    {
+      "id": "LST-0266",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Köln – Wohngeldstelle",
+      "amount_monthly": 256.58,
+      "approved_from": "2025-09-01",
+      "approved_until": "2026-08-31",
+      "status": "expired – renewed",
+      "file_number": "89453/640C",
+      "notes": ""
+    },
+    {
+      "id": "LST-0267",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Köln – Wohngeldstelle",
+      "amount_monthly": 256.58,
+      "approved_from": "2026-09-01",
+      "approved_until": "2027-08-31",
+      "status": "approved",
+      "file_number": "89023/761E",
+      "notes": ""
+    },
+    {
+      "id": "LST-0268",
+      "type": "Care level 2 (Pflegegrad 2)",
+      "provider": "KKH Kaufmännische Krankenkasse – Pflegekasse",
+      "amount_monthly": 347.0,
+      "approved_from": "2021-11-23",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "76578/313D",
+      "notes": "care allowance paid to ward"
+    },
+    {
+      "id": "LST-0269",
+      "type": "Severe disability pass, degree of disability 60, marks G H",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2022-10-05",
+      "approved_until": "2029-12-23",
+      "status": "valid",
+      "file_number": "24162/411H",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0159",
+      "icd10": "I10.90",
+      "description": "Essential hypertension",
+      "kind": "Primary diagnosis",
+      "since": "2005-03-01",
+      "treated_by": "Praxis Dr. med. Marjan Rogge"
+    },
+    {
+      "id": "DIA-0160",
+      "icd10": "E78.0",
+      "description": "Pure hypercholesterolaemia",
+      "kind": "Secondary diagnosis",
+      "since": "2012-03-09",
+      "treated_by": "Praxis Dr. med. Marjan Rogge"
+    },
+    {
+      "id": "DIA-0161",
+      "icd10": "E11.90",
+      "description": "Type 2 diabetes mellitus without complications",
+      "kind": "Secondary diagnosis",
+      "since": "2013-09-21",
+      "treated_by": "Praxis Dr. med. Marjan Rogge"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0139",
+      "drug": "Ramipril",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Marjan Rogge",
+      "since": "2024-12-24",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0140",
+      "drug": "Amlodipine",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Marjan Rogge",
+      "since": "2013-01-05",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0141",
+      "drug": "Atorvastatin",
+      "dose": "20 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "E78.0",
+      "prescribed_by": "Praxis Dr. med. Marjan Rogge",
+      "since": "2019-02-08",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0142",
+      "drug": "Metformin",
+      "dose": "1000 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "E11.90",
+      "prescribed_by": "Praxis Dr. med. Marjan Rogge",
+      "since": "2016-09-13",
+      "administered_by": "home care service",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0024",
+      "clinic_id": "ORG-0117",
+      "clinic": "Evangelisches Klinikum Domblick",
+      "department": "Geriatrics",
+      "admission": "2025-12-31",
+      "discharge": "2026-01-03",
+      "reason": "Urinary tract infection with delirium",
+      "legal_basis": "voluntary"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0866",
+      "guardianship_id": "BTG-0056",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-31",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0867",
+      "guardianship_id": "BTG-0056",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-23",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0868",
+      "guardianship_id": "BTG-0056",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-06",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0869",
+      "guardianship_id": "BTG-0056",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-10",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0870",
+      "guardianship_id": "BTG-0056",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0871",
+      "guardianship_id": "BTG-0056",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0307",
+      "role": "GP",
+      "name": "Praxis Dr. med. Marjan Rogge",
+      "relation": "",
+      "organization_id": "ORG-0066",
+      "phone": "+49 162 57775103",
+      "email": "praxis@praxis-dr-med-marjan-rogge.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0308",
+      "role": "Relative",
+      "name": "Flora Pohl",
+      "relation": "Daughter",
+      "organization_id": "",
+      "phone": "+49 221 5685848",
+      "email": "flora.pohl@example.org",
+      "emergency_contact": true,
+      "notes": "visits weekly"
+    },
+    {
+      "id": "KON-0309",
+      "role": "Relative",
+      "name": "Christa Scheel",
+      "relation": "Daughter",
+      "organization_id": "",
+      "phone": "",
+      "email": "christa.scheel@example.org",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0310",
+      "role": "Relative",
+      "name": "Werner Salz",
+      "relation": "Nephew",
+      "organization_id": "",
+      "phone": "+49 160 30162415",
+      "email": "",
+      "emergency_contact": false,
+      "notes": "ward does not wish contact"
+    },
+    {
+      "id": "KON-0311",
+      "role": "Home care service",
+      "name": "Häusliche Krankenpflege Hartung",
+      "relation": "",
+      "organization_id": "ORG-0090",
+      "phone": "+49 221 2584601",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0312",
+      "role": "Landlord",
+      "name": "Rheinblick Immobilien GmbH",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 221 3132710",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0361",
+      "staff_id": "STF-003",
+      "date": "2026-11-16",
+      "time": "15:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Marjan Rogge",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0362",
+      "staff_id": "STF-003",
+      "date": "2026-11-30",
+      "time": "12:45",
+      "type": "Home visit by guardian",
+      "location": "Budigring 5842, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0363",
+      "staff_id": "STF-003",
+      "date": "2026-09-28",
+      "time": "13:30",
+      "type": "Home visit by guardian",
+      "location": "Budigring 5842, Köln",
+      "guardian_attends": true,
+      "status": "no-show",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0212",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0056",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0213",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0056",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0214",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0056",
+      "title": "Renew identity card (book appointment at Bürgeramt)",
+      "category": "Authorities",
+      "due_date": "2027-02-28",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0215",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0056",
+      "title": "Buy winter clothes (release budget)",
+      "category": "Other",
+      "due_date": "2026-11-25",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0216",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0056",
+      "title": "Talk to GP about medication",
+      "category": "Other",
+      "due_date": "2026-11-16",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00332",
+      "guardianship_id": "BTG-0056",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-14",
+      "status": "paid",
+      "paid_date": "2025-06-09",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00333",
+      "guardianship_id": "BTG-0056",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-18",
+      "status": "paid",
+      "paid_date": "2025-08-19",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00334",
+      "guardianship_id": "BTG-0056",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-27",
+      "status": "paid",
+      "paid_date": "2025-12-29",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00335",
+      "guardianship_id": "BTG-0056",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-12",
+      "status": "paid",
+      "paid_date": "2026-02-23",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00336",
+      "guardianship_id": "BTG-0056",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-14",
+      "status": "paid",
+      "paid_date": "2026-05-04",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00337",
+      "guardianship_id": "BTG-0056",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-22",
+      "status": "paid",
+      "paid_date": "2026-10-05",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00338",
+      "guardianship_id": "BTG-0056",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-12",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-003"
+    }
+  ],
+  "activity_summary": {
+    "count": 64,
+    "home_visits": 8
+  }
+}

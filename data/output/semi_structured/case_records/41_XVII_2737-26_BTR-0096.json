@@ -1,0 +1,574 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0096",
+    "salutation": "Ms",
+    "first_name": "Valeska",
+    "last_name": "van der Dussen",
+    "birth_name": "Haering",
+    "birth_date": "1939-04-02",
+    "place_of_birth": "Aachen",
+    "age": 87,
+    "gender": "female",
+    "marital_status": "married",
+    "nationality": "Italian",
+    "languages": "Italian, German",
+    "religion": "Roman Catholic",
+    "street": "Anton-Speer-Straße 3",
+    "postcode": "51106",
+    "city": "Köln",
+    "registered_since": "2005-12-26",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "KKH Kaufmännische Krankenkasse",
+    "insurance_number": "Z995753341",
+    "pension_insurance_number": "34 020439 V 447",
+    "tax_id": "77 206 905 604",
+    "id_card_number": "LL2589483",
+    "id_card_valid_until": "2026-12-31",
+    "pflegegrad": 1,
+    "gdb": 80,
+    "merkzeichen": [
+      "G"
+    ],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Easy to reach by phone but forgets agreements – confirm in writing.",
+    "wishes": "Prefers help with shopping over meals on wheels.",
+    "profile": "senior_frail",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0096",
+    "ward_id": "BTR-0096",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 2737/26",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2026-10-27",
+    "last_decision": "2026-10-27",
+    "review_due": "2033-10-27",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Health care (Gesundheitssorge)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "W",
+      "G"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-004",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0096",
+        "guardianship_id": "BTG-0096",
+        "staff_id": "STF-004",
+        "from": "2026-10-27",
+        "to": "",
+        "court_decision": "2026-10-27"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0144",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE13553780897697345343",
+      "holder": "Valeska van der Dussen",
+      "opened": "1999-02-10",
+      "opening_balance": 2120.41,
+      "opening_balance_date": "2026-10-27",
+      "balance": 3957.99,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0145",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE83396066481464375176",
+      "holder": "Valeska van der Dussen",
+      "opened": "1997-04-19",
+      "opening_balance": 1224.19,
+      "opening_balance_date": "2026-10-27",
+      "balance": 1556.74,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0186",
+      "type": "Current account",
+      "description": "Kreissparkasse Köln, DE13553780897697345343",
+      "value_at_start": 2120.41,
+      "value_current": 3957.99,
+      "valuation_date_start": "2026-10-27",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0144"
+    },
+    {
+      "id": "VRM-0187",
+      "type": "Savings book (Sparbuch)",
+      "description": "Kreissparkasse Köln, DE83396066481464375176",
+      "value_at_start": 1224.19,
+      "value_current": 1556.74,
+      "valuation_date_start": "2026-10-27",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0145"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0476",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1039.72,
+      "approved_from": "2009-08-27",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "88077/571A",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0477",
+      "type": "Survivor's pension (Witwen-/Witwerrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 467.27,
+      "approved_from": "2021-12-19",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "50257/553G",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0478",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Köln – Wohngeldstelle",
+      "amount_monthly": 262.67,
+      "approved_from": "2025-12-01",
+      "approved_until": "2027-05-31",
+      "status": "approved",
+      "file_number": "48901/995E",
+      "notes": ""
+    },
+    {
+      "id": "LST-0479",
+      "type": "Care level 1 (Pflegegrad 1)",
+      "provider": "KKH Kaufmännische Krankenkasse – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2026-07-14",
+      "approved_until": "",
+      "status": "application for higher care level pending",
+      "file_number": "53946/111D",
+      "notes": "care in kind via home care service"
+    },
+    {
+      "id": "LST-0480",
+      "type": "Severe disability pass, degree of disability 80, marks G",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2017-09-04",
+      "approved_until": "2027-09-30",
+      "status": "valid",
+      "file_number": "85147/309A",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0271",
+      "icd10": "I10.90",
+      "description": "Essential hypertension",
+      "kind": "Primary diagnosis",
+      "since": "2002-09-07",
+      "treated_by": "Praxis Dr. med. Amelie Jessel"
+    },
+    {
+      "id": "DIA-0272",
+      "icd10": "N39.48",
+      "description": "Other specified urinary incontinence",
+      "kind": "Secondary diagnosis",
+      "since": "2002-09-08",
+      "treated_by": "Praxis Dr. med. Andy Oderwald"
+    },
+    {
+      "id": "DIA-0273",
+      "icd10": "E11.90",
+      "description": "Type 2 diabetes mellitus without complications",
+      "kind": "Secondary diagnosis",
+      "since": "2014-09-14",
+      "treated_by": "Praxis Dr. med. Amelie Jessel"
+    },
+    {
+      "id": "DIA-0274",
+      "icd10": "J44.99",
+      "description": "Chronic obstructive pulmonary disease",
+      "kind": "Secondary diagnosis",
+      "since": "2012-04-28",
+      "treated_by": "Praxis Dr. med. Christine Stey"
+    },
+    {
+      "id": "DIA-0275",
+      "icd10": "F33.2",
+      "description": "Recurrent depressive disorder, current episode severe",
+      "kind": "Secondary diagnosis",
+      "since": "2009-06-14",
+      "treated_by": "Praxis Dr. med. Herwig Kraus"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0252",
+      "drug": "Ramipril",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Amelie Jessel",
+      "since": "2026-01-03",
+      "administered_by": "facility staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0253",
+      "drug": "Amlodipine",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Amelie Jessel",
+      "since": "2008-08-17",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0254",
+      "drug": "Metformin",
+      "dose": "1000 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "E11.90",
+      "prescribed_by": "Praxis Dr. med. Amelie Jessel",
+      "since": "2024-02-13",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0255",
+      "drug": "Tiotropium (inhaled)",
+      "dose": "18 µg",
+      "schedule": "1-0-0",
+      "indication_icd10": "J44.99",
+      "prescribed_by": "Praxis Dr. med. Christine Stey",
+      "since": "2024-09-01",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0256",
+      "drug": "Sertraline",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "F33.2",
+      "prescribed_by": "Praxis Dr. med. Herwig Kraus",
+      "since": "2011-09-08",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0257",
+      "drug": "Mirtazapine",
+      "dose": "15 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F33.2",
+      "prescribed_by": "Praxis Dr. med. Herwig Kraus",
+      "since": "2018-03-24",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1084",
+      "guardianship_id": "BTG-0096",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2026-10-27",
+      "period_to": "2026-10-27",
+      "due_date": "2027-01-25",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1085",
+      "guardianship_id": "BTG-0096",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2026-10-27",
+      "period_to": "2026-10-27",
+      "due_date": "2027-01-25",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1086",
+      "guardianship_id": "BTG-0096",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-10-27",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1087",
+      "guardianship_id": "BTG-0096",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-10-27",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0531",
+      "role": "GP",
+      "name": "Praxis Dr. med. Amelie Jessel",
+      "relation": "",
+      "organization_id": "ORG-0057",
+      "phone": "+49 221 6997151",
+      "email": "praxis@praxis-dr-med-amelie-jessel.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0532",
+      "role": "Specialist (Urology)",
+      "name": "Praxis Dr. med. Andy Oderwald",
+      "relation": "",
+      "organization_id": "ORG-0087",
+      "phone": "+49 221 4494880",
+      "email": "praxis@praxis-dr-med-andy-oderwald.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0533",
+      "role": "Specialist (Internal medicine)",
+      "name": "Praxis Dr. med. Christine Stey",
+      "relation": "",
+      "organization_id": "ORG-0081",
+      "phone": "+49 221 1837893",
+      "email": "praxis@praxis-dr-med-christine-stey.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0534",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Herwig Kraus",
+      "relation": "",
+      "organization_id": "ORG-0069",
+      "phone": "+49 221 9010817",
+      "email": "praxis@praxis-dr-med-herwig-kraus.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0535",
+      "role": "Relative",
+      "name": "Desiree van der Dussen",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 157 85346003",
+      "email": "desiree.dussen@example.org",
+      "emergency_contact": true,
+      "notes": "ward does not wish contact"
+    },
+    {
+      "id": "KON-0536",
+      "role": "Landlord",
+      "name": "Gemeinnützige Wohnstätten Rhein eG",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 152 47029222",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0595",
+      "staff_id": "STF-004",
+      "date": "2026-10-21",
+      "time": "15:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Amelie Jessel",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0596",
+      "staff_id": "STF-004",
+      "date": "2026-11-05",
+      "time": "10:00",
+      "type": "Specialist appointment (Urology)",
+      "location": "Praxis Dr. med. Andy Oderwald",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0597",
+      "staff_id": "STF-004",
+      "date": "2026-10-20",
+      "time": "10:00",
+      "type": "Specialist appointment (Urology)",
+      "location": "Praxis Dr. med. Andy Oderwald",
+      "guardian_attends": false,
+      "status": "no-show",
+      "notes": ""
+    },
+    {
+      "id": "TER-0598",
+      "staff_id": "STF-004",
+      "date": "2026-11-02",
+      "time": "08:15",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Christine Stey",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0599",
+      "staff_id": "STF-004",
+      "date": "2027-02-12",
+      "time": "10:45",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Herwig Kraus",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0600",
+      "staff_id": "STF-004",
+      "date": "2026-12-10",
+      "time": "10:45",
+      "type": "Care level assessment by Medizinischer Dienst",
+      "location": "Anton-Speer-Straße 3, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0601",
+      "staff_id": "STF-004",
+      "date": "2026-09-17",
+      "time": "10:00",
+      "type": "Home visit by guardian",
+      "location": "Anton-Speer-Straße 3, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0359",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0096",
+      "title": "Prepare initial report for 2026",
+      "category": "Court",
+      "due_date": "2027-01-25",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0360",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0096",
+      "title": "Prepare asset inventory for 2026",
+      "category": "Court",
+      "due_date": "2027-01-25",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0361",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0096",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0362",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0096",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0363",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0096",
+      "title": "Renew identity card (book appointment at Bürgeramt)",
+      "category": "Authorities",
+      "due_date": "2026-12-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0364",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0096",
+      "title": "Plan home visit",
+      "category": "Other",
+      "due_date": "2026-11-05",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "activity_summary": {
+    "count": 4,
+    "home_visits": 1
+  }
+}

@@ -1,0 +1,546 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0042",
+    "salutation": "Ms",
+    "first_name": "Isabelle",
+    "last_name": "Herrmann",
+    "birth_name": "",
+    "birth_date": "1972-11-28",
+    "place_of_birth": "Essen",
+    "age": 54,
+    "gender": "female",
+    "marital_status": "single",
+    "nationality": "Turkish",
+    "languages": "Turkish, German",
+    "religion": "Protestant",
+    "street": "Katarzyna-Seifert-Platz 6/1",
+    "postcode": "51374",
+    "city": "Leverkusen",
+    "registered_since": "2015-09-11",
+    "residence_type": "Living with relatives",
+    "facility_id": "",
+    "phone": "+49 214 1756537",
+    "health_insurance": "Techniker Krankenkasse",
+    "insurance_number": "G818871508",
+    "pension_insurance_number": "56 281172 H 934",
+    "tax_id": "56 601 357 428",
+    "id_card_number": "LM7658219",
+    "id_card_valid_until": "2028-01-01",
+    "pflegegrad": 0,
+    "gdb": 60,
+    "merkzeichen": [
+      "B"
+    ],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Use plain language (Leichte Sprache).",
+    "wishes": "Wants to move in with partner.",
+    "profile": "intellectual_disability",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0042",
+    "ward_id": "BTR-0042",
+    "court_id": "CRT-03",
+    "case_number": "44 XVII 2164/15",
+    "judge": "Polina Rosenow",
+    "rechtspfleger": "Zeljko Bohnbach",
+    "start_date": "2015-09-27",
+    "last_decision": "2022-09-02",
+    "review_due": "2029-09-02",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-003",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0042",
+        "guardianship_id": "BTG-0042",
+        "staff_id": "STF-003",
+        "from": "2015-09-27",
+        "to": "",
+        "court_decision": "2015-09-27"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0063",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE54288922396573020806",
+      "holder": "Isabelle Herrmann",
+      "opened": "2020-04-29",
+      "opening_balance": 1764.77,
+      "opening_balance_date": "2025-01-01",
+      "balance": 4798.07,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0064",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE96600484290842434367",
+      "holder": "Isabelle Herrmann",
+      "opened": "2006-08-14",
+      "opening_balance": 3510.24,
+      "opening_balance_date": "2025-01-01",
+      "balance": 3536.57,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0083",
+      "type": "Current account",
+      "description": "Volksbank Köln Bonn eG, DE54288922396573020806",
+      "value_at_start": 1764.77,
+      "value_current": 4798.07,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0063"
+    },
+    {
+      "id": "VRM-0084",
+      "type": "Savings book (Sparbuch)",
+      "description": "Volksbank Köln Bonn eG, DE96600484290842434367",
+      "value_at_start": 3510.24,
+      "value_current": 3536.57,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0064"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0199",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Leverkusen – Amt für Soziales",
+      "amount_monthly": 752.97,
+      "approved_from": "2024-08-01",
+      "approved_until": "2025-07-31",
+      "status": "expired – renewed",
+      "file_number": "93729/785H",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0200",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Leverkusen – Amt für Soziales",
+      "amount_monthly": 752.97,
+      "approved_from": "2025-08-01",
+      "approved_until": "2026-07-31",
+      "status": "expired – renewed",
+      "file_number": "73096/774C",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0201",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Leverkusen – Amt für Soziales",
+      "amount_monthly": 752.97,
+      "approved_from": "2026-08-01",
+      "approved_until": "2027-07-31",
+      "status": "approved",
+      "file_number": "56372/112E",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0202",
+      "type": "Severe disability pass, degree of disability 60, marks B",
+      "provider": "Stadt Leverkusen – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2020-08-07",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "79886/766B",
+      "notes": ""
+    },
+    {
+      "id": "LST-0203",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "Techniker Krankenkasse",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "13380/743F",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0122",
+      "icd10": "F72.0",
+      "description": "Severe intellectual disability",
+      "kind": "Primary diagnosis",
+      "since": "1978-11-28",
+      "treated_by": "Praxis Dr. med. Jutta Wähner"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0784",
+      "guardianship_id": "BTG-0042",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-08",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0785",
+      "guardianship_id": "BTG-0042",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-19",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0786",
+      "guardianship_id": "BTG-0042",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-04",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0787",
+      "guardianship_id": "BTG-0042",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-18",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0788",
+      "guardianship_id": "BTG-0042",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0789",
+      "guardianship_id": "BTG-0042",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0226",
+      "role": "GP",
+      "name": "Praxis Dr. med. Urban Eimer",
+      "relation": "",
+      "organization_id": "ORG-0065",
+      "phone": "+49 214 6650190",
+      "email": "praxis@praxis-dr-med-urban-eimer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0227",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Jutta Wähner",
+      "relation": "",
+      "organization_id": "ORG-0072",
+      "phone": "+49 160 78701200",
+      "email": "praxis@praxis-dr-med-jutta-wahner.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0228",
+      "role": "Relative",
+      "name": "Falko Herrmann",
+      "relation": "Brother",
+      "organization_id": "",
+      "phone": "+49 176 85461020",
+      "email": "falko.herrmann@example.org",
+      "emergency_contact": true,
+      "notes": "ward lives with this relative"
+    },
+    {
+      "id": "KON-0229",
+      "role": "Workshop social services",
+      "name": "Luise Koch (Rheinwerk Werkstätten gGmbH)",
+      "relation": "",
+      "organization_id": "ORG-0112",
+      "phone": "+49 228 106810",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0230",
+      "role": "Benefits caseworker",
+      "name": "Süleyman Kuhl (Stadt Leverkusen – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0020",
+      "phone": "+49 214 2841438",
+      "email": "s.kuhl@stadt-leverkusen-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0269",
+      "staff_id": "STF-003",
+      "date": "2026-11-23",
+      "time": "14:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Urban Eimer",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0270",
+      "staff_id": "STF-003",
+      "date": "2026-11-16",
+      "time": "14:30",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Jutta Wähner",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0271",
+      "staff_id": "STF-003",
+      "date": "2026-11-11",
+      "time": "09:15",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Jutta Wähner",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0272",
+      "staff_id": "STF-003",
+      "date": "2026-12-02",
+      "time": "11:30",
+      "type": "Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe)",
+      "location": "Landschaftsverband Rheinland (LVR)",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0273",
+      "staff_id": "STF-003",
+      "date": "2026-11-25",
+      "time": "14:00",
+      "type": "Home visit by guardian",
+      "location": "Katarzyna-Seifert-Platz 6/1, Leverkusen",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0154",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0042",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0155",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0042",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0156",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0042",
+      "title": "Buy winter clothes (release budget)",
+      "category": "Other",
+      "due_date": "2026-11-20",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0157",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0042",
+      "title": "Birthday card",
+      "category": "Other",
+      "due_date": "2026-11-21",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00248",
+      "guardianship_id": "BTG-0042",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-21",
+      "status": "paid",
+      "paid_date": "2025-06-27",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00249",
+      "guardianship_id": "BTG-0042",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-24",
+      "status": "paid",
+      "paid_date": "2025-08-18",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00250",
+      "guardianship_id": "BTG-0042",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-13",
+      "status": "paid",
+      "paid_date": "2025-11-12",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00251",
+      "guardianship_id": "BTG-0042",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-21",
+      "status": "paid",
+      "paid_date": "2026-03-02",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00252",
+      "guardianship_id": "BTG-0042",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-09",
+      "status": "paid",
+      "paid_date": "2026-05-22",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00253",
+      "guardianship_id": "BTG-0042",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-20",
+      "status": "paid",
+      "paid_date": "2026-08-31",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00254",
+      "guardianship_id": "BTG-0042",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-22",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-003"
+    }
+  ],
+  "activity_summary": {
+    "count": 54,
+    "home_visits": 14
+  }
+}

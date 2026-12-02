@@ -1,0 +1,1006 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rhein-Hilfe//CuraDesk 5//EN
+X-WR-CALNAME:Annelise Schmidt
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:TEAM-2025-01-07@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250107T093000
+DTEND;TZID=Europe/Berlin:20250107T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ABW-027@rhein-hilfe.example
+DTSTART;VALUE=DATE:20250109
+DTEND;VALUE=DATE:20250128
+SUMMARY:Annual leave
+LOCATION:
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2025-02-04@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250204T093000
+DTEND;TZID=Europe/Berlin:20250204T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ABW-026@rhein-hilfe.example
+DTSTART;VALUE=DATE:20250219
+DTEND;VALUE=DATE:20250310
+SUMMARY:Annual leave
+LOCATION:
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2025-03-04@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250304T093000
+DTEND;TZID=Europe/Berlin:20250304T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2025-04-01@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250401T093000
+DTEND;TZID=Europe/Berlin:20250401T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2025-05-06@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250506T093000
+DTEND;TZID=Europe/Berlin:20250506T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2025-06-03@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250603T093000
+DTEND;TZID=Europe/Berlin:20250603T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2025-07-01@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250701T093000
+DTEND;TZID=Europe/Berlin:20250701T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2025-09-02@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20250902T093000
+DTEND;TZID=Europe/Berlin:20250902T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ABW-028@rhein-hilfe.example
+DTSTART;VALUE=DATE:20250923
+DTEND;VALUE=DATE:20251008
+SUMMARY:Annual leave
+LOCATION:
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2025-10-07@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20251007T093000
+DTEND;TZID=Europe/Berlin:20251007T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-038@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20251013T180000
+DTEND;TZID=Europe/Berlin:20251013T200000
+SUMMARY:Information evening: Lasting power of attorney and advance directive (
+LOCATION:Ev. Gemeindezentrum Bergisch Gladbach
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2025-11-04@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20251104T093000
+DTEND;TZID=Europe/Berlin:20251104T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2025-12-02@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20251202T093000
+DTEND;TZID=Europe/Berlin:20251202T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ABW-031@rhein-hilfe.example
+DTSTART;VALUE=DATE:20260105
+DTEND;VALUE=DATE:20260124
+SUMMARY:Annual leave
+LOCATION:
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-050@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260105T180000
+DTEND;TZID=Europe/Berlin:20260105T200000
+SUMMARY:Information evening: Lasting power of attorney and advance directive (
+LOCATION:Ev. Gemeindezentrum Bergisch Gladbach
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-01-06@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260106T093000
+DTEND;TZID=Europe/Berlin:20260106T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-02-03@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260203T093000
+DTEND;TZID=Europe/Berlin:20260203T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ABW-029@rhein-hilfe.example
+DTSTART;VALUE=DATE:20260205
+DTEND;VALUE=DATE:20260217
+SUMMARY:Annual leave
+LOCATION:
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-03-03@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260303T093000
+DTEND;TZID=Europe/Berlin:20260303T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-059@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260319T180000
+DTEND;TZID=Europe/Berlin:20260319T200000
+SUMMARY:Information evening: Lasting power of attorney and advance directive (
+LOCATION:Rhein-Hilfe head office, meeting room
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-04-07@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260407T093000
+DTEND;TZID=Europe/Berlin:20260407T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-05-05@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260505T093000
+DTEND;TZID=Europe/Berlin:20260505T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-06-02@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260602T093000
+DTEND;TZID=Europe/Berlin:20260602T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-07-07@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260707T093000
+DTEND;TZID=Europe/Berlin:20260707T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-09-01@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260901T093000
+DTEND;TZID=Europe/Berlin:20260901T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0774@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260910T093000
+DTEND;TZID=Europe/Berlin:20260910T103000
+SUMMARY:Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe) – L. Scheibe
+LOCATION:Haus Lebensweg
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0807@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260914T103000
+DTEND;TZID=Europe/Berlin:20260914T113000
+SUMMARY:Home visit by guardian – B. Klapp
+LOCATION:Guenther-Zorbach-Ring 8/2, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0854@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260916T163000
+DTEND;TZID=Europe/Berlin:20260916T173000
+SUMMARY:Home visit by guardian – L. Naser
+LOCATION:Strohstr. 44-50, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0732@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260917T083000
+DTEND;TZID=Europe/Berlin:20260917T093000
+SUMMARY:Home visit by guardian – J. Lübs
+LOCATION:Guenther-Zorbach-Ring 8/2, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0749@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260917T151500
+DTEND;TZID=Europe/Berlin:20260917T161500
+SUMMARY:Home visit by guardian – A. Hänel
+LOCATION:Katalin-Trub-Straße 34, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0836@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260921T134500
+DTEND;TZID=Europe/Berlin:20260921T144500
+SUMMARY:GP appointment – E. Junk
+LOCATION:Praxis Dr. med. Nina Bohnbach
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0670@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260921T141500
+DTEND;TZID=Europe/Berlin:20260921T151500
+SUMMARY:Home visit by guardian – E. Ortmann
+LOCATION:Birgid-Bruder-Platz 6, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0719@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260923T150000
+DTEND;TZID=Europe/Berlin:20260923T160000
+SUMMARY:Home visit by guardian – K. Henk
+LOCATION:Tintzmannallee 51-43, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0689@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260924T100000
+DTEND;TZID=Europe/Berlin:20260924T110000
+SUMMARY:Home visit by guardian – N. Flantz
+LOCATION:Cilli-Schuchhardt-Allee 2, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0678@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260925T161500
+DTEND;TZID=Europe/Berlin:20260925T171500
+SUMMARY:Specialist appointment (Neurology) – K. Beer
+LOCATION:Praxis Dr. med. Vittorio Thies
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0869@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260928T091500
+DTEND;TZID=Europe/Berlin:20260928T101500
+SUMMARY:Specialist appointment (Internal medicine) – A. Atzler
+LOCATION:Praxis Dr. med. Leonore Fröhlich
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0765@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260928T103000
+DTEND;TZID=Europe/Berlin:20260928T113000
+SUMMARY:Home visit by guardian – R. Stroh
+LOCATION:Alida-Weinhage-Ring 1, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0803@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260928T103000
+DTEND;TZID=Europe/Berlin:20260928T113000
+SUMMARY:Home visit by guardian – A. Conradi
+LOCATION:Therese-Jäntsch-Straße 34/21, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0745@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20260928T140000
+DTEND;TZID=Europe/Berlin:20260928T150000
+SUMMARY:Home visit by guardian – M. Holt
+LOCATION:Emmy-Hahn-Ring 42, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0846@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261005T104500
+DTEND;TZID=Europe/Berlin:20261005T114500
+SUMMARY:Home visit by guardian – I. Hornich
+LOCATION:Maria-Luise-Lange-Allee 42-54, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-10-06@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261006T093000
+DTEND;TZID=Europe/Berlin:20261006T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:EVT-085@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261007T180000
+DTEND;TZID=Europe/Berlin:20261007T200000
+SUMMARY:Information evening: Lasting power of attorney and advance directive (
+LOCATION:Rhein-Hilfe branch office Bonn
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0720@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261008T143000
+DTEND;TZID=Europe/Berlin:20261008T153000
+SUMMARY:Home visit by guardian – K. Henk
+LOCATION:Tintzmannallee 51-43, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0879@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261009T091500
+DTEND;TZID=Europe/Berlin:20261009T101500
+SUMMARY:Home visit by guardian – M. Ruppert
+LOCATION:Emmy-Hahn-Ring 42, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0876@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261009T114500
+DTEND;TZID=Europe/Berlin:20261009T124500
+SUMMARY:Specialist appointment (Orthopaedics) – M. Ruppert
+LOCATION:Praxis Dr. med. Jasmin Preiß
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0842@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261012T110000
+DTEND;TZID=Europe/Berlin:20261012T120000
+SUMMARY:Home visit by guardian – E. Junk
+LOCATION:Holtallee 6-2, Köln
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0827@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261012T133000
+DTEND;TZID=Europe/Berlin:20261012T143000
+SUMMARY:Home visit by guardian – W. Kroker
+LOCATION:Schollstraße 77/35, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ABW-030@rhein-hilfe.example
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261018
+SUMMARY:Annual leave
+LOCATION:
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0668@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261016T081500
+DTEND;TZID=Europe/Berlin:20261016T091500
+SUMMARY:Home visit by guardian – E. Ortmann
+LOCATION:Birgid-Bruder-Platz 6, Köln
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0718@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261020T091500
+DTEND;TZID=Europe/Berlin:20261020T101500
+SUMMARY:Home visit by guardian – K. Henk
+LOCATION:Tintzmannallee 51-43, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0858@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261021T151500
+DTEND;TZID=Europe/Berlin:20261021T161500
+SUMMARY:Specialist appointment (Orthopaedics) – M. Stadelmann
+LOCATION:Praxis Dr. med. Jasmin Preiß
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0701@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261022T084500
+DTEND;TZID=Europe/Berlin:20261022T094500
+SUMMARY:Home visit by guardian – T. Dietz
+LOCATION:Mangoldgasse 6, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0792@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261023T164500
+DTEND;TZID=Europe/Berlin:20261023T174500
+SUMMARY:Specialist appointment (Neurology) – H. Trub
+LOCATION:Praxis Dr. med. Helmut Seip
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0761@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261026T123000
+DTEND;TZID=Europe/Berlin:20261026T133000
+SUMMARY:Specialist appointment (Internal medicine) – R. Stroh
+LOCATION:Praxis Dr. med. Christine Stey
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0700@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261026T140000
+DTEND;TZID=Europe/Berlin:20261026T150000
+SUMMARY:Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe) – T. Dietz
+LOCATION:Haus Lebensweg
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0669@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261026T141500
+DTEND;TZID=Europe/Berlin:20261026T151500
+SUMMARY:Home visit by guardian – E. Ortmann
+LOCATION:Birgid-Bruder-Platz 6, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0871@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261027T130000
+DTEND;TZID=Europe/Berlin:20261027T140000
+SUMMARY:Home visit by guardian – A. Atzler
+LOCATION:Strohstr. 44-50, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0694@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261028T080000
+DTEND;TZID=Europe/Berlin:20261028T090000
+SUMMARY:Home visit by guardian – A. Bachmann
+LOCATION:Reisingring 8, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-11-03@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261103T093000
+DTEND;TZID=Europe/Berlin:20261103T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0687@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261104T094500
+DTEND;TZID=Europe/Berlin:20261104T104500
+SUMMARY:Specialist appointment (Orthopaedics) – N. Flantz
+LOCATION:Praxis Dr. med. Jasmin Preiß
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0834@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261105T093000
+DTEND;TZID=Europe/Berlin:20261105T103000
+SUMMARY:Home visit by guardian – W. Täsche
+LOCATION:Wolf-Johann-Platz 6-5, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0736@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261105T111500
+DTEND;TZID=Europe/Berlin:20261105T121500
+SUMMARY:Home visit by guardian – T. Süßebier
+LOCATION:c/o emergency shelter, Gottlieb-Misicher-Straße 9/4, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0757@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261110T120000
+DTEND;TZID=Europe/Berlin:20261110T130000
+SUMMARY:Home visit by guardian – M. Reuter
+LOCATION:Cilli-Schuchhardt-Allee 2, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0814@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261110T164500
+DTEND;TZID=Europe/Berlin:20261110T174500
+SUMMARY:Home visit by guardian – M. Römer
+LOCATION:Charlotte-Pölitz-Platz 3-3, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0895@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261111T153000
+DTEND;TZID=Europe/Berlin:20261111T163000
+SUMMARY:Home visit by guardian – B. Vollbrecht
+LOCATION:Mareile-Rose-Ring 23, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0783@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261113T160000
+DTEND;TZID=Europe/Berlin:20261113T170000
+SUMMARY:Specialist appointment (Orthopaedics) – K. Kohl
+LOCATION:Praxis Dr. med. Jasmin Preiß
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0766@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261116T134500
+DTEND;TZID=Europe/Berlin:20261116T144500
+SUMMARY:Home visit by guardian – R. Stroh
+LOCATION:Alida-Weinhage-Ring 1, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0833@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261117T100000
+DTEND;TZID=Europe/Berlin:20261117T110000
+SUMMARY:Home visit by guardian – W. Täsche
+LOCATION:Wolf-Johann-Platz 6-5, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0891@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261123T103000
+DTEND;TZID=Europe/Berlin:20261123T113000
+SUMMARY:Specialist appointment (Neurology) – B. Vollbrecht
+LOCATION:Praxis Dr. med. Hans-Walter Bärer
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0888@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261123T121500
+DTEND;TZID=Europe/Berlin:20261123T131500
+SUMMARY:Home visit by guardian – M. Schacht
+LOCATION:Viola-Steuer-Weg 4, Bonn
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0682@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261123T144500
+DTEND;TZID=Europe/Berlin:20261123T154500
+SUMMARY:Home visit by guardian – K. Beer
+LOCATION:Traude-Staude-Gasse 6, Leverkusen
+STATUS:CANCELLED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0813@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261125T083000
+DTEND;TZID=Europe/Berlin:20261125T093000
+SUMMARY:Home visit by guardian – M. Römer
+LOCATION:Charlotte-Pölitz-Platz 3-3, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0808@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261125T093000
+DTEND;TZID=Europe/Berlin:20261125T103000
+SUMMARY:Home visit by guardian – B. Klapp
+LOCATION:Guenther-Zorbach-Ring 8/2, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0756@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261127T160000
+DTEND;TZID=Europe/Berlin:20261127T170000
+SUMMARY:Home visit by guardian – M. Reuter
+LOCATION:Cilli-Schuchhardt-Allee 2, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TEAM-2026-12-01@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261201T093000
+DTEND;TZID=Europe/Berlin:20261201T113000
+SUMMARY:Team meeting
+LOCATION:Head office Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0775@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261203T110000
+DTEND;TZID=Europe/Berlin:20261203T120000
+SUMMARY:Home visit by guardian – L. Scheibe
+LOCATION:Mangoldgasse 6, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0735@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261204T114500
+DTEND;TZID=Europe/Berlin:20261204T124500
+SUMMARY:Specialist appointment (Psychiatry) – T. Süßebier
+LOCATION:Praxis Dr. med. Herwig Kraus
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0826@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261204T144500
+DTEND;TZID=Europe/Berlin:20261204T154500
+SUMMARY:Home visit by guardian – W. Kroker
+LOCATION:Schollstraße 77/35, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0843@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261209T103000
+DTEND;TZID=Europe/Berlin:20261209T113000
+SUMMARY:GP appointment – I. Hornich
+LOCATION:Praxis Dr. med. Telse Baum
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0714@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261211T113000
+DTEND;TZID=Europe/Berlin:20261211T123000
+SUMMARY:GP appointment – K. Henk
+LOCATION:Praxis Dr. med. Raymond Rust
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0798@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261211T141500
+DTEND;TZID=Europe/Berlin:20261211T151500
+SUMMARY:Home visit by guardian – H. Trub
+LOCATION:Emmy-Hahn-Ring 42, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0828@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261211T153000
+DTEND;TZID=Europe/Berlin:20261211T163000
+SUMMARY:Home visit by guardian – W. Kroker
+LOCATION:Schollstraße 77/35, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0767@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261217T101500
+DTEND;TZID=Europe/Berlin:20261217T111500
+SUMMARY:GP appointment – L. Scheibe
+LOCATION:Praxis Dr. med. Nina Bohnbach
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0712@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261218T094500
+DTEND;TZID=Europe/Berlin:20261218T104500
+SUMMARY:Home visit by guardian – F. Kruschwitz
+LOCATION:Birgid-Bruder-Platz 6, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0796@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261221T104500
+DTEND;TZID=Europe/Berlin:20261221T114500
+SUMMARY:Care level assessment by Medizinischer Dienst – H. Trub
+LOCATION:Emmy-Hahn-Ring 42, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0870@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261221T121500
+DTEND;TZID=Europe/Berlin:20261221T131500
+SUMMARY:Care level assessment by Medizinischer Dienst – A. Atzler
+LOCATION:Strohstr. 44-50, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0711@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261223T154500
+DTEND;TZID=Europe/Berlin:20261223T164500
+SUMMARY:Home visit by guardian – F. Kruschwitz
+LOCATION:Birgid-Bruder-Platz 6, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0702@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261224T081500
+DTEND;TZID=Europe/Berlin:20261224T091500
+SUMMARY:Home visit by guardian – T. Dietz
+LOCATION:Mangoldgasse 6, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0862@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261228T114500
+DTEND;TZID=Europe/Berlin:20261228T124500
+SUMMARY:Home visit by guardian – M. Stadelmann
+LOCATION:Geiselweg 9, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0886@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261228T161500
+DTEND;TZID=Europe/Berlin:20261228T171500
+SUMMARY:Home visit by guardian – M. Schacht
+LOCATION:Viola-Steuer-Weg 4, Bonn
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0764@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261230T130000
+DTEND;TZID=Europe/Berlin:20261230T140000
+SUMMARY:Specialist appointment (Neurology) – R. Stroh
+LOCATION:Praxis Dr. med. Hans-Walter Bärer
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0835@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20261231T110000
+DTEND;TZID=Europe/Berlin:20261231T120000
+SUMMARY:Home visit by guardian – W. Täsche
+LOCATION:Wolf-Johann-Platz 6-5, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0713@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270104T101500
+DTEND;TZID=Europe/Berlin:20270104T111500
+SUMMARY:GP appointment – K. Henk
+LOCATION:Praxis Dr. med. Raymond Rust
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0847@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270104T110000
+DTEND;TZID=Europe/Berlin:20270104T120000
+SUMMARY:Home visit by guardian – I. Hornich
+LOCATION:Maria-Luise-Lange-Allee 42-54, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0859@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270104T153000
+DTEND;TZID=Europe/Berlin:20270104T163000
+SUMMARY:Specialist appointment (Urology) – M. Stadelmann
+LOCATION:Praxis Dr. med. Andy Oderwald
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0744@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270107T090000
+DTEND;TZID=Europe/Berlin:20270107T100000
+SUMMARY:Care level assessment by Medizinischer Dienst – M. Holt
+LOCATION:Emmy-Hahn-Ring 42, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0789@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270114T154500
+DTEND;TZID=Europe/Berlin:20270114T164500
+SUMMARY:Home visit by guardian – K. Kohl
+LOCATION:Gotthardweg 2-5, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0679@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270119T121500
+DTEND;TZID=Europe/Berlin:20270119T131500
+SUMMARY:Specialist appointment (Internal medicine) – K. Beer
+LOCATION:Praxis Dr. med. Nick Reichmann
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0710@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270121T081500
+DTEND;TZID=Europe/Berlin:20270121T091500
+SUMMARY:Home visit by guardian – F. Kruschwitz
+LOCATION:Birgid-Bruder-Platz 6, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0776@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270121T134500
+DTEND;TZID=Europe/Berlin:20270121T144500
+SUMMARY:Home visit by guardian – L. Scheibe
+LOCATION:Mangoldgasse 6, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0887@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270125T084500
+DTEND;TZID=Europe/Berlin:20270125T094500
+SUMMARY:Home visit by guardian – M. Schacht
+LOCATION:Viola-Steuer-Weg 4, Bonn
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0797@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270125T094500
+DTEND;TZID=Europe/Berlin:20270125T104500
+SUMMARY:Home visit by guardian – H. Trub
+LOCATION:Emmy-Hahn-Ring 42, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0788@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270126T113000
+DTEND;TZID=Europe/Berlin:20270126T123000
+SUMMARY:Court hearing on extension of guardianship – K. Kohl
+LOCATION:Amtsgericht Köln – Betreuungsgericht
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0725@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270128T123000
+DTEND;TZID=Europe/Berlin:20270128T133000
+SUMMARY:Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe) – O. Beckmann
+LOCATION:Haus Lebensweg
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0731@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270128T164500
+DTEND;TZID=Europe/Berlin:20270128T174500
+SUMMARY:Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe) – J. Lübs
+LOCATION:Wohngemeinschaft Brücke
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0705@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270129T150000
+DTEND;TZID=Europe/Berlin:20270129T160000
+SUMMARY:Specialist appointment (Neurology) – F. Kruschwitz
+LOCATION:Praxis Dr. med. Hans-Walter Bärer
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0802@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270201T090000
+DTEND;TZID=Europe/Berlin:20270201T100000
+SUMMARY:Court hearing on extension of guardianship – A. Conradi
+LOCATION:Amtsgericht Köln – Betreuungsgericht
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0806@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270201T151500
+DTEND;TZID=Europe/Berlin:20270201T161500
+SUMMARY:Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe) – B. Klapp
+LOCATION:Wohngemeinschaft Brücke
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0727@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270202T100000
+DTEND;TZID=Europe/Berlin:20270202T110000
+SUMMARY:Home visit by guardian – O. Beckmann
+LOCATION:Mangoldgasse 6, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0824@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270205T163000
+DTEND;TZID=Europe/Berlin:20270205T173000
+SUMMARY:Specialist appointment (Neurology) – W. Kroker
+LOCATION:Praxis Dr. med. Helmut Seip
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0821@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270208T140000
+DTEND;TZID=Europe/Berlin:20270208T150000
+SUMMARY:Home visit by guardian – E. Linke
+LOCATION:Netteallee 55, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0748@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270208T144500
+DTEND;TZID=Europe/Berlin:20270208T154500
+SUMMARY:Home visit by guardian – A. Hänel
+LOCATION:Katalin-Trub-Straße 34, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0841@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270215T094500
+DTEND;TZID=Europe/Berlin:20270215T104500
+SUMMARY:Home visit by guardian – E. Junk
+LOCATION:Holtallee 6-2, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0820@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270215T111500
+DTEND;TZID=Europe/Berlin:20270215T121500
+SUMMARY:Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe) – E. Linke
+LOCATION:Landschaftsverband Rheinland (LVR)
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0815@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270217T080000
+DTEND;TZID=Europe/Berlin:20270217T090000
+SUMMARY:Home visit by guardian – M. Römer
+LOCATION:Charlotte-Pölitz-Platz 3-3, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0726@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270218T153000
+DTEND;TZID=Europe/Berlin:20270218T163000
+SUMMARY:Home visit by guardian – O. Beckmann
+LOCATION:Mangoldgasse 6, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0688@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270222T081500
+DTEND;TZID=Europe/Berlin:20270222T091500
+SUMMARY:Home visit by guardian – N. Flantz
+LOCATION:Cilli-Schuchhardt-Allee 2, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0848@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270222T101500
+DTEND;TZID=Europe/Berlin:20270222T111500
+SUMMARY:Home visit by guardian – I. Hornich
+LOCATION:Maria-Luise-Lange-Allee 42-54, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0675@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270222T113000
+DTEND;TZID=Europe/Berlin:20270222T123000
+SUMMARY:Home visit by guardian – W. Ullrich
+LOCATION:Miesplatz 92/82, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0885@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270225T101500
+DTEND;TZID=Europe/Berlin:20270225T111500
+SUMMARY:Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe) – M. Schacht
+LOCATION:Wohnverbund Rheinblick
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0777@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270301T094500
+DTEND;TZID=Europe/Berlin:20270301T104500
+SUMMARY:Home visit by guardian – L. Scheibe
+LOCATION:Mangoldgasse 6, Köln
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0818@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270301T120000
+DTEND;TZID=Europe/Berlin:20270301T130000
+SUMMARY:Specialist appointment (Psychiatry) – E. Linke
+LOCATION:Praxis Dr. med. Jutta Wähner
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:TER-0893@rhein-hilfe.example
+DTSTART;TZID=Europe/Berlin:20270302T100000
+DTEND;TZID=Europe/Berlin:20270302T110000
+SUMMARY:Specialist appointment (Urology) – B. Vollbrecht
+LOCATION:Praxis Dr. med. Andy Oderwald
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

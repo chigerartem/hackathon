@@ -1,0 +1,527 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0233",
+    "salutation": "Mr",
+    "first_name": "Dierk",
+    "last_name": "Schinke",
+    "birth_name": "",
+    "birth_date": "1972-04-27",
+    "place_of_birth": "Essen",
+    "age": 54,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Protestant",
+    "street": "Viola-Steuer-Weg 4",
+    "postcode": "53159",
+    "city": "Bonn",
+    "registered_since": "2024-11-22",
+    "residence_type": "Supported housing (besondere Wohnform, Eingliederungshilfe)",
+    "facility_id": "ORG-0111",
+    "phone": "",
+    "health_insurance": "Techniker Krankenkasse",
+    "insurance_number": "B874065342",
+    "pension_insurance_number": "48 270472 S 660",
+    "tax_id": "82 656 488 739",
+    "id_card_number": "LN1860036",
+    "id_card_valid_until": "2029-04-29",
+    "pflegegrad": 2,
+    "gdb": 60,
+    "merkzeichen": [
+      "B"
+    ],
+    "aids": [
+      "Incontinence supplies",
+      "Hearing aid",
+      "Shower chair"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Cannot read – explain important content verbally.",
+    "wishes": "Would like a holiday at the North Sea.",
+    "profile": "intellectual_disability",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0233",
+    "ward_id": "BTR-0233",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 254/25",
+    "judge": "Rolf-Dieter Heuser",
+    "rechtspfleger": "Celal Hahn",
+    "start_date": "2025-01-30",
+    "last_decision": "2025-01-30",
+    "review_due": "2032-01-30",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Dealings with care facilities (Heim- und Wohnvertragsangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B",
+      "H"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-009",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0274",
+        "guardianship_id": "BTG-0233",
+        "staff_id": "STF-009",
+        "from": "2025-01-30",
+        "to": "",
+        "court_decision": "2025-01-30"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0373",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE28206216554877344474",
+      "holder": "Dierk Schinke",
+      "opened": "2007-07-26",
+      "opening_balance": 555.3,
+      "opening_balance_date": "2025-01-30",
+      "balance": 2901.66,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0498",
+      "type": "Current account",
+      "description": "Commerzbank, DE28206216554877344474",
+      "value_at_start": 555.3,
+      "value_current": 2901.66,
+      "valuation_date_start": "2025-01-30",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0373"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1226",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Bonn – Amt für Soziales",
+      "amount_monthly": 897.49,
+      "approved_from": "2024-02-01",
+      "approved_until": "2025-01-31",
+      "status": "expired – renewed",
+      "file_number": "20982/229C",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1227",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Bonn – Amt für Soziales",
+      "amount_monthly": 897.49,
+      "approved_from": "2025-02-01",
+      "approved_until": "2026-01-31",
+      "status": "expired – renewed",
+      "file_number": "25576/152B",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1228",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Bonn – Amt für Soziales",
+      "amount_monthly": 897.49,
+      "approved_from": "2026-02-01",
+      "approved_until": "2027-01-31",
+      "status": "approved",
+      "file_number": "81907/618F",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1229",
+      "type": "Care level 2 (Pflegegrad 2)",
+      "provider": "Techniker Krankenkasse – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2026-04-06",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "71081/767G",
+      "notes": "care in kind via home care service"
+    },
+    {
+      "id": "LST-1230",
+      "type": "Integration assistance – support services (Eingliederungshilfe, SGB IX)",
+      "provider": "Landschaftsverband Rheinland (LVR)",
+      "amount_monthly": null,
+      "approved_from": "2025-03-01",
+      "approved_until": "2027-02-28",
+      "status": "needs assessment in progress (Gesamtplanverfahren)",
+      "file_number": "75017/958B",
+      "notes": "paid directly to the service provider"
+    },
+    {
+      "id": "LST-1231",
+      "type": "Severe disability pass, degree of disability 60, marks B",
+      "provider": "Stadt Bonn – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2019-10-23",
+      "approved_until": "2030-10-17",
+      "status": "valid",
+      "file_number": "30634/210B",
+      "notes": ""
+    },
+    {
+      "id": "LST-1232",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "Techniker Krankenkasse",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "60343/981D",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0721",
+      "icd10": "F70.1",
+      "description": "Mild intellectual disability with significant behavioural impairment",
+      "kind": "Primary diagnosis",
+      "since": "1975-04-27",
+      "treated_by": "Praxis Dr. med. Senta Kreusel"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0693",
+      "drug": "Risperidone",
+      "dose": "1 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F70.1",
+      "prescribed_by": "Praxis Dr. med. Senta Kreusel",
+      "since": "1978-08-20",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1864",
+      "guardianship_id": "BTG-0233",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2025-01-30",
+      "period_to": "2025-01-30",
+      "due_date": "2025-04-30",
+      "submitted": "2025-05-14",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1865",
+      "guardianship_id": "BTG-0233",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2025-01-30",
+      "period_to": "2025-01-30",
+      "due_date": "2025-04-30",
+      "submitted": "2025-05-11",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1866",
+      "guardianship_id": "BTG-0233",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-30",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-04-04",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1867",
+      "guardianship_id": "BTG-0233",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-30",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-04-11",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1868",
+      "guardianship_id": "BTG-0233",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1869",
+      "guardianship_id": "BTG-0233",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1396",
+      "role": "GP",
+      "name": "Praxis Dr. med. Stephanie Renner",
+      "relation": "",
+      "organization_id": "ORG-0056",
+      "phone": "+49 228 1682524",
+      "email": "praxis@praxis-dr-med-stephanie-renner.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1397",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Senta Kreusel",
+      "relation": "",
+      "organization_id": "ORG-0074",
+      "phone": "+49 160 90889098",
+      "email": "praxis@praxis-dr-med-senta-kreusel.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1398",
+      "role": "Facility / key worker",
+      "name": "Editha Jäkel (Wohnverbund Rheinblick)",
+      "relation": "",
+      "organization_id": "ORG-0111",
+      "phone": "+49 228 3019694",
+      "email": "kontakt@wohnverbund-rheinblick.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1399",
+      "role": "Workshop social services",
+      "name": "Ingrid Tröst (Werkstatt Brückenschlag gGmbH)",
+      "relation": "",
+      "organization_id": "ORG-0114",
+      "phone": "+49 228 7518210",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1400",
+      "role": "Benefits caseworker",
+      "name": "Francesca Höfig (Stadt Bonn – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0011",
+      "phone": "+49 228 4537923",
+      "email": "f.höfig@stadt-bonn-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1401",
+      "role": "Social psychiatric service",
+      "name": "Sigmund Kohl (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1465",
+      "staff_id": "STF-009",
+      "date": "2026-11-02",
+      "time": "13:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Stephanie Renner",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1466",
+      "staff_id": "STF-009",
+      "date": "2026-12-08",
+      "time": "10:00",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Senta Kreusel",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1467",
+      "staff_id": "STF-009",
+      "date": "2026-11-27",
+      "time": "12:30",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Senta Kreusel",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1468",
+      "staff_id": "STF-009",
+      "date": "2026-11-06",
+      "time": "09:15",
+      "type": "Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe)",
+      "location": "Wohnverbund Rheinblick",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1469",
+      "staff_id": "STF-009",
+      "date": "2026-12-18",
+      "time": "13:15",
+      "type": "Home visit by guardian",
+      "location": "Viola-Steuer-Weg 4, Bonn",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01436",
+      "guardianship_id": "BTG-0233",
+      "period_from": "2025-01-30",
+      "period_to": "2025-03-31",
+      "months": 2.06,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 803.1,
+      "submitted": "2025-04-08",
+      "status": "paid",
+      "paid_date": "2025-05-22",
+      "amount_paid": 803.1,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01437",
+      "guardianship_id": "BTG-0233",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 846.0,
+      "submitted": "2025-07-10",
+      "status": "paid",
+      "paid_date": "2025-07-30",
+      "amount_paid": 846.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01438",
+      "guardianship_id": "BTG-0233",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 741.0,
+      "submitted": "2025-10-15",
+      "status": "paid",
+      "paid_date": "2025-12-15",
+      "amount_paid": 741.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01439",
+      "guardianship_id": "BTG-0233",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 741.0,
+      "submitted": "2026-01-12",
+      "status": "paid (reduced by court)",
+      "paid_date": "2026-03-09",
+      "amount_paid": 586.05,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01440",
+      "guardianship_id": "BTG-0233",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 618.0,
+      "submitted": "2026-04-10",
+      "status": "paid",
+      "paid_date": "2026-06-18",
+      "amount_paid": 618.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01441",
+      "guardianship_id": "BTG-0233",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 618.0,
+      "submitted": "2026-07-22",
+      "status": "paid",
+      "paid_date": "2026-08-31",
+      "amount_paid": 618.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01442",
+      "guardianship_id": "BTG-0233",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 618.0,
+      "submitted": "2026-10-26",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-009"
+    }
+  ],
+  "activity_summary": {
+    "count": 67,
+    "home_visits": 21
+  }
+}

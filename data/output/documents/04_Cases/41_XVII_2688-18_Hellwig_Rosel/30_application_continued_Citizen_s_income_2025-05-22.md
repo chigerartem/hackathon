@@ -1,0 +1,23 @@
+**Rhein-Hilfe Betreuungsverein e.V.**  
+Sönke Kranz, Association guardian · s.kranz@rhein-hilfe.example · +49 221 9203706  
+Head office Köln · Tibor-Geisel-Allee 1/1 · 50699 Köln  
+Phone +49 221 9203504 · info@rhein-hilfe.example
+
+---
+
+Jobcenter Köln
+
+**Date:** 22 May 2025  
+**Reference:** 90877/788D
+
+## Application for continued payment – Citizen's income
+
+As guardian of Rosel Hellwig (court decision enclosed), I apply for continued payment of Citizen's income (Bürgergeld, SGB II) from 1 July 2025.
+
+There have been no changes in the personal circumstances. Enclosed: account statements of the last three months, current rent certificate, pension notice. Please send all correspondence to my office address.
+
+Kind regards
+
+Sönke Kranz  
+Association guardian (Vereinsbetreuer:in)  
+Rhein-Hilfe Betreuungsverein e.V.

@@ -1,0 +1,538 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0099",
+    "salutation": "Mr",
+    "first_name": "Freddy",
+    "last_name": "Bolander",
+    "birth_name": "",
+    "birth_date": "1987-01-11",
+    "place_of_birth": "Essen",
+    "age": 39,
+    "gender": "male",
+    "marital_status": "married",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "none",
+    "street": "Guenther-Zorbach-Ring 8/2",
+    "postcode": "50702",
+    "city": "Köln",
+    "registered_since": "2026-07-03",
+    "residence_type": "Supported housing (besondere Wohnform, Eingliederungshilfe)",
+    "facility_id": "ORG-0107",
+    "phone": "+49 170 42549939",
+    "health_insurance": "DAK-Gesundheit",
+    "insurance_number": "T667483546",
+    "pension_insurance_number": "36 110187 B 920",
+    "tax_id": "83 863 771 680",
+    "id_card_number": "LZ1327794",
+    "id_card_valid_until": "2029-10-20",
+    "pflegegrad": 0,
+    "gdb": 70,
+    "merkzeichen": [
+      "G",
+      "B"
+    ],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "No own phone – contact via the facility.",
+    "wishes": "Wishes contact with the daughter.",
+    "profile": "addiction",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0099",
+    "ward_id": "BTR-0099",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 466/26",
+    "judge": "Dieter Schäfer",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2026-06-30",
+    "last_decision": "2026-06-30",
+    "review_due": "2028-06-30",
+    "against_declared_will": true,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "G",
+      "A"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-004",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0099",
+        "guardianship_id": "BTG-0099",
+        "staff_id": "STF-004",
+        "from": "2026-06-30",
+        "to": "",
+        "court_decision": "2026-06-30"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0148",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE96306038441682743981",
+      "holder": "Freddy Bolander",
+      "opened": "1996-12-15",
+      "opening_balance": 1495.09,
+      "opening_balance_date": "2026-06-30",
+      "balance": 2845.27,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0190",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE96306038441682743981",
+      "value_at_start": 1495.09,
+      "value_current": 2845.27,
+      "valuation_date_start": "2026-06-30",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0148"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0489",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 1074.65,
+      "approved_from": "2025-12-01",
+      "approved_until": "2026-11-30",
+      "status": "expired – renewed",
+      "file_number": "39893/570D",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0490",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Köln",
+      "amount_monthly": 1074.65,
+      "approved_from": "2026-12-01",
+      "approved_until": "2027-11-30",
+      "status": "approved",
+      "file_number": "42155/648A",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0491",
+      "type": "Integration assistance – support services (Eingliederungshilfe, SGB IX)",
+      "provider": "Landschaftsverband Rheinland (LVR)",
+      "amount_monthly": null,
+      "approved_from": "2025-10-01",
+      "approved_until": "2027-09-30",
+      "status": "approved",
+      "file_number": "23120/607H",
+      "notes": "paid directly to the service provider"
+    },
+    {
+      "id": "LST-0492",
+      "type": "Severe disability pass, degree of disability 70, marks G B",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2023-03-30",
+      "approved_until": "2029-09-16",
+      "status": "valid",
+      "file_number": "15872/389D",
+      "notes": ""
+    },
+    {
+      "id": "LST-0493",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "DAK-Gesundheit",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "80031/810B",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "debts": [
+    {
+      "id": "SCH-0053",
+      "creditor": "Versandhaus Weststern GmbH",
+      "kind": "Mail-order purchase",
+      "original_amount": 4379.76,
+      "open_amount": 1990.77,
+      "monthly_rate": 10.0,
+      "status": "Instalment plan",
+      "since": "2023-07-07",
+      "file_reference": "Cust. no. 7466644"
+    },
+    {
+      "id": "SCH-0054",
+      "creditor": "FunkNetz Mobil GmbH",
+      "kind": "Mobile phone contract",
+      "original_amount": 3529.57,
+      "open_amount": 2606.19,
+      "monthly_rate": 10.0,
+      "status": "Instalment plan",
+      "since": "2025-03-06",
+      "file_reference": "Ref. 5473503"
+    },
+    {
+      "id": "SCH-0055",
+      "creditor": "Rheinblick Immobilien GmbH",
+      "kind": "Rent arrears",
+      "original_amount": 1961.5,
+      "open_amount": 2021.09,
+      "monthly_rate": 0.0,
+      "status": "Unclear – being checked",
+      "since": "2026-04-25",
+      "file_reference": "Ref. 6529180"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0278",
+      "icd10": "F10.2",
+      "description": "Alcohol dependence syndrome",
+      "kind": "Primary diagnosis",
+      "since": "2013-12-04",
+      "treated_by": "Praxis Dr. med. Inka Hörle"
+    },
+    {
+      "id": "DIA-0279",
+      "icd10": "F17.2",
+      "description": "Tobacco dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2026-03-08",
+      "treated_by": "Praxis Dr. med. Nina Bohnbach"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0260",
+      "drug": "Thiamine (vitamin B1)",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "F10.2",
+      "prescribed_by": "Praxis Dr. med. Inka Hörle",
+      "since": "2018-10-06",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0046",
+      "clinic_id": "ORG-0116",
+      "clinic": "St.-Elisabeth-Krankenhaus",
+      "department": "Cardiology",
+      "admission": "2026-07-07",
+      "discharge": "2026-07-23",
+      "reason": "Hypertensive crisis",
+      "legal_basis": "voluntary"
+    },
+    {
+      "id": "KH-0047",
+      "clinic_id": "ORG-0118",
+      "clinic": "Fachklinik für Psychiatrie und Psychotherapie Am Waldrand",
+      "department": "Addiction medicine",
+      "admission": "2026-09-05",
+      "discharge": "2026-10-12",
+      "reason": "Qualified alcohol withdrawal treatment",
+      "legal_basis": "voluntary"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1100",
+      "guardianship_id": "BTG-0099",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2026-06-30",
+      "period_to": "2026-06-30",
+      "due_date": "2026-09-28",
+      "submitted": "2026-10-06",
+      "status": "submitted",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1101",
+      "guardianship_id": "BTG-0099",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2026-06-30",
+      "period_to": "2026-06-30",
+      "due_date": "2026-09-28",
+      "submitted": "2026-10-18",
+      "status": "submitted",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1102",
+      "guardianship_id": "BTG-0099",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-06-30",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1103",
+      "guardianship_id": "BTG-0099",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-06-30",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0547",
+      "role": "GP",
+      "name": "Praxis Dr. med. Nina Bohnbach",
+      "relation": "",
+      "organization_id": "ORG-0052",
+      "phone": "+49 221 3941005",
+      "email": "praxis@praxis-dr-med-nina-bohnbach.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0548",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Inka Hörle",
+      "relation": "",
+      "organization_id": "ORG-0068",
+      "phone": "+49 151 43091325",
+      "email": "praxis@praxis-dr-med-inka-horle.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0549",
+      "role": "Facility / key worker",
+      "name": "Slobodan Röhricht (Wohngemeinschaft Brücke)",
+      "relation": "",
+      "organization_id": "ORG-0107",
+      "phone": "+49 170 84638503",
+      "email": "kontakt@wohngemeinschaft-brucke.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0550",
+      "role": "Benefits caseworker",
+      "name": "Agnieszka Biggen (Jobcenter Köln)",
+      "relation": "",
+      "organization_id": "ORG-0001",
+      "phone": "+49 221 1819583",
+      "email": "a.biggen@jobcenter-koln.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0551",
+      "role": "Social psychiatric service",
+      "name": "Wiltrud Kaul (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0613",
+      "staff_id": "STF-004",
+      "date": "2026-10-07",
+      "time": "10:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Nina Bohnbach",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0614",
+      "staff_id": "STF-004",
+      "date": "2026-09-10",
+      "time": "16:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Nina Bohnbach",
+      "guardian_attends": false,
+      "status": "no-show",
+      "notes": ""
+    },
+    {
+      "id": "TER-0615",
+      "staff_id": "STF-004",
+      "date": "2026-09-14",
+      "time": "15:45",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Inka Hörle",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0616",
+      "staff_id": "STF-004",
+      "date": "2026-12-31",
+      "time": "16:45",
+      "type": "Jobcenter appointment",
+      "location": "Jobcenter Köln",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0617",
+      "staff_id": "STF-004",
+      "date": "2026-10-05",
+      "time": "08:30",
+      "type": "Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe)",
+      "location": "Wohngemeinschaft Brücke",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0618",
+      "staff_id": "STF-004",
+      "date": "2026-10-26",
+      "time": "10:00",
+      "type": "Home visit by guardian",
+      "location": "Guenther-Zorbach-Ring 8/2, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0619",
+      "staff_id": "STF-004",
+      "date": "2026-09-14",
+      "time": "14:15",
+      "type": "Home visit by guardian",
+      "location": "Guenther-Zorbach-Ring 8/2, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0620",
+      "staff_id": "STF-004",
+      "date": "2026-10-06",
+      "time": "14:45",
+      "type": "Home visit by guardian",
+      "location": "Guenther-Zorbach-Ring 8/2, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0373",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0099",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0374",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0099",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0375",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0099",
+      "title": "Check claim of Rheinblick Immobilien GmbH (EUR 2,021.09)",
+      "category": "Debts",
+      "due_date": "2026-12-16",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0376",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0099",
+      "title": "Cancel mobile phone contract",
+      "category": "Other",
+      "due_date": "2027-01-05",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00582",
+      "guardianship_id": "BTG-0099",
+      "period_from": "2026-06-30",
+      "period_to": "2026-06-30",
+      "months": 0.03,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 12.97,
+      "submitted": "2026-07-27",
+      "status": "paid",
+      "paid_date": "2026-10-06",
+      "amount_paid": 12.97,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00583",
+      "guardianship_id": "BTG-0099",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1060.0,
+      "submitted": "2026-10-26",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-004"
+    }
+  ],
+  "activity_summary": {
+    "count": 12,
+    "home_visits": 3
+  }
+}

@@ -1,0 +1,553 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0088",
+    "salutation": "Mr",
+    "first_name": "Cornelius",
+    "last_name": "Metz",
+    "birth_name": "",
+    "birth_date": "1988-05-30",
+    "place_of_birth": "Essen",
+    "age": 38,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Liebeltweg 48-23",
+    "postcode": "50710",
+    "city": "Köln",
+    "registered_since": "2009-05-13",
+    "residence_type": "Living with relatives",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "DAK-Gesundheit",
+    "insurance_number": "P211039215",
+    "pension_insurance_number": "14 300588 M 391",
+    "tax_id": "32 896 879 133",
+    "id_card_number": "L71351728",
+    "id_card_valid_until": "2031-12-22",
+    "pflegegrad": 0,
+    "gdb": 50,
+    "merkzeichen": [
+      "G"
+    ],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Cannot read – explain important content verbally.",
+    "wishes": "Wants to move in with partner.",
+    "profile": "intellectual_disability",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0088",
+    "ward_id": "BTR-0088",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 1529/26",
+    "judge": "Dieter Schäfer",
+    "rechtspfleger": "Alwine Schleich",
+    "start_date": "2026-03-30",
+    "last_decision": "2026-03-30",
+    "review_due": "2033-03-30",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-004",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0088",
+        "guardianship_id": "BTG-0088",
+        "staff_id": "STF-004",
+        "from": "2026-03-30",
+        "to": "",
+        "court_decision": "2026-03-30"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0132",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE05325678396012465343",
+      "holder": "Cornelius Metz",
+      "opened": "2002-10-30",
+      "opening_balance": 2083.95,
+      "opening_balance_date": "2026-03-30",
+      "balance": 3097.65,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0133",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE98406343193965953033",
+      "holder": "Cornelius Metz",
+      "opened": "1998-06-18",
+      "opening_balance": 7517.19,
+      "opening_balance_date": "2026-03-30",
+      "balance": 7517.19,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0170",
+      "type": "Current account",
+      "description": "Commerzbank, DE05325678396012465343",
+      "value_at_start": 2083.95,
+      "value_current": 3097.65,
+      "valuation_date_start": "2026-03-30",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0132"
+    },
+    {
+      "id": "VRM-0171",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Commerzbank, DE98406343193965953033",
+      "value_at_start": 7517.19,
+      "value_current": 7517.19,
+      "valuation_date_start": "2026-03-30",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0133"
+    },
+    {
+      "id": "VRM-0172",
+      "type": "Vehicle",
+      "description": "Ford Fiesta, built 2014",
+      "value_at_start": 6484.72,
+      "value_current": 5706.55,
+      "valuation_date_start": "2026-03-30",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0434",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 647.67,
+      "approved_from": "2025-04-01",
+      "approved_until": "2026-03-31",
+      "status": "expired – renewed",
+      "file_number": "60355/782G",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0435",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 647.67,
+      "approved_from": "2026-04-01",
+      "approved_until": "2027-03-31",
+      "status": "approved",
+      "file_number": "10490/442A",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0436",
+      "type": "Severe disability pass, degree of disability 50, marks G",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2023-04-12",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "13447/923C",
+      "notes": ""
+    },
+    {
+      "id": "LST-0437",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "DAK-Gesundheit",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "57628/858F",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "debts": [
+    {
+      "id": "SCH-0047",
+      "creditor": "ARD ZDF Deutschlandradio Beitragsservice",
+      "kind": "Broadcasting fee arrears",
+      "original_amount": 1777.87,
+      "open_amount": 1321.33,
+      "monthly_rate": 25.0,
+      "status": "Instalment plan",
+      "since": "2021-04-08",
+      "file_reference": "File 5428741"
+    },
+    {
+      "id": "SCH-0048",
+      "creditor": "Credita Forderungsmanagement GmbH",
+      "kind": "Debt collection",
+      "original_amount": 1231.92,
+      "open_amount": 1367.6,
+      "monthly_rate": 0.0,
+      "status": "With debt collector",
+      "since": "2025-02-07",
+      "file_reference": "Cust. no. 5092100"
+    },
+    {
+      "id": "SCH-0049",
+      "creditor": "DAK-Gesundheit",
+      "kind": "Health insurance contribution arrears",
+      "original_amount": 1222.65,
+      "open_amount": 1324.06,
+      "monthly_rate": 0.0,
+      "status": "Referred to debt counselling",
+      "since": "2024-03-25",
+      "file_reference": "Cust. no. 4809493"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0253",
+      "icd10": "F71.0",
+      "description": "Moderate intellectual disability",
+      "kind": "Primary diagnosis",
+      "since": "1995-05-30",
+      "treated_by": "Praxis Dr. med. Herwig Kraus"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1045",
+      "guardianship_id": "BTG-0088",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2026-03-30",
+      "period_to": "2026-03-30",
+      "due_date": "2026-06-28",
+      "submitted": "2026-06-04",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1046",
+      "guardianship_id": "BTG-0088",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2026-03-30",
+      "period_to": "2026-03-30",
+      "due_date": "2026-06-28",
+      "submitted": "",
+      "status": "overdue",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1047",
+      "guardianship_id": "BTG-0088",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-03-30",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1048",
+      "guardianship_id": "BTG-0088",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-03-30",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0489",
+      "role": "GP",
+      "name": "Praxis Dr. med. Marjan Rogge",
+      "relation": "",
+      "organization_id": "ORG-0066",
+      "phone": "+49 162 57775103",
+      "email": "praxis@praxis-dr-med-marjan-rogge.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0490",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Herwig Kraus",
+      "relation": "",
+      "organization_id": "ORG-0069",
+      "phone": "+49 221 9010817",
+      "email": "praxis@praxis-dr-med-herwig-kraus.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0491",
+      "role": "Relative",
+      "name": "Hülya Metz",
+      "relation": "Brother",
+      "organization_id": "",
+      "phone": "+49 221 4517893",
+      "email": "hülya.metz@example.org",
+      "emergency_contact": true,
+      "notes": "ward lives with this relative"
+    },
+    {
+      "id": "KON-0492",
+      "role": "Relative",
+      "name": "Greta Metz",
+      "relation": "Mother",
+      "organization_id": "",
+      "phone": "+49 221 4600248",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0493",
+      "role": "Workshop social services",
+      "name": "Czeslaw Rose (Lindenhof-Werkstätten gGmbH)",
+      "relation": "",
+      "organization_id": "ORG-0113",
+      "phone": "+49 221 9830529",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0494",
+      "role": "Benefits caseworker",
+      "name": "Engin Bolander (Stadt Köln – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0002",
+      "phone": "+49 221 9249732",
+      "email": "e.bolander@stadt-koln-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0495",
+      "role": "Social psychiatric service",
+      "name": "Marisa Rogge (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0543",
+      "staff_id": "STF-004",
+      "date": "2026-10-09",
+      "time": "14:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Marjan Rogge",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0544",
+      "staff_id": "STF-004",
+      "date": "2026-11-04",
+      "time": "16:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Marjan Rogge",
+      "guardian_attends": false,
+      "status": "no-show",
+      "notes": ""
+    },
+    {
+      "id": "TER-0545",
+      "staff_id": "STF-004",
+      "date": "2027-02-01",
+      "time": "11:00",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Herwig Kraus",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0546",
+      "staff_id": "STF-004",
+      "date": "2027-02-11",
+      "time": "09:00",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Herwig Kraus",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0547",
+      "staff_id": "STF-004",
+      "date": "2027-02-12",
+      "time": "16:00",
+      "type": "Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe)",
+      "location": "Landschaftsverband Rheinland (LVR)",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0548",
+      "staff_id": "STF-004",
+      "date": "2027-01-12",
+      "time": "11:00",
+      "type": "Home visit by guardian",
+      "location": "Liebeltweg 48-23, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0549",
+      "staff_id": "STF-004",
+      "date": "2026-11-02",
+      "time": "15:00",
+      "type": "Home visit by guardian",
+      "location": "Liebeltweg 48-23, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0326",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0088",
+      "title": "OVERDUE: Asset inventory for 2026",
+      "category": "Court",
+      "due_date": "2026-06-28",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0327",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0088",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0328",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0088",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0329",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0088",
+      "title": "Check claim of Credita Forderungsmanagement GmbH (EUR 1,367.60)",
+      "category": "Debts",
+      "due_date": "2026-12-24",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0330",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0088",
+      "title": "Assets close to protected limit (EUR 10,000) – inform benefits agency?",
+      "category": "Finance",
+      "due_date": "2026-12-16",
+      "priority": "low",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00529",
+      "guardianship_id": "BTG-0088",
+      "period_from": "2026-03-30",
+      "period_to": "2026-03-31",
+      "months": 0.06,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 34.32,
+      "submitted": "2026-04-23",
+      "status": "paid",
+      "paid_date": "2026-05-20",
+      "amount_paid": 34.32,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00530",
+      "guardianship_id": "BTG-0088",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1465.0,
+      "submitted": "2026-07-27",
+      "status": "paid",
+      "paid_date": "2026-09-02",
+      "amount_paid": 1465.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00531",
+      "guardianship_id": "BTG-0088",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1157.0,
+      "submitted": "2026-10-09",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-004"
+    }
+  ],
+  "activity_summary": {
+    "count": 18,
+    "home_visits": 7
+  }
+}

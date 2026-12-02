@@ -1,0 +1,828 @@
+id,ward_id,icd10,description,kind,since,treated_by
+DIA-0001,BTR-0001,J44.99,Chronic obstructive pulmonary disease,Primary diagnosis,2021-08-04,Praxis Dr. med. Christine Stey
+DIA-0002,BTR-0001,I10.90,Essential hypertension,Secondary diagnosis,2014-06-13,Praxis Dr. med. Rudi Rogge
+DIA-0003,BTR-0001,N39.48,Other specified urinary incontinence,Secondary diagnosis,2014-09-18,Praxis Dr. med. Andy Oderwald
+DIA-0004,BTR-0001,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2019-02-23,Praxis Dr. med. Rudi Rogge
+DIA-0005,BTR-0001,F33.2,"Recurrent depressive disorder, current episode severe",Secondary diagnosis,2003-10-20,Praxis Dr. med. Herwig Kraus
+DIA-0006,BTR-0002,I69.3,Sequelae of cerebral infarction,Primary diagnosis,2016-09-29,Praxis Dr. med. Hans-Walter Bärer
+DIA-0007,BTR-0002,R47.0,Dysphasia and aphasia,Secondary diagnosis,2021-07-30,Praxis Dr. med. Hans-Walter Bärer
+DIA-0008,BTR-0002,G81.9,"Hemiplegia, unspecified",Secondary diagnosis,2023-02-12,Praxis Dr. med. Hans-Walter Bärer
+DIA-0009,BTR-0003,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2018-12-29,Praxis Dr. med. Helmut Seip
+DIA-0010,BTR-0003,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2002-07-02,Praxis Dr. med. Christine Stey
+DIA-0011,BTR-0003,N39.48,Other specified urinary incontinence,Secondary diagnosis,2014-07-23,Praxis Dr. med. Andy Oderwald
+DIA-0012,BTR-0004,E11.90,Type 2 diabetes mellitus without complications,Primary diagnosis,2016-05-21,Praxis Dr. med. Dina Lübs
+DIA-0013,BTR-0004,I10.90,Essential hypertension,Secondary diagnosis,2017-05-06,Praxis Dr. med. Dina Lübs
+DIA-0014,BTR-0004,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2022-03-14,Praxis Dr. med. Dina Lübs
+DIA-0015,BTR-0004,F06.7,Mild cognitive disorder,Secondary diagnosis,2026-05-28,Praxis Dr. med. Hans-Walter Bärer
+DIA-0016,BTR-0005,F20.0,Paranoid schizophrenia,Primary diagnosis,2024-11-03,Praxis Dr. med. Nadin Wieloch
+DIA-0017,BTR-0005,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2022-02-04,Praxis Dr. med. Hans-Joachim Linke
+DIA-0018,BTR-0005,E66.90,Obesity,Secondary diagnosis,2025-03-30,Praxis Dr. med. Hans-Joachim Linke
+DIA-0019,BTR-0006,T90.5,Sequelae of intracranial injury,Primary diagnosis,2006-10-02,Praxis Dr. med. Helmut Seip
+DIA-0020,BTR-0007,F33.2,"Recurrent depressive disorder, current episode severe",Primary diagnosis,2004-09-25,Praxis Dr. med. Nadin Wieloch
+DIA-0021,BTR-0007,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2014-05-02,Praxis Dr. med. Andree Bien
+DIA-0022,BTR-0007,F12.2,Cannabis dependence syndrome,Secondary diagnosis,2012-11-29,Praxis Dr. med. Nadin Wieloch
+DIA-0023,BTR-0007,E66.90,Obesity,Secondary diagnosis,2011-12-07,Praxis Dr. med. Andree Bien
+DIA-0024,BTR-0008,F20.0,Paranoid schizophrenia,Primary diagnosis,2015-08-27,Praxis Dr. med. Jutta Wähner
+DIA-0025,BTR-0008,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2011-06-29,Praxis Dr. med. Nina Bohnbach
+DIA-0026,BTR-0009,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2014-10-20,Praxis Dr. med. Helmut Seip
+DIA-0027,BTR-0009,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2009-11-10,Praxis Dr. med. Rudi Rogge
+DIA-0028,BTR-0009,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2002-07-15,Praxis Dr. med. Christine Stey
+DIA-0029,BTR-0009,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2004-11-05,Praxis Dr. med. Rudi Rogge
+DIA-0030,BTR-0009,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2017-07-10,Praxis Dr. med. Rudi Rogge
+DIA-0031,BTR-0010,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2004-12-27,Praxis Dr. med. Helmut Seip
+DIA-0032,BTR-0010,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2020-01-25,Praxis Dr. med. Rudi Rogge
+DIA-0033,BTR-0010,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2003-03-25,Praxis Dr. med. Christine Stey
+DIA-0034,BTR-0010,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2019-09-09,Praxis Dr. med. Rudi Rogge
+DIA-0035,BTR-0011,F71.0,Moderate intellectual disability,Primary diagnosis,1997-11-17,Praxis Dr. med. Jutta Wähner
+DIA-0036,BTR-0012,F70.1,Mild intellectual disability with significant behavioural impairment,Primary diagnosis,1976-07-10,Praxis Dr. med. Babette Mohaupt
+DIA-0037,BTR-0013,F03,Unspecified dementia,Primary diagnosis,2002-01-22,Praxis Dr. med. Helmut Seip
+DIA-0038,BTR-0013,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2004-03-03,Praxis Dr. med. Andree Bien
+DIA-0039,BTR-0013,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2019-03-13,Praxis Dr. med. Andree Bien
+DIA-0040,BTR-0013,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2004-10-10,Praxis Dr. med. Andree Bien
+DIA-0041,BTR-0013,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2015-07-12,Praxis Dr. med. Christine Stey
+DIA-0042,BTR-0014,F20.0,Paranoid schizophrenia,Primary diagnosis,2021-01-01,Praxis Dr. med. Herwig Kraus
+DIA-0043,BTR-0014,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2006-08-15,Praxis Dr. med. Amelie Jessel
+DIA-0044,BTR-0015,F20.0,Paranoid schizophrenia,Primary diagnosis,2012-06-04,Praxis Dr. med. Jutta Wähner
+DIA-0045,BTR-0015,F12.2,Cannabis dependence syndrome,Secondary diagnosis,2006-12-27,Praxis Dr. med. Jutta Wähner
+DIA-0046,BTR-0016,F72.0,Severe intellectual disability,Primary diagnosis,1997-10-24,Praxis Dr. med. Herwig Kraus
+DIA-0047,BTR-0017,F20.0,Paranoid schizophrenia,Primary diagnosis,2016-08-08,Praxis Dr. med. Inka Hörle
+DIA-0048,BTR-0018,F33.2,"Recurrent depressive disorder, current episode severe",Primary diagnosis,2020-10-02,Praxis Dr. med. Inka Hörle
+DIA-0049,BTR-0019,F10.2,Alcohol dependence syndrome,Primary diagnosis,2016-07-30,Praxis Dr. med. Herwig Kraus
+DIA-0050,BTR-0019,F10.6,Alcohol-induced amnesic syndrome (Korsakoff),Secondary diagnosis,2006-12-26,Praxis Dr. med. Helmut Seip
+DIA-0051,BTR-0019,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2018-01-05,Praxis Dr. med. Telse Baum
+DIA-0052,BTR-0019,I10.90,Essential hypertension,Secondary diagnosis,2020-09-10,Praxis Dr. med. Telse Baum
+DIA-0053,BTR-0020,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2011-03-19,Praxis Dr. med. Hans-Walter Bärer
+DIA-0054,BTR-0020,N39.48,Other specified urinary incontinence,Secondary diagnosis,2022-11-09,Praxis Dr. med. Andy Oderwald
+DIA-0055,BTR-0020,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2022-09-23,Praxis Dr. med. Hans-Joachim Linke
+DIA-0056,BTR-0020,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2004-11-29,Praxis Dr. med. Hans-Joachim Linke
+DIA-0057,BTR-0021,T90.5,Sequelae of intracranial injury,Primary diagnosis,2002-10-07,Praxis Dr. med. Hans-Walter Bärer
+DIA-0058,BTR-0021,R47.0,Dysphasia and aphasia,Secondary diagnosis,2009-06-18,Praxis Dr. med. Hans-Walter Bärer
+DIA-0059,BTR-0022,F33.2,"Recurrent depressive disorder, current episode severe",Primary diagnosis,2011-11-17,Praxis Dr. med. Inka Hörle
+DIA-0060,BTR-0023,F10.2,Alcohol dependence syndrome,Primary diagnosis,2010-03-02,Praxis Dr. med. Inka Hörle
+DIA-0061,BTR-0023,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2008-11-01,Praxis Dr. med. Thomas Margraf
+DIA-0062,BTR-0024,F03,Unspecified dementia,Primary diagnosis,2017-05-17,Praxis Dr. med. Helmut Seip
+DIA-0063,BTR-0024,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2008-08-23,Praxis Dr. med. Leonore Fröhlich
+DIA-0064,BTR-0024,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2006-01-25,Praxis Dr. med. Leyla Löffler
+DIA-0065,BTR-0024,N39.48,Other specified urinary incontinence,Secondary diagnosis,2008-11-28,Praxis Dr. med. Andy Oderwald
+DIA-0066,BTR-0025,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2002-02-24,Praxis Dr. med. Hans-Walter Bärer
+DIA-0067,BTR-0025,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2016-12-25,Praxis Dr. med. Jasmin Preiß
+DIA-0068,BTR-0025,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2021-12-18,Praxis Dr. med. Amelie Jessel
+DIA-0069,BTR-0025,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2021-11-01,Praxis Dr. med. Amelie Jessel
+DIA-0070,BTR-0026,F33.2,"Recurrent depressive disorder, current episode severe",Primary diagnosis,2016-05-16,Praxis Dr. med. Inka Hörle
+DIA-0071,BTR-0026,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2017-03-07,Praxis Dr. med. Thomas Margraf
+DIA-0072,BTR-0027,F31.6,"Bipolar affective disorder, current episode mixed",Primary diagnosis,2016-07-21,Praxis Dr. med. Herwig Kraus
+DIA-0073,BTR-0027,F12.2,Cannabis dependence syndrome,Secondary diagnosis,2018-11-06,Praxis Dr. med. Herwig Kraus
+DIA-0074,BTR-0028,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2002-11-11,Praxis Dr. med. Helmut Seip
+DIA-0075,BTR-0028,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2005-09-14,Praxis Dr. med. Jasmin Preiß
+DIA-0076,BTR-0028,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2021-10-30,Praxis Dr. med. Leonore Fröhlich
+DIA-0077,BTR-0028,N39.48,Other specified urinary incontinence,Secondary diagnosis,2022-02-23,Praxis Dr. med. Andy Oderwald
+DIA-0078,BTR-0029,I48.9,"Atrial fibrillation, unspecified",Primary diagnosis,2006-03-06,Praxis Dr. med. Christine Stey
+DIA-0079,BTR-0029,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2018-08-19,Praxis Dr. med. Jasmin Preiß
+DIA-0080,BTR-0029,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2003-09-07,Praxis Dr. med. Telse Baum
+DIA-0081,BTR-0030,F20.0,Paranoid schizophrenia,Primary diagnosis,2003-04-19,Praxis Dr. med. Inka Hörle
+DIA-0082,BTR-0030,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2012-04-28,Praxis Dr. med. Amelie Jessel
+DIA-0083,BTR-0030,E66.90,Obesity,Secondary diagnosis,2008-08-27,Praxis Dr. med. Amelie Jessel
+DIA-0084,BTR-0031,F70.1,Mild intellectual disability with significant behavioural impairment,Primary diagnosis,2010-02-23,Praxis Dr. med. Jutta Wähner
+DIA-0085,BTR-0032,F33.2,"Recurrent depressive disorder, current episode severe",Primary diagnosis,2014-10-07,Praxis Dr. med. Jutta Wähner
+DIA-0086,BTR-0032,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2015-07-15,Praxis Dr. med. Raymond Rust
+DIA-0087,BTR-0033,I69.3,Sequelae of cerebral infarction,Primary diagnosis,2008-09-28,Praxis Dr. med. Vittorio Thies
+DIA-0088,BTR-0033,G81.9,"Hemiplegia, unspecified",Secondary diagnosis,2012-06-09,Praxis Dr. med. Vittorio Thies
+DIA-0089,BTR-0033,G40.9,"Epilepsy, unspecified",Secondary diagnosis,2010-01-23,Praxis Dr. med. Vittorio Thies
+DIA-0090,BTR-0034,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2008-12-21,Praxis Dr. med. Helmut Seip
+DIA-0091,BTR-0034,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2006-01-31,Praxis Dr. med. Leyla Löffler
+DIA-0092,BTR-0034,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2006-06-18,Praxis Dr. med. Christine Stey
+DIA-0093,BTR-0034,I10.90,Essential hypertension,Secondary diagnosis,2003-06-08,Praxis Dr. med. Leyla Löffler
+DIA-0094,BTR-0034,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2009-05-06,Praxis Dr. med. Christine Stey
+DIA-0095,BTR-0035,J44.99,Chronic obstructive pulmonary disease,Primary diagnosis,2002-01-24,Praxis Dr. med. Christine Stey
+DIA-0096,BTR-0035,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2017-10-24,Praxis Dr. med. Urban Eimer
+DIA-0097,BTR-0035,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2017-08-13,Praxis Dr. med. Jasmin Preiß
+DIA-0098,BTR-0035,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2012-05-11,Praxis Dr. med. Urban Eimer
+DIA-0099,BTR-0035,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2014-11-16,Praxis Dr. med. Christine Stey
+DIA-0100,BTR-0036,E11.90,Type 2 diabetes mellitus without complications,Primary diagnosis,2009-06-16,Praxis Dr. med. Marjan Rogge
+DIA-0101,BTR-0036,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2017-11-14,Praxis Dr. med. Christine Stey
+DIA-0102,BTR-0036,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2018-05-12,Praxis Dr. med. Marjan Rogge
+DIA-0103,BTR-0036,F06.7,Mild cognitive disorder,Secondary diagnosis,2011-12-25,Praxis Dr. med. Helmut Seip
+DIA-0104,BTR-0037,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2006-04-19,Praxis Dr. med. Hans-Walter Bärer
+DIA-0105,BTR-0037,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2020-07-09,Praxis Dr. med. Jasmin Preiß
+DIA-0106,BTR-0037,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2015-06-21,Praxis Dr. med. Gina Schulz
+DIA-0107,BTR-0037,N39.48,Other specified urinary incontinence,Secondary diagnosis,2008-10-28,Praxis Dr. med. Andy Oderwald
+DIA-0108,BTR-0037,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2008-08-06,Praxis Dr. med. Gina Schulz
+DIA-0109,BTR-0038,F20.0,Paranoid schizophrenia,Primary diagnosis,2022-10-23,Praxis Dr. med. Jutta Wähner
+DIA-0110,BTR-0038,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2021-12-11,Praxis Dr. med. Leyla Löffler
+DIA-0111,BTR-0038,F12.2,Cannabis dependence syndrome,Secondary diagnosis,2022-11-04,Praxis Dr. med. Jutta Wähner
+DIA-0112,BTR-0038,E66.90,Obesity,Secondary diagnosis,2019-12-04,Praxis Dr. med. Leyla Löffler
+DIA-0113,BTR-0039,F60.31,"Emotionally unstable personality disorder, borderline type",Primary diagnosis,2022-08-05,Praxis Dr. med. Babette Mohaupt
+DIA-0114,BTR-0039,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2018-04-24,Praxis Dr. med. Andree Bien
+DIA-0115,BTR-0040,F31.6,"Bipolar affective disorder, current episode mixed",Primary diagnosis,2016-07-04,Praxis Dr. med. Jutta Wähner
+DIA-0116,BTR-0040,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2012-01-29,Praxis Dr. med. Dina Lübs
+DIA-0117,BTR-0041,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2011-02-03,Praxis Dr. med. Helmut Seip
+DIA-0118,BTR-0041,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2013-01-01,Praxis Dr. med. Raymond Rust
+DIA-0119,BTR-0041,N39.48,Other specified urinary incontinence,Secondary diagnosis,2005-03-25,Praxis Dr. med. Andy Oderwald
+DIA-0120,BTR-0041,I10.90,Essential hypertension,Secondary diagnosis,2019-05-02,Praxis Dr. med. Raymond Rust
+DIA-0121,BTR-0041,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2005-05-30,Praxis Dr. med. Leonore Fröhlich
+DIA-0122,BTR-0042,F72.0,Severe intellectual disability,Primary diagnosis,1978-11-28,Praxis Dr. med. Jutta Wähner
+DIA-0123,BTR-0043,F20.0,Paranoid schizophrenia,Primary diagnosis,2019-04-21,Praxis Dr. med. Senta Kreusel
+DIA-0124,BTR-0044,F20.0,Paranoid schizophrenia,Primary diagnosis,2017-08-08,Praxis Dr. med. Nadin Wieloch
+DIA-0125,BTR-0044,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2019-08-31,Praxis Dr. med. Marjan Rogge
+DIA-0126,BTR-0045,I69.3,Sequelae of cerebral infarction,Primary diagnosis,2017-07-11,Praxis Dr. med. Helmut Seip
+DIA-0127,BTR-0045,R47.0,Dysphasia and aphasia,Secondary diagnosis,2015-05-07,Praxis Dr. med. Helmut Seip
+DIA-0128,BTR-0045,G81.9,"Hemiplegia, unspecified",Secondary diagnosis,2023-04-30,Praxis Dr. med. Helmut Seip
+DIA-0129,BTR-0045,G40.9,"Epilepsy, unspecified",Secondary diagnosis,2019-06-21,Praxis Dr. med. Helmut Seip
+DIA-0130,BTR-0046,F10.2,Alcohol dependence syndrome,Primary diagnosis,2009-07-26,Praxis Dr. med. Herwig Kraus
+DIA-0131,BTR-0046,F10.6,Alcohol-induced amnesic syndrome (Korsakoff),Secondary diagnosis,2016-12-04,Praxis Dr. med. Helmut Seip
+DIA-0132,BTR-0046,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2014-08-04,Praxis Dr. med. Hans-Joachim Linke
+DIA-0133,BTR-0046,I10.90,Essential hypertension,Secondary diagnosis,2012-12-31,Praxis Dr. med. Hans-Joachim Linke
+DIA-0134,BTR-0047,F20.0,Paranoid schizophrenia,Primary diagnosis,2026-07-28,Praxis Dr. med. Inka Hörle
+DIA-0135,BTR-0047,F12.2,Cannabis dependence syndrome,Secondary diagnosis,2002-09-28,Praxis Dr. med. Inka Hörle
+DIA-0136,BTR-0048,F10.2,Alcohol dependence syndrome,Primary diagnosis,2009-10-07,Praxis Dr. med. Nadin Wieloch
+DIA-0137,BTR-0048,F10.6,Alcohol-induced amnesic syndrome (Korsakoff),Secondary diagnosis,2008-10-14,Praxis Dr. med. Helmut Seip
+DIA-0138,BTR-0048,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2008-12-26,Praxis Dr. med. Raymond Rust
+DIA-0139,BTR-0048,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2008-03-13,Praxis Dr. med. Raymond Rust
+DIA-0140,BTR-0049,F20.0,Paranoid schizophrenia,Primary diagnosis,2015-04-19,Praxis Dr. med. Inka Hörle
+DIA-0141,BTR-0049,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2015-09-06,Praxis Dr. med. Nina Bohnbach
+DIA-0142,BTR-0050,F03,Unspecified dementia,Primary diagnosis,2011-11-22,Praxis Dr. med. Helmut Seip
+DIA-0143,BTR-0050,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2018-02-25,Praxis Dr. med. Raymond Rust
+DIA-0144,BTR-0050,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2006-06-16,Praxis Dr. med. Jasmin Preiß
+DIA-0145,BTR-0050,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2002-06-11,Praxis Dr. med. Leonore Fröhlich
+DIA-0146,BTR-0050,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2006-06-29,Praxis Dr. med. Raymond Rust
+DIA-0147,BTR-0051,F10.2,Alcohol dependence syndrome,Primary diagnosis,2010-09-03,Praxis Dr. med. Babette Mohaupt
+DIA-0148,BTR-0051,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2010-06-10,Praxis Dr. med. Telse Baum
+DIA-0149,BTR-0052,F70.1,Mild intellectual disability with significant behavioural impairment,Primary diagnosis,1973-11-14,Praxis Dr. med. Herwig Kraus
+DIA-0150,BTR-0052,Q90.9,"Down syndrome, unspecified",Secondary diagnosis,2003-04-16,Praxis Dr. med. Telse Baum
+DIA-0151,BTR-0052,E03.9,"Hypothyroidism, unspecified",Secondary diagnosis,2023-03-31,Praxis Dr. med. Telse Baum
+DIA-0152,BTR-0053,F60.31,"Emotionally unstable personality disorder, borderline type",Primary diagnosis,2014-02-06,Praxis Dr. med. Herwig Kraus
+DIA-0153,BTR-0054,F33.2,"Recurrent depressive disorder, current episode severe",Primary diagnosis,2021-04-05,Praxis Dr. med. Jutta Wähner
+DIA-0154,BTR-0054,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2025-07-10,Praxis Dr. med. Marjan Rogge
+DIA-0155,BTR-0054,E66.90,Obesity,Secondary diagnosis,2019-08-08,Praxis Dr. med. Marjan Rogge
+DIA-0156,BTR-0055,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2009-06-25,Praxis Dr. med. Hans-Walter Bärer
+DIA-0157,BTR-0055,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2018-06-27,Praxis Dr. med. Gina Schulz
+DIA-0158,BTR-0055,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2015-01-30,Praxis Dr. med. Gina Schulz
+DIA-0159,BTR-0056,I10.90,Essential hypertension,Primary diagnosis,2005-03-01,Praxis Dr. med. Marjan Rogge
+DIA-0160,BTR-0056,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2012-03-09,Praxis Dr. med. Marjan Rogge
+DIA-0161,BTR-0056,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2013-09-21,Praxis Dr. med. Marjan Rogge
+DIA-0162,BTR-0057,F03,Unspecified dementia,Primary diagnosis,2011-01-26,Praxis Dr. med. Hans-Walter Bärer
+DIA-0163,BTR-0057,I10.90,Essential hypertension,Secondary diagnosis,2003-02-22,Praxis Dr. med. Andree Bien
+DIA-0164,BTR-0057,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2006-09-26,Praxis Dr. med. Leonore Fröhlich
+DIA-0165,BTR-0057,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2017-03-08,Praxis Dr. med. Leonore Fröhlich
+DIA-0166,BTR-0057,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2020-08-05,Praxis Dr. med. Jasmin Preiß
+DIA-0167,BTR-0058,F20.0,Paranoid schizophrenia,Primary diagnosis,2013-12-24,Praxis Dr. med. Jutta Wähner
+DIA-0168,BTR-0058,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2010-05-11,Praxis Dr. med. Hans-Joachim Linke
+DIA-0169,BTR-0059,F72.0,Severe intellectual disability,Primary diagnosis,2012-08-08,Praxis Dr. med. Babette Mohaupt
+DIA-0170,BTR-0060,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2012-08-11,Praxis Dr. med. Hans-Walter Bärer
+DIA-0171,BTR-0060,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2009-09-02,Praxis Dr. med. Christine Stey
+DIA-0172,BTR-0060,I10.90,Essential hypertension,Secondary diagnosis,2020-04-11,Praxis Dr. med. Dina Lübs
+DIA-0173,BTR-0060,N39.48,Other specified urinary incontinence,Secondary diagnosis,2003-12-01,Praxis Dr. med. Andy Oderwald
+DIA-0174,BTR-0061,I69.3,Sequelae of cerebral infarction,Primary diagnosis,2005-11-02,Praxis Dr. med. Hans-Walter Bärer
+DIA-0175,BTR-0061,G81.9,"Hemiplegia, unspecified",Secondary diagnosis,2014-07-03,Praxis Dr. med. Hans-Walter Bärer
+DIA-0176,BTR-0062,I69.3,Sequelae of cerebral infarction,Primary diagnosis,2012-03-11,Praxis Dr. med. Helmut Seip
+DIA-0177,BTR-0062,R47.0,Dysphasia and aphasia,Secondary diagnosis,2013-01-07,Praxis Dr. med. Helmut Seip
+DIA-0178,BTR-0063,I69.3,Sequelae of cerebral infarction,Primary diagnosis,2008-09-20,Praxis Dr. med. Hans-Walter Bärer
+DIA-0179,BTR-0063,R47.0,Dysphasia and aphasia,Secondary diagnosis,2015-09-16,Praxis Dr. med. Hans-Walter Bärer
+DIA-0180,BTR-0063,G81.9,"Hemiplegia, unspecified",Secondary diagnosis,2004-06-15,Praxis Dr. med. Hans-Walter Bärer
+DIA-0181,BTR-0063,I10.90,Essential hypertension,Secondary diagnosis,2012-05-21,Praxis Dr. med. Thomas Margraf
+DIA-0182,BTR-0064,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2004-04-19,Praxis Dr. med. Hans-Walter Bärer
+DIA-0183,BTR-0064,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2003-04-12,Praxis Dr. med. Jasmin Preiß
+DIA-0184,BTR-0064,N39.48,Other specified urinary incontinence,Secondary diagnosis,2023-05-10,Praxis Dr. med. Andy Oderwald
+DIA-0185,BTR-0064,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2015-06-03,Praxis Dr. med. Thomas Margraf
+DIA-0186,BTR-0065,F31.6,"Bipolar affective disorder, current episode mixed",Primary diagnosis,2009-10-15,Praxis Dr. med. Herwig Kraus
+DIA-0187,BTR-0065,F12.2,Cannabis dependence syndrome,Secondary diagnosis,2011-01-29,Praxis Dr. med. Herwig Kraus
+DIA-0188,BTR-0066,F10.2,Alcohol dependence syndrome,Primary diagnosis,2017-10-07,Praxis Dr. med. Herwig Kraus
+DIA-0189,BTR-0066,F10.6,Alcohol-induced amnesic syndrome (Korsakoff),Secondary diagnosis,2011-05-30,Praxis Dr. med. Helmut Seip
+DIA-0190,BTR-0066,I10.90,Essential hypertension,Secondary diagnosis,2015-06-01,Praxis Dr. med. Dina Lübs
+DIA-0191,BTR-0067,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2017-09-18,Praxis Dr. med. Helmut Seip
+DIA-0192,BTR-0067,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2020-09-22,Praxis Dr. med. Raymond Rust
+DIA-0193,BTR-0067,I10.90,Essential hypertension,Secondary diagnosis,2005-10-16,Praxis Dr. med. Raymond Rust
+DIA-0194,BTR-0068,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2018-05-14,Praxis Dr. med. Hans-Walter Bärer
+DIA-0195,BTR-0068,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2009-12-20,Praxis Dr. med. Rudi Rogge
+DIA-0196,BTR-0068,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2022-01-13,Praxis Dr. med. Rudi Rogge
+DIA-0197,BTR-0068,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2013-10-27,Praxis Dr. med. Jasmin Preiß
+DIA-0198,BTR-0068,I10.90,Essential hypertension,Secondary diagnosis,2007-08-20,Praxis Dr. med. Rudi Rogge
+DIA-0199,BTR-0069,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2024-01-26,Praxis Dr. med. Hans-Walter Bärer
+DIA-0200,BTR-0069,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2005-06-10,Praxis Dr. med. Telse Baum
+DIA-0201,BTR-0069,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2004-03-07,Praxis Dr. med. Leonore Fröhlich
+DIA-0202,BTR-0069,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2005-10-15,Praxis Dr. med. Leonore Fröhlich
+DIA-0203,BTR-0069,I10.90,Essential hypertension,Secondary diagnosis,2013-12-12,Praxis Dr. med. Telse Baum
+DIA-0204,BTR-0070,F10.2,Alcohol dependence syndrome,Primary diagnosis,2002-05-12,Praxis Dr. med. Nadin Wieloch
+DIA-0205,BTR-0070,F10.6,Alcohol-induced amnesic syndrome (Korsakoff),Secondary diagnosis,2011-07-01,Praxis Dr. med. Hans-Walter Bärer
+DIA-0206,BTR-0070,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2012-09-06,Praxis Dr. med. Amelie Jessel
+DIA-0207,BTR-0070,I10.90,Essential hypertension,Secondary diagnosis,2013-04-18,Praxis Dr. med. Amelie Jessel
+DIA-0208,BTR-0071,F33.2,"Recurrent depressive disorder, current episode severe",Primary diagnosis,2020-05-24,Praxis Dr. med. Nadin Wieloch
+DIA-0209,BTR-0071,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2020-03-24,Praxis Dr. med. Dina Lübs
+DIA-0210,BTR-0072,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2024-04-14,Praxis Dr. med. Helmut Seip
+DIA-0211,BTR-0072,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2022-08-31,Praxis Dr. med. Amelie Jessel
+DIA-0212,BTR-0072,I10.90,Essential hypertension,Secondary diagnosis,2008-02-12,Praxis Dr. med. Amelie Jessel
+DIA-0213,BTR-0072,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2007-11-22,Praxis Dr. med. Amelie Jessel
+DIA-0214,BTR-0072,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2003-09-01,Praxis Dr. med. Christine Stey
+DIA-0215,BTR-0073,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2023-03-20,Praxis Dr. med. Hans-Walter Bärer
+DIA-0216,BTR-0073,N39.48,Other specified urinary incontinence,Secondary diagnosis,2023-03-19,Praxis Dr. med. Andy Oderwald
+DIA-0217,BTR-0073,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2022-03-22,Praxis Dr. med. Amelie Jessel
+DIA-0218,BTR-0073,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2016-05-28,Praxis Dr. med. Amelie Jessel
+DIA-0219,BTR-0074,F33.2,"Recurrent depressive disorder, current episode severe",Primary diagnosis,2011-07-28,Praxis Dr. med. Senta Kreusel
+DIA-0220,BTR-0074,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2010-09-05,Praxis Dr. med. Amelie Jessel
+DIA-0221,BTR-0074,F12.2,Cannabis dependence syndrome,Secondary diagnosis,2012-04-19,Praxis Dr. med. Senta Kreusel
+DIA-0222,BTR-0074,E66.90,Obesity,Secondary diagnosis,2009-01-02,Praxis Dr. med. Amelie Jessel
+DIA-0223,BTR-0075,F72.0,Severe intellectual disability,Primary diagnosis,1973-05-12,Praxis Dr. med. Herwig Kraus
+DIA-0224,BTR-0076,F72.0,Severe intellectual disability,Primary diagnosis,1984-09-15,Praxis Dr. med. Herwig Kraus
+DIA-0225,BTR-0076,Q90.9,"Down syndrome, unspecified",Secondary diagnosis,2007-06-24,Praxis Dr. med. Dina Lübs
+DIA-0226,BTR-0076,E03.9,"Hypothyroidism, unspecified",Secondary diagnosis,2002-07-28,Praxis Dr. med. Dina Lübs
+DIA-0227,BTR-0077,F60.31,"Emotionally unstable personality disorder, borderline type",Primary diagnosis,2015-02-08,Praxis Dr. med. Jutta Wähner
+DIA-0228,BTR-0077,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2015-08-05,Praxis Dr. med. Raymond Rust
+DIA-0229,BTR-0078,F71.0,Moderate intellectual disability,Primary diagnosis,1992-08-16,Praxis Dr. med. Herwig Kraus
+DIA-0230,BTR-0079,T90.5,Sequelae of intracranial injury,Primary diagnosis,2014-12-10,Praxis Dr. med. Hans-Walter Bärer
+DIA-0231,BTR-0080,T90.5,Sequelae of intracranial injury,Primary diagnosis,2018-06-17,Praxis Dr. med. Helmut Seip
+DIA-0232,BTR-0080,G81.9,"Hemiplegia, unspecified",Secondary diagnosis,2020-06-15,Praxis Dr. med. Helmut Seip
+DIA-0233,BTR-0081,F33.2,"Recurrent depressive disorder, current episode severe",Primary diagnosis,2016-04-27,Praxis Dr. med. Jutta Wähner
+DIA-0234,BTR-0081,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2009-08-30,Praxis Dr. med. Gina Schulz
+DIA-0235,BTR-0082,F03,Unspecified dementia,Primary diagnosis,2016-02-21,Praxis Dr. med. Helmut Seip
+DIA-0236,BTR-0082,I10.90,Essential hypertension,Secondary diagnosis,2018-09-20,Praxis Dr. med. Andree Bien
+DIA-0237,BTR-0082,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2020-07-02,Praxis Dr. med. Andree Bien
+DIA-0238,BTR-0083,F71.0,Moderate intellectual disability,Primary diagnosis,1981-10-21,Praxis Dr. med. Nadin Wieloch
+DIA-0239,BTR-0084,F20.0,Paranoid schizophrenia,Primary diagnosis,2023-06-27,Praxis Dr. med. Inka Hörle
+DIA-0240,BTR-0084,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2005-04-26,Praxis Dr. med. Raymond Rust
+DIA-0241,BTR-0084,F12.2,Cannabis dependence syndrome,Secondary diagnosis,2020-08-20,Praxis Dr. med. Inka Hörle
+DIA-0242,BTR-0085,F70.1,Mild intellectual disability with significant behavioural impairment,Primary diagnosis,1986-02-01,Praxis Dr. med. Babette Mohaupt
+DIA-0243,BTR-0086,E11.90,Type 2 diabetes mellitus without complications,Primary diagnosis,2002-03-31,Praxis Dr. med. Hans-Joachim Linke
+DIA-0244,BTR-0086,I10.90,Essential hypertension,Secondary diagnosis,2019-10-01,Praxis Dr. med. Hans-Joachim Linke
+DIA-0245,BTR-0086,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2007-02-16,Praxis Dr. med. Herta Wirth
+DIA-0246,BTR-0086,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2010-04-06,Praxis Dr. med. Aleksandr Linke
+DIA-0247,BTR-0086,F06.7,Mild cognitive disorder,Secondary diagnosis,2007-11-17,Praxis Dr. med. Helmut Seip
+DIA-0248,BTR-0087,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2006-06-06,Praxis Dr. med. Hans-Walter Bärer
+DIA-0249,BTR-0087,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2008-12-03,Praxis Dr. med. Christine Stey
+DIA-0250,BTR-0087,I10.90,Essential hypertension,Secondary diagnosis,2012-08-07,Praxis Dr. med. Rudi Rogge
+DIA-0251,BTR-0087,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2010-05-22,Praxis Dr. med. Rudi Rogge
+DIA-0252,BTR-0087,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2003-07-23,Praxis Dr. med. Jasmin Preiß
+DIA-0253,BTR-0088,F71.0,Moderate intellectual disability,Primary diagnosis,1995-05-30,Praxis Dr. med. Herwig Kraus
+DIA-0254,BTR-0089,F72.0,Severe intellectual disability,Primary diagnosis,1992-03-13,Praxis Dr. med. Inka Hörle
+DIA-0255,BTR-0090,F33.2,"Recurrent depressive disorder, current episode severe",Primary diagnosis,2002-01-28,Praxis Dr. med. Nadin Wieloch
+DIA-0256,BTR-0090,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2010-12-20,Praxis Dr. med. Amelie Jessel
+DIA-0257,BTR-0090,F12.2,Cannabis dependence syndrome,Secondary diagnosis,2010-11-08,Praxis Dr. med. Nadin Wieloch
+DIA-0258,BTR-0091,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2010-02-14,Praxis Dr. med. Hans-Walter Bärer
+DIA-0259,BTR-0091,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2013-06-03,Praxis Dr. med. Christine Stey
+DIA-0260,BTR-0091,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2010-02-14,Praxis Dr. med. Christine Stey
+DIA-0261,BTR-0092,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2011-06-23,Praxis Dr. med. Vittorio Thies
+DIA-0262,BTR-0092,I10.90,Essential hypertension,Secondary diagnosis,2005-11-29,Praxis Dr. med. Urban Eimer
+DIA-0263,BTR-0092,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2014-08-07,Praxis Dr. med. Urban Eimer
+DIA-0264,BTR-0093,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2011-03-15,Praxis Dr. med. Hans-Walter Bärer
+DIA-0265,BTR-0093,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2008-07-22,Praxis Dr. med. Jasmin Preiß
+DIA-0266,BTR-0093,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2011-09-20,Praxis Dr. med. Leonore Fröhlich
+DIA-0267,BTR-0094,F33.2,"Recurrent depressive disorder, current episode severe",Primary diagnosis,2014-05-03,Praxis Dr. med. Herwig Kraus
+DIA-0268,BTR-0095,F31.6,"Bipolar affective disorder, current episode mixed",Primary diagnosis,2002-05-18,Praxis Dr. med. Babette Mohaupt
+DIA-0269,BTR-0095,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2006-06-29,Praxis Dr. med. Marjan Rogge
+DIA-0270,BTR-0095,F12.2,Cannabis dependence syndrome,Secondary diagnosis,2012-03-16,Praxis Dr. med. Babette Mohaupt
+DIA-0271,BTR-0096,I10.90,Essential hypertension,Primary diagnosis,2002-09-07,Praxis Dr. med. Amelie Jessel
+DIA-0272,BTR-0096,N39.48,Other specified urinary incontinence,Secondary diagnosis,2002-09-08,Praxis Dr. med. Andy Oderwald
+DIA-0273,BTR-0096,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2014-09-14,Praxis Dr. med. Amelie Jessel
+DIA-0274,BTR-0096,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2012-04-28,Praxis Dr. med. Christine Stey
+DIA-0275,BTR-0096,F33.2,"Recurrent depressive disorder, current episode severe",Secondary diagnosis,2009-06-14,Praxis Dr. med. Herwig Kraus
+DIA-0276,BTR-0097,F31.6,"Bipolar affective disorder, current episode mixed",Primary diagnosis,2002-12-08,Praxis Dr. med. Jutta Wähner
+DIA-0277,BTR-0098,F72.0,Severe intellectual disability,Primary diagnosis,1990-02-11,Praxis Dr. med. Herwig Kraus
+DIA-0278,BTR-0099,F10.2,Alcohol dependence syndrome,Primary diagnosis,2013-12-04,Praxis Dr. med. Inka Hörle
+DIA-0279,BTR-0099,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2026-03-08,Praxis Dr. med. Nina Bohnbach
+DIA-0280,BTR-0100,F33.2,"Recurrent depressive disorder, current episode severe",Primary diagnosis,2008-05-06,Praxis Dr. med. Jutta Wähner
+DIA-0281,BTR-0100,E66.90,Obesity,Secondary diagnosis,2010-02-20,Praxis Dr. med. Amelie Jessel
+DIA-0282,BTR-0101,F03,Unspecified dementia,Primary diagnosis,2021-10-30,Praxis Dr. med. Hans-Walter Bärer
+DIA-0283,BTR-0101,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2012-03-03,Praxis Dr. med. Marjan Rogge
+DIA-0284,BTR-0101,I10.90,Essential hypertension,Secondary diagnosis,2018-05-08,Praxis Dr. med. Marjan Rogge
+DIA-0285,BTR-0102,F10.2,Alcohol dependence syndrome,Primary diagnosis,2006-12-20,Praxis Dr. med. Babette Mohaupt
+DIA-0286,BTR-0102,I10.90,Essential hypertension,Secondary diagnosis,2011-01-20,Praxis Dr. med. Nina Bohnbach
+DIA-0287,BTR-0103,F72.0,Severe intellectual disability,Primary diagnosis,1989-07-17,Praxis Dr. med. Nadin Wieloch
+DIA-0288,BTR-0103,Q90.9,"Down syndrome, unspecified",Secondary diagnosis,2008-03-20,Praxis Dr. med. Leyla Löffler
+DIA-0289,BTR-0103,E03.9,"Hypothyroidism, unspecified",Secondary diagnosis,2009-12-26,Praxis Dr. med. Leyla Löffler
+DIA-0290,BTR-0104,F10.2,Alcohol dependence syndrome,Primary diagnosis,2012-10-23,Praxis Dr. med. Jutta Wähner
+DIA-0291,BTR-0104,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2011-06-15,Praxis Dr. med. Raymond Rust
+DIA-0292,BTR-0104,I10.90,Essential hypertension,Secondary diagnosis,2009-05-11,Praxis Dr. med. Raymond Rust
+DIA-0293,BTR-0104,F10.6,Alcohol-induced amnesic syndrome (Korsakoff),Secondary diagnosis,2015-05-27,Praxis Dr. med. Helmut Seip
+DIA-0294,BTR-0105,I48.9,"Atrial fibrillation, unspecified",Primary diagnosis,2009-09-12,Praxis Dr. med. Christine Stey
+DIA-0295,BTR-0105,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2021-01-13,Praxis Dr. med. Thomas Margraf
+DIA-0296,BTR-0105,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2016-08-21,Praxis Dr. med. Thomas Margraf
+DIA-0297,BTR-0105,I10.90,Essential hypertension,Secondary diagnosis,2020-05-15,Praxis Dr. med. Thomas Margraf
+DIA-0298,BTR-0105,F06.7,Mild cognitive disorder,Secondary diagnosis,2022-03-13,Praxis Dr. med. Helmut Seip
+DIA-0299,BTR-0106,F20.0,Paranoid schizophrenia,Primary diagnosis,2015-09-26,Praxis Dr. med. Herwig Kraus
+DIA-0300,BTR-0106,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2018-08-30,Praxis Dr. med. Marjan Rogge
+DIA-0301,BTR-0107,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2009-10-28,Praxis Dr. med. Hans-Walter Bärer
+DIA-0302,BTR-0107,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2010-11-05,Praxis Dr. med. Marjan Rogge
+DIA-0303,BTR-0107,N39.48,Other specified urinary incontinence,Secondary diagnosis,2009-12-29,Praxis Dr. med. Andy Oderwald
+DIA-0304,BTR-0108,J44.99,Chronic obstructive pulmonary disease,Primary diagnosis,2007-10-31,Praxis Dr. med. Leonore Fröhlich
+DIA-0305,BTR-0108,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2013-11-09,Praxis Dr. med. Thomas Margraf
+DIA-0306,BTR-0108,N39.48,Other specified urinary incontinence,Secondary diagnosis,2003-10-16,Praxis Dr. med. Andy Oderwald
+DIA-0307,BTR-0108,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2008-12-23,Praxis Dr. med. Jasmin Preiß
+DIA-0308,BTR-0109,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2015-09-17,Praxis Dr. med. Helmut Seip
+DIA-0309,BTR-0109,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2018-08-25,Praxis Dr. med. Dina Lübs
+DIA-0310,BTR-0109,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2019-06-17,Praxis Dr. med. Leonore Fröhlich
+DIA-0311,BTR-0109,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2011-08-26,Praxis Dr. med. Leonore Fröhlich
+DIA-0312,BTR-0109,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2015-06-15,Praxis Dr. med. Dina Lübs
+DIA-0313,BTR-0110,F03,Unspecified dementia,Primary diagnosis,2009-12-08,Praxis Dr. med. Hans-Walter Bärer
+DIA-0314,BTR-0110,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2008-03-28,Praxis Dr. med. Hans-Joachim Linke
+DIA-0315,BTR-0110,N39.48,Other specified urinary incontinence,Secondary diagnosis,2004-05-01,Praxis Dr. med. Andy Oderwald
+DIA-0316,BTR-0111,F03,Unspecified dementia,Primary diagnosis,2008-12-14,Praxis Dr. med. Vittorio Thies
+DIA-0317,BTR-0111,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2016-04-20,Praxis Dr. med. Nick Reichmann
+DIA-0318,BTR-0111,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2011-01-02,Praxis Dr. med. Urban Eimer
+DIA-0319,BTR-0111,N39.48,Other specified urinary incontinence,Secondary diagnosis,2018-07-17,Praxis Dr. med. Mona Henschel
+DIA-0320,BTR-0111,I10.90,Essential hypertension,Secondary diagnosis,2003-07-01,Praxis Dr. med. Urban Eimer
+DIA-0321,BTR-0112,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2014-12-15,Praxis Dr. med. Hans-Walter Bärer
+DIA-0322,BTR-0112,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2011-10-15,Praxis Dr. med. Leonore Fröhlich
+DIA-0323,BTR-0112,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2012-06-27,Praxis Dr. med. Leonore Fröhlich
+DIA-0324,BTR-0112,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2003-10-07,Praxis Dr. med. Jasmin Preiß
+DIA-0325,BTR-0113,M17.1,Primary bilateral gonarthrosis,Primary diagnosis,2008-10-14,Praxis Dr. med. Jasmin Preiß
+DIA-0326,BTR-0113,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2017-07-11,Praxis Dr. med. Christine Stey
+DIA-0327,BTR-0113,I10.90,Essential hypertension,Secondary diagnosis,2004-11-04,Praxis Dr. med. Nina Bohnbach
+DIA-0328,BTR-0113,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2002-03-15,Praxis Dr. med. Nina Bohnbach
+DIA-0329,BTR-0113,F33.2,"Recurrent depressive disorder, current episode severe",Secondary diagnosis,2020-07-18,Praxis Dr. med. Inka Hörle
+DIA-0330,BTR-0114,F70.1,Mild intellectual disability with significant behavioural impairment,Primary diagnosis,1970-05-04,Praxis Dr. med. Inka Hörle
+DIA-0331,BTR-0114,G40.9,"Epilepsy, unspecified",Secondary diagnosis,2016-04-24,Praxis Dr. med. Helmut Seip
+DIA-0332,BTR-0115,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2010-12-19,Praxis Dr. med. Hans-Walter Bärer
+DIA-0333,BTR-0115,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2003-03-30,Praxis Dr. med. Amelie Jessel
+DIA-0334,BTR-0115,N39.48,Other specified urinary incontinence,Secondary diagnosis,2007-01-11,Praxis Dr. med. Andy Oderwald
+DIA-0335,BTR-0115,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2015-01-26,Praxis Dr. med. Christine Stey
+DIA-0336,BTR-0116,F03,Unspecified dementia,Primary diagnosis,2005-08-26,Praxis Dr. med. Helmut Seip
+DIA-0337,BTR-0116,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2009-02-07,Praxis Dr. med. Raymond Rust
+DIA-0338,BTR-0116,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2017-11-30,Praxis Dr. med. Christine Stey
+DIA-0339,BTR-0116,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2021-05-31,Praxis Dr. med. Jasmin Preiß
+DIA-0340,BTR-0117,F31.6,"Bipolar affective disorder, current episode mixed",Primary diagnosis,2003-09-02,Praxis Dr. med. Inka Hörle
+DIA-0341,BTR-0117,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2002-10-08,Praxis Dr. med. Marjan Rogge
+DIA-0342,BTR-0117,F12.2,Cannabis dependence syndrome,Secondary diagnosis,2002-10-15,Praxis Dr. med. Inka Hörle
+DIA-0343,BTR-0118,F71.0,Moderate intellectual disability,Primary diagnosis,2015-08-07,Praxis Dr. med. Babette Mohaupt
+DIA-0344,BTR-0119,F10.2,Alcohol dependence syndrome,Primary diagnosis,2015-02-02,Praxis Dr. med. Herwig Kraus
+DIA-0345,BTR-0119,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2015-11-20,Praxis Dr. med. Thomas Margraf
+DIA-0346,BTR-0119,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2013-06-07,Praxis Dr. med. Thomas Margraf
+DIA-0347,BTR-0120,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2021-01-05,Praxis Dr. med. Hans-Walter Bärer
+DIA-0348,BTR-0120,I10.90,Essential hypertension,Secondary diagnosis,2021-10-05,Praxis Dr. med. Nina Bohnbach
+DIA-0349,BTR-0120,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2009-02-12,Praxis Dr. med. Christine Stey
+DIA-0350,BTR-0120,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2005-08-17,Praxis Dr. med. Jasmin Preiß
+DIA-0351,BTR-0121,I69.3,Sequelae of cerebral infarction,Primary diagnosis,2015-12-04,Praxis Dr. med. Helmut Seip
+DIA-0352,BTR-0121,R47.0,Dysphasia and aphasia,Secondary diagnosis,2015-11-16,Praxis Dr. med. Helmut Seip
+DIA-0353,BTR-0121,I10.90,Essential hypertension,Secondary diagnosis,2010-08-31,Praxis Dr. med. Nina Bohnbach
+DIA-0354,BTR-0122,F03,Unspecified dementia,Primary diagnosis,2020-12-07,Praxis Dr. med. Helmut Seip
+DIA-0355,BTR-0122,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2015-06-12,Praxis Dr. med. Andree Bien
+DIA-0356,BTR-0122,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2021-01-01,Praxis Dr. med. Jasmin Preiß
+DIA-0357,BTR-0122,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2014-10-03,Praxis Dr. med. Christine Stey
+DIA-0358,BTR-0122,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2005-07-19,Praxis Dr. med. Andree Bien
+DIA-0359,BTR-0123,E78.0,Pure hypercholesterolaemia,Primary diagnosis,2002-12-25,Praxis Dr. med. Raymond Rust
+DIA-0360,BTR-0123,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2007-02-15,Praxis Dr. med. Raymond Rust
+DIA-0361,BTR-0123,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2017-03-18,Praxis Dr. med. Jasmin Preiß
+DIA-0362,BTR-0123,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2020-03-19,Praxis Dr. med. Christine Stey
+DIA-0363,BTR-0123,F06.7,Mild cognitive disorder,Secondary diagnosis,2006-01-06,Praxis Dr. med. Hans-Walter Bärer
+DIA-0364,BTR-0124,F20.0,Paranoid schizophrenia,Primary diagnosis,2015-11-22,Praxis Dr. med. Babette Mohaupt
+DIA-0365,BTR-0124,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2002-11-07,Praxis Dr. med. Nina Bohnbach
+DIA-0366,BTR-0124,E66.90,Obesity,Secondary diagnosis,2015-04-23,Praxis Dr. med. Nina Bohnbach
+DIA-0367,BTR-0125,I48.9,"Atrial fibrillation, unspecified",Primary diagnosis,2010-07-30,Praxis Dr. med. Christine Stey
+DIA-0368,BTR-0125,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2014-06-05,Praxis Dr. med. Christine Stey
+DIA-0369,BTR-0125,N39.48,Other specified urinary incontinence,Secondary diagnosis,2005-02-10,Praxis Dr. med. Andy Oderwald
+DIA-0370,BTR-0125,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2009-04-06,Praxis Dr. med. Rudi Rogge
+DIA-0371,BTR-0125,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2006-04-30,Praxis Dr. med. Jasmin Preiß
+DIA-0372,BTR-0125,F06.7,Mild cognitive disorder,Secondary diagnosis,2017-03-19,Praxis Dr. med. Helmut Seip
+DIA-0373,BTR-0125,F33.2,"Recurrent depressive disorder, current episode severe",Secondary diagnosis,2015-09-26,Praxis Dr. med. Inka Hörle
+DIA-0374,BTR-0126,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2022-03-15,Praxis Dr. med. Helmut Seip
+DIA-0375,BTR-0126,I10.90,Essential hypertension,Secondary diagnosis,2024-05-11,Praxis Dr. med. Amelie Jessel
+DIA-0376,BTR-0126,N39.48,Other specified urinary incontinence,Secondary diagnosis,2022-07-25,Praxis Dr. med. Andy Oderwald
+DIA-0377,BTR-0126,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2012-05-04,Praxis Dr. med. Christine Stey
+DIA-0378,BTR-0126,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2019-06-12,Praxis Dr. med. Amelie Jessel
+DIA-0379,BTR-0127,F33.2,"Recurrent depressive disorder, current episode severe",Primary diagnosis,2010-07-28,Praxis Dr. med. Inka Hörle
+DIA-0380,BTR-0127,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2005-04-29,Praxis Dr. med. Hans-Joachim Linke
+DIA-0381,BTR-0127,E66.90,Obesity,Secondary diagnosis,2013-02-23,Praxis Dr. med. Hans-Joachim Linke
+DIA-0382,BTR-0128,F71.0,Moderate intellectual disability,Primary diagnosis,1973-08-12,Praxis Dr. med. Babette Mohaupt
+DIA-0383,BTR-0129,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2008-07-17,Praxis Dr. med. Hans-Walter Bärer
+DIA-0384,BTR-0129,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2015-03-15,Praxis Dr. med. Marjan Rogge
+DIA-0385,BTR-0129,I10.90,Essential hypertension,Secondary diagnosis,2005-12-21,Praxis Dr. med. Marjan Rogge
+DIA-0386,BTR-0129,N39.48,Other specified urinary incontinence,Secondary diagnosis,2021-08-12,Praxis Dr. med. Andy Oderwald
+DIA-0387,BTR-0130,F71.0,Moderate intellectual disability,Primary diagnosis,1996-11-05,Praxis Dr. med. Jutta Wähner
+DIA-0388,BTR-0130,G40.9,"Epilepsy, unspecified",Secondary diagnosis,2008-09-28,Praxis Dr. med. Helmut Seip
+DIA-0389,BTR-0131,T90.5,Sequelae of intracranial injury,Primary diagnosis,2015-02-26,Praxis Dr. med. Helmut Seip
+DIA-0390,BTR-0131,R47.0,Dysphasia and aphasia,Secondary diagnosis,2023-04-10,Praxis Dr. med. Helmut Seip
+DIA-0391,BTR-0132,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2016-12-15,Praxis Dr. med. Hans-Walter Bärer
+DIA-0392,BTR-0132,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2009-07-13,Praxis Dr. med. Christine Stey
+DIA-0393,BTR-0132,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2013-09-13,Praxis Dr. med. Christine Stey
+DIA-0394,BTR-0133,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2018-01-11,Praxis Dr. med. Helmut Seip
+DIA-0395,BTR-0133,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2013-06-03,Praxis Dr. med. Jasmin Preiß
+DIA-0396,BTR-0133,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2012-04-12,Praxis Dr. med. Nina Bohnbach
+DIA-0397,BTR-0133,I10.90,Essential hypertension,Secondary diagnosis,2002-08-03,Praxis Dr. med. Nina Bohnbach
+DIA-0398,BTR-0134,F20.0,Paranoid schizophrenia,Primary diagnosis,2023-05-31,Praxis Dr. med. Babette Mohaupt
+DIA-0399,BTR-0134,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2023-05-31,Praxis Dr. med. Telse Baum
+DIA-0400,BTR-0135,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2007-06-23,Praxis Dr. med. Hans-Walter Bärer
+DIA-0401,BTR-0135,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2018-03-09,Praxis Dr. med. Gina Schulz
+DIA-0402,BTR-0135,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2002-12-13,Praxis Dr. med. Christine Stey
+DIA-0403,BTR-0135,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2006-03-08,Praxis Dr. med. Gina Schulz
+DIA-0404,BTR-0136,I48.9,"Atrial fibrillation, unspecified",Primary diagnosis,2013-09-27,Praxis Dr. med. Christine Stey
+DIA-0405,BTR-0136,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2014-04-24,Praxis Dr. med. Jasmin Preiß
+DIA-0406,BTR-0136,N39.48,Other specified urinary incontinence,Secondary diagnosis,2017-09-25,Praxis Dr. med. Andy Oderwald
+DIA-0407,BTR-0136,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2015-05-26,Praxis Dr. med. Raymond Rust
+DIA-0408,BTR-0136,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2005-12-31,Praxis Dr. med. Christine Stey
+DIA-0409,BTR-0136,F06.7,Mild cognitive disorder,Secondary diagnosis,2008-02-14,Praxis Dr. med. Hans-Walter Bärer
+DIA-0410,BTR-0137,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2004-10-26,Praxis Dr. med. Hans-Walter Bärer
+DIA-0411,BTR-0137,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2011-09-29,Praxis Dr. med. Raymond Rust
+DIA-0412,BTR-0137,N39.48,Other specified urinary incontinence,Secondary diagnosis,2019-06-23,Praxis Dr. med. Andy Oderwald
+DIA-0413,BTR-0137,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2017-01-24,Praxis Dr. med. Leonore Fröhlich
+DIA-0414,BTR-0138,F03,Unspecified dementia,Primary diagnosis,2005-06-08,Praxis Dr. med. Helmut Seip
+DIA-0415,BTR-0138,N39.48,Other specified urinary incontinence,Secondary diagnosis,2013-08-03,Praxis Dr. med. Andy Oderwald
+DIA-0416,BTR-0138,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2009-05-23,Praxis Dr. med. Jasmin Preiß
+DIA-0417,BTR-0138,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2010-09-30,Praxis Dr. med. Christine Stey
+DIA-0418,BTR-0138,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2016-09-06,Praxis Dr. med. Dina Lübs
+DIA-0419,BTR-0139,F33.2,"Recurrent depressive disorder, current episode severe",Primary diagnosis,2020-08-10,Praxis Dr. med. Reiner Kallert
+DIA-0420,BTR-0139,E66.90,Obesity,Secondary diagnosis,2017-05-02,Praxis Dr. med. Kreszenz Wulff
+DIA-0421,BTR-0140,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2006-08-18,Praxis Dr. med. Hans-Walter Bärer
+DIA-0422,BTR-0140,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2016-02-06,Praxis Dr. med. Jasmin Preiß
+DIA-0423,BTR-0140,N39.48,Other specified urinary incontinence,Secondary diagnosis,2003-06-05,Praxis Dr. med. Andy Oderwald
+DIA-0424,BTR-0140,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2006-07-25,Praxis Dr. med. Marjan Rogge
+DIA-0425,BTR-0141,I10.90,Essential hypertension,Primary diagnosis,2005-08-25,Praxis Dr. med. Rudi Rogge
+DIA-0426,BTR-0141,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2018-04-19,Praxis Dr. med. Christine Stey
+DIA-0427,BTR-0141,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2017-03-12,Praxis Dr. med. Rudi Rogge
+DIA-0428,BTR-0141,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2020-03-17,Praxis Dr. med. Rudi Rogge
+DIA-0429,BTR-0141,F06.7,Mild cognitive disorder,Secondary diagnosis,2012-12-17,Praxis Dr. med. Helmut Seip
+DIA-0430,BTR-0142,F03,Unspecified dementia,Primary diagnosis,2020-11-20,Praxis Dr. med. Helmut Seip
+DIA-0431,BTR-0142,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2015-06-16,Praxis Dr. med. Jasmin Preiß
+DIA-0432,BTR-0142,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2003-04-28,Praxis Dr. med. Telse Baum
+DIA-0433,BTR-0143,F33.2,"Recurrent depressive disorder, current episode severe",Primary diagnosis,2023-01-19,Praxis Dr. med. Reiner Kallert
+DIA-0434,BTR-0143,E66.90,Obesity,Secondary diagnosis,2023-01-19,Praxis Dr. med. Urban Eimer
+DIA-0435,BTR-0144,J44.99,Chronic obstructive pulmonary disease,Primary diagnosis,2017-08-18,Praxis Dr. med. Leonore Fröhlich
+DIA-0436,BTR-0144,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2013-12-09,Praxis Dr. med. Thomas Margraf
+DIA-0437,BTR-0144,N39.48,Other specified urinary incontinence,Secondary diagnosis,2020-01-24,Praxis Dr. med. Andy Oderwald
+DIA-0438,BTR-0144,F06.7,Mild cognitive disorder,Secondary diagnosis,2015-04-14,Praxis Dr. med. Helmut Seip
+DIA-0439,BTR-0145,F33.2,"Recurrent depressive disorder, current episode severe",Primary diagnosis,2012-10-29,Praxis Dr. med. Herwig Kraus
+DIA-0440,BTR-0145,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2014-10-17,Praxis Dr. med. Thomas Margraf
+DIA-0441,BTR-0146,F70.1,Mild intellectual disability with significant behavioural impairment,Primary diagnosis,1978-03-27,Praxis Dr. med. Jutta Wähner
+DIA-0442,BTR-0147,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2020-03-25,Praxis Dr. med. Hans-Walter Bärer
+DIA-0443,BTR-0147,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2016-03-06,Praxis Dr. med. Gina Schulz
+DIA-0444,BTR-0147,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2010-05-26,Praxis Dr. med. Gina Schulz
+DIA-0445,BTR-0147,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2003-07-18,Praxis Dr. med. Gina Schulz
+DIA-0446,BTR-0147,N39.48,Other specified urinary incontinence,Secondary diagnosis,2005-08-27,Praxis Dr. med. Andy Oderwald
+DIA-0447,BTR-0148,F03,Unspecified dementia,Primary diagnosis,2004-05-27,Praxis Dr. med. Helmut Seip
+DIA-0448,BTR-0148,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2008-06-16,Praxis Dr. med. Leyla Löffler
+DIA-0449,BTR-0148,N39.48,Other specified urinary incontinence,Secondary diagnosis,2024-11-15,Praxis Dr. med. Andy Oderwald
+DIA-0450,BTR-0148,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2015-02-12,Praxis Dr. med. Leonore Fröhlich
+DIA-0451,BTR-0148,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2018-08-11,Praxis Dr. med. Jasmin Preiß
+DIA-0452,BTR-0149,H91.9,"Hearing loss, unspecified",Primary diagnosis,2017-02-12,Praxis Dr. med. Rudi Rogge
+DIA-0453,BTR-0149,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2003-01-26,Praxis Dr. med. Leonore Fröhlich
+DIA-0454,BTR-0149,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2010-01-31,Praxis Dr. med. Rudi Rogge
+DIA-0455,BTR-0149,N39.48,Other specified urinary incontinence,Secondary diagnosis,2019-05-28,Praxis Dr. med. Andy Oderwald
+DIA-0456,BTR-0149,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2003-03-09,Praxis Dr. med. Leonore Fröhlich
+DIA-0457,BTR-0149,F06.7,Mild cognitive disorder,Secondary diagnosis,2009-07-04,Praxis Dr. med. Helmut Seip
+DIA-0458,BTR-0149,F33.2,"Recurrent depressive disorder, current episode severe",Secondary diagnosis,2014-07-06,Praxis Dr. med. Inka Hörle
+DIA-0459,BTR-0150,F20.0,Paranoid schizophrenia,Primary diagnosis,2014-02-10,Praxis Dr. med. Jutta Wähner
+DIA-0460,BTR-0151,F72.0,Severe intellectual disability,Primary diagnosis,1983-05-25,Praxis Dr. med. Nadin Wieloch
+DIA-0461,BTR-0151,Q90.9,"Down syndrome, unspecified",Secondary diagnosis,2020-02-23,Praxis Dr. med. Nina Bohnbach
+DIA-0462,BTR-0151,E03.9,"Hypothyroidism, unspecified",Secondary diagnosis,2002-08-08,Praxis Dr. med. Nina Bohnbach
+DIA-0463,BTR-0152,F03,Unspecified dementia,Primary diagnosis,2013-07-07,Praxis Dr. med. Helmut Seip
+DIA-0464,BTR-0152,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2012-06-29,Praxis Dr. med. Amelie Jessel
+DIA-0465,BTR-0152,N39.48,Other specified urinary incontinence,Secondary diagnosis,2025-01-23,Praxis Dr. med. Andy Oderwald
+DIA-0466,BTR-0153,F20.0,Paranoid schizophrenia,Primary diagnosis,2007-08-01,Praxis Dr. med. Herwig Kraus
+DIA-0467,BTR-0153,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2002-02-11,Praxis Dr. med. Gina Schulz
+DIA-0468,BTR-0154,F10.2,Alcohol dependence syndrome,Primary diagnosis,2011-11-11,Praxis Dr. med. Jutta Wähner
+DIA-0469,BTR-0154,F10.6,Alcohol-induced amnesic syndrome (Korsakoff),Secondary diagnosis,2010-05-14,Praxis Dr. med. Hans-Walter Bärer
+DIA-0470,BTR-0154,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2005-03-19,Praxis Dr. med. Thomas Margraf
+DIA-0471,BTR-0154,I10.90,Essential hypertension,Secondary diagnosis,2015-08-03,Praxis Dr. med. Thomas Margraf
+DIA-0472,BTR-0155,F60.31,"Emotionally unstable personality disorder, borderline type",Primary diagnosis,2025-07-26,Praxis Dr. med. Babette Mohaupt
+DIA-0473,BTR-0155,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2024-10-17,Praxis Dr. med. Leyla Löffler
+DIA-0474,BTR-0156,F33.2,"Recurrent depressive disorder, current episode severe",Primary diagnosis,2008-01-30,Praxis Dr. med. Nadin Wieloch
+DIA-0475,BTR-0157,F70.1,Mild intellectual disability with significant behavioural impairment,Primary diagnosis,1973-01-17,Praxis Dr. med. Babette Mohaupt
+DIA-0476,BTR-0158,E78.0,Pure hypercholesterolaemia,Primary diagnosis,2009-05-08,Praxis Dr. med. Dina Lübs
+DIA-0477,BTR-0158,N39.48,Other specified urinary incontinence,Secondary diagnosis,2016-05-17,Praxis Dr. med. Andy Oderwald
+DIA-0478,BTR-0158,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2014-01-20,Praxis Dr. med. Dina Lübs
+DIA-0479,BTR-0158,F06.7,Mild cognitive disorder,Secondary diagnosis,2008-05-18,Praxis Dr. med. Helmut Seip
+DIA-0480,BTR-0158,F33.2,"Recurrent depressive disorder, current episode severe",Secondary diagnosis,2009-02-14,Praxis Dr. med. Jutta Wähner
+DIA-0481,BTR-0159,F03,Unspecified dementia,Primary diagnosis,2017-08-12,Praxis Dr. med. Hans-Walter Bärer
+DIA-0482,BTR-0159,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2019-08-02,Praxis Dr. med. Christine Stey
+DIA-0483,BTR-0159,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2013-11-03,Praxis Dr. med. Rudi Rogge
+DIA-0484,BTR-0159,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2019-01-12,Praxis Dr. med. Jasmin Preiß
+DIA-0485,BTR-0160,F03,Unspecified dementia,Primary diagnosis,2006-06-30,Praxis Dr. med. Helmut Seip
+DIA-0486,BTR-0160,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2006-07-03,Praxis Dr. med. Leonore Fröhlich
+DIA-0487,BTR-0160,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2017-09-05,Praxis Dr. med. Jasmin Preiß
+DIA-0488,BTR-0161,H91.9,"Hearing loss, unspecified",Primary diagnosis,2003-11-18,Praxis Dr. med. Nina Bohnbach
+DIA-0489,BTR-0161,N39.48,Other specified urinary incontinence,Secondary diagnosis,2009-03-23,Praxis Dr. med. Andy Oderwald
+DIA-0490,BTR-0161,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2006-06-08,Praxis Dr. med. Nina Bohnbach
+DIA-0491,BTR-0161,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2010-07-22,Praxis Dr. med. Jasmin Preiß
+DIA-0492,BTR-0161,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2006-08-07,Praxis Dr. med. Leonore Fröhlich
+DIA-0493,BTR-0161,F06.7,Mild cognitive disorder,Secondary diagnosis,2018-09-04,Praxis Dr. med. Hans-Walter Bärer
+DIA-0494,BTR-0162,F10.2,Alcohol dependence syndrome,Primary diagnosis,2012-03-17,Praxis Dr. med. Babette Mohaupt
+DIA-0495,BTR-0162,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2016-11-23,Praxis Dr. med. Urban Eimer
+DIA-0496,BTR-0163,I69.3,Sequelae of cerebral infarction,Primary diagnosis,2012-03-14,Praxis Dr. med. Hans-Walter Bärer
+DIA-0497,BTR-0164,F10.2,Alcohol dependence syndrome,Primary diagnosis,2011-03-25,Praxis Dr. med. Herwig Kraus
+DIA-0498,BTR-0164,K70.3,Alcoholic cirrhosis of the liver,Secondary diagnosis,2004-06-02,Praxis Dr. med. Christine Stey
+DIA-0499,BTR-0165,F71.0,Moderate intellectual disability,Primary diagnosis,1991-08-01,Praxis Dr. med. Herwig Kraus
+DIA-0500,BTR-0165,G40.9,"Epilepsy, unspecified",Secondary diagnosis,2006-06-26,Praxis Dr. med. Hans-Walter Bärer
+DIA-0501,BTR-0166,F20.0,Paranoid schizophrenia,Primary diagnosis,2020-04-07,Praxis Dr. med. Babette Mohaupt
+DIA-0502,BTR-0166,F12.2,Cannabis dependence syndrome,Secondary diagnosis,2022-03-10,Praxis Dr. med. Babette Mohaupt
+DIA-0503,BTR-0166,E66.90,Obesity,Secondary diagnosis,2018-11-18,Praxis Dr. med. Andree Bien
+DIA-0504,BTR-0167,F71.0,Moderate intellectual disability,Primary diagnosis,1986-05-25,Praxis Dr. med. Nadin Wieloch
+DIA-0505,BTR-0168,F71.0,Moderate intellectual disability,Primary diagnosis,1979-12-16,Praxis Dr. med. Nadin Wieloch
+DIA-0506,BTR-0169,E11.90,Type 2 diabetes mellitus without complications,Primary diagnosis,2007-11-28,Praxis Dr. med. Nina Bohnbach
+DIA-0507,BTR-0169,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2011-07-13,Praxis Dr. med. Christine Stey
+DIA-0508,BTR-0169,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2006-12-15,Praxis Dr. med. Nina Bohnbach
+DIA-0509,BTR-0169,F06.7,Mild cognitive disorder,Secondary diagnosis,2015-05-28,Praxis Dr. med. Hans-Walter Bärer
+DIA-0510,BTR-0169,F33.2,"Recurrent depressive disorder, current episode severe",Secondary diagnosis,2009-12-10,Praxis Dr. med. Nadin Wieloch
+DIA-0511,BTR-0170,I69.3,Sequelae of cerebral infarction,Primary diagnosis,2013-02-24,Praxis Dr. med. Helmut Seip
+DIA-0512,BTR-0170,R47.0,Dysphasia and aphasia,Secondary diagnosis,2013-08-13,Praxis Dr. med. Helmut Seip
+DIA-0513,BTR-0170,I10.90,Essential hypertension,Secondary diagnosis,2004-06-23,Praxis Dr. med. Amelie Jessel
+DIA-0514,BTR-0171,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2018-09-23,Praxis Dr. med. Helmut Seip
+DIA-0515,BTR-0171,I10.90,Essential hypertension,Secondary diagnosis,2013-08-22,Praxis Dr. med. Marjan Rogge
+DIA-0516,BTR-0171,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2013-06-27,Praxis Dr. med. Marjan Rogge
+DIA-0517,BTR-0171,N39.48,Other specified urinary incontinence,Secondary diagnosis,2015-06-13,Praxis Dr. med. Andy Oderwald
+DIA-0518,BTR-0172,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2003-02-25,Praxis Dr. med. Hans-Walter Bärer
+DIA-0519,BTR-0172,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2021-01-21,Praxis Dr. med. Thomas Margraf
+DIA-0520,BTR-0172,I10.90,Essential hypertension,Secondary diagnosis,2017-10-07,Praxis Dr. med. Thomas Margraf
+DIA-0521,BTR-0172,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2004-08-01,Praxis Dr. med. Thomas Margraf
+DIA-0522,BTR-0172,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2007-10-27,Praxis Dr. med. Leonore Fröhlich
+DIA-0523,BTR-0173,F03,Unspecified dementia,Primary diagnosis,2015-12-25,Praxis Dr. med. Hans-Walter Bärer
+DIA-0524,BTR-0173,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2014-05-15,Praxis Dr. med. Christine Stey
+DIA-0525,BTR-0173,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2001-12-05,Praxis Dr. med. Christine Stey
+DIA-0526,BTR-0173,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2019-06-09,Praxis Dr. med. Thomas Margraf
+DIA-0527,BTR-0173,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2016-01-06,Praxis Dr. med. Jasmin Preiß
+DIA-0528,BTR-0174,F71.0,Moderate intellectual disability,Primary diagnosis,2012-10-25,Praxis Dr. med. Babette Mohaupt
+DIA-0529,BTR-0175,F03,Unspecified dementia,Primary diagnosis,2008-02-13,Praxis Dr. med. Helmut Seip
+DIA-0530,BTR-0175,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2003-07-14,Praxis Dr. med. Amelie Jessel
+DIA-0531,BTR-0175,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2011-06-12,Praxis Dr. med. Amelie Jessel
+DIA-0532,BTR-0176,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2015-07-17,Praxis Dr. med. Hans-Walter Bärer
+DIA-0533,BTR-0176,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2017-02-19,Praxis Dr. med. Leonore Fröhlich
+DIA-0534,BTR-0176,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2013-01-10,Praxis Dr. med. Leyla Löffler
+DIA-0535,BTR-0177,F31.6,"Bipolar affective disorder, current episode mixed",Primary diagnosis,2013-08-28,Praxis Dr. med. Babette Mohaupt
+DIA-0536,BTR-0177,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2007-06-12,Praxis Dr. med. Gina Schulz
+DIA-0537,BTR-0178,F70.1,Mild intellectual disability with significant behavioural impairment,Primary diagnosis,1976-01-15,Praxis Dr. med. Babette Mohaupt
+DIA-0538,BTR-0179,F03,Unspecified dementia,Primary diagnosis,2016-05-23,Praxis Dr. med. Hans-Walter Bärer
+DIA-0539,BTR-0179,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2008-09-16,Praxis Dr. med. Christine Stey
+DIA-0540,BTR-0179,I10.90,Essential hypertension,Secondary diagnosis,2003-04-03,Praxis Dr. med. Gina Schulz
+DIA-0541,BTR-0180,N39.48,Other specified urinary incontinence,Primary diagnosis,2009-03-27,Praxis Dr. med. Andy Oderwald
+DIA-0542,BTR-0180,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2008-09-06,Praxis Dr. med. Andree Bien
+DIA-0543,BTR-0180,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2015-08-27,Praxis Dr. med. Leonore Fröhlich
+DIA-0544,BTR-0180,I10.90,Essential hypertension,Secondary diagnosis,2002-12-18,Praxis Dr. med. Andree Bien
+DIA-0545,BTR-0180,F33.2,"Recurrent depressive disorder, current episode severe",Secondary diagnosis,2008-01-25,Praxis Dr. med. Babette Mohaupt
+DIA-0546,BTR-0181,I69.3,Sequelae of cerebral infarction,Primary diagnosis,2006-02-19,Praxis Dr. med. Helmut Seip
+DIA-0547,BTR-0181,G81.9,"Hemiplegia, unspecified",Secondary diagnosis,2004-03-17,Praxis Dr. med. Helmut Seip
+DIA-0548,BTR-0182,I48.9,"Atrial fibrillation, unspecified",Primary diagnosis,2005-09-20,Praxis Dr. med. Christine Stey
+DIA-0549,BTR-0182,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2015-12-22,Praxis Dr. med. Jasmin Preiß
+DIA-0550,BTR-0182,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2013-06-25,Praxis Dr. med. Thomas Margraf
+DIA-0551,BTR-0182,F06.7,Mild cognitive disorder,Secondary diagnosis,2004-07-30,Praxis Dr. med. Hans-Walter Bärer
+DIA-0552,BTR-0182,F33.2,"Recurrent depressive disorder, current episode severe",Secondary diagnosis,2014-04-28,Praxis Dr. med. Babette Mohaupt
+DIA-0553,BTR-0183,F20.0,Paranoid schizophrenia,Primary diagnosis,2021-06-06,Praxis Dr. med. Nadin Wieloch
+DIA-0554,BTR-0184,F10.2,Alcohol dependence syndrome,Primary diagnosis,2022-09-19,Praxis Dr. med. Nadin Wieloch
+DIA-0555,BTR-0184,K70.3,Alcoholic cirrhosis of the liver,Secondary diagnosis,2005-01-19,Praxis Dr. med. Christine Stey
+DIA-0556,BTR-0184,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2005-07-06,Praxis Dr. med. Amelie Jessel
+DIA-0557,BTR-0184,I10.90,Essential hypertension,Secondary diagnosis,2010-10-13,Praxis Dr. med. Amelie Jessel
+DIA-0558,BTR-0185,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2007-05-30,Praxis Dr. med. Helmut Seip
+DIA-0559,BTR-0185,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2019-01-26,Praxis Dr. med. Leonore Fröhlich
+DIA-0560,BTR-0185,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2017-06-03,Praxis Dr. med. Gina Schulz
+DIA-0561,BTR-0185,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2004-09-21,Praxis Dr. med. Gina Schulz
+DIA-0562,BTR-0186,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2009-06-19,Praxis Dr. med. Hans-Walter Bärer
+DIA-0563,BTR-0186,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2020-02-02,Praxis Dr. med. Leyla Löffler
+DIA-0564,BTR-0186,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2005-01-06,Praxis Dr. med. Leonore Fröhlich
+DIA-0565,BTR-0187,I10.90,Essential hypertension,Primary diagnosis,2019-01-30,Praxis Dr. med. Stephanie Renner
+DIA-0566,BTR-0187,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2013-05-15,Praxis Dr. med. Stephanie Renner
+DIA-0567,BTR-0187,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2020-10-03,Praxis Dr. med. Stephanie Renner
+DIA-0568,BTR-0187,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2020-02-03,Praxis Dr. med. Nick Reichmann
+DIA-0569,BTR-0187,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2014-07-15,Praxis Dr. med. Nick Reichmann
+DIA-0570,BTR-0187,F06.7,Mild cognitive disorder,Secondary diagnosis,2013-02-10,Praxis Dr. med. Johan Kramer
+DIA-0571,BTR-0188,F03,Unspecified dementia,Primary diagnosis,2016-02-06,Praxis Dr. med. Jann Butte
+DIA-0572,BTR-0188,N39.48,Other specified urinary incontinence,Secondary diagnosis,2017-12-30,Praxis Dr. med. Mona Henschel
+DIA-0573,BTR-0188,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2004-08-13,Praxis Dr. med. Agatha Kuhl
+DIA-0574,BTR-0188,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2020-02-10,Praxis Dr. med. Agatha Kuhl
+DIA-0575,BTR-0189,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2005-07-14,Praxis Dr. med. Johan Kramer
+DIA-0576,BTR-0189,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2008-12-15,Praxis Dr. med. Nick Reichmann
+DIA-0577,BTR-0189,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2006-10-22,Praxis Dr. med. Nick Reichmann
+DIA-0578,BTR-0189,N39.48,Other specified urinary incontinence,Secondary diagnosis,2018-09-26,Praxis Dr. med. Mona Henschel
+DIA-0579,BTR-0190,E11.90,Type 2 diabetes mellitus without complications,Primary diagnosis,2004-11-17,Praxis Dr. med. Stephanie Renner
+DIA-0580,BTR-0190,I10.90,Essential hypertension,Secondary diagnosis,2018-09-23,Praxis Dr. med. Stephanie Renner
+DIA-0581,BTR-0190,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2005-08-04,Praxis Dr. med. Aleksandr Linke
+DIA-0582,BTR-0190,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2014-03-01,Praxis Dr. med. Nick Reichmann
+DIA-0583,BTR-0190,F06.7,Mild cognitive disorder,Secondary diagnosis,2011-06-06,Praxis Dr. med. Jann Butte
+DIA-0584,BTR-0191,F03,Unspecified dementia,Primary diagnosis,2020-04-24,Praxis Dr. med. Helmut Seip
+DIA-0585,BTR-0191,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2006-03-31,Praxis Dr. med. Leyla Löffler
+DIA-0586,BTR-0191,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2018-05-30,Praxis Dr. med. Leyla Löffler
+DIA-0587,BTR-0191,I10.90,Essential hypertension,Secondary diagnosis,2013-10-22,Praxis Dr. med. Leyla Löffler
+DIA-0588,BTR-0191,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2023-08-03,Praxis Dr. med. Christine Stey
+DIA-0589,BTR-0192,T90.5,Sequelae of intracranial injury,Primary diagnosis,2013-03-24,Praxis Dr. med. Helmut Seip
+DIA-0590,BTR-0192,G81.9,"Hemiplegia, unspecified",Secondary diagnosis,2017-06-22,Praxis Dr. med. Helmut Seip
+DIA-0591,BTR-0192,I10.90,Essential hypertension,Secondary diagnosis,2016-06-27,Praxis Dr. med. Hans-Joachim Linke
+DIA-0592,BTR-0193,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2009-07-24,Praxis Dr. med. Johan Kramer
+DIA-0593,BTR-0193,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2009-01-04,Praxis Dr. med. Nick Reichmann
+DIA-0594,BTR-0193,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2010-05-15,Praxis Dr. med. Aleksandr Linke
+DIA-0595,BTR-0193,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2005-03-02,Praxis Dr. med. Agatha Kuhl
+DIA-0596,BTR-0193,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2006-04-04,Praxis Dr. med. Agatha Kuhl
+DIA-0597,BTR-0194,J44.99,Chronic obstructive pulmonary disease,Primary diagnosis,2014-09-25,Praxis Dr. med. Nick Reichmann
+DIA-0598,BTR-0194,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2009-05-24,Praxis Dr. med. Kreszenz Wulff
+DIA-0599,BTR-0194,I10.90,Essential hypertension,Secondary diagnosis,2009-04-18,Praxis Dr. med. Kreszenz Wulff
+DIA-0600,BTR-0194,N39.48,Other specified urinary incontinence,Secondary diagnosis,2006-12-30,Praxis Dr. med. Mona Henschel
+DIA-0601,BTR-0195,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2019-04-02,Praxis Dr. med. Jann Butte
+DIA-0602,BTR-0195,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2021-12-28,Praxis Dr. med. Nick Reichmann
+DIA-0603,BTR-0195,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2021-04-01,Praxis Dr. med. Kreszenz Wulff
+DIA-0604,BTR-0196,H91.9,"Hearing loss, unspecified",Primary diagnosis,2018-03-23,Praxis Dr. med. Kreszenz Wulff
+DIA-0605,BTR-0196,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2009-05-06,Praxis Dr. med. Kreszenz Wulff
+DIA-0606,BTR-0196,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2015-03-08,Praxis Dr. med. Nick Reichmann
+DIA-0607,BTR-0196,F06.7,Mild cognitive disorder,Secondary diagnosis,2019-05-02,Praxis Dr. med. Jann Butte
+DIA-0608,BTR-0196,F33.2,"Recurrent depressive disorder, current episode severe",Secondary diagnosis,2014-01-16,Praxis Dr. med. Reiner Kallert
+DIA-0609,BTR-0197,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2013-06-21,Praxis Dr. med. Johan Kramer
+DIA-0610,BTR-0197,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2019-04-02,Praxis Dr. med. Nick Reichmann
+DIA-0611,BTR-0197,I10.90,Essential hypertension,Secondary diagnosis,2003-02-24,Praxis Dr. med. Kreszenz Wulff
+DIA-0612,BTR-0198,F03,Unspecified dementia,Primary diagnosis,2019-07-30,Praxis Dr. med. Vittorio Thies
+DIA-0613,BTR-0198,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2021-10-03,Praxis Dr. med. Urban Eimer
+DIA-0614,BTR-0198,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2021-10-02,Praxis Dr. med. Leonore Fröhlich
+DIA-0615,BTR-0199,F31.6,"Bipolar affective disorder, current episode mixed",Primary diagnosis,2014-02-16,Praxis Dr. med. Senta Kreusel
+DIA-0616,BTR-0199,E66.90,Obesity,Secondary diagnosis,2009-09-19,Praxis Dr. med. Agatha Kuhl
+DIA-0617,BTR-0200,F31.6,"Bipolar affective disorder, current episode mixed",Primary diagnosis,2006-08-19,Praxis Dr. med. Reiner Kallert
+DIA-0618,BTR-0200,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2013-08-15,Praxis Dr. med. Kreszenz Wulff
+DIA-0619,BTR-0201,F60.31,"Emotionally unstable personality disorder, borderline type",Primary diagnosis,2019-10-20,Praxis Dr. med. Senta Kreusel
+DIA-0620,BTR-0201,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2016-04-05,Praxis Dr. med. Stephanie Renner
+DIA-0621,BTR-0202,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2018-11-27,Praxis Dr. med. Hans-Walter Bärer
+DIA-0622,BTR-0202,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2019-10-04,Praxis Dr. med. Leyla Löffler
+DIA-0623,BTR-0202,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2021-09-20,Praxis Dr. med. Leonore Fröhlich
+DIA-0624,BTR-0203,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2015-08-01,Praxis Dr. med. Helmut Seip
+DIA-0625,BTR-0203,N39.48,Other specified urinary incontinence,Secondary diagnosis,2005-04-12,Praxis Dr. med. Andy Oderwald
+DIA-0626,BTR-0203,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2006-09-01,Praxis Dr. med. Christine Stey
+DIA-0627,BTR-0203,I10.90,Essential hypertension,Secondary diagnosis,2019-02-09,Praxis Dr. med. Hans-Joachim Linke
+DIA-0628,BTR-0204,T90.5,Sequelae of intracranial injury,Primary diagnosis,2015-05-17,Praxis Dr. med. Jann Butte
+DIA-0629,BTR-0204,I10.90,Essential hypertension,Secondary diagnosis,2015-03-10,Praxis Dr. med. Stephanie Renner
+DIA-0630,BTR-0205,I10.90,Essential hypertension,Primary diagnosis,2019-01-12,Praxis Dr. med. Stephanie Renner
+DIA-0631,BTR-0205,N39.48,Other specified urinary incontinence,Secondary diagnosis,2009-12-27,Praxis Dr. med. Mona Henschel
+DIA-0632,BTR-0205,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2002-05-13,Praxis Dr. med. Stephanie Renner
+DIA-0633,BTR-0206,E11.90,Type 2 diabetes mellitus without complications,Primary diagnosis,2021-10-14,Praxis Dr. med. Kreszenz Wulff
+DIA-0634,BTR-0206,I10.90,Essential hypertension,Secondary diagnosis,2020-06-05,Praxis Dr. med. Kreszenz Wulff
+DIA-0635,BTR-0206,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2008-04-02,Praxis Dr. med. Nick Reichmann
+DIA-0636,BTR-0206,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2020-09-22,Praxis Dr. med. Kreszenz Wulff
+DIA-0637,BTR-0207,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2010-05-19,Praxis Dr. med. Hans-Walter Bärer
+DIA-0638,BTR-0207,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2011-08-08,Praxis Dr. med. Christine Stey
+DIA-0639,BTR-0207,N39.48,Other specified urinary incontinence,Secondary diagnosis,2006-03-29,Praxis Dr. med. Andy Oderwald
+DIA-0640,BTR-0207,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2015-12-16,Praxis Dr. med. Raymond Rust
+DIA-0641,BTR-0208,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2010-12-13,Praxis Dr. med. Hans-Walter Bärer
+DIA-0642,BTR-0208,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2013-10-01,Praxis Dr. med. Christine Stey
+DIA-0643,BTR-0208,I10.90,Essential hypertension,Secondary diagnosis,2004-11-12,Praxis Dr. med. Dina Lübs
+DIA-0644,BTR-0208,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2014-01-10,Praxis Dr. med. Dina Lübs
+DIA-0645,BTR-0209,F03,Unspecified dementia,Primary diagnosis,2011-05-05,Praxis Dr. med. Johan Kramer
+DIA-0646,BTR-0209,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2021-03-23,Praxis Dr. med. Nick Reichmann
+DIA-0647,BTR-0209,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2008-12-15,Praxis Dr. med. Kreszenz Wulff
+DIA-0648,BTR-0209,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2019-01-01,Praxis Dr. med. Nick Reichmann
+DIA-0649,BTR-0210,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2020-06-05,Praxis Dr. med. Jann Butte
+DIA-0650,BTR-0210,N39.48,Other specified urinary incontinence,Secondary diagnosis,2004-08-06,Praxis Dr. med. Mona Henschel
+DIA-0651,BTR-0210,I10.90,Essential hypertension,Secondary diagnosis,2016-08-14,Praxis Dr. med. Stephanie Renner
+DIA-0652,BTR-0210,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2015-07-27,Praxis Dr. med. Stephanie Renner
+DIA-0653,BTR-0210,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2020-02-28,Praxis Dr. med. Stephanie Renner
+DIA-0654,BTR-0211,F33.2,"Recurrent depressive disorder, current episode severe",Primary diagnosis,2021-02-18,Praxis Dr. med. Herwig Kraus
+DIA-0655,BTR-0211,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2015-12-05,Praxis Dr. med. Amelie Jessel
+DIA-0656,BTR-0211,E66.90,Obesity,Secondary diagnosis,2014-01-28,Praxis Dr. med. Amelie Jessel
+DIA-0657,BTR-0212,N39.48,Other specified urinary incontinence,Primary diagnosis,2010-06-08,Praxis Dr. med. Mona Henschel
+DIA-0658,BTR-0212,I10.90,Essential hypertension,Secondary diagnosis,2019-01-11,Praxis Dr. med. Kreszenz Wulff
+DIA-0659,BTR-0212,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2002-10-03,Praxis Dr. med. Kreszenz Wulff
+DIA-0660,BTR-0212,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2003-02-27,Praxis Dr. med. Kreszenz Wulff
+DIA-0661,BTR-0212,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2012-08-29,Praxis Dr. med. Aleksandr Linke
+DIA-0662,BTR-0212,F06.7,Mild cognitive disorder,Secondary diagnosis,2012-02-26,Praxis Dr. med. Jann Butte
+DIA-0663,BTR-0213,I69.3,Sequelae of cerebral infarction,Primary diagnosis,2011-06-03,Praxis Dr. med. Johan Kramer
+DIA-0664,BTR-0214,F60.31,"Emotionally unstable personality disorder, borderline type",Primary diagnosis,2004-10-10,Praxis Dr. med. Reiner Kallert
+DIA-0665,BTR-0214,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2019-12-11,Praxis Dr. med. Agatha Kuhl
+DIA-0666,BTR-0215,F20.0,Paranoid schizophrenia,Primary diagnosis,2022-01-21,Praxis Dr. med. Reiner Kallert
+DIA-0667,BTR-0215,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2022-01-21,Praxis Dr. med. Agatha Kuhl
+DIA-0668,BTR-0216,E78.0,Pure hypercholesterolaemia,Primary diagnosis,2002-10-15,Praxis Dr. med. Stephanie Renner
+DIA-0669,BTR-0216,I10.90,Essential hypertension,Secondary diagnosis,2025-10-22,Praxis Dr. med. Stephanie Renner
+DIA-0670,BTR-0216,N39.48,Other specified urinary incontinence,Secondary diagnosis,2004-03-19,Praxis Dr. med. Mona Henschel
+DIA-0671,BTR-0216,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2019-04-09,Praxis Dr. med. Stephanie Renner
+DIA-0672,BTR-0216,F06.7,Mild cognitive disorder,Secondary diagnosis,2013-10-19,Praxis Dr. med. Johan Kramer
+DIA-0673,BTR-0217,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2020-03-19,Praxis Dr. med. Hans-Walter Bärer
+DIA-0674,BTR-0217,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2004-07-24,Praxis Dr. med. Hans-Joachim Linke
+DIA-0675,BTR-0217,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2015-12-05,Praxis Dr. med. Jasmin Preiß
+DIA-0676,BTR-0217,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2013-08-30,Praxis Dr. med. Hans-Joachim Linke
+DIA-0677,BTR-0217,I10.90,Essential hypertension,Secondary diagnosis,2006-07-15,Praxis Dr. med. Hans-Joachim Linke
+DIA-0678,BTR-0218,F70.1,Mild intellectual disability with significant behavioural impairment,Primary diagnosis,2009-08-24,Praxis Dr. med. Senta Kreusel
+DIA-0679,BTR-0218,G40.9,"Epilepsy, unspecified",Secondary diagnosis,2022-01-19,Praxis Dr. med. Jann Butte
+DIA-0680,BTR-0219,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2007-01-09,Praxis Dr. med. Vittorio Thies
+DIA-0681,BTR-0219,N39.48,Other specified urinary incontinence,Secondary diagnosis,2022-09-15,Praxis Dr. med. Andy Oderwald
+DIA-0682,BTR-0219,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2005-12-31,Praxis Dr. med. Urban Eimer
+DIA-0683,BTR-0219,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2006-08-09,Praxis Dr. med. Urban Eimer
+DIA-0684,BTR-0220,F31.6,"Bipolar affective disorder, current episode mixed",Primary diagnosis,2021-05-01,Praxis Dr. med. Reiner Kallert
+DIA-0685,BTR-0221,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2016-05-14,Praxis Dr. med. Helmut Seip
+DIA-0686,BTR-0221,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2010-01-25,Praxis Dr. med. Leonore Fröhlich
+DIA-0687,BTR-0221,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2022-01-23,Praxis Dr. med. Leonore Fröhlich
+DIA-0688,BTR-0222,T90.5,Sequelae of intracranial injury,Primary diagnosis,2006-05-28,Praxis Dr. med. Helmut Seip
+DIA-0689,BTR-0222,G81.9,"Hemiplegia, unspecified",Secondary diagnosis,2016-08-17,Praxis Dr. med. Helmut Seip
+DIA-0690,BTR-0223,E11.90,Type 2 diabetes mellitus without complications,Primary diagnosis,2011-01-01,Praxis Dr. med. Kreszenz Wulff
+DIA-0691,BTR-0223,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2014-04-03,Praxis Dr. med. Aleksandr Linke
+DIA-0692,BTR-0223,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2003-02-24,Praxis Dr. med. Kreszenz Wulff
+DIA-0693,BTR-0223,N39.48,Other specified urinary incontinence,Secondary diagnosis,2016-12-07,Praxis Dr. med. Mona Henschel
+DIA-0694,BTR-0223,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2015-04-08,Praxis Dr. med. Nick Reichmann
+DIA-0695,BTR-0223,F06.7,Mild cognitive disorder,Secondary diagnosis,2009-09-02,Praxis Dr. med. Johan Kramer
+DIA-0696,BTR-0224,H91.9,"Hearing loss, unspecified",Primary diagnosis,2006-12-22,Praxis Dr. med. Agatha Kuhl
+DIA-0697,BTR-0224,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2018-03-30,Praxis Dr. med. Nick Reichmann
+DIA-0698,BTR-0224,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2020-01-18,Praxis Dr. med. Agatha Kuhl
+DIA-0699,BTR-0224,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2004-07-05,Praxis Dr. med. Nick Reichmann
+DIA-0700,BTR-0224,F06.7,Mild cognitive disorder,Secondary diagnosis,2023-09-13,Praxis Dr. med. Johan Kramer
+DIA-0701,BTR-0224,F33.2,"Recurrent depressive disorder, current episode severe",Secondary diagnosis,2007-03-18,Praxis Dr. med. Reiner Kallert
+DIA-0702,BTR-0225,F71.0,Moderate intellectual disability,Primary diagnosis,1981-09-17,Praxis Dr. med. Senta Kreusel
+DIA-0703,BTR-0226,F70.1,Mild intellectual disability with significant behavioural impairment,Primary diagnosis,1980-12-25,Praxis Dr. med. Jutta Wähner
+DIA-0704,BTR-0227,F70.1,Mild intellectual disability with significant behavioural impairment,Primary diagnosis,1989-08-09,Praxis Dr. med. Reiner Kallert
+DIA-0705,BTR-0227,G40.9,"Epilepsy, unspecified",Secondary diagnosis,2011-10-24,Praxis Dr. med. Jann Butte
+DIA-0706,BTR-0228,F71.0,Moderate intellectual disability,Primary diagnosis,1989-04-11,Praxis Dr. med. Senta Kreusel
+DIA-0707,BTR-0229,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2015-12-03,Praxis Dr. med. Johan Kramer
+DIA-0708,BTR-0229,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2017-11-11,Praxis Dr. med. Nick Reichmann
+DIA-0709,BTR-0229,I10.90,Essential hypertension,Secondary diagnosis,2011-07-07,Praxis Dr. med. Kreszenz Wulff
+DIA-0710,BTR-0230,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2016-10-11,Praxis Dr. med. Helmut Seip
+DIA-0711,BTR-0230,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2016-10-04,Praxis Dr. med. Dina Lübs
+DIA-0712,BTR-0230,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2002-03-23,Praxis Dr. med. Leonore Fröhlich
+DIA-0713,BTR-0230,N39.48,Other specified urinary incontinence,Secondary diagnosis,2012-02-28,Praxis Dr. med. Andy Oderwald
+DIA-0714,BTR-0230,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2016-05-27,Praxis Dr. med. Dina Lübs
+DIA-0715,BTR-0231,F31.6,"Bipolar affective disorder, current episode mixed",Primary diagnosis,2011-06-01,Praxis Dr. med. Senta Kreusel
+DIA-0716,BTR-0232,F03,Unspecified dementia,Primary diagnosis,2021-02-14,Praxis Dr. med. Hans-Walter Bärer
+DIA-0717,BTR-0232,N39.48,Other specified urinary incontinence,Secondary diagnosis,2007-08-20,Praxis Dr. med. Andy Oderwald
+DIA-0718,BTR-0232,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2005-09-07,Praxis Dr. med. Leyla Löffler
+DIA-0719,BTR-0232,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2002-01-12,Praxis Dr. med. Christine Stey
+DIA-0720,BTR-0232,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2015-05-07,Praxis Dr. med. Leyla Löffler
+DIA-0721,BTR-0233,F70.1,Mild intellectual disability with significant behavioural impairment,Primary diagnosis,1975-04-27,Praxis Dr. med. Senta Kreusel
+DIA-0722,BTR-0234,F31.6,"Bipolar affective disorder, current episode mixed",Primary diagnosis,2010-12-04,Praxis Dr. med. Reiner Kallert
+DIA-0723,BTR-0234,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2006-12-10,Praxis Dr. med. Stephanie Renner
+DIA-0724,BTR-0234,E66.90,Obesity,Secondary diagnosis,2002-10-05,Praxis Dr. med. Stephanie Renner
+DIA-0725,BTR-0235,F60.31,"Emotionally unstable personality disorder, borderline type",Primary diagnosis,2021-03-20,Praxis Dr. med. Senta Kreusel
+DIA-0726,BTR-0235,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2021-03-20,Praxis Dr. med. Kreszenz Wulff
+DIA-0727,BTR-0236,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2002-12-14,Praxis Dr. med. Helmut Seip
+DIA-0728,BTR-0236,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2017-06-21,Praxis Dr. med. Jasmin Preiß
+DIA-0729,BTR-0236,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2006-04-18,Praxis Dr. med. Raymond Rust
+DIA-0730,BTR-0236,N39.48,Other specified urinary incontinence,Secondary diagnosis,2007-02-22,Praxis Dr. med. Andy Oderwald
+DIA-0731,BTR-0236,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2002-01-24,Praxis Dr. med. Raymond Rust
+DIA-0732,BTR-0237,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2006-07-12,Praxis Dr. med. Helmut Seip
+DIA-0733,BTR-0237,N39.48,Other specified urinary incontinence,Secondary diagnosis,2014-10-10,Praxis Dr. med. Andy Oderwald
+DIA-0734,BTR-0237,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2012-07-30,Praxis Dr. med. Leyla Löffler
+DIA-0735,BTR-0238,F33.2,"Recurrent depressive disorder, current episode severe",Primary diagnosis,2012-07-04,Praxis Dr. med. Reiner Kallert
+DIA-0736,BTR-0238,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2011-06-15,Praxis Dr. med. Kreszenz Wulff
+DIA-0737,BTR-0239,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2008-10-27,Praxis Dr. med. Hans-Walter Bärer
+DIA-0738,BTR-0239,N39.48,Other specified urinary incontinence,Secondary diagnosis,2013-11-21,Praxis Dr. med. Andy Oderwald
+DIA-0739,BTR-0239,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2012-06-21,Praxis Dr. med. Marjan Rogge
+DIA-0740,BTR-0240,T90.5,Sequelae of intracranial injury,Primary diagnosis,2014-10-21,Praxis Dr. med. Jann Butte
+DIA-0741,BTR-0240,G40.9,"Epilepsy, unspecified",Secondary diagnosis,2011-07-22,Praxis Dr. med. Jann Butte
+DIA-0742,BTR-0241,F03,Unspecified dementia,Primary diagnosis,2004-05-05,Praxis Dr. med. Hans-Walter Bärer
+DIA-0743,BTR-0241,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2015-06-27,Praxis Dr. med. Hans-Joachim Linke
+DIA-0744,BTR-0241,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2007-06-30,Praxis Dr. med. Christine Stey
+DIA-0745,BTR-0242,F20.0,Paranoid schizophrenia,Primary diagnosis,2014-07-15,Praxis Dr. med. Reiner Kallert
+DIA-0746,BTR-0242,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2004-04-17,Praxis Dr. med. Kreszenz Wulff
+DIA-0747,BTR-0242,E66.90,Obesity,Secondary diagnosis,2014-05-21,Praxis Dr. med. Kreszenz Wulff
+DIA-0748,BTR-0243,I69.3,Sequelae of cerebral infarction,Primary diagnosis,2014-01-18,Praxis Dr. med. Hans-Walter Bärer
+DIA-0749,BTR-0243,G40.9,"Epilepsy, unspecified",Secondary diagnosis,2009-08-31,Praxis Dr. med. Hans-Walter Bärer
+DIA-0750,BTR-0243,I10.90,Essential hypertension,Secondary diagnosis,2009-05-17,Praxis Dr. med. Raymond Rust
+DIA-0751,BTR-0244,F10.2,Alcohol dependence syndrome,Primary diagnosis,2004-12-18,Praxis Dr. med. Reiner Kallert
+DIA-0752,BTR-0244,F10.6,Alcohol-induced amnesic syndrome (Korsakoff),Secondary diagnosis,2007-11-02,Praxis Dr. med. Jann Butte
+DIA-0753,BTR-0244,I10.90,Essential hypertension,Secondary diagnosis,2008-12-08,Praxis Dr. med. Stephanie Renner
+DIA-0754,BTR-0245,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2021-06-06,Praxis Dr. med. Hans-Walter Bärer
+DIA-0755,BTR-0245,N39.48,Other specified urinary incontinence,Secondary diagnosis,2016-11-30,Praxis Dr. med. Andy Oderwald
+DIA-0756,BTR-0245,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2014-01-22,Praxis Dr. med. Rudi Rogge
+DIA-0757,BTR-0245,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2025-04-03,Praxis Dr. med. Christine Stey
+DIA-0758,BTR-0245,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2021-08-12,Praxis Dr. med. Rudi Rogge
+DIA-0759,BTR-0246,F70.1,Mild intellectual disability with significant behavioural impairment,Primary diagnosis,1993-09-10,Praxis Dr. med. Reiner Kallert
+DIA-0760,BTR-0247,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2003-06-29,Praxis Dr. med. Vittorio Thies
+DIA-0761,BTR-0247,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2012-11-23,Praxis Dr. med. Urban Eimer
+DIA-0762,BTR-0247,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2010-05-29,Praxis Dr. med. Urban Eimer
+DIA-0763,BTR-0247,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2021-07-17,Praxis Dr. med. Leonore Fröhlich
+DIA-0764,BTR-0247,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2023-04-02,Praxis Dr. med. Aleksandr Linke
+DIA-0765,BTR-0248,F60.31,"Emotionally unstable personality disorder, borderline type",Primary diagnosis,2013-04-17,Praxis Dr. med. Reiner Kallert
+DIA-0766,BTR-0249,F03,Unspecified dementia,Primary diagnosis,2008-11-10,Praxis Dr. med. Vittorio Thies
+DIA-0767,BTR-0249,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2012-01-13,Praxis Dr. med. Aleksandr Linke
+DIA-0768,BTR-0249,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2007-09-08,Praxis Dr. med. Urban Eimer
+DIA-0769,BTR-0249,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2016-06-04,Praxis Dr. med. Nick Reichmann
+DIA-0770,BTR-0249,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2011-06-25,Praxis Dr. med. Urban Eimer
+DIA-0771,BTR-0250,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2017-02-11,Praxis Dr. med. Hans-Walter Bärer
+DIA-0772,BTR-0250,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2002-04-08,Praxis Dr. med. Christine Stey
+DIA-0773,BTR-0250,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2018-10-13,Praxis Dr. med. Christine Stey
+DIA-0774,BTR-0250,N39.48,Other specified urinary incontinence,Secondary diagnosis,2004-09-17,Praxis Dr. med. Andy Oderwald
+DIA-0775,BTR-0250,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2007-12-08,Praxis Dr. med. Leyla Löffler
+DIA-0776,BTR-0251,F20.0,Paranoid schizophrenia,Primary diagnosis,2017-09-01,Praxis Dr. med. Reiner Kallert
+DIA-0777,BTR-0251,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2016-01-07,Praxis Dr. med. Stephanie Renner
+DIA-0778,BTR-0252,M17.1,Primary bilateral gonarthrosis,Primary diagnosis,2007-02-12,Praxis Dr. med. Aleksandr Linke
+DIA-0779,BTR-0252,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2020-07-25,Praxis Dr. med. Kreszenz Wulff
+DIA-0780,BTR-0252,I10.90,Essential hypertension,Secondary diagnosis,2011-03-24,Praxis Dr. med. Kreszenz Wulff
+DIA-0781,BTR-0252,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2012-09-19,Praxis Dr. med. Kreszenz Wulff
+DIA-0782,BTR-0252,F06.7,Mild cognitive disorder,Secondary diagnosis,2014-07-08,Praxis Dr. med. Johan Kramer
+DIA-0783,BTR-0253,F60.31,"Emotionally unstable personality disorder, borderline type",Primary diagnosis,2013-03-13,Praxis Dr. med. Senta Kreusel
+DIA-0784,BTR-0253,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2013-03-22,Praxis Dr. med. Agatha Kuhl
+DIA-0785,BTR-0254,F10.2,Alcohol dependence syndrome,Primary diagnosis,2008-06-03,Praxis Dr. med. Jutta Wähner
+DIA-0786,BTR-0255,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2016-09-25,Praxis Dr. med. Hans-Walter Bärer
+DIA-0787,BTR-0255,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2023-07-15,Praxis Dr. med. Christine Stey
+DIA-0788,BTR-0255,I10.90,Essential hypertension,Secondary diagnosis,2013-06-18,Praxis Dr. med. Telse Baum
+DIA-0789,BTR-0256,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2007-03-16,Praxis Dr. med. Vittorio Thies
+DIA-0790,BTR-0256,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2019-10-14,Praxis Dr. med. Christine Stey
+DIA-0791,BTR-0256,H91.9,"Hearing loss, unspecified",Secondary diagnosis,2015-08-31,Praxis Dr. med. Urban Eimer
+DIA-0792,BTR-0256,I10.90,Essential hypertension,Secondary diagnosis,2002-12-07,Praxis Dr. med. Urban Eimer
+DIA-0793,BTR-0257,F20.0,Paranoid schizophrenia,Primary diagnosis,2012-01-20,Praxis Dr. med. Senta Kreusel
+DIA-0794,BTR-0257,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2011-04-28,Praxis Dr. med. Stephanie Renner
+DIA-0795,BTR-0258,F03,Unspecified dementia,Primary diagnosis,2007-12-18,Praxis Dr. med. Helmut Seip
+DIA-0796,BTR-0258,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2016-01-10,Praxis Dr. med. Leonore Fröhlich
+DIA-0797,BTR-0258,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2003-10-07,Praxis Dr. med. Hans-Joachim Linke
+DIA-0798,BTR-0259,E11.90,Type 2 diabetes mellitus without complications,Primary diagnosis,2009-06-12,Praxis Dr. med. Kreszenz Wulff
+DIA-0799,BTR-0259,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2011-02-09,Praxis Dr. med. Aleksandr Linke
+DIA-0800,BTR-0259,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2010-09-04,Praxis Dr. med. Kreszenz Wulff
+DIA-0801,BTR-0259,J44.99,Chronic obstructive pulmonary disease,Secondary diagnosis,2009-04-11,Praxis Dr. med. Nick Reichmann
+DIA-0802,BTR-0259,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2011-08-21,Praxis Dr. med. Nick Reichmann
+DIA-0803,BTR-0259,F33.2,"Recurrent depressive disorder, current episode severe",Secondary diagnosis,2004-04-07,Praxis Dr. med. Reiner Kallert
+DIA-0804,BTR-0260,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2012-07-16,Praxis Dr. med. Jann Butte
+DIA-0805,BTR-0260,I10.90,Essential hypertension,Secondary diagnosis,2007-04-07,Praxis Dr. med. Kreszenz Wulff
+DIA-0806,BTR-0260,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2007-05-04,Praxis Dr. med. Aleksandr Linke
+DIA-0807,BTR-0260,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2019-02-10,Praxis Dr. med. Kreszenz Wulff
+DIA-0808,BTR-0261,G30.1,Alzheimer's disease with late onset,Primary diagnosis,2005-06-09,Praxis Dr. med. Helmut Seip
+DIA-0809,BTR-0261,I10.90,Essential hypertension,Secondary diagnosis,2019-12-14,Praxis Dr. med. Hans-Joachim Linke
+DIA-0810,BTR-0261,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2016-01-14,Praxis Dr. med. Hans-Joachim Linke
+DIA-0811,BTR-0262,E78.0,Pure hypercholesterolaemia,Primary diagnosis,2003-08-26,Praxis Dr. med. Kreszenz Wulff
+DIA-0812,BTR-0262,I48.9,"Atrial fibrillation, unspecified",Secondary diagnosis,2016-08-26,Praxis Dr. med. Nick Reichmann
+DIA-0813,BTR-0262,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2014-05-18,Praxis Dr. med. Kreszenz Wulff
+DIA-0814,BTR-0262,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2020-03-28,Praxis Dr. med. Aleksandr Linke
+DIA-0815,BTR-0262,F06.7,Mild cognitive disorder,Secondary diagnosis,2006-06-14,Praxis Dr. med. Johan Kramer
+DIA-0816,BTR-0263,F71.0,Moderate intellectual disability,Primary diagnosis,1980-12-12,Praxis Dr. med. Inka Hörle
+DIA-0817,BTR-0264,F10.2,Alcohol dependence syndrome,Primary diagnosis,2008-04-27,Praxis Dr. med. Jutta Wähner
+DIA-0818,BTR-0264,F17.2,Tobacco dependence syndrome,Secondary diagnosis,2016-05-20,Praxis Dr. med. Gina Schulz
+DIA-0819,BTR-0264,F10.6,Alcohol-induced amnesic syndrome (Korsakoff),Secondary diagnosis,2022-06-13,Praxis Dr. med. Helmut Seip
+DIA-0820,BTR-0265,T90.5,Sequelae of intracranial injury,Primary diagnosis,2008-12-16,Praxis Dr. med. Helmut Seip
+DIA-0821,BTR-0265,I10.90,Essential hypertension,Secondary diagnosis,2008-01-18,Praxis Dr. med. Thomas Margraf
+DIA-0822,BTR-0266,F20.0,Paranoid schizophrenia,Primary diagnosis,2002-02-17,Praxis Dr. med. Nadin Wieloch
+DIA-0823,BTR-0267,F01.3,Mixed cortical and subcortical vascular dementia,Primary diagnosis,2014-07-19,Praxis Dr. med. Helmut Seip
+DIA-0824,BTR-0267,M17.1,Primary bilateral gonarthrosis,Secondary diagnosis,2001-12-04,Praxis Dr. med. Jasmin Preiß
+DIA-0825,BTR-0267,E11.90,Type 2 diabetes mellitus without complications,Secondary diagnosis,2002-05-30,Praxis Dr. med. Telse Baum
+DIA-0826,BTR-0267,E78.0,Pure hypercholesterolaemia,Secondary diagnosis,2003-04-20,Praxis Dr. med. Telse Baum
+DIA-0827,BTR-0267,N39.48,Other specified urinary incontinence,Secondary diagnosis,2014-03-31,Praxis Dr. med. Andy Oderwald

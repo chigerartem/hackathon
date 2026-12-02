@@ -1,0 +1,654 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0206",
+    "salutation": "Ms",
+    "first_name": "Virginia",
+    "last_name": "Ruppersberger",
+    "birth_name": "Schleich",
+    "birth_date": "1941-01-30",
+    "place_of_birth": "Schrobenhausen",
+    "age": 85,
+    "gender": "female",
+    "marital_status": "divorced",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Protestant",
+    "street": "Winklerstr. 2",
+    "postcode": "53228",
+    "city": "Bonn",
+    "registered_since": "2012-01-25",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 228 8615559",
+    "health_insurance": "BARMER",
+    "insurance_number": "R489932770",
+    "pension_insurance_number": "60 300141 R 677",
+    "tax_id": "24 273 323 681",
+    "id_card_number": "L85103228",
+    "id_card_valid_until": "2026-12-05",
+    "pflegegrad": 3,
+    "gdb": 80,
+    "merkzeichen": [],
+    "aids": [
+      "Glasses"
+    ],
+    "advance_directive": true,
+    "communication_notes": "Very independent, wants to be involved in every decision.",
+    "wishes": "Prefers help with shopping over meals on wheels.",
+    "profile": "senior_frail",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0206",
+    "ward_id": "BTR-0206",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 2345/24",
+    "judge": "Magdalene Jopich",
+    "rechtspfleger": "Sigrid Rosenow",
+    "start_date": "2024-05-04",
+    "last_decision": "2024-05-04",
+    "review_due": "2031-05-04",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Health care (Gesundheitssorge)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "W",
+      "G",
+      "P"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-008",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "vermögend (has assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0247",
+        "guardianship_id": "BTG-0206",
+        "staff_id": "STF-008",
+        "from": "2024-05-04",
+        "to": "",
+        "court_decision": "2024-05-04"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0323",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE04264389864477478824",
+      "holder": "Virginia Ruppersberger",
+      "opened": "2013-10-20",
+      "opening_balance": 1698.43,
+      "opening_balance_date": "2025-01-01",
+      "balance": 5399.31,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0324",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE93597668533754269023",
+      "holder": "Virginia Ruppersberger",
+      "opened": "2012-04-06",
+      "opening_balance": 14649.98,
+      "opening_balance_date": "2025-01-01",
+      "balance": 18402.11,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0432",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE04264389864477478824",
+      "value_at_start": 1698.43,
+      "value_current": 5399.31,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0323"
+    },
+    {
+      "id": "VRM-0433",
+      "type": "Savings book (Sparbuch)",
+      "description": "Sparkasse KölnBonn, DE93597668533754269023",
+      "value_at_start": 14649.98,
+      "value_current": 18402.11,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0324"
+    },
+    {
+      "id": "VRM-0434",
+      "type": "Real estate",
+      "description": "Freehold flat Tamara-Oestrovsky-Platz 61/63, Bonn (let, monthly rent EUR 799.30 paid to landlord's agent and held in trust)",
+      "value_at_start": 228371.04,
+      "value_current": 232938.46,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1082",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1294.53,
+      "approved_from": "2011-09-08",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "65909/890H",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-1083",
+      "type": "Survivor's pension (Witwen-/Witwerrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 665.14,
+      "approved_from": "2008-01-08",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "80333/278E",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-1084",
+      "type": "Care level 3 (Pflegegrad 3)",
+      "provider": "BARMER – Pflegekasse",
+      "amount_monthly": 599.0,
+      "approved_from": "2022-11-07",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "36893/544D",
+      "notes": "care allowance paid to ward"
+    },
+    {
+      "id": "LST-1085",
+      "type": "Severe disability pass, degree of disability 80",
+      "provider": "Stadt Bonn – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2023-07-30",
+      "approved_until": "2027-09-07",
+      "status": "valid",
+      "file_number": "34950/770E",
+      "notes": ""
+    }
+  ],
+  "debts": [
+    {
+      "id": "SCH-0115",
+      "creditor": "Versandhaus Weststern GmbH",
+      "kind": "Mail-order purchase",
+      "original_amount": 1775.36,
+      "open_amount": 1793.07,
+      "monthly_rate": 0.0,
+      "status": "With debt collector",
+      "since": "2022-07-14",
+      "file_reference": "File 7153966"
+    },
+    {
+      "id": "SCH-0116",
+      "creditor": "Rhein-Ruhr Inkasso GmbH",
+      "kind": "Debt collection",
+      "original_amount": 3760.58,
+      "open_amount": 4936.7,
+      "monthly_rate": 0.0,
+      "status": "With debt collector",
+      "since": "2024-01-17",
+      "file_reference": "Cust. no. 2196200"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0633",
+      "icd10": "E11.90",
+      "description": "Type 2 diabetes mellitus without complications",
+      "kind": "Primary diagnosis",
+      "since": "2021-10-14",
+      "treated_by": "Praxis Dr. med. Kreszenz Wulff"
+    },
+    {
+      "id": "DIA-0634",
+      "icd10": "I10.90",
+      "description": "Essential hypertension",
+      "kind": "Secondary diagnosis",
+      "since": "2020-06-05",
+      "treated_by": "Praxis Dr. med. Kreszenz Wulff"
+    },
+    {
+      "id": "DIA-0635",
+      "icd10": "J44.99",
+      "description": "Chronic obstructive pulmonary disease",
+      "kind": "Secondary diagnosis",
+      "since": "2008-04-02",
+      "treated_by": "Praxis Dr. med. Nick Reichmann"
+    },
+    {
+      "id": "DIA-0636",
+      "icd10": "H91.9",
+      "description": "Hearing loss, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2020-09-22",
+      "treated_by": "Praxis Dr. med. Kreszenz Wulff"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0601",
+      "drug": "Metformin",
+      "dose": "1000 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "E11.90",
+      "prescribed_by": "Praxis Dr. med. Kreszenz Wulff",
+      "since": "2022-04-10",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0602",
+      "drug": "Ramipril",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Kreszenz Wulff",
+      "since": "2021-03-26",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0603",
+      "drug": "Amlodipine",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Kreszenz Wulff",
+      "since": "2020-08-26",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0604",
+      "drug": "Tiotropium (inhaled)",
+      "dose": "18 µg",
+      "schedule": "1-0-0",
+      "indication_icd10": "J44.99",
+      "prescribed_by": "Praxis Dr. med. Nick Reichmann",
+      "since": "2015-10-07",
+      "administered_by": "home care service",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1718",
+      "guardianship_id": "BTG-0206",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-05-04",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-05-17",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1719",
+      "guardianship_id": "BTG-0206",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-05-04",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-04-25",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1720",
+      "guardianship_id": "BTG-0206",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-04-25",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1721",
+      "guardianship_id": "BTG-0206",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-04-21",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1722",
+      "guardianship_id": "BTG-0206",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1723",
+      "guardianship_id": "BTG-0206",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1231",
+      "role": "GP",
+      "name": "Praxis Dr. med. Kreszenz Wulff",
+      "relation": "",
+      "organization_id": "ORG-0067",
+      "phone": "+49 176 21776478",
+      "email": "praxis@praxis-dr-med-kreszenz-wulff.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1232",
+      "role": "Specialist (Internal medicine)",
+      "name": "Praxis Dr. med. Nick Reichmann",
+      "relation": "",
+      "organization_id": "ORG-0083",
+      "phone": "+49 228 3633779",
+      "email": "praxis@praxis-dr-med-nick-reichmann.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1233",
+      "role": "Relative",
+      "name": "Carola Ruppersberger",
+      "relation": "Niece",
+      "organization_id": "",
+      "phone": "+49 228 6848047",
+      "email": "carola.ruppersberger@example.org",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-1234",
+      "role": "Relative",
+      "name": "Denis Schuster",
+      "relation": "Nephew",
+      "organization_id": "",
+      "phone": "",
+      "email": "denis.schuster@example.org",
+      "emergency_contact": false,
+      "notes": "visits weekly"
+    },
+    {
+      "id": "KON-1235",
+      "role": "Relative",
+      "name": "Thorben Cichorius",
+      "relation": "Son",
+      "organization_id": "",
+      "phone": "+49 152 49499620",
+      "email": "thorben.cichorius@example.org",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1236",
+      "role": "Home care service",
+      "name": "Ambulanter Pflegedienst Dobes",
+      "relation": "",
+      "organization_id": "ORG-0096",
+      "phone": "+49 228 749691",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1237",
+      "role": "Landlord",
+      "name": "Heinz-Wilhelm Schwital (private landlord)",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 228 4918536",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1306",
+      "staff_id": "STF-008",
+      "date": "2026-12-28",
+      "time": "13:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Kreszenz Wulff",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1307",
+      "staff_id": "STF-008",
+      "date": "2027-02-04",
+      "time": "15:45",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Nick Reichmann",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1308",
+      "staff_id": "STF-008",
+      "date": "2026-11-11",
+      "time": "14:00",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Nick Reichmann",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1309",
+      "staff_id": "STF-008",
+      "date": "2027-01-07",
+      "time": "15:45",
+      "type": "Home visit by guardian",
+      "location": "Winklerstr. 2, Bonn",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0762",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0206",
+      "title": "Check claim of Versandhaus Weststern GmbH (EUR 1,793.07)",
+      "category": "Debts",
+      "due_date": "2026-12-28",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0763",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0206",
+      "title": "Check claim of Rhein-Ruhr Inkasso GmbH (EUR 4,936.70)",
+      "category": "Debts",
+      "due_date": "2026-12-17",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0764",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0206",
+      "title": "Renew identity card (book appointment at Bürgeramt)",
+      "category": "Authorities",
+      "due_date": "2026-12-05",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0765",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0206",
+      "title": "Plan home visit",
+      "category": "Other",
+      "due_date": "2026-12-10",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01273",
+      "guardianship_id": "BTG-0206",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1446.0,
+      "submitted": "2025-04-21",
+      "status": "paid",
+      "paid_date": "2025-04-28",
+      "amount_paid": 1446.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01274",
+      "guardianship_id": "BTG-0206",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1286.0,
+      "submitted": "2025-07-09",
+      "status": "paid",
+      "paid_date": "2025-07-15",
+      "amount_paid": 1286.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01275",
+      "guardianship_id": "BTG-0206",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1206.0,
+      "submitted": "2025-10-09",
+      "status": "paid",
+      "paid_date": "2025-10-13",
+      "amount_paid": 1206.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01276",
+      "guardianship_id": "BTG-0206",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1206.0,
+      "submitted": "2026-01-12",
+      "status": "paid",
+      "paid_date": "2026-01-19",
+      "amount_paid": 1206.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01277",
+      "guardianship_id": "BTG-0206",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1206.0,
+      "submitted": "2026-04-10",
+      "status": "paid",
+      "paid_date": "2026-04-15",
+      "amount_paid": 1206.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01278",
+      "guardianship_id": "BTG-0206",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1164.0,
+      "submitted": "2026-07-24",
+      "status": "paid",
+      "paid_date": "2026-07-28",
+      "amount_paid": 1164.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01279",
+      "guardianship_id": "BTG-0206",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2026-10-12",
+      "status": "paid",
+      "paid_date": "2026-10-19",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-008"
+    }
+  ],
+  "activity_summary": {
+    "count": 71,
+    "home_visits": 15
+  }
+}

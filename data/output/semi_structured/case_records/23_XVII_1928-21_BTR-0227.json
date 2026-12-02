@@ -1,0 +1,471 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0227",
+    "salutation": "Mr",
+    "first_name": "Hartmuth",
+    "last_name": "Schleich",
+    "birth_name": "",
+    "birth_date": "1983-08-09",
+    "place_of_birth": "Essen",
+    "age": 43,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Hans-H.-Margraf-Platz 8-9",
+    "postcode": "53218",
+    "city": "Bonn",
+    "registered_since": "2005-08-31",
+    "residence_type": "Living with relatives",
+    "facility_id": "",
+    "phone": "+49 228 7136854",
+    "health_insurance": "IKK classic",
+    "insurance_number": "H667591814",
+    "pension_insurance_number": "38 090883 S 702",
+    "tax_id": "56 838 223 988",
+    "id_card_number": "L94885947",
+    "id_card_valid_until": "2033-02-16",
+    "pflegegrad": 0,
+    "gdb": 80,
+    "merkzeichen": [
+      "G",
+      "B",
+      "H"
+    ],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Cannot read – explain important content verbally.",
+    "wishes": "Wants to move in with partner.",
+    "profile": "intellectual_disability",
+    "date_of_death": "2026-01-03"
+  },
+  "guardianship": {
+    "id": "BTG-0227",
+    "ward_id": "BTR-0227",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 1928/21",
+    "judge": "Magdalene Jopich",
+    "rechtspfleger": "Celal Hahn",
+    "start_date": "2021-04-23",
+    "last_decision": "2021-04-23",
+    "review_due": "2028-04-23",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Determination of residence (Aufenthaltsbestimmung)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B",
+      "A"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-008",
+    "status": "closed",
+    "end_date": "2026-01-03",
+    "end_reason": "Death of the ward",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0268",
+        "guardianship_id": "BTG-0227",
+        "staff_id": "STF-008",
+        "from": "2021-04-23",
+        "to": "2026-01-03",
+        "court_decision": "2021-04-23"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0362",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Postbank",
+      "bic": "PBNKDEFFXXX",
+      "iban": "DE78101691805622543963",
+      "holder": "Hartmuth Schleich",
+      "opened": "1995-07-18",
+      "opening_balance": 1132.63,
+      "opening_balance_date": "2025-01-01",
+      "balance": 2405.64,
+      "balance_date": "2026-01-03",
+      "online_banking_by_guardian": true,
+      "closed": "2026-01-03"
+    },
+    {
+      "id": "KTO-0363",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Postbank",
+      "bic": "PBNKDEFFXXX",
+      "iban": "DE64741354056988443283",
+      "holder": "Hartmuth Schleich",
+      "opened": "1993-09-02",
+      "opening_balance": 723.03,
+      "opening_balance_date": "2025-01-01",
+      "balance": 1792.19,
+      "balance_date": "2026-01-03",
+      "online_banking_by_guardian": true,
+      "closed": "2026-01-03"
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0480",
+      "type": "Current account",
+      "description": "Postbank, DE78101691805622543963",
+      "value_at_start": 1132.63,
+      "value_current": 2405.64,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-01-03",
+      "account_id": "KTO-0362"
+    },
+    {
+      "id": "VRM-0481",
+      "type": "Savings book (Sparbuch)",
+      "description": "Postbank, DE64741354056988443283",
+      "value_at_start": 723.03,
+      "value_current": 1792.19,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-01-03",
+      "account_id": "KTO-0363"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1195",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Bonn – Amt für Soziales",
+      "amount_monthly": 668.04,
+      "approved_from": "2024-02-01",
+      "approved_until": "2025-01-31",
+      "status": "expired",
+      "file_number": "31546/282A",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1196",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Bonn – Amt für Soziales",
+      "amount_monthly": 668.04,
+      "approved_from": "2025-02-01",
+      "approved_until": "2026-01-31",
+      "status": "expired",
+      "file_number": "19273/387F",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1197",
+      "type": "Severe disability pass, degree of disability 80, marks G B H",
+      "provider": "Stadt Bonn – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2017-02-28",
+      "approved_until": "2028-07-12",
+      "status": "valid",
+      "file_number": "59346/588E",
+      "notes": ""
+    },
+    {
+      "id": "LST-1198",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "IKK classic",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "54325/817C",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0704",
+      "icd10": "F70.1",
+      "description": "Mild intellectual disability with significant behavioural impairment",
+      "kind": "Primary diagnosis",
+      "since": "1989-08-09",
+      "treated_by": "Praxis Dr. med. Reiner Kallert"
+    },
+    {
+      "id": "DIA-0705",
+      "icd10": "G40.9",
+      "description": "Epilepsy, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2011-10-24",
+      "treated_by": "Praxis Dr. med. Jann Butte"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0675",
+      "drug": "Risperidone",
+      "dose": "1 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F70.1",
+      "prescribed_by": "Praxis Dr. med. Reiner Kallert",
+      "since": "2014-12-06",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0676",
+      "drug": "Levetiracetam",
+      "dose": "500 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "G40.9",
+      "prescribed_by": "Praxis Dr. med. Jann Butte",
+      "since": "2013-05-18",
+      "administered_by": "relatives",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1832",
+      "guardianship_id": "BTG-0227",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-04-23",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1833",
+      "guardianship_id": "BTG-0227",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-05-09",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1834",
+      "guardianship_id": "BTG-0227",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-05-20",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1835",
+      "guardianship_id": "BTG-0227",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-04-06",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1836",
+      "guardianship_id": "BTG-0227",
+      "type": "Final report (Schlussbericht, § 1872 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-01-03",
+      "due_date": "2026-02-14",
+      "submitted": "2026-01-15",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1837",
+      "guardianship_id": "BTG-0227",
+      "type": "Final accounts (Schlussrechnung, § 1872 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-01-03",
+      "due_date": "2026-02-14",
+      "submitted": "2026-02-19",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1360",
+      "role": "GP",
+      "name": "Praxis Dr. med. Agatha Kuhl",
+      "relation": "",
+      "organization_id": "ORG-0063",
+      "phone": "+49 152 32726318",
+      "email": "praxis@praxis-dr-med-agatha-kuhl.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1361",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Reiner Kallert",
+      "relation": "",
+      "organization_id": "ORG-0073",
+      "phone": "+49 228 9892396",
+      "email": "praxis@praxis-dr-med-reiner-kallert.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1362",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Jann Butte",
+      "relation": "",
+      "organization_id": "ORG-0076",
+      "phone": "+49 228 1317071",
+      "email": "praxis@praxis-dr-med-jann-butte.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1363",
+      "role": "Relative",
+      "name": "Anke Schleich",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 228 2022957",
+      "email": "anke.schleich@example.org",
+      "emergency_contact": true,
+      "notes": "ward lives with this relative"
+    },
+    {
+      "id": "KON-1364",
+      "role": "Relative",
+      "name": "Regine Freudenberger",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "",
+      "email": "",
+      "emergency_contact": false,
+      "notes": "ward does not wish contact"
+    },
+    {
+      "id": "KON-1365",
+      "role": "Workshop social services",
+      "name": "Carsten Jockel (Rheinwerk Werkstätten gGmbH)",
+      "relation": "",
+      "organization_id": "ORG-0112",
+      "phone": "+49 228 106810",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1366",
+      "role": "Benefits caseworker",
+      "name": "Inge Patberg (Stadt Bonn – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0011",
+      "phone": "+49 228 4537923",
+      "email": "i.patberg@stadt-bonn-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1367",
+      "role": "Social psychiatric service",
+      "name": "Ronald Ernst (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01406",
+      "guardianship_id": "BTG-0227",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-14",
+      "status": "paid",
+      "paid_date": "2025-06-16",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01407",
+      "guardianship_id": "BTG-0227",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-18",
+      "status": "paid",
+      "paid_date": "2025-08-18",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01408",
+      "guardianship_id": "BTG-0227",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-16",
+      "status": "paid",
+      "paid_date": "2025-12-17",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01409",
+      "guardianship_id": "BTG-0227",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-19",
+      "status": "paid",
+      "paid_date": "2026-02-17",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01410",
+      "guardianship_id": "BTG-0227",
+      "period_from": "2026-01-01",
+      "period_to": "2026-01-03",
+      "months": 0.1,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 27.0,
+      "submitted": "2026-01-16",
+      "status": "paid",
+      "paid_date": "2026-03-26",
+      "amount_paid": 27.0,
+      "guardian_id": "STF-008"
+    }
+  ],
+  "activity_summary": {
+    "count": 37,
+    "home_visits": 10
+  }
+}

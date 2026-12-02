@@ -1,0 +1,547 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0031",
+    "salutation": "Ms",
+    "first_name": "Hertha",
+    "last_name": "Fritsch",
+    "birth_name": "",
+    "birth_date": "2006-02-23",
+    "place_of_birth": "Bonn",
+    "age": 20,
+    "gender": "female",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Luzia-Schleich-Platz 1/8",
+    "postcode": "50951",
+    "city": "Köln",
+    "registered_since": "2025-04-05",
+    "residence_type": "Living with relatives",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "BARMER",
+    "insurance_number": "E720661960",
+    "pension_insurance_number": "31 230206 F 743",
+    "tax_id": "42 752 672 242",
+    "id_card_number": "LL8823847",
+    "id_card_valid_until": "2029-03-05",
+    "pflegegrad": 0,
+    "gdb": 100,
+    "merkzeichen": [
+      "B",
+      "H"
+    ],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Use plain language (Leichte Sprache).",
+    "wishes": "Wants to keep working in the workshop.",
+    "profile": "intellectual_disability",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0031",
+    "ward_id": "BTR-0031",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 261/25",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2025-11-05",
+    "last_decision": "2025-11-05",
+    "review_due": "2032-11-05",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-003",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0031",
+        "guardianship_id": "BTG-0031",
+        "staff_id": "STF-003",
+        "from": "2025-11-05",
+        "to": "",
+        "court_decision": "2025-11-05"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0046",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE70831175991498667456",
+      "holder": "Hertha Fritsch",
+      "opened": "2003-04-01",
+      "opening_balance": 2705.99,
+      "opening_balance_date": "2025-11-05",
+      "balance": 1331.13,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0047",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE16284853706634736553",
+      "holder": "Hertha Fritsch",
+      "opened": "2001-05-14",
+      "opening_balance": 4012.8,
+      "opening_balance_date": "2025-11-05",
+      "balance": 4042.9,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0058",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE70831175991498667456",
+      "value_at_start": 2705.99,
+      "value_current": 1331.13,
+      "valuation_date_start": "2025-11-05",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0046"
+    },
+    {
+      "id": "VRM-0059",
+      "type": "Savings book (Sparbuch)",
+      "description": "Sparkasse KölnBonn, DE16284853706634736553",
+      "value_at_start": 4012.8,
+      "value_current": 4042.9,
+      "valuation_date_start": "2025-11-05",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0047"
+    },
+    {
+      "id": "VRM-0060",
+      "type": "Life insurance",
+      "description": "Endowment policy, surrender value",
+      "value_at_start": 5342.31,
+      "value_current": 5449.15,
+      "valuation_date_start": "2025-11-05",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0142",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 662.1,
+      "approved_from": "2025-04-01",
+      "approved_until": "2026-03-31",
+      "status": "expired – renewed",
+      "file_number": "68257/866E",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0143",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 662.1,
+      "approved_from": "2026-04-01",
+      "approved_until": "2027-03-31",
+      "status": "approved",
+      "file_number": "33832/564A",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0144",
+      "type": "Severe disability pass, degree of disability 100, marks B H",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2023-11-17",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "83355/431H",
+      "notes": ""
+    },
+    {
+      "id": "LST-0145",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "BARMER",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "80972/648H",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0084",
+      "icd10": "F70.1",
+      "description": "Mild intellectual disability with significant behavioural impairment",
+      "kind": "Primary diagnosis",
+      "since": "2010-02-23",
+      "treated_by": "Praxis Dr. med. Jutta Wähner"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0074",
+      "drug": "Risperidone",
+      "dose": "1 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F70.1",
+      "prescribed_by": "Praxis Dr. med. Jutta Wähner",
+      "since": "2011-07-17",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0718",
+      "guardianship_id": "BTG-0031",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2025-11-05",
+      "period_to": "2025-11-05",
+      "due_date": "2026-02-03",
+      "submitted": "2026-02-25",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0719",
+      "guardianship_id": "BTG-0031",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2025-11-05",
+      "period_to": "2025-11-05",
+      "due_date": "2026-02-03",
+      "submitted": "2026-02-26",
+      "status": "court query",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0720",
+      "guardianship_id": "BTG-0031",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-11-05",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-14",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0721",
+      "guardianship_id": "BTG-0031",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-11-05",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-22",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0722",
+      "guardianship_id": "BTG-0031",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0723",
+      "guardianship_id": "BTG-0031",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0166",
+      "role": "GP",
+      "name": "Praxis Dr. med. Dina Lübs",
+      "relation": "",
+      "organization_id": "ORG-0054",
+      "phone": "+49 221 9146844",
+      "email": "praxis@praxis-dr-med-dina-lubs.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0167",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Jutta Wähner",
+      "relation": "",
+      "organization_id": "ORG-0072",
+      "phone": "+49 160 78701200",
+      "email": "praxis@praxis-dr-med-jutta-wahner.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0168",
+      "role": "Relative",
+      "name": "Sylvana Fritsch",
+      "relation": "Mother",
+      "organization_id": "",
+      "phone": "",
+      "email": "",
+      "emergency_contact": true,
+      "notes": "ward lives with this relative"
+    },
+    {
+      "id": "KON-0169",
+      "role": "Relative",
+      "name": "Bernd-Dieter Fritsch",
+      "relation": "Father",
+      "organization_id": "",
+      "phone": "+49 162 56828839",
+      "email": "",
+      "emergency_contact": false,
+      "notes": "lives abroad"
+    },
+    {
+      "id": "KON-0170",
+      "role": "Relative",
+      "name": "Mia Fritsch",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 176 55808061",
+      "email": "mia.fritsch@example.org",
+      "emergency_contact": false,
+      "notes": "occasional contact"
+    },
+    {
+      "id": "KON-0171",
+      "role": "Workshop social services",
+      "name": "Milena Plath (Lindenhof-Werkstätten gGmbH)",
+      "relation": "",
+      "organization_id": "ORG-0113",
+      "phone": "+49 221 9830529",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0172",
+      "role": "Benefits caseworker",
+      "name": "Miroslawa Ebert (Stadt Köln – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0002",
+      "phone": "+49 221 9249732",
+      "email": "m.ebert@stadt-koln-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0191",
+      "staff_id": "STF-003",
+      "date": "2027-02-15",
+      "time": "13:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Dina Lübs",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0192",
+      "staff_id": "STF-003",
+      "date": "2027-02-03",
+      "time": "15:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Dina Lübs",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0193",
+      "staff_id": "STF-003",
+      "date": "2026-10-15",
+      "time": "12:15",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Jutta Wähner",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0194",
+      "staff_id": "STF-003",
+      "date": "2026-09-17",
+      "time": "09:30",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Jutta Wähner",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0195",
+      "staff_id": "STF-003",
+      "date": "2026-10-27",
+      "time": "08:30",
+      "type": "Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe)",
+      "location": "Landschaftsverband Rheinland (LVR)",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0196",
+      "staff_id": "STF-003",
+      "date": "2026-10-21",
+      "time": "11:45",
+      "type": "Home visit by guardian",
+      "location": "Luzia-Schleich-Platz 1/8, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0117",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0031",
+      "title": "Answer court query on asset inventory 2025",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0118",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0031",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0119",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0031",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0120",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0031",
+      "title": "Birthday card",
+      "category": "Other",
+      "due_date": "2027-01-14",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00174",
+      "guardianship_id": "BTG-0031",
+      "period_from": "2025-11-05",
+      "period_to": "2025-12-31",
+      "months": 1.87,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 993.07,
+      "submitted": "2026-01-15",
+      "status": "paid",
+      "paid_date": "2026-03-11",
+      "amount_paid": 993.07,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00175",
+      "guardianship_id": "BTG-0031",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1334.0,
+      "submitted": "2026-04-10",
+      "status": "paid",
+      "paid_date": "2026-06-15",
+      "amount_paid": 1334.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00176",
+      "guardianship_id": "BTG-0031",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1111.0,
+      "submitted": "2026-07-20",
+      "status": "paid",
+      "paid_date": "2026-09-28",
+      "amount_paid": 1111.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00177",
+      "guardianship_id": "BTG-0031",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1065.0,
+      "submitted": "2026-10-12",
+      "status": "paid (reduced by court)",
+      "paid_date": "2026-11-06",
+      "amount_paid": 764.68,
+      "guardian_id": "STF-003"
+    }
+  ],
+  "activity_summary": {
+    "count": 36,
+    "home_visits": 9
+  }
+}

@@ -1,0 +1,656 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0175",
+    "salutation": "Ms",
+    "first_name": "Benita",
+    "last_name": "Metz",
+    "birth_name": "",
+    "birth_date": "1943-12-07",
+    "place_of_birth": "Bonn",
+    "age": 82,
+    "gender": "female",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Protestant",
+    "street": "Schachtstraße 1/2",
+    "postcode": "51098",
+    "city": "Köln",
+    "registered_since": "2021-04-26",
+    "residence_type": "Nursing home (Pflegeheim)",
+    "facility_id": "ORG-0101",
+    "phone": "+49 172 57507642",
+    "health_insurance": "Techniker Krankenkasse",
+    "insurance_number": "T826271177",
+    "pension_insurance_number": "74 071243 M 376",
+    "tax_id": "74 310 523 351",
+    "id_card_number": "L01728834",
+    "id_card_valid_until": "2026-12-01",
+    "pflegegrad": 4,
+    "gdb": 60,
+    "merkzeichen": [
+      "G"
+    ],
+    "aids": [
+      "Care bed",
+      "Home emergency call system",
+      "Wheelchair"
+    ],
+    "advance_directive": true,
+    "communication_notes": "Short-term memory severely impaired; conversations work best in the morning.",
+    "wishes": "Values the Sunday service in the home.",
+    "profile": "senior_dementia",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0175",
+    "ward_id": "BTR-0175",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 2620/20",
+    "judge": "Ansgar Davids",
+    "rechtspfleger": "Alwine Schleich",
+    "start_date": "2020-09-01",
+    "last_decision": "2020-09-01",
+    "review_due": "2027-09-01",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Dealings with care facilities (Heim- und Wohnvertragsangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "H",
+      "P"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-007",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "vermögend (has assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0206",
+        "guardianship_id": "BTG-0175",
+        "staff_id": "STF-006",
+        "from": "2020-09-01",
+        "to": "2025-10-13",
+        "court_decision": "2020-09-01"
+      },
+      {
+        "id": "ZUW-0207",
+        "guardianship_id": "BTG-0175",
+        "staff_id": "STF-007",
+        "from": "2025-10-14",
+        "to": "",
+        "court_decision": "2025-10-08"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0267",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE81297353854710222415",
+      "holder": "Benita Metz",
+      "opened": "2016-03-09",
+      "opening_balance": 4950.59,
+      "opening_balance_date": "2025-01-01",
+      "balance": 2891.61,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0268",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE27627832384103112584",
+      "holder": "Benita Metz",
+      "opened": "2019-01-28",
+      "opening_balance": 90785.91,
+      "opening_balance_date": "2025-01-01",
+      "balance": 58891.58,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0350",
+      "type": "Current account",
+      "description": "Commerzbank, DE81297353854710222415",
+      "value_at_start": 4950.59,
+      "value_current": 2891.61,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0267"
+    },
+    {
+      "id": "VRM-0351",
+      "type": "Savings book (Sparbuch)",
+      "description": "Commerzbank, DE27627832384103112584",
+      "value_at_start": 90785.91,
+      "value_current": 58891.58,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0268"
+    },
+    {
+      "id": "VRM-0352",
+      "type": "Personal allowance account (Verwahrgeld)",
+      "description": "Held by Pflegezentrum Am Stadtwald",
+      "value_at_start": 124.29,
+      "value_current": 149.9,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0902",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1405.71,
+      "approved_from": "2012-01-15",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "79626/687C",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0903",
+      "type": "Care level 4 (Pflegegrad 4)",
+      "provider": "Techniker Krankenkasse – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2023-07-18",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "89668/980C",
+      "notes": "full inpatient care"
+    },
+    {
+      "id": "LST-0904",
+      "type": "Severe disability pass, degree of disability 60, marks G",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2019-01-10",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "62326/636B",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0529",
+      "icd10": "F03",
+      "description": "Unspecified dementia",
+      "kind": "Primary diagnosis",
+      "since": "2008-02-13",
+      "treated_by": "Praxis Dr. med. Helmut Seip"
+    },
+    {
+      "id": "DIA-0530",
+      "icd10": "H91.9",
+      "description": "Hearing loss, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2003-07-14",
+      "treated_by": "Praxis Dr. med. Amelie Jessel"
+    },
+    {
+      "id": "DIA-0531",
+      "icd10": "E11.90",
+      "description": "Type 2 diabetes mellitus without complications",
+      "kind": "Secondary diagnosis",
+      "since": "2011-06-12",
+      "treated_by": "Praxis Dr. med. Amelie Jessel"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0484",
+      "drug": "Melperone",
+      "dose": "25 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F03",
+      "prescribed_by": "Praxis Dr. med. Helmut Seip",
+      "since": "2024-04-04",
+      "administered_by": "care home staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0485",
+      "drug": "Metformin",
+      "dose": "1000 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "E11.90",
+      "prescribed_by": "Praxis Dr. med. Amelie Jessel",
+      "since": "2016-02-09",
+      "administered_by": "care home staff",
+      "notes": ""
+    }
+  ],
+  "court_approvals": [
+    {
+      "id": "GEN-0035",
+      "guardianship_id": "BTG-0175",
+      "type": "Approval of termination of the ward's tenancy (§ 1833 BGB)",
+      "decided": "2024-02-19",
+      "valid_until": "",
+      "status": "granted",
+      "related_record": ""
+    },
+    {
+      "id": "GEN-0036",
+      "guardianship_id": "BTG-0175",
+      "type": "Approval of disposal of invested assets (§ 1849 BGB)",
+      "decided": "2026-07-16",
+      "valid_until": "",
+      "status": "granted",
+      "related_record": "KTO-0268"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1538",
+      "guardianship_id": "BTG-0175",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-07",
+      "status": "approved",
+      "prepared_by": "STF-006"
+    },
+    {
+      "id": "BER-1539",
+      "guardianship_id": "BTG-0175",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-05",
+      "status": "approved",
+      "prepared_by": "STF-006"
+    },
+    {
+      "id": "BER-1540",
+      "guardianship_id": "BTG-0175",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-14",
+      "status": "approved",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1541",
+      "guardianship_id": "BTG-0175",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "",
+      "status": "overdue",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1542",
+      "guardianship_id": "BTG-0175",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    },
+    {
+      "id": "BER-1543",
+      "guardianship_id": "BTG-0175",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-007"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1040",
+      "role": "GP",
+      "name": "Praxis Dr. med. Amelie Jessel",
+      "relation": "",
+      "organization_id": "ORG-0057",
+      "phone": "+49 221 6997151",
+      "email": "praxis@praxis-dr-med-amelie-jessel.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1041",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Helmut Seip",
+      "relation": "",
+      "organization_id": "ORG-0077",
+      "phone": "+49 152 10832887",
+      "email": "praxis@praxis-dr-med-helmut-seip.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1042",
+      "role": "Relative",
+      "name": "Gitta Metz",
+      "relation": "Husband",
+      "organization_id": "",
+      "phone": "+49 221 7516460",
+      "email": "gitta.metz@example.org",
+      "emergency_contact": true,
+      "notes": "occasional contact"
+    },
+    {
+      "id": "KON-1043",
+      "role": "Relative",
+      "name": "Pawel Metz",
+      "relation": "Nephew",
+      "organization_id": "",
+      "phone": "+49 221 483621",
+      "email": "pawel.metz@example.org",
+      "emergency_contact": false,
+      "notes": "visits weekly"
+    },
+    {
+      "id": "KON-1044",
+      "role": "Relative",
+      "name": "Mattias Metz",
+      "relation": "Son",
+      "organization_id": "",
+      "phone": "+49 221 8148720",
+      "email": "mattias.metz@example.org",
+      "emergency_contact": false,
+      "notes": "visits weekly"
+    },
+    {
+      "id": "KON-1045",
+      "role": "Facility / key worker",
+      "name": "Johanne Gertz (Pflegezentrum Am Stadtwald)",
+      "relation": "",
+      "organization_id": "ORG-0101",
+      "phone": "+49 221 563060",
+      "email": "kontakt@pflegezentrum-am-stadtwald.example",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1098",
+      "staff_id": "STF-007",
+      "date": "2026-12-02",
+      "time": "14:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Amelie Jessel",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1099",
+      "staff_id": "STF-007",
+      "date": "2026-09-14",
+      "time": "11:00",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Helmut Seip",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1100",
+      "staff_id": "STF-007",
+      "date": "2027-03-01",
+      "time": "12:45",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Helmut Seip",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1101",
+      "staff_id": "STF-007",
+      "date": "2026-10-12",
+      "time": "09:45",
+      "type": "Home visit by guardian",
+      "location": "Schachtstraße 1/2, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1102",
+      "staff_id": "STF-007",
+      "date": "2026-11-16",
+      "time": "14:15",
+      "type": "Home visit by guardian",
+      "location": "Schachtstraße 1/2, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1103",
+      "staff_id": "STF-007",
+      "date": "2026-12-25",
+      "time": "16:15",
+      "type": "Home visit by guardian",
+      "location": "Schachtstraße 1/2, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0664",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0175",
+      "title": "OVERDUE: Annual accounts for 2025",
+      "category": "Court",
+      "due_date": "2026-03-31",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0665",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0175",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0666",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0175",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0667",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0175",
+      "title": "Renew identity card (book appointment at Bürgeramt)",
+      "category": "Authorities",
+      "due_date": "2026-12-01",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0668",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0175",
+      "title": "Birthday card",
+      "category": "Other",
+      "due_date": "2026-12-07",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0669",
+      "staff_id": "STF-007",
+      "guardianship_id": "BTG-0175",
+      "title": "Cancel mobile phone contract",
+      "category": "Other",
+      "due_date": "2026-12-09",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01073",
+      "guardianship_id": "BTG-0175",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 741.0,
+      "submitted": "2025-04-21",
+      "status": "paid",
+      "paid_date": "2025-04-29",
+      "amount_paid": 741.0,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-01074",
+      "guardianship_id": "BTG-0175",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 741.0,
+      "submitted": "2025-07-22",
+      "status": "paid",
+      "paid_date": "2025-07-30",
+      "amount_paid": 741.0,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-01075",
+      "guardianship_id": "BTG-0175",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 741.0,
+      "submitted": "2025-10-20",
+      "status": "paid",
+      "paid_date": "2025-10-23",
+      "amount_paid": 741.0,
+      "guardian_id": "STF-006"
+    },
+    {
+      "id": "VRG-01076",
+      "guardianship_id": "BTG-0175",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 741.0,
+      "submitted": "2026-01-16",
+      "status": "paid",
+      "paid_date": "2026-01-20",
+      "amount_paid": 741.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-01077",
+      "guardianship_id": "BTG-0175",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 741.0,
+      "submitted": "2026-04-22",
+      "status": "paid",
+      "paid_date": "2026-04-27",
+      "amount_paid": 741.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-01078",
+      "guardianship_id": "BTG-0175",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 741.0,
+      "submitted": "2026-07-20",
+      "status": "paid",
+      "paid_date": "2026-07-22",
+      "amount_paid": 741.0,
+      "guardian_id": "STF-007"
+    },
+    {
+      "id": "VRG-01079",
+      "guardianship_id": "BTG-0175",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 741.0,
+      "submitted": "2026-10-19",
+      "status": "paid",
+      "paid_date": "2026-10-22",
+      "amount_paid": 741.0,
+      "guardian_id": "STF-007"
+    }
+  ],
+  "activity_summary": {
+    "count": 72,
+    "home_visits": 22
+  }
+}

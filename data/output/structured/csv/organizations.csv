@@ -1,0 +1,135 @@
+id,name,type,specialty,street,postcode,city,phone,email
+ORG-0001,Jobcenter Köln,Jobcenter,,Camilla-Gumprich-Allee 4-8,50781,Köln,+49 221 1819583,kontakt@jobcenter-koln.example
+ORG-0002,Stadt Köln – Amt für Soziales,Social welfare office,,Albersallee 565,51013,Köln,+49 221 9249732,kontakt@stadt-koln-amt-fur-soziales.example
+ORG-0003,Stadt Köln – Wohngeldstelle,Housing benefit office,,Heinz-Dieter-Wiek-Ring 71,50711,Köln,+49 221 633224,kontakt@stadt-koln-wohngeldstelle.example
+ORG-0004,Stadt Köln – Betreuungsbehörde,Guardianship authority,,Oscar-Kaul-Weg 1/8,50682,Köln,+49 221 4003402,kontakt@stadt-koln-betreuungsbehorde.example
+ORG-0005,Stadt Köln – Schwerbehindertenangelegenheiten,Disability office,,Xenia-Kostolzin-Gasse 6/4,50925,Köln,+49 221 9516129,kontakt@stadt-koln-schwerbehindertenangelegenhei.example
+ORG-0006,Stadt Köln – Bürgeramt,Residents' registration office,,Bartholomäus-Speer-Platz 2/4,50768,Köln,+49 221 9242600,kontakt@stadt-koln-burgeramt.example
+ORG-0007,Stadtwerke Köln,Energy supplier,,Raimund-Holsten-Straße 62/45,50881,Köln,+49 221 9986237,kontakt@stadtwerke-koln.example
+ORG-0008,Stadt Köln – Bußgeldstelle,Fines office,,Tintzmannweg 39,50809,Köln,+49 151 22429110,kontakt@stadt-koln-bussgeldstelle.example
+ORG-0009,Stadt Köln – Wohnungslosenhilfe,Emergency shelter,,Gottlieb-Misicher-Straße 9/4,51024,Köln,+49 221 4761907,kontakt@stadt-koln-wohnungslosenhilfe.example
+ORG-0010,Jobcenter Bonn,Jobcenter,,Hahnweg 36-57,53122,Bonn,+49 228 6122674,kontakt@jobcenter-bonn.example
+ORG-0011,Stadt Bonn – Amt für Soziales,Social welfare office,,Istvan-Weinhage-Weg 7/7,53219,Bonn,+49 228 4537923,kontakt@stadt-bonn-amt-fur-soziales.example
+ORG-0012,Stadt Bonn – Wohngeldstelle,Housing benefit office,,Hartmannplatz 21-30,53214,Bonn,+49 228 7807870,kontakt@stadt-bonn-wohngeldstelle.example
+ORG-0013,Stadt Bonn – Betreuungsbehörde,Guardianship authority,,Ljiljana-Stiffel-Straße 76,53179,Bonn,+49 228 6450753,kontakt@stadt-bonn-betreuungsbehorde.example
+ORG-0014,Stadt Bonn – Schwerbehindertenangelegenheiten,Disability office,,Rädelring 1,53121,Bonn,+49 228 6167228,kontakt@stadt-bonn-schwerbehindertenangelegenhei.example
+ORG-0015,Stadt Bonn – Bürgeramt,Residents' registration office,,Wilmsenweg 71/34,53184,Bonn,+49 228 1266941,kontakt@stadt-bonn-burgeramt.example
+ORG-0016,Stadtwerke Bonn,Energy supplier,,Adlerweg 9/3,53116,Bonn,+49 228 4955124,kontakt@stadtwerke-bonn.example
+ORG-0017,Stadt Bonn – Bußgeldstelle,Fines office,,Ortrud-Schomber-Ring 9252,53121,Bonn,+49 152 52019678,kontakt@stadt-bonn-bussgeldstelle.example
+ORG-0018,Stadt Bonn – Wohnungslosenhilfe,Emergency shelter,,Dorina-Junitz-Straße 1,53146,Bonn,+49 228 6220868,kontakt@stadt-bonn-wohnungslosenhilfe.example
+ORG-0019,Jobcenter Leverkusen,Jobcenter,,Fernando-Sorgatz-Straße 748,51381,Leverkusen,+49 214 2971230,kontakt@jobcenter-leverkusen.example
+ORG-0020,Stadt Leverkusen – Amt für Soziales,Social welfare office,,Suse-Reuter-Allee 8465,51379,Leverkusen,+49 214 2841438,kontakt@stadt-leverkusen-amt-fur-soziales.example
+ORG-0021,Stadt Leverkusen – Wohngeldstelle,Housing benefit office,,Dussen vanplatz 9150,51378,Leverkusen,+49 214 9444066,kontakt@stadt-leverkusen-wohngeldstelle.example
+ORG-0022,Stadt Leverkusen – Betreuungsbehörde,Guardianship authority,,Dajana-Hartmann-Gasse 40,51374,Leverkusen,+49 214 1038483,kontakt@stadt-leverkusen-betreuungsbehorde.example
+ORG-0023,Stadt Leverkusen – Schwerbehindertenangelegenheiten,Disability office,,Saskia-Beckmann-Ring 48,51374,Leverkusen,+49 170 54843426,kontakt@stadt-leverkusen-schwerbehindertenangele.example
+ORG-0024,Stadt Leverkusen – Bürgeramt,Residents' registration office,,Staudestraße 8829,51375,Leverkusen,+49 214 9615702,kontakt@stadt-leverkusen-burgeramt.example
+ORG-0025,Stadtwerke Leverkusen,Energy supplier,,Lilian-Mühle-Straße 6116,51376,Leverkusen,+49 214 8475710,kontakt@stadtwerke-leverkusen.example
+ORG-0026,Stadt Leverkusen – Bußgeldstelle,Fines office,,Langernstraße 1,51377,Leverkusen,+49 176 20175900,kontakt@stadt-leverkusen-bussgeldstelle.example
+ORG-0027,Stadt Leverkusen – Wohnungslosenhilfe,Emergency shelter,,Romuald-Vogt-Ring 43,51375,Leverkusen,+49 214 9518194,kontakt@stadt-leverkusen-wohnungslosenhilfe.example
+ORG-0028,Jobcenter Bergisch Gladbach,Jobcenter,,Wenke-Davids-Platz 867,51464,Bergisch Gladbach,+49 2202 3779591,kontakt@jobcenter-bergisch-gladbach.example
+ORG-0029,Stadt Bergisch Gladbach – Amt für Soziales,Social welfare office,,Nina-Kühnert-Gasse 760,51435,Bergisch Gladbach,+49 2202 1625206,kontakt@stadt-bergisch-gladbach-amt-fur-soziales.example
+ORG-0030,Stadt Bergisch Gladbach – Wohngeldstelle,Housing benefit office,,Ziegertallee 94-86,51430,Bergisch Gladbach,+49 157 85214382,kontakt@stadt-bergisch-gladbach-wohngeldstelle.example
+ORG-0031,Stadt Bergisch Gladbach – Betreuungsbehörde,Guardianship authority,,Hans-Herbert-Hübel-Platz 9,51437,Bergisch Gladbach,+49 172 81048665,kontakt@stadt-bergisch-gladbach-betreuungsbehord.example
+ORG-0032,Stadt Bergisch Gladbach – Schwerbehindertenangelegenheiten,Disability office,,Karen-Johann-Gasse 9,51431,Bergisch Gladbach,+49 2202 7952574,kontakt@stadt-bergisch-gladbach-schwerbehinderte.example
+ORG-0033,Stadt Bergisch Gladbach – Bürgeramt,Residents' registration office,,Paffrathallee 208,51460,Bergisch Gladbach,+49 2202 9381590,kontakt@stadt-bergisch-gladbach-burgeramt.example
+ORG-0034,Stadtwerke Bergisch Gladbach,Energy supplier,,Charles-Scheibe-Gasse 4619,51427,Bergisch Gladbach,+49 2202 2021859,kontakt@stadtwerke-bergisch-gladbach.example
+ORG-0035,Stadt Bergisch Gladbach – Bußgeldstelle,Fines office,,Elly-Butte-Straße 64/43,51461,Bergisch Gladbach,+49 170 15972279,kontakt@stadt-bergisch-gladbach-bussgeldstelle.example
+ORG-0036,Stadt Bergisch Gladbach – Wohnungslosenhilfe,Emergency shelter,,Krokerplatz 8/6,51445,Bergisch Gladbach,+49 2202 7712220,kontakt@stadt-bergisch-gladbach-wohnungslosenhil.example
+ORG-0037,Deutsche Rentenversicherung Rheinland,Pension insurance,,Alberto-Mielcarek-Weg 91,50668,Köln,+49 162 68187530,kontakt@deutsche-rentenversicherung-rheinland.example
+ORG-0038,AOK Rheinland/Hamburg,Health insurance,,Amalie-Hettner-Platz 61/53,53175,Bonn,+49 162 86758349,kontakt@aok-rheinland-hamburg.example
+ORG-0039,Techniker Krankenkasse,Health insurance,,Thaddäus-Ring-Allee 9/1,50768,Köln,+49 221 2810343,kontakt@techniker-krankenkasse.example
+ORG-0040,BARMER,Health insurance,,Spießgasse 241,51065,Köln,+49 151 81388981,kontakt@barmer.example
+ORG-0041,DAK-Gesundheit,Health insurance,,Jörgen-Holzapfel-Weg 9534,50676,Köln,+49 221 6189806,kontakt@dak-gesundheit.example
+ORG-0042,IKK classic,Health insurance,,Hermannallee 1,51375,Leverkusen,+49 214 4141154,kontakt@ikk-classic.example
+ORG-0043,KKH Kaufmännische Krankenkasse,Health insurance,,Hofmanngasse 5,51372,Leverkusen,+49 214 8253566,kontakt@kkh-kaufmannische-krankenkasse.example
+ORG-0044,Sparkasse KölnBonn,Bank,COLSDE33XXX,Fadime-Hesse-Platz 98-16,53208,Bonn,+49 228 2209911,kontakt@sparkasse-kolnbonn.example
+ORG-0045,Kreissparkasse Köln,Bank,COKSDE33XXX,Constantin-Stumpf-Platz 5,50910,Köln,+49 157 36575298,kontakt@kreissparkasse-koln.example
+ORG-0046,Volksbank Köln Bonn eG,Bank,GENODED1VBK,Stefano-Eckbauer-Gasse 6/1,50977,Köln,+49 221 3653384,kontakt@volksbank-koln-bonn-eg.example
+ORG-0047,Postbank,Bank,PBNKDEFFXXX,Häringweg 7158,51439,Bergisch Gladbach,+49 2202 6793979,kontakt@postbank.example
+ORG-0048,Commerzbank,Bank,COBADEFFXXX,Stephanie-Hellwig-Platz 360,51468,Bergisch Gladbach,+49 2202 8783481,kontakt@commerzbank.example
+ORG-0049,Landschaftsverband Rheinland (LVR),Integration assistance agency,,Zänkerstraße 7421,50898,Köln,+49 221 3869795,kontakt@landschaftsverband-rheinland-lvr.example
+ORG-0050,ARD ZDF Deutschlandradio Beitragsservice,Broadcasting fee service,,Natali-Möchlichen-Platz 4754,50699,Köln,+49 221 9970182,kontakt@ard-zdf-deutschlandradio-beitragsservice.example
+ORG-0051,Medizinischer Dienst Nordrhein,Medical service,,Andre-Sorgatz-Platz 6-5,50950,Köln,+49 221 3794634,kontakt@medizinischer-dienst-nordrhein.example
+ORG-0052,Praxis Dr. med. Nina Bohnbach,Medical practice,General practice,Killerweg 9-6,51029,Köln,+49 221 3941005,praxis@praxis-dr-med-nina-bohnbach.example
+ORG-0053,Praxis Dr. med. Telse Baum,Medical practice,General practice,Philomena-Heß-Platz 1/2,50683,Köln,+49 152 70008866,praxis@praxis-dr-med-telse-baum.example
+ORG-0054,Praxis Dr. med. Dina Lübs,Medical practice,General practice,Vollbrechtallee 96/29,51009,Köln,+49 221 9146844,praxis@praxis-dr-med-dina-lubs.example
+ORG-0055,Praxis Dr. med. Raymond Rust,Medical practice,General practice,Jaroslaw-Beyer-Allee 1-9,51145,Köln,+49 176 33614537,praxis@praxis-dr-med-raymond-rust.example
+ORG-0056,Praxis Dr. med. Stephanie Renner,Medical practice,General practice,Otto-Losekann-Gasse 29/55,53214,Bonn,+49 228 1682524,praxis@praxis-dr-med-stephanie-renner.example
+ORG-0057,Praxis Dr. med. Amelie Jessel,Medical practice,General practice,Junkenstraße 9/3,50887,Köln,+49 221 6997151,praxis@praxis-dr-med-amelie-jessel.example
+ORG-0058,Praxis Dr. med. Hans-Joachim Linke,Medical practice,General practice,Steyweg 599,51040,Köln,+49 221 1751177,praxis@praxis-dr-med-hans-joachim-linke.example
+ORG-0059,Praxis Dr. med. Rudi Rogge,Medical practice,General practice,Leander-Hörle-Platz 6-8,51039,Köln,+49 221 1933230,praxis@praxis-dr-med-rudi-rogge.example
+ORG-0060,Praxis Dr. med. Thomas Margraf,Medical practice,General practice,Angelica-Mühle-Allee 914,50764,Köln,+49 221 2451868,praxis@praxis-dr-med-thomas-margraf.example
+ORG-0061,Praxis Dr. med. Gina Schulz,Medical practice,General practice,Davidsallee 3433,50809,Köln,+49 221 1364748,praxis@praxis-dr-med-gina-schulz.example
+ORG-0062,Praxis Dr. med. Andree Bien,Medical practice,General practice,Willibald-Schmidt-Gasse 46-79,51108,Köln,+49 152 7789850,praxis@praxis-dr-med-andree-bien.example
+ORG-0063,Praxis Dr. med. Agatha Kuhl,Medical practice,General practice,Gebhard-Sölzer-Allee 1,53180,Bonn,+49 152 32726318,praxis@praxis-dr-med-agatha-kuhl.example
+ORG-0064,Praxis Dr. med. Leyla Löffler,Medical practice,General practice,Hanns-Textor-Weg 40-28,50915,Köln,+49 221 6828339,praxis@praxis-dr-med-leyla-loffler.example
+ORG-0065,Praxis Dr. med. Urban Eimer,Medical practice,General practice,Stahrstr. 97/79,51373,Leverkusen,+49 214 6650190,praxis@praxis-dr-med-urban-eimer.example
+ORG-0066,Praxis Dr. med. Marjan Rogge,Medical practice,General practice,Freudenbergerweg 47-54,51068,Köln,+49 162 57775103,praxis@praxis-dr-med-marjan-rogge.example
+ORG-0067,Praxis Dr. med. Kreszenz Wulff,Medical practice,General practice,Schomberplatz 8/2,53204,Bonn,+49 176 21776478,praxis@praxis-dr-med-kreszenz-wulff.example
+ORG-0068,Praxis Dr. med. Inka Hörle,Medical practice,Psychiatry,Jörg-Peter-Käster-Ring 32,50778,Köln,+49 151 43091325,praxis@praxis-dr-med-inka-horle.example
+ORG-0069,Praxis Dr. med. Herwig Kraus,Medical practice,Psychiatry,Ilonka-Hamann-Gasse 7-6,50966,Köln,+49 221 9010817,praxis@praxis-dr-med-herwig-kraus.example
+ORG-0070,Praxis Dr. med. Babette Mohaupt,Medical practice,Psychiatry,Bolanderplatz 7-1,50927,Köln,+49 221 3217625,praxis@praxis-dr-med-babette-mohaupt.example
+ORG-0071,Praxis Dr. med. Nadin Wieloch,Medical practice,Psychiatry,Müllergasse 74/96,50701,Köln,+49 221 4046066,praxis@praxis-dr-med-nadin-wieloch.example
+ORG-0072,Praxis Dr. med. Jutta Wähner,Medical practice,Psychiatry,Zoran-Hartmann-Ring 8-1,51149,Köln,+49 160 78701200,praxis@praxis-dr-med-jutta-wahner.example
+ORG-0073,Praxis Dr. med. Reiner Kallert,Medical practice,Psychiatry,Ullrichplatz 92-19,53190,Bonn,+49 228 9892396,praxis@praxis-dr-med-reiner-kallert.example
+ORG-0074,Praxis Dr. med. Senta Kreusel,Medical practice,Psychiatry,Denis-Seifert-Straße 172,53151,Bonn,+49 160 90889098,praxis@praxis-dr-med-senta-kreusel.example
+ORG-0075,Praxis Dr. med. Johan Kramer,Medical practice,Neurology,Hahnstraße 55/76,53141,Bonn,+49 228 2295773,praxis@praxis-dr-med-johan-kramer.example
+ORG-0076,Praxis Dr. med. Jann Butte,Medical practice,Neurology,Bährweg 5,53149,Bonn,+49 228 1317071,praxis@praxis-dr-med-jann-butte.example
+ORG-0077,Praxis Dr. med. Helmut Seip,Medical practice,Neurology,Lidwina-Siering-Gasse 3,50985,Köln,+49 152 10832887,praxis@praxis-dr-med-helmut-seip.example
+ORG-0078,Praxis Dr. med. Hans-Walter Bärer,Medical practice,Neurology,Ignatz-Eberth-Straße 49,50926,Köln,+49 221 5955396,praxis@praxis-dr-med-hans-walter-barer.example
+ORG-0079,Praxis Dr. med. Vittorio Thies,Medical practice,Neurology,Wilmsring 299,51374,Leverkusen,+49 214 2746552,praxis@praxis-dr-med-vittorio-thies.example
+ORG-0080,Praxis Dr. med. Leonore Fröhlich,Medical practice,Internal medicine,Dörrstr. 4,50945,Köln,+49 221 8974152,praxis@praxis-dr-med-leonore-frohlich.example
+ORG-0081,Praxis Dr. med. Christine Stey,Medical practice,Internal medicine,Kruschwitzweg 2193,51085,Köln,+49 221 1837893,praxis@praxis-dr-med-christine-stey.example
+ORG-0082,Praxis Dr. med. Herta Wirth,Medical practice,Internal medicine,Stolzestr. 19,51435,Bergisch Gladbach,+49 2202 1895765,praxis@praxis-dr-med-herta-wirth.example
+ORG-0083,Praxis Dr. med. Nick Reichmann,Medical practice,Internal medicine,Speerring 68,53130,Bonn,+49 228 3633779,praxis@praxis-dr-med-nick-reichmann.example
+ORG-0084,Praxis Dr. med. Aleksandr Linke,Medical practice,Orthopaedics,Döringstraße 77/32,53137,Bonn,+49 228 4528914,praxis@praxis-dr-med-aleksandr-linke.example
+ORG-0085,Praxis Dr. med. Jasmin Preiß,Medical practice,Orthopaedics,Schmiedtallee 57-66,50795,Köln,+49 151 13388090,praxis@praxis-dr-med-jasmin-preiss.example
+ORG-0086,Praxis Dr. med. Mona Henschel,Medical practice,Urology,Karl-Heinz-Mende-Platz 79-69,53217,Bonn,+49 228 159486,praxis@praxis-dr-med-mona-henschel.example
+ORG-0087,Praxis Dr. med. Andy Oderwald,Medical practice,Urology,Gnatzstraße 5545,50733,Köln,+49 221 4494880,praxis@praxis-dr-med-andy-oderwald.example
+ORG-0088,Ambulanter Pflegedienst Schenk,Home care service,,Röhrichtgasse 8136,53181,Bonn,+49 228 9510455,kontakt@ambulanter-pflegedienst-schenk.example
+ORG-0089,Ambulanter Pflegedienst Röhricht,Home care service,,Helene-Mülichen-Allee 27-50,51119,Köln,+49 221 2600715,kontakt@ambulanter-pflegedienst-rohricht.example
+ORG-0090,Häusliche Krankenpflege Hartung,Home care service,,Süßebierplatz 6/8,50856,Köln,+49 221 2584601,kontakt@hausliche-krankenpflege-hartung.example
+ORG-0091,Pflegeteam Röhrdanz,Home care service,,Löfflerweg 55/57,50824,Köln,+49 221 769324,kontakt@pflegeteam-rohrdanz.example
+ORG-0092,Pflegeteam Hermann,Home care service,,Erol-Ullmann-Platz 31/48,50794,Köln,+49 221 6033742,kontakt@pflegeteam-hermann.example
+ORG-0093,Häusliche Krankenpflege Hande,Home care service,,Hofmannweg 2/4,51377,Leverkusen,+49 157 32774346,kontakt@hausliche-krankenpflege-hande.example
+ORG-0094,Ambulanter Pflegedienst Hübel,Home care service,,Oswin-Gieß-Ring 8,51438,Bergisch Gladbach,+49 151 25073380,kontakt@ambulanter-pflegedienst-hubel.example
+ORG-0095,Häusliche Krankenpflege Eberth,Home care service,,Biengasse 3/8,51453,Bergisch Gladbach,+49 160 36810056,kontakt@hausliche-krankenpflege-eberth.example
+ORG-0096,Ambulanter Pflegedienst Dobes,Home care service,,Christiana-Hölzenbecher-Straße 37-15,53124,Bonn,+49 228 749691,kontakt@ambulanter-pflegedienst-dobes.example
+ORG-0097,Seniorenzentrum Am Rheinpark,Nursing home,,Müllergasse 86,51374,Leverkusen,+49 214 7822606,kontakt@seniorenzentrum-am-rheinpark.example
+ORG-0098,Haus St. Anna,Nursing home,,Cilli-Schuchhardt-Allee 2,51087,Köln,+49 160 30920292,kontakt@haus-st-anna.example
+ORG-0099,Seniorenresidenz Sonnenhof,Nursing home,,Mareile-Rose-Ring 23,50765,Köln,+49 221 4774183,kontakt@seniorenresidenz-sonnenhof.example
+ORG-0100,Altenzentrum Lindenhof,Nursing home,,auch Schlauchinstr. 8867,51375,Leverkusen,+49 214 8646409,kontakt@altenzentrum-lindenhof.example
+ORG-0101,Pflegezentrum Am Stadtwald,Nursing home,,Schachtstraße 1/2,51098,Köln,+49 221 563060,kontakt@pflegezentrum-am-stadtwald.example
+ORG-0102,Haus Rosengarten,Nursing home,,Emmy-Hahn-Ring 42,50800,Köln,+49 221 4553786,kontakt@haus-rosengarten.example
+ORG-0103,Seniorenhaus St. Josef,Nursing home,,Birgid-Bruder-Platz 6,50972,Köln,+49 221 5362632,kontakt@seniorenhaus-st-josef.example
+ORG-0104,Pflegeheim Kastanienhof,Nursing home,,Strohstr. 44-50,50928,Köln,+49 221 9773542,kontakt@pflegeheim-kastanienhof.example
+ORG-0105,Wohnstift Rheinaue,Nursing home,,Tintzmannallee 51-43,50689,Köln,+49 221 128374,kontakt@wohnstift-rheinaue.example
+ORG-0106,Wohnhaus Regenbogen,Supported housing,,Drewesstr. 2242,51079,Köln,+49 221 3405700,kontakt@wohnhaus-regenbogen.example
+ORG-0107,Wohngemeinschaft Brücke,Supported housing,,Guenther-Zorbach-Ring 8/2,50702,Köln,+49 170 84638503,kontakt@wohngemeinschaft-brucke.example
+ORG-0108,Wohnheim Am Mühlenbach,Supported housing,,Strohring 5-9,51101,Köln,+49 221 5138571,kontakt@wohnheim-am-muhlenbach.example
+ORG-0109,Haus Lebensweg,Supported housing,,Mangoldgasse 6,51008,Köln,+49 221 6851158,kontakt@haus-lebensweg.example
+ORG-0110,Soziotherapeutisches Zentrum Neuanfang,Supported housing,,Schleichring 1,53181,Bonn,+49 228 7153918,kontakt@soziotherapeutisches-zentrum-neuanfang.example
+ORG-0111,Wohnverbund Rheinblick,Supported housing,,Viola-Steuer-Weg 4,53159,Bonn,+49 228 3019694,kontakt@wohnverbund-rheinblick.example
+ORG-0112,Rheinwerk Werkstätten gGmbH,Sheltered workshop (WfbM),,Kläre-Wernecke-Platz 58-37,53149,Bonn,+49 228 106810,kontakt@rheinwerk-werkstatten-ggmbh.example
+ORG-0113,Lindenhof-Werkstätten gGmbH,Sheltered workshop (WfbM),,Schusterallee 61-77,50774,Köln,+49 221 9830529,kontakt@lindenhof-werkstatten-ggmbh.example
+ORG-0114,Werkstatt Brückenschlag gGmbH,Sheltered workshop (WfbM),,Jungferweg 62,53152,Bonn,+49 228 7518210,kontakt@werkstatt-bruckenschlag-ggmbh.example
+ORG-0115,Klinikum Rheinufer,Hospital,,Täschestraße 7/9,51073,Köln,+49 157 89429450,kontakt@klinikum-rheinufer.example
+ORG-0116,St.-Elisabeth-Krankenhaus,Hospital,,Uli-Cichorius-Ring 6/2,50930,Köln,+49 221 5723525,kontakt@st-elisabeth-krankenhaus.example
+ORG-0117,Evangelisches Klinikum Domblick,Hospital,,Pieperallee 8,51051,Köln,+49 221 5307974,kontakt@evangelisches-klinikum-domblick.example
+ORG-0118,Fachklinik für Psychiatrie und Psychotherapie Am Waldrand,Psychiatric hospital,,Lehmanngasse 8859,50768,Köln,+49 221 875337,kontakt@fachklinik-fur-psychiatrie-und-psychothe.example
+ORG-0119,Zentrum für seelische Gesundheit Rhein,Psychiatric hospital,,Wesackgasse 5482,50910,Köln,+49 221 1321854,kontakt@zentrum-fur-seelische-gesundheit-rhein.example
+ORG-0120,Rheinische Wohnungsbau eG,Landlord,,Thanelstraße 40,51120,Köln,+49 221 3362081,kontakt@rheinische-wohnungsbau-eg.example
+ORG-0121,Wohnungsgenossenschaft Am Dom eG,Landlord,,Louis-Rohleder-Gasse 2-4,53160,Bonn,+49 228 4193379,kontakt@wohnungsgenossenschaft-am-dom-eg.example
+ORG-0122,Stadtbau Wohnen GmbH,Landlord,,Viktor-Drubin-Allee 974,51019,Köln,+49 221 1888238,kontakt@stadtbau-wohnen-gmbh.example
+ORG-0123,Rheinblick Immobilien GmbH,Landlord,,Liebeltallee 87-93,53139,Bonn,+49 228 8789889,kontakt@rheinblick-immobilien-gmbh.example
+ORG-0124,Siedlungsbau Nord eG,Landlord,,Ramon-Grein Groth-Weg 714,50952,Köln,+49 221 2136059,kontakt@siedlungsbau-nord-eg.example
+ORG-0125,Gemeinnützige Wohnstätten Rhein eG,Landlord,,Zirmestr. 1/5,51077,Köln,+49 221 9010914,kontakt@gemeinnutzige-wohnstatten-rhein-eg.example
+ORG-0126,FunkNetz Mobil GmbH,Creditor,,Schaafstr. 92-87,51465,Bergisch Gladbach,+49 2202 7525149,kontakt@funknetz-mobil-gmbh.example
+ORG-0127,Versandhaus Weststern GmbH,Creditor,,Kadestr. 8-6,53203,Bonn,+49 172 74534128,kontakt@versandhaus-weststern-gmbh.example
+ORG-0128,Rhein-Ruhr Inkasso GmbH,Creditor,,Hertha-Henck-Weg 4-7,50748,Köln,+49 221 8063715,kontakt@rhein-ruhr-inkasso-gmbh.example
+ORG-0129,Credita Forderungsmanagement GmbH,Creditor,,Marc-Weinhage-Straße 7-3,51051,Köln,+49 221 4752512,kontakt@credita-forderungsmanagement-gmbh.example
+ORG-0130,Sofortkredit Bank AG,Creditor,,Beierplatz 21/97,53177,Bonn,+49 228 4113879,kontakt@sofortkredit-bank-ag.example
+ORG-0131,FitPoint Studios GmbH,Creditor,,Austermühleweg 262,50706,Köln,+49 221 4034149,kontakt@fitpoint-studios-gmbh.example
+ORG-0132,Rheinland Versicherung AG,Insurer,,Zänkerring 29/66,50806,Köln,+49 221 9162250,kontakt@rheinland-versicherung-ag.example
+ORG-0133,Sozialpsychiatrischer Dienst (SpDi),Social psychiatric service,,Junckweg 28-40,50708,Köln,+49 221 3979923,kontakt@sozialpsychiatrischer-dienst-spdi.example
+ORG-0134,Schuldnerberatung der Stadt Köln,Debt counselling,,Heidrichweg 26,50863,Köln,+49 221 3689533,kontakt@schuldnerberatung-der-stadt-koln.example

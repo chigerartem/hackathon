@@ -1,0 +1,648 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0252",
+    "salutation": "Ms",
+    "first_name": "Birte",
+    "last_name": "Hahn",
+    "birth_name": "Kohl",
+    "birth_date": "1953-12-20",
+    "place_of_birth": "Düsseldorf",
+    "age": 72,
+    "gender": "female",
+    "marital_status": "widowed",
+    "nationality": "Russian",
+    "languages": "Russian, German",
+    "religion": "Roman Catholic",
+    "street": "Dana-Pärtzelt-Platz 15",
+    "postcode": "53218",
+    "city": "Bonn",
+    "registered_since": "2022-10-09",
+    "residence_type": "Assisted living (Betreutes Wohnen)",
+    "facility_id": "",
+    "phone": "+49 228 4907166",
+    "health_insurance": "DAK-Gesundheit",
+    "insurance_number": "Z651715612",
+    "pension_insurance_number": "73 201253 H 444",
+    "tax_id": "89 624 180 950",
+    "id_card_number": "L36472346",
+    "id_card_valid_until": "2033-11-23",
+    "pflegegrad": 2,
+    "gdb": 100,
+    "merkzeichen": [
+      "B"
+    ],
+    "aids": [
+      "Home emergency call system"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Visually impaired – letters in large print.",
+    "wishes": "Prefers help with shopping over meals on wheels.",
+    "profile": "senior_frail",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0252",
+    "ward_id": "BTR-0252",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 819/22",
+    "judge": "Rolf-Dieter Heuser",
+    "rechtspfleger": "Celal Hahn",
+    "start_date": "2022-11-26",
+    "last_decision": "2022-11-26",
+    "review_due": "2029-11-26",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "W"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-009",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0293",
+        "guardianship_id": "BTG-0252",
+        "staff_id": "STF-009",
+        "from": "2022-11-26",
+        "to": "",
+        "court_decision": "2022-11-26"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0404",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE22665534519923490529",
+      "holder": "Birte Hahn",
+      "opened": "2017-05-11",
+      "opening_balance": 1078.24,
+      "opening_balance_date": "2025-01-01",
+      "balance": 3492.41,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0405",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE30534803381063499393",
+      "holder": "Birte Hahn",
+      "opened": "2023-10-02",
+      "opening_balance": 2842.95,
+      "opening_balance_date": "2025-01-01",
+      "balance": 2864.27,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0546",
+      "type": "Current account",
+      "description": "Kreissparkasse Köln, DE22665534519923490529",
+      "value_at_start": 1078.24,
+      "value_current": 3492.41,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0404"
+    },
+    {
+      "id": "VRM-0547",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Kreissparkasse Köln, DE30534803381063499393",
+      "value_at_start": 2842.95,
+      "value_current": 2864.27,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0405"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1328",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1038.18,
+      "approved_from": "2021-07-08",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "66352/823D",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-1329",
+      "type": "Basic income support in old age (Grundsicherung im Alter, SGB XII)",
+      "provider": "Stadt Bonn – Amt für Soziales",
+      "amount_monthly": 291.89,
+      "approved_from": "2024-12-01",
+      "approved_until": "2025-11-30",
+      "status": "expired – renewed",
+      "file_number": "47330/790C",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1330",
+      "type": "Basic income support in old age (Grundsicherung im Alter, SGB XII)",
+      "provider": "Stadt Bonn – Amt für Soziales",
+      "amount_monthly": 291.89,
+      "approved_from": "2025-12-01",
+      "approved_until": "2026-11-30",
+      "status": "expired – renewed",
+      "file_number": "42006/362G",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1331",
+      "type": "Basic income support in old age (Grundsicherung im Alter, SGB XII)",
+      "provider": "Stadt Bonn – Amt für Soziales",
+      "amount_monthly": 291.89,
+      "approved_from": "2026-12-01",
+      "approved_until": "2027-11-30",
+      "status": "approved",
+      "file_number": "44276/629B",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1332",
+      "type": "Care level 2 (Pflegegrad 2)",
+      "provider": "DAK-Gesundheit – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2021-12-25",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "30211/731H",
+      "notes": "care in kind via home care service"
+    },
+    {
+      "id": "LST-1333",
+      "type": "Severe disability pass, degree of disability 100, marks B",
+      "provider": "Stadt Bonn – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2020-06-11",
+      "approved_until": "2027-12-24",
+      "status": "valid",
+      "file_number": "43231/341B",
+      "notes": ""
+    },
+    {
+      "id": "LST-1334",
+      "type": "Broadcasting fee exemption (Rundfunkbeitragsbefreiung)",
+      "provider": "ARD ZDF Deutschlandradio Beitragsservice",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "renewal due",
+      "file_number": "51082/503C",
+      "notes": ""
+    },
+    {
+      "id": "LST-1335",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "DAK-Gesundheit",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "20825/957C",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0778",
+      "icd10": "M17.1",
+      "description": "Primary bilateral gonarthrosis",
+      "kind": "Primary diagnosis",
+      "since": "2007-02-12",
+      "treated_by": "Praxis Dr. med. Aleksandr Linke"
+    },
+    {
+      "id": "DIA-0779",
+      "icd10": "E78.0",
+      "description": "Pure hypercholesterolaemia",
+      "kind": "Secondary diagnosis",
+      "since": "2020-07-25",
+      "treated_by": "Praxis Dr. med. Kreszenz Wulff"
+    },
+    {
+      "id": "DIA-0780",
+      "icd10": "I10.90",
+      "description": "Essential hypertension",
+      "kind": "Secondary diagnosis",
+      "since": "2011-03-24",
+      "treated_by": "Praxis Dr. med. Kreszenz Wulff"
+    },
+    {
+      "id": "DIA-0781",
+      "icd10": "H91.9",
+      "description": "Hearing loss, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2012-09-19",
+      "treated_by": "Praxis Dr. med. Kreszenz Wulff"
+    },
+    {
+      "id": "DIA-0782",
+      "icd10": "F06.7",
+      "description": "Mild cognitive disorder",
+      "kind": "Secondary diagnosis",
+      "since": "2014-07-08",
+      "treated_by": "Praxis Dr. med. Johan Kramer"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0740",
+      "drug": "Metamizole",
+      "dose": "500 mg",
+      "schedule": "as needed, max. 4x daily",
+      "indication_icd10": "M17.1",
+      "prescribed_by": "Praxis Dr. med. Aleksandr Linke",
+      "since": "2022-06-29",
+      "administered_by": "facility staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0741",
+      "drug": "Atorvastatin",
+      "dose": "20 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "E78.0",
+      "prescribed_by": "Praxis Dr. med. Kreszenz Wulff",
+      "since": "2020-08-26",
+      "administered_by": "facility staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0742",
+      "drug": "Ramipril",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Kreszenz Wulff",
+      "since": "2012-10-26",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0743",
+      "drug": "Amlodipine",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Kreszenz Wulff",
+      "since": "2020-08-22",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0107",
+      "clinic_id": "ORG-0117",
+      "clinic": "Evangelisches Klinikum Domblick",
+      "department": "Cardiology",
+      "admission": "2025-10-31",
+      "discharge": "2025-11-16",
+      "reason": "Hypertensive crisis",
+      "legal_basis": "voluntary"
+    },
+    {
+      "id": "KH-0108",
+      "clinic_id": "ORG-0117",
+      "clinic": "Evangelisches Klinikum Domblick",
+      "department": "Internal medicine",
+      "admission": "2025-08-27",
+      "discharge": "2025-08-31",
+      "reason": "Pneumonia",
+      "legal_basis": "voluntary"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1976",
+      "guardianship_id": "BTG-0252",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-05-25",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1977",
+      "guardianship_id": "BTG-0252",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-04-16",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1978",
+      "guardianship_id": "BTG-0252",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-05-24",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1979",
+      "guardianship_id": "BTG-0252",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-05-15",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1980",
+      "guardianship_id": "BTG-0252",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1981",
+      "guardianship_id": "BTG-0252",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1501",
+      "role": "GP",
+      "name": "Praxis Dr. med. Kreszenz Wulff",
+      "relation": "",
+      "organization_id": "ORG-0067",
+      "phone": "+49 176 21776478",
+      "email": "praxis@praxis-dr-med-kreszenz-wulff.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1502",
+      "role": "Specialist (Orthopaedics)",
+      "name": "Praxis Dr. med. Aleksandr Linke",
+      "relation": "",
+      "organization_id": "ORG-0084",
+      "phone": "+49 228 4528914",
+      "email": "praxis@praxis-dr-med-aleksandr-linke.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1503",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Johan Kramer",
+      "relation": "",
+      "organization_id": "ORG-0075",
+      "phone": "+49 228 2295773",
+      "email": "praxis@praxis-dr-med-johan-kramer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1504",
+      "role": "Benefits caseworker",
+      "name": "Benedikt Scheibe (Stadt Bonn – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0011",
+      "phone": "+49 228 4537923",
+      "email": "b.scheibe@stadt-bonn-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1505",
+      "role": "Landlord",
+      "name": "Betreutes Wohnen Am Park GmbH",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 228 7706425",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1603",
+      "staff_id": "STF-009",
+      "date": "2026-11-03",
+      "time": "15:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Kreszenz Wulff",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1604",
+      "staff_id": "STF-009",
+      "date": "2026-09-21",
+      "time": "11:45",
+      "type": "Specialist appointment (Orthopaedics)",
+      "location": "Praxis Dr. med. Aleksandr Linke",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1605",
+      "staff_id": "STF-009",
+      "date": "2026-09-04",
+      "time": "10:15",
+      "type": "Specialist appointment (Orthopaedics)",
+      "location": "Praxis Dr. med. Aleksandr Linke",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1606",
+      "staff_id": "STF-009",
+      "date": "2026-12-07",
+      "time": "14:30",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Johan Kramer",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1607",
+      "staff_id": "STF-009",
+      "date": "2026-12-23",
+      "time": "12:00",
+      "type": "Home visit by guardian",
+      "location": "Dana-Pärtzelt-Platz 15, Bonn",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0897",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0252",
+      "title": "Apply for renewal: Broadcasting fee exemption",
+      "category": "Benefits",
+      "due_date": "2026-12-01",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01558",
+      "guardianship_id": "BTG-0252",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-25",
+      "status": "paid",
+      "paid_date": "2025-07-09",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01559",
+      "guardianship_id": "BTG-0252",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-24",
+      "status": "paid",
+      "paid_date": "2025-09-08",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01560",
+      "guardianship_id": "BTG-0252",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-14",
+      "status": "paid",
+      "paid_date": "2025-11-05",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01561",
+      "guardianship_id": "BTG-0252",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-19",
+      "status": "paid",
+      "paid_date": "2026-02-25",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01562",
+      "guardianship_id": "BTG-0252",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-20",
+      "status": "paid",
+      "paid_date": "2026-05-29",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01563",
+      "guardianship_id": "BTG-0252",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-27",
+      "status": "paid",
+      "paid_date": "2026-09-07",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01564",
+      "guardianship_id": "BTG-0252",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-23",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-009"
+    }
+  ],
+  "activity_summary": {
+    "count": 81,
+    "home_visits": 21
+  }
+}

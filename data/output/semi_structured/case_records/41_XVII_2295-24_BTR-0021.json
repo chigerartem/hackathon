@@ -1,0 +1,552 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0021",
+    "salutation": "Mr",
+    "first_name": "Ibrahim",
+    "last_name": "Otto",
+    "birth_name": "",
+    "birth_date": "1969-05-24",
+    "place_of_birth": "Bonn",
+    "age": 57,
+    "gender": "male",
+    "marital_status": "married",
+    "nationality": "Italian",
+    "languages": "Italian, German",
+    "religion": "none",
+    "street": "Vera-Bolander-Straße 25",
+    "postcode": "50749",
+    "city": "Köln",
+    "registered_since": "1991-10-30",
+    "residence_type": "Living with relatives",
+    "facility_id": "",
+    "phone": "+49 221 8144888",
+    "health_insurance": "AOK Rheinland/Hamburg",
+    "insurance_number": "P850599733",
+    "pension_insurance_number": "17 240569 O 822",
+    "tax_id": "85 361 936 675",
+    "id_card_number": "L69168044",
+    "id_card_valid_until": "2031-09-19",
+    "pflegegrad": 3,
+    "gdb": 90,
+    "merkzeichen": [],
+    "aids": [
+      "Rollator",
+      "Shower chair",
+      "Care bed"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Spouse helps when communication is difficult.",
+    "wishes": "Wants to drive a car again.",
+    "profile": "brain_injury",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0021",
+    "ward_id": "BTR-0021",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 2295/24",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Alwine Schleich",
+    "start_date": "2024-11-12",
+    "last_decision": "2024-11-12",
+    "review_due": "2031-11-12",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "P"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-003",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "vermögend (has assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0021",
+        "guardianship_id": "BTG-0021",
+        "staff_id": "STF-003",
+        "from": "2024-11-12",
+        "to": "",
+        "court_decision": "2024-11-12"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0032",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE69139688383518308588",
+      "holder": "Ibrahim Otto",
+      "opened": "2000-03-24",
+      "opening_balance": 2004.52,
+      "opening_balance_date": "2025-01-01",
+      "balance": 3562.04,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0033",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE13657658386072495084",
+      "holder": "Ibrahim Otto",
+      "opened": "1993-07-01",
+      "opening_balance": 91824.69,
+      "opening_balance_date": "2025-01-01",
+      "balance": 109646.24,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0040",
+      "type": "Current account",
+      "description": "Kreissparkasse Köln, DE69139688383518308588",
+      "value_at_start": 2004.52,
+      "value_current": 3562.04,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0032"
+    },
+    {
+      "id": "VRM-0041",
+      "type": "Savings book (Sparbuch)",
+      "description": "Kreissparkasse Köln, DE13657658386072495084",
+      "value_at_start": 91824.69,
+      "value_current": 109646.24,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0033"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0093",
+      "type": "Full disability pension (Rente wegen voller Erwerbsminderung)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1531.8,
+      "approved_from": "2023-02-06",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "19450/481E",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0094",
+      "type": "Care level 3 (Pflegegrad 3)",
+      "provider": "AOK Rheinland/Hamburg – Pflegekasse",
+      "amount_monthly": 599.0,
+      "approved_from": "2023-02-13",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "11603/513A",
+      "notes": "care allowance paid to ward"
+    },
+    {
+      "id": "LST-0095",
+      "type": "Severe disability pass, degree of disability 90",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2019-02-09",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "17108/289G",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0057",
+      "icd10": "T90.5",
+      "description": "Sequelae of intracranial injury",
+      "kind": "Primary diagnosis",
+      "since": "2002-10-07",
+      "treated_by": "Praxis Dr. med. Hans-Walter Bärer"
+    },
+    {
+      "id": "DIA-0058",
+      "icd10": "R47.0",
+      "description": "Dysphasia and aphasia",
+      "kind": "Secondary diagnosis",
+      "since": "2009-06-18",
+      "treated_by": "Praxis Dr. med. Hans-Walter Bärer"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0049",
+      "drug": "Levetiracetam",
+      "dose": "500 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "T90.5",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2017-05-29",
+      "administered_by": "relatives",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0010",
+      "clinic_id": "ORG-0115",
+      "clinic": "Klinikum Rheinufer",
+      "department": "Trauma surgery",
+      "admission": "2025-10-24",
+      "discharge": "2025-10-30",
+      "reason": "Fall with femoral neck fracture",
+      "legal_basis": "voluntary"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0662",
+      "guardianship_id": "BTG-0021",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-11-12",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-14",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0663",
+      "guardianship_id": "BTG-0021",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-11-12",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-03",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0664",
+      "guardianship_id": "BTG-0021",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-09",
+      "status": "court query",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0665",
+      "guardianship_id": "BTG-0021",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-03",
+      "status": "court query",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0666",
+      "guardianship_id": "BTG-0021",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0667",
+      "guardianship_id": "BTG-0021",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0107",
+      "role": "GP",
+      "name": "Praxis Dr. med. Hans-Joachim Linke",
+      "relation": "",
+      "organization_id": "ORG-0058",
+      "phone": "+49 221 1751177",
+      "email": "praxis@praxis-dr-med-hans-joachim-linke.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0108",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Hans-Walter Bärer",
+      "relation": "",
+      "organization_id": "ORG-0078",
+      "phone": "+49 221 5955396",
+      "email": "praxis@praxis-dr-med-hans-walter-barer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0109",
+      "role": "Relative",
+      "name": "Ivo Otto",
+      "relation": "Wife",
+      "organization_id": "",
+      "phone": "+49 221 5464657",
+      "email": "",
+      "emergency_contact": true,
+      "notes": "ward lives with this relative"
+    },
+    {
+      "id": "KON-0110",
+      "role": "Relative",
+      "name": "Meral Otto",
+      "relation": "Daughter",
+      "organization_id": "",
+      "phone": "",
+      "email": "meral.otto@example.org",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0122",
+      "staff_id": "STF-003",
+      "date": "2026-10-28",
+      "time": "16:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Hans-Joachim Linke",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0123",
+      "staff_id": "STF-003",
+      "date": "2026-10-19",
+      "time": "14:30",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Hans-Walter Bärer",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0124",
+      "staff_id": "STF-003",
+      "date": "2026-12-29",
+      "time": "09:45",
+      "type": "Home visit by guardian",
+      "location": "Vera-Bolander-Straße 25, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0125",
+      "staff_id": "STF-003",
+      "date": "2026-12-28",
+      "time": "08:45",
+      "type": "Home visit by guardian",
+      "location": "Vera-Bolander-Straße 25, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0126",
+      "staff_id": "STF-003",
+      "date": "2027-02-24",
+      "time": "16:15",
+      "type": "Home visit by guardian",
+      "location": "Vera-Bolander-Straße 25, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0074",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0021",
+      "title": "Answer court query on annual report 2025",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0075",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0021",
+      "title": "Answer court query on annual accounts 2025",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0076",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0021",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0077",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0021",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00117",
+      "guardianship_id": "BTG-0021",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1806.0,
+      "submitted": "2025-04-21",
+      "status": "paid",
+      "paid_date": "2025-04-28",
+      "amount_paid": 1806.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00118",
+      "guardianship_id": "BTG-0021",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1514.0,
+      "submitted": "2025-07-24",
+      "status": "paid",
+      "paid_date": "2025-07-28",
+      "amount_paid": 1514.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00119",
+      "guardianship_id": "BTG-0021",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1446.0,
+      "submitted": "2025-10-21",
+      "status": "paid",
+      "paid_date": "2025-10-27",
+      "amount_paid": 1446.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00120",
+      "guardianship_id": "BTG-0021",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1286.0,
+      "submitted": "2026-01-12",
+      "status": "paid",
+      "paid_date": "2026-01-16",
+      "amount_paid": 1286.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00121",
+      "guardianship_id": "BTG-0021",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1206.0,
+      "submitted": "2026-04-22",
+      "status": "paid",
+      "paid_date": "2026-04-30",
+      "amount_paid": 1206.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00122",
+      "guardianship_id": "BTG-0021",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1206.0,
+      "submitted": "2026-07-09",
+      "status": "paid",
+      "paid_date": "2026-07-14",
+      "amount_paid": 1206.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00123",
+      "guardianship_id": "BTG-0021",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1206.0,
+      "submitted": "2026-10-26",
+      "status": "paid",
+      "paid_date": "2026-11-02",
+      "amount_paid": 1206.0,
+      "guardian_id": "STF-003"
+    }
+  ],
+  "activity_summary": {
+    "count": 53,
+    "home_visits": 11
+  }
+}

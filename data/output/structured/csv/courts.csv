@@ -1,0 +1,5 @@
+id,name,city,street,postcode,phone,email,judges,rechtspfleger,case_prefix
+CRT-01,Amtsgericht Köln – Betreuungsgericht,Köln,Andrei-Weihmann-Ring 9321,50994,+49 221 4714226,betreuung@ag-koln.example,Dieter Schäfer; Sigfried Beckmann; Ansgar Davids,Heinz-Jürgen Heintze; Alwine Schleich,41
+CRT-02,Amtsgericht Bonn – Betreuungsgericht,Bonn,Wilmsenallee 3,53130,+49 228 5747119,betreuung@ag-bonn.example,Marie Beckmann; Magdalene Jopich; Rolf-Dieter Heuser,Celal Hahn; Sigrid Rosenow,23
+CRT-03,Amtsgericht Leverkusen – Betreuungsgericht,Leverkusen,Jäntschplatz 3,51373,+49 214 3614944,betreuung@ag-leverkusen.example,Polina Rosenow; Trude Budig; Detlev Wagenknecht,Zeljko Bohnbach; Zofia Wesack,44
+CRT-04,Amtsgericht Bergisch Gladbach – Betreuungsgericht,Bergisch Gladbach,Apollonia-Meister-Platz 3-5,51461,+49 2202 9907725,betreuung@ag-bergisch-gladbach.example,Vincenzo Hering; Patrizia Bruder; Thorsten Rogner,Eberhardt Binner; Gaby Reuter,64

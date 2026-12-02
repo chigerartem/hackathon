@@ -1,0 +1,588 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0119",
+    "salutation": "Ms",
+    "first_name": "Tatjana",
+    "last_name": "Süßebier",
+    "birth_name": "",
+    "birth_date": "1963-05-25",
+    "place_of_birth": "Leverkusen",
+    "age": 63,
+    "gender": "female",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "c/o emergency shelter, Gottlieb-Misicher-Straße 9/4",
+    "postcode": "51024",
+    "city": "Köln",
+    "registered_since": "2019-12-06",
+    "residence_type": "Homeless – emergency shelter (Notunterkunft)",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "KKH Kaufmännische Krankenkasse",
+    "insurance_number": "D722782700",
+    "pension_insurance_number": "23 250563 S 529",
+    "tax_id": "50 148 676 240",
+    "id_card_number": "LP9733666",
+    "id_card_valid_until": "2034-05-14",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": true,
+    "communication_notes": "Rarely keeps appointments; reminder the day before.",
+    "wishes": "Wants to sort out the debts.",
+    "profile": "addiction",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0119",
+    "ward_id": "BTR-0119",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 1935/20",
+    "judge": "Dieter Schäfer",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2020-08-27",
+    "last_decision": "2026-07-07",
+    "review_due": "2028-07-07",
+    "against_declared_will": true,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "G",
+      "A",
+      "P"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-005",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0119",
+        "guardianship_id": "BTG-0119",
+        "staff_id": "STF-005",
+        "from": "2020-08-27",
+        "to": "",
+        "court_decision": "2020-08-27"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0179",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE83800782943337525906",
+      "holder": "Tatjana Süßebier",
+      "opened": "2017-05-27",
+      "opening_balance": 2170.95,
+      "opening_balance_date": "2025-01-01",
+      "balance": 3701.41,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0232",
+      "type": "Current account",
+      "description": "Kreissparkasse Köln, DE83800782943337525906",
+      "value_at_start": 2170.95,
+      "value_current": 3701.41,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0179"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0597",
+      "type": "Full disability pension (Rente wegen voller Erwerbsminderung)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 867.08,
+      "approved_from": "2015-12-22",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "40822/274G",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    }
+  ],
+  "debts": [
+    {
+      "id": "SCH-0064",
+      "creditor": "ARD ZDF Deutschlandradio Beitragsservice",
+      "kind": "Broadcasting fee arrears",
+      "original_amount": 4471.95,
+      "open_amount": 4682.14,
+      "monthly_rate": 0.0,
+      "status": "With debt collector",
+      "since": "2024-04-10",
+      "file_reference": "File 5416091"
+    },
+    {
+      "id": "SCH-0065",
+      "creditor": "Sofortkredit Bank AG",
+      "kind": "Consumer loan",
+      "original_amount": 11034.71,
+      "open_amount": 11361.95,
+      "monthly_rate": 0.0,
+      "status": "With debt collector",
+      "since": "2021-10-07",
+      "file_reference": "Ref. 5122424"
+    },
+    {
+      "id": "SCH-0066",
+      "creditor": "Siedlungsbau Nord eG",
+      "kind": "Rent arrears",
+      "original_amount": 3479.91,
+      "open_amount": 2872.34,
+      "monthly_rate": 10.0,
+      "status": "Instalment plan",
+      "since": "2022-03-28",
+      "file_reference": "File 2440362"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0344",
+      "icd10": "F10.2",
+      "description": "Alcohol dependence syndrome",
+      "kind": "Primary diagnosis",
+      "since": "2015-02-02",
+      "treated_by": "Praxis Dr. med. Herwig Kraus"
+    },
+    {
+      "id": "DIA-0345",
+      "icd10": "F17.2",
+      "description": "Tobacco dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2015-11-20",
+      "treated_by": "Praxis Dr. med. Thomas Margraf"
+    },
+    {
+      "id": "DIA-0346",
+      "icd10": "E11.90",
+      "description": "Type 2 diabetes mellitus without complications",
+      "kind": "Secondary diagnosis",
+      "since": "2013-06-07",
+      "treated_by": "Praxis Dr. med. Thomas Margraf"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0319",
+      "drug": "Thiamine (vitamin B1)",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "F10.2",
+      "prescribed_by": "Praxis Dr. med. Herwig Kraus",
+      "since": "2023-06-07",
+      "administered_by": "relatives",
+      "notes": ""
+    },
+    {
+      "id": "MED-0320",
+      "drug": "Metformin",
+      "dose": "1000 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "E11.90",
+      "prescribed_by": "Praxis Dr. med. Thomas Margraf",
+      "since": "2018-12-01",
+      "administered_by": "relatives",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0053",
+      "clinic_id": "ORG-0119",
+      "clinic": "Zentrum für seelische Gesundheit Rhein",
+      "department": "Addiction medicine",
+      "admission": "2025-10-05",
+      "discharge": "2025-10-17",
+      "reason": "Qualified alcohol withdrawal treatment",
+      "legal_basis": "§ 1831 Abs. 1 BGB (placement by guardian, court-approved)"
+    }
+  ],
+  "court_approvals": [
+    {
+      "id": "GEN-0023",
+      "guardianship_id": "BTG-0119",
+      "type": "Approval of placement depriving liberty (§ 1831 Abs. 1 BGB)",
+      "decided": "2025-10-05",
+      "valid_until": "2025-12-28",
+      "status": "expired",
+      "related_record": "KH-0053"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1211",
+      "guardianship_id": "BTG-0119",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-17",
+      "status": "approved",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1212",
+      "guardianship_id": "BTG-0119",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-07",
+      "status": "approved",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1213",
+      "guardianship_id": "BTG-0119",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-25",
+      "status": "court query",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1214",
+      "guardianship_id": "BTG-0119",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-14",
+      "status": "approved",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1215",
+      "guardianship_id": "BTG-0119",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1216",
+      "guardianship_id": "BTG-0119",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-005"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0672",
+      "role": "GP",
+      "name": "Praxis Dr. med. Thomas Margraf",
+      "relation": "",
+      "organization_id": "ORG-0060",
+      "phone": "+49 221 2451868",
+      "email": "praxis@praxis-dr-med-thomas-margraf.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0673",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Herwig Kraus",
+      "relation": "",
+      "organization_id": "ORG-0069",
+      "phone": "+49 221 9010817",
+      "email": "praxis@praxis-dr-med-herwig-kraus.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0674",
+      "role": "Relative",
+      "name": "Bayram Süßebier",
+      "relation": "Brother",
+      "organization_id": "",
+      "phone": "+49 221 1172367",
+      "email": "bayram.süßebier@example.org",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-0675",
+      "role": "Social psychiatric service",
+      "name": "Stefanie Bruder (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0733",
+      "staff_id": "STF-005",
+      "date": "2027-01-25",
+      "time": "09:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Thomas Margraf",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0734",
+      "staff_id": "STF-005",
+      "date": "2027-02-01",
+      "time": "14:30",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Herwig Kraus",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0735",
+      "staff_id": "STF-005",
+      "date": "2026-12-04",
+      "time": "11:45",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Herwig Kraus",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0736",
+      "staff_id": "STF-005",
+      "date": "2026-11-05",
+      "time": "11:15",
+      "type": "Home visit by guardian",
+      "location": "c/o emergency shelter, Gottlieb-Misicher-Straße 9/4, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0443",
+      "staff_id": "STF-005",
+      "guardianship_id": "BTG-0119",
+      "title": "Answer court query on annual report 2025",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0444",
+      "staff_id": "STF-005",
+      "guardianship_id": "BTG-0119",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0445",
+      "staff_id": "STF-005",
+      "guardianship_id": "BTG-0119",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0446",
+      "staff_id": "STF-005",
+      "guardianship_id": "BTG-0119",
+      "title": "Check claim of ARD ZDF Deutschlandradio Beitragsservice (EUR 4,682.14)",
+      "category": "Debts",
+      "due_date": "2026-12-11",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0447",
+      "staff_id": "STF-005",
+      "guardianship_id": "BTG-0119",
+      "title": "Check claim of Sofortkredit Bank AG (EUR 11,361.95)",
+      "category": "Debts",
+      "due_date": "2026-12-22",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0448",
+      "staff_id": "STF-005",
+      "guardianship_id": "BTG-0119",
+      "title": "Buy winter clothes (release budget)",
+      "category": "Other",
+      "due_date": "2026-12-14",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0449",
+      "staff_id": "STF-005",
+      "guardianship_id": "BTG-0119",
+      "title": "Talk to GP about medication",
+      "category": "Other",
+      "due_date": "2026-12-04",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00702",
+      "guardianship_id": "BTG-0119",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-09",
+      "status": "paid",
+      "paid_date": "2025-05-26",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00703",
+      "guardianship_id": "BTG-0119",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-14",
+      "status": "paid",
+      "paid_date": "2025-08-18",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00704",
+      "guardianship_id": "BTG-0119",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-24",
+      "status": "paid",
+      "paid_date": "2025-12-04",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00705",
+      "guardianship_id": "BTG-0119",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-22",
+      "status": "paid",
+      "paid_date": "2026-02-16",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00706",
+      "guardianship_id": "BTG-0119",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-09",
+      "status": "paid",
+      "paid_date": "2026-05-01",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00707",
+      "guardianship_id": "BTG-0119",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-17",
+      "status": "paid",
+      "paid_date": "2026-09-23",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00708",
+      "guardianship_id": "BTG-0119",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-09",
+      "status": "paid",
+      "paid_date": "2026-11-05",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-005"
+    }
+  ],
+  "activity_summary": {
+    "count": 62,
+    "home_visits": 9
+  }
+}

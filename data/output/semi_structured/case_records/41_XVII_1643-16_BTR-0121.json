@@ -1,0 +1,577 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0121",
+    "salutation": "Mr",
+    "first_name": "Alan",
+    "last_name": "Hänel",
+    "birth_name": "",
+    "birth_date": "1990-06-01",
+    "place_of_birth": "Leverkusen",
+    "age": 36,
+    "gender": "male",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Katalin-Trub-Straße 34",
+    "postcode": "50902",
+    "city": "Köln",
+    "registered_since": "2010-09-23",
+    "residence_type": "Living with relatives",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "BARMER",
+    "insurance_number": "G979228339",
+    "pension_insurance_number": "10 010690 H 664",
+    "tax_id": "47 653 922 447",
+    "id_card_number": "LX2510410",
+    "id_card_valid_until": "2034-05-02",
+    "pflegegrad": 3,
+    "gdb": 60,
+    "merkzeichen": [],
+    "aids": [
+      "Care bed"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Spouse helps when communication is difficult.",
+    "wishes": "Wants to return to the own flat.",
+    "profile": "brain_injury",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0121",
+    "ward_id": "BTR-0121",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 1643/16",
+    "judge": "Ansgar Davids",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2016-07-10",
+    "last_decision": "2023-06-02",
+    "review_due": "2030-06-02",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-005",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0121",
+        "guardianship_id": "BTG-0121",
+        "staff_id": "STF-005",
+        "from": "2016-07-10",
+        "to": "",
+        "court_decision": "2016-07-10"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0182",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE37801695578894249050",
+      "holder": "Alan Hänel",
+      "opened": "2004-11-25",
+      "opening_balance": 1002.39,
+      "opening_balance_date": "2025-01-01",
+      "balance": 5181.22,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0183",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE04237416275066611371",
+      "holder": "Alan Hänel",
+      "opened": "2014-10-21",
+      "opening_balance": 824.75,
+      "opening_balance_date": "2025-01-01",
+      "balance": 5030.14,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0236",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE37801695578894249050",
+      "value_at_start": 1002.39,
+      "value_current": 5181.22,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0182"
+    },
+    {
+      "id": "VRM-0237",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Sparkasse KölnBonn, DE04237416275066611371",
+      "value_at_start": 824.75,
+      "value_current": 5030.14,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0183"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0606",
+      "type": "Full disability pension (Rente wegen voller Erwerbsminderung)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1392.52,
+      "approved_from": "2008-10-29",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "73184/186E",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0607",
+      "type": "Care level 3 (Pflegegrad 3)",
+      "provider": "BARMER – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2024-06-26",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "27219/614D",
+      "notes": "care in kind via home care service"
+    },
+    {
+      "id": "LST-0608",
+      "type": "Severe disability pass, degree of disability 60",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2020-08-11",
+      "approved_until": "2027-04-10",
+      "status": "valid",
+      "file_number": "39995/345G",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0351",
+      "icd10": "I69.3",
+      "description": "Sequelae of cerebral infarction",
+      "kind": "Primary diagnosis",
+      "since": "2015-12-04",
+      "treated_by": "Praxis Dr. med. Helmut Seip"
+    },
+    {
+      "id": "DIA-0352",
+      "icd10": "R47.0",
+      "description": "Dysphasia and aphasia",
+      "kind": "Secondary diagnosis",
+      "since": "2015-11-16",
+      "treated_by": "Praxis Dr. med. Helmut Seip"
+    },
+    {
+      "id": "DIA-0353",
+      "icd10": "I10.90",
+      "description": "Essential hypertension",
+      "kind": "Secondary diagnosis",
+      "since": "2010-08-31",
+      "treated_by": "Praxis Dr. med. Nina Bohnbach"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0327",
+      "drug": "Acetylsalicylic acid",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I69.3",
+      "prescribed_by": "Praxis Dr. med. Helmut Seip",
+      "since": "2016-04-14",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0328",
+      "drug": "Atorvastatin",
+      "dose": "40 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "I69.3",
+      "prescribed_by": "Praxis Dr. med. Helmut Seip",
+      "since": "2022-02-01",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0329",
+      "drug": "Ramipril",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Nina Bohnbach",
+      "since": "2016-11-07",
+      "administered_by": "facility staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0330",
+      "drug": "Amlodipine",
+      "dose": "5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I10.90",
+      "prescribed_by": "Praxis Dr. med. Nina Bohnbach",
+      "since": "2026-03-02",
+      "administered_by": "facility staff",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1223",
+      "guardianship_id": "BTG-0121",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-15",
+      "status": "approved",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1224",
+      "guardianship_id": "BTG-0121",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-10",
+      "status": "approved",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1225",
+      "guardianship_id": "BTG-0121",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-17",
+      "status": "approved",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1226",
+      "guardianship_id": "BTG-0121",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-04-22",
+      "status": "approved",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1227",
+      "guardianship_id": "BTG-0121",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-005"
+    },
+    {
+      "id": "BER-1228",
+      "guardianship_id": "BTG-0121",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-005"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0681",
+      "role": "GP",
+      "name": "Praxis Dr. med. Nina Bohnbach",
+      "relation": "",
+      "organization_id": "ORG-0052",
+      "phone": "+49 221 3941005",
+      "email": "praxis@praxis-dr-med-nina-bohnbach.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0682",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Helmut Seip",
+      "relation": "",
+      "organization_id": "ORG-0077",
+      "phone": "+49 152 10832887",
+      "email": "praxis@praxis-dr-med-helmut-seip.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0683",
+      "role": "Relative",
+      "name": "Martha Hänel",
+      "relation": "Father",
+      "organization_id": "",
+      "phone": "+49 221 5282008",
+      "email": "",
+      "emergency_contact": true,
+      "notes": "ward lives with this relative"
+    },
+    {
+      "id": "KON-0684",
+      "role": "Relative",
+      "name": "Silvester Hänel",
+      "relation": "Son",
+      "organization_id": "",
+      "phone": "+49 221 3121759",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0685",
+      "role": "Relative",
+      "name": "Hans-Ludwig Hänel",
+      "relation": "Son",
+      "organization_id": "",
+      "phone": "+49 221 6751985",
+      "email": "hans-ludwig.hänel@example.org",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0746",
+      "staff_id": "STF-005",
+      "date": "2026-12-04",
+      "time": "13:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Nina Bohnbach",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0747",
+      "staff_id": "STF-005",
+      "date": "2026-12-21",
+      "time": "12:15",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Helmut Seip",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0748",
+      "staff_id": "STF-005",
+      "date": "2027-02-08",
+      "time": "14:45",
+      "type": "Home visit by guardian",
+      "location": "Katalin-Trub-Straße 34, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0749",
+      "staff_id": "STF-005",
+      "date": "2026-09-17",
+      "time": "15:15",
+      "type": "Home visit by guardian",
+      "location": "Katalin-Trub-Straße 34, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0454",
+      "staff_id": "STF-005",
+      "guardianship_id": "BTG-0121",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0455",
+      "staff_id": "STF-005",
+      "guardianship_id": "BTG-0121",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0456",
+      "staff_id": "STF-005",
+      "guardianship_id": "BTG-0121",
+      "title": "Talk to GP about medication",
+      "category": "Other",
+      "due_date": "2026-11-28",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0457",
+      "staff_id": "STF-005",
+      "guardianship_id": "BTG-0121",
+      "title": "Plan home visit",
+      "category": "Other",
+      "due_date": "2026-11-13",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00716",
+      "guardianship_id": "BTG-0121",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-11",
+      "status": "paid",
+      "paid_date": "2025-06-10",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00717",
+      "guardianship_id": "BTG-0121",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-15",
+      "status": "paid",
+      "paid_date": "2025-09-10",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00718",
+      "guardianship_id": "BTG-0121",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-09",
+      "status": "paid",
+      "paid_date": "2025-11-17",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00719",
+      "guardianship_id": "BTG-0121",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-14",
+      "status": "paid",
+      "paid_date": "2026-02-12",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00720",
+      "guardianship_id": "BTG-0121",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-13",
+      "status": "paid",
+      "paid_date": "2026-06-26",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00721",
+      "guardianship_id": "BTG-0121",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-20",
+      "status": "paid",
+      "paid_date": "2026-08-19",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-005"
+    },
+    {
+      "id": "VRG-00722",
+      "guardianship_id": "BTG-0121",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-08",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-005"
+    }
+  ],
+  "activity_summary": {
+    "count": 66,
+    "home_visits": 18
+  }
+}

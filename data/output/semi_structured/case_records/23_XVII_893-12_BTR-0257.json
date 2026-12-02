@@ -1,0 +1,614 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0257",
+    "salutation": "Mr",
+    "first_name": "Sergej",
+    "last_name": "Ruppersberger",
+    "birth_name": "",
+    "birth_date": "1988-12-24",
+    "place_of_birth": "Düsseldorf",
+    "age": 37,
+    "gender": "male",
+    "marital_status": "divorced",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Fischergasse 51",
+    "postcode": "53188",
+    "city": "Bonn",
+    "registered_since": "2012-05-04",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 162 54687463",
+    "health_insurance": "IKK classic",
+    "insurance_number": "D277063447",
+    "pension_insurance_number": "64 241288 R 343",
+    "tax_id": "56 370 269 759",
+    "id_card_number": "LC3285458",
+    "id_card_valid_until": "2027-02-09",
+    "pflegegrad": 0,
+    "gdb": 60,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Often does not open mail – mail is redirected to the office.",
+    "wishes": "Rejects depot medication.",
+    "profile": "psychiatric",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0257",
+    "ward_id": "BTR-0257",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 893/12",
+    "judge": "Marie Beckmann",
+    "rechtspfleger": "Celal Hahn",
+    "start_date": "2012-09-21",
+    "last_decision": "2026-06-18",
+    "review_due": "2033-06-18",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "W"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-009",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0298",
+        "guardianship_id": "BTG-0257",
+        "staff_id": "STF-009",
+        "from": "2012-09-21",
+        "to": "",
+        "court_decision": "2012-09-21"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0412",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Postbank",
+      "bic": "PBNKDEFFXXX",
+      "iban": "DE49514193255555812257",
+      "holder": "Sergej Ruppersberger",
+      "opened": "2021-06-18",
+      "opening_balance": 1227.91,
+      "opening_balance_date": "2025-01-01",
+      "balance": 3940.85,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0413",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Postbank",
+      "bic": "PBNKDEFFXXX",
+      "iban": "DE05225256362465271803",
+      "holder": "Sergej Ruppersberger",
+      "opened": "2002-08-26",
+      "opening_balance": 3135.75,
+      "opening_balance_date": "2025-01-01",
+      "balance": 3159.27,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0557",
+      "type": "Current account",
+      "description": "Postbank, DE49514193255555812257",
+      "value_at_start": 1227.91,
+      "value_current": 3940.85,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0412"
+    },
+    {
+      "id": "VRM-0558",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Postbank, DE05225256362465271803",
+      "value_at_start": 3135.75,
+      "value_current": 3159.27,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0413"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1355",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Bonn",
+      "amount_monthly": 1352.92,
+      "approved_from": "2024-12-01",
+      "approved_until": "2025-11-30",
+      "status": "expired – renewed",
+      "file_number": "65641/816D",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1356",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Bonn",
+      "amount_monthly": 1352.92,
+      "approved_from": "2025-12-01",
+      "approved_until": "2026-11-30",
+      "status": "expired – renewed",
+      "file_number": "54265/868E",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1357",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Bonn",
+      "amount_monthly": 1352.92,
+      "approved_from": "2026-12-01",
+      "approved_until": "2027-11-30",
+      "status": "approved",
+      "file_number": "71707/369F",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-1358",
+      "type": "Severe disability pass, degree of disability 60",
+      "provider": "Stadt Bonn – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2026-03-01",
+      "approved_until": "2030-08-15",
+      "status": "valid",
+      "file_number": "97924/253C",
+      "notes": ""
+    },
+    {
+      "id": "LST-1359",
+      "type": "Broadcasting fee exemption (Rundfunkbeitragsbefreiung)",
+      "provider": "ARD ZDF Deutschlandradio Beitragsservice",
+      "amount_monthly": null,
+      "approved_from": "2026-02-01",
+      "approved_until": "2027-01-31",
+      "status": "approved",
+      "file_number": "67173/796A",
+      "notes": ""
+    },
+    {
+      "id": "LST-1360",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "IKK classic",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "34331/907H",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0793",
+      "icd10": "F20.0",
+      "description": "Paranoid schizophrenia",
+      "kind": "Primary diagnosis",
+      "since": "2012-01-20",
+      "treated_by": "Praxis Dr. med. Senta Kreusel"
+    },
+    {
+      "id": "DIA-0794",
+      "icd10": "F17.2",
+      "description": "Tobacco dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2011-04-28",
+      "treated_by": "Praxis Dr. med. Stephanie Renner"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0757",
+      "drug": "Olanzapine",
+      "dose": "10 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F20.0",
+      "prescribed_by": "Praxis Dr. med. Senta Kreusel",
+      "since": "2015-07-25",
+      "administered_by": "facility staff",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0113",
+      "clinic_id": "ORG-0116",
+      "clinic": "St.-Elisabeth-Krankenhaus",
+      "department": "Geriatrics",
+      "admission": "2026-01-20",
+      "discharge": "2026-02-01",
+      "reason": "Urinary tract infection with delirium",
+      "legal_basis": "voluntary"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-2006",
+      "guardianship_id": "BTG-0257",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-05-13",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-2007",
+      "guardianship_id": "BTG-0257",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-05-17",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-2008",
+      "guardianship_id": "BTG-0257",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-04-15",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-2009",
+      "guardianship_id": "BTG-0257",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "",
+      "status": "overdue",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-2010",
+      "guardianship_id": "BTG-0257",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-2011",
+      "guardianship_id": "BTG-0257",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1531",
+      "role": "GP",
+      "name": "Praxis Dr. med. Stephanie Renner",
+      "relation": "",
+      "organization_id": "ORG-0056",
+      "phone": "+49 228 1682524",
+      "email": "praxis@praxis-dr-med-stephanie-renner.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1532",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Senta Kreusel",
+      "relation": "",
+      "organization_id": "ORG-0074",
+      "phone": "+49 160 90889098",
+      "email": "praxis@praxis-dr-med-senta-kreusel.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1533",
+      "role": "Relative",
+      "name": "Zita Ruppersberger",
+      "relation": "Mother",
+      "organization_id": "",
+      "phone": "+49 172 87988557",
+      "email": "",
+      "emergency_contact": true,
+      "notes": "ward does not wish contact"
+    },
+    {
+      "id": "KON-1534",
+      "role": "Relative",
+      "name": "Fabienne Ruppersberger",
+      "relation": "Mother",
+      "organization_id": "",
+      "phone": "",
+      "email": "",
+      "emergency_contact": false,
+      "notes": "lives abroad"
+    },
+    {
+      "id": "KON-1535",
+      "role": "Relative",
+      "name": "Elsa Ruppersberger",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 228 518933",
+      "email": "",
+      "emergency_contact": false,
+      "notes": "lives abroad"
+    },
+    {
+      "id": "KON-1536",
+      "role": "Benefits caseworker",
+      "name": "Vitali Binner (Jobcenter Bonn)",
+      "relation": "",
+      "organization_id": "ORG-0010",
+      "phone": "+49 228 6122674",
+      "email": "v.binner@jobcenter-bonn.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1537",
+      "role": "Landlord",
+      "name": "Wohnungsgenossenschaft Am Dom eG",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 228 9655882",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1631",
+      "staff_id": "STF-009",
+      "date": "2026-12-23",
+      "time": "13:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Stephanie Renner",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1632",
+      "staff_id": "STF-009",
+      "date": "2026-09-14",
+      "time": "09:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Stephanie Renner",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1633",
+      "staff_id": "STF-009",
+      "date": "2027-02-05",
+      "time": "15:45",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Senta Kreusel",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1634",
+      "staff_id": "STF-009",
+      "date": "2026-12-08",
+      "time": "13:15",
+      "type": "Home visit by guardian",
+      "location": "Fischergasse 51, Bonn",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1635",
+      "staff_id": "STF-009",
+      "date": "2027-02-15",
+      "time": "14:00",
+      "type": "Home visit by guardian",
+      "location": "Fischergasse 51, Bonn",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0908",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0257",
+      "title": "OVERDUE: Annual accounts for 2025",
+      "category": "Court",
+      "due_date": "2026-04-30",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0909",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0257",
+      "title": "Renew identity card (book appointment at Bürgeramt)",
+      "category": "Authorities",
+      "due_date": "2027-02-09",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0910",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0257",
+      "title": "Organise transport for specialist appointment",
+      "category": "Other",
+      "due_date": "2026-12-15",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0911",
+      "staff_id": "STF-009",
+      "guardianship_id": "BTG-0257",
+      "title": "Organise transport for specialist appointment",
+      "category": "Other",
+      "due_date": "2026-11-04",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01593",
+      "guardianship_id": "BTG-0257",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-18",
+      "status": "paid",
+      "paid_date": "2025-05-06",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01594",
+      "guardianship_id": "BTG-0257",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-21",
+      "status": "paid",
+      "paid_date": "2025-08-18",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01595",
+      "guardianship_id": "BTG-0257",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-27",
+      "status": "paid",
+      "paid_date": "2025-12-19",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01596",
+      "guardianship_id": "BTG-0257",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-21",
+      "status": "paid",
+      "paid_date": "2026-02-24",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01597",
+      "guardianship_id": "BTG-0257",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-22",
+      "status": "paid",
+      "paid_date": "2026-05-26",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01598",
+      "guardianship_id": "BTG-0257",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-20",
+      "status": "paid",
+      "paid_date": "2026-09-23",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01599",
+      "guardianship_id": "BTG-0257",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-26",
+      "status": "paid",
+      "paid_date": "2026-11-13",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    }
+  ],
+  "activity_summary": {
+    "count": 77,
+    "home_visits": 20
+  }
+}

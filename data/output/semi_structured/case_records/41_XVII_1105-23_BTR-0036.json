@@ -1,0 +1,671 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0036",
+    "salutation": "Ms",
+    "first_name": "Louise",
+    "last_name": "Adolph",
+    "birth_name": "Löchel",
+    "birth_date": "1937-01-06",
+    "place_of_birth": "Hagenow",
+    "age": 89,
+    "gender": "female",
+    "marital_status": "divorced",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Protestant",
+    "street": "Alfredo-Hertrampf-Platz 989",
+    "postcode": "50741",
+    "city": "Köln",
+    "registered_since": "1993-08-28",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 152 71406793",
+    "health_insurance": "KKH Kaufmännische Krankenkasse",
+    "insurance_number": "C642164410",
+    "pension_insurance_number": "79 060137 A 998",
+    "tax_id": "91 729 525 725",
+    "id_card_number": "LP2906299",
+    "id_card_valid_until": "2029-01-27",
+    "pflegegrad": 1,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Visually impaired – letters in large print.",
+    "wishes": "Wants to keep the cat.",
+    "profile": "senior_frail",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0036",
+    "ward_id": "BTR-0036",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 1105/23",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Alwine Schleich",
+    "start_date": "2023-07-14",
+    "last_decision": "2023-07-14",
+    "review_due": "2030-07-14",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "W",
+      "P"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-003",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "vermögend (has assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0036",
+        "guardianship_id": "BTG-0036",
+        "staff_id": "STF-003",
+        "from": "2023-07-14",
+        "to": "",
+        "court_decision": "2023-07-14"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0054",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE39505187125683677821",
+      "holder": "Louise Adolph",
+      "opened": "2013-09-02",
+      "opening_balance": 4180.65,
+      "opening_balance_date": "2025-01-01",
+      "balance": 2034.85,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0055",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE52436430757701076984",
+      "holder": "Louise Adolph",
+      "opened": "2017-12-11",
+      "opening_balance": 71481.08,
+      "opening_balance_date": "2025-01-01",
+      "balance": 72017.19,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0070",
+      "type": "Current account",
+      "description": "Volksbank Köln Bonn eG, DE39505187125683677821",
+      "value_at_start": 4180.65,
+      "value_current": 2034.85,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0054"
+    },
+    {
+      "id": "VRM-0071",
+      "type": "Savings book (Sparbuch)",
+      "description": "Volksbank Köln Bonn eG, DE52436430757701076984",
+      "value_at_start": 71481.08,
+      "value_current": 72017.19,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0055"
+    },
+    {
+      "id": "VRM-0072",
+      "type": "Funeral provision (Bestattungsvorsorge)",
+      "description": "Trust agreement with Bestattungshaus Rheinfrieden (protected asset)",
+      "value_at_start": 4158.48,
+      "value_current": 4158.48,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    },
+    {
+      "id": "VRM-0073",
+      "type": "Real estate",
+      "description": "Freehold flat Eberhardtgasse 2697, Köln (let, monthly rent EUR 1,183.19 paid to landlord's agent and held in trust)",
+      "value_at_start": 338055.66,
+      "value_current": 344816.78,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0173",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1518.89,
+      "approved_from": "2022-06-14",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "86610/404D",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0174",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Köln – Wohngeldstelle",
+      "amount_monthly": 107.84,
+      "approved_from": "2024-05-01",
+      "approved_until": "2025-10-31",
+      "status": "expired – renewed",
+      "file_number": "30257/570F",
+      "notes": ""
+    },
+    {
+      "id": "LST-0175",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Köln – Wohngeldstelle",
+      "amount_monthly": 107.84,
+      "approved_from": "2025-11-01",
+      "approved_until": "2027-04-30",
+      "status": "approved",
+      "file_number": "30354/802D",
+      "notes": ""
+    },
+    {
+      "id": "LST-0176",
+      "type": "Care level 1 (Pflegegrad 1)",
+      "provider": "KKH Kaufmännische Krankenkasse – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2026-07-09",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "87533/370G",
+      "notes": "care in kind via home care service"
+    }
+  ],
+  "debts": [
+    {
+      "id": "SCH-0019",
+      "creditor": "Sofortkredit Bank AG",
+      "kind": "Consumer loan",
+      "original_amount": 6580.56,
+      "open_amount": 8061.57,
+      "monthly_rate": 0.0,
+      "status": "With debt collector",
+      "since": "2023-03-25",
+      "file_reference": "Cust. no. 2807365"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0100",
+      "icd10": "E11.90",
+      "description": "Type 2 diabetes mellitus without complications",
+      "kind": "Primary diagnosis",
+      "since": "2009-06-16",
+      "treated_by": "Praxis Dr. med. Marjan Rogge"
+    },
+    {
+      "id": "DIA-0101",
+      "icd10": "J44.99",
+      "description": "Chronic obstructive pulmonary disease",
+      "kind": "Secondary diagnosis",
+      "since": "2017-11-14",
+      "treated_by": "Praxis Dr. med. Christine Stey"
+    },
+    {
+      "id": "DIA-0102",
+      "icd10": "E78.0",
+      "description": "Pure hypercholesterolaemia",
+      "kind": "Secondary diagnosis",
+      "since": "2018-05-12",
+      "treated_by": "Praxis Dr. med. Marjan Rogge"
+    },
+    {
+      "id": "DIA-0103",
+      "icd10": "F06.7",
+      "description": "Mild cognitive disorder",
+      "kind": "Secondary diagnosis",
+      "since": "2011-12-25",
+      "treated_by": "Praxis Dr. med. Helmut Seip"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0095",
+      "drug": "Metformin",
+      "dose": "1000 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "E11.90",
+      "prescribed_by": "Praxis Dr. med. Marjan Rogge",
+      "since": "2016-04-29",
+      "administered_by": "facility staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0096",
+      "drug": "Tiotropium (inhaled)",
+      "dose": "18 µg",
+      "schedule": "1-0-0",
+      "indication_icd10": "J44.99",
+      "prescribed_by": "Praxis Dr. med. Christine Stey",
+      "since": "2024-11-09",
+      "administered_by": "self",
+      "notes": ""
+    },
+    {
+      "id": "MED-0097",
+      "drug": "Atorvastatin",
+      "dose": "20 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "E78.0",
+      "prescribed_by": "Praxis Dr. med. Marjan Rogge",
+      "since": "2024-01-17",
+      "administered_by": "relatives",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0748",
+      "guardianship_id": "BTG-0036",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-08",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0749",
+      "guardianship_id": "BTG-0036",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-26",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0750",
+      "guardianship_id": "BTG-0036",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-09",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0751",
+      "guardianship_id": "BTG-0036",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-27",
+      "status": "court query",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0752",
+      "guardianship_id": "BTG-0036",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0753",
+      "guardianship_id": "BTG-0036",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0193",
+      "role": "GP",
+      "name": "Praxis Dr. med. Marjan Rogge",
+      "relation": "",
+      "organization_id": "ORG-0066",
+      "phone": "+49 162 57775103",
+      "email": "praxis@praxis-dr-med-marjan-rogge.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0194",
+      "role": "Specialist (Internal medicine)",
+      "name": "Praxis Dr. med. Christine Stey",
+      "relation": "",
+      "organization_id": "ORG-0081",
+      "phone": "+49 221 1837893",
+      "email": "praxis@praxis-dr-med-christine-stey.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0195",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Helmut Seip",
+      "relation": "",
+      "organization_id": "ORG-0077",
+      "phone": "+49 152 10832887",
+      "email": "praxis@praxis-dr-med-helmut-seip.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0196",
+      "role": "Relative",
+      "name": "Ian Adolph",
+      "relation": "Niece",
+      "organization_id": "",
+      "phone": "+49 221 2511346",
+      "email": "ian.adolph@example.org",
+      "emergency_contact": true,
+      "notes": "ward does not wish contact"
+    },
+    {
+      "id": "KON-0197",
+      "role": "Relative",
+      "name": "Beata Adolph",
+      "relation": "Daughter",
+      "organization_id": "",
+      "phone": "",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0198",
+      "role": "Landlord",
+      "name": "Stadtbau Wohnen GmbH",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 221 497090",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0222",
+      "staff_id": "STF-003",
+      "date": "2026-09-14",
+      "time": "14:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Marjan Rogge",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0223",
+      "staff_id": "STF-003",
+      "date": "2026-09-30",
+      "time": "11:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Marjan Rogge",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0224",
+      "staff_id": "STF-003",
+      "date": "2027-01-27",
+      "time": "09:45",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Christine Stey",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0225",
+      "staff_id": "STF-003",
+      "date": "2026-12-28",
+      "time": "08:45",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Helmut Seip",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0226",
+      "staff_id": "STF-003",
+      "date": "2027-01-25",
+      "time": "16:45",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Helmut Seip",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0227",
+      "staff_id": "STF-003",
+      "date": "2027-01-11",
+      "time": "13:30",
+      "type": "Home visit by guardian",
+      "location": "Alfredo-Hertrampf-Platz 989, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0228",
+      "staff_id": "STF-003",
+      "date": "2026-12-28",
+      "time": "12:00",
+      "type": "Home visit by guardian",
+      "location": "Alfredo-Hertrampf-Platz 989, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0229",
+      "staff_id": "STF-003",
+      "date": "2026-09-25",
+      "time": "14:45",
+      "type": "Home visit by guardian",
+      "location": "Alfredo-Hertrampf-Platz 989, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0136",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0036",
+      "title": "Answer court query on annual accounts 2025",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0137",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0036",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0138",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0036",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0139",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0036",
+      "title": "Check claim of Sofortkredit Bank AG (EUR 8,061.57)",
+      "category": "Debts",
+      "due_date": "2026-12-25",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00206",
+      "guardianship_id": "BTG-0036",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1206.0,
+      "submitted": "2025-04-21",
+      "status": "paid",
+      "paid_date": "2025-04-28",
+      "amount_paid": 1206.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00207",
+      "guardianship_id": "BTG-0036",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1206.0,
+      "submitted": "2025-07-14",
+      "status": "paid",
+      "paid_date": "2025-07-21",
+      "amount_paid": 1206.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00208",
+      "guardianship_id": "BTG-0036",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2025-10-21",
+      "status": "paid",
+      "paid_date": "2025-10-23",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00209",
+      "guardianship_id": "BTG-0036",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2026-01-12",
+      "status": "paid",
+      "paid_date": "2026-01-20",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00210",
+      "guardianship_id": "BTG-0036",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2026-04-21",
+      "status": "paid",
+      "paid_date": "2026-04-23",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00211",
+      "guardianship_id": "BTG-0036",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2026-07-15",
+      "status": "paid",
+      "paid_date": "2026-07-20",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00212",
+      "guardianship_id": "BTG-0036",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "Ward's assets (vermögend)",
+      "amount_claimed": 1143.0,
+      "submitted": "2026-10-16",
+      "status": "paid",
+      "paid_date": "2026-10-21",
+      "amount_paid": 1143.0,
+      "guardian_id": "STF-003"
+    }
+  ],
+  "activity_summary": {
+    "count": 55,
+    "home_visits": 13
+  }
+}

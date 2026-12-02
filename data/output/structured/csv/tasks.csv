@@ -1,0 +1,941 @@
+id,staff_id,ward_id,guardianship_id,title,category,due_date,priority,status,source
+AUF-0001,STF-002,BTR-0001,BTG-0001,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0002,STF-002,BTR-0001,BTG-0001,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0003,STF-002,BTR-0001,BTG-0001,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0004,STF-002,BTR-0002,BTG-0002,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0005,STF-002,BTR-0002,BTG-0002,OVERDUE: Annual accounts for 2025,Court,2026-03-31,high,open,automatic
+AUF-0006,STF-002,BTR-0002,BTG-0002,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0007,STF-002,BTR-0002,BTG-0002,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0008,STF-002,BTR-0002,BTG-0002,Birthday card,Other,2026-12-12,low,open,manual
+AUF-0009,STF-002,BTR-0003,BTG-0003,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0010,STF-002,BTR-0003,BTG-0003,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0011,STF-002,BTR-0003,BTG-0003,Cancel mobile phone contract,Other,2027-01-14,low,open,manual
+AUF-0012,STF-002,BTR-0003,BTG-0003,Plan home visit,Other,2026-12-28,low,open,manual
+AUF-0013,STF-002,BTR-0004,BTG-0004,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0014,STF-002,BTR-0004,BTG-0004,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0015,STF-002,BTR-0004,BTG-0004,"Apply for renewal: Severe disability pass, degree of disability 50",Benefits,2026-11-01,high,open,automatic
+AUF-0016,STF-002,BTR-0004,BTG-0004,Birthday card,Other,2026-12-13,low,open,manual
+AUF-0017,STF-002,BTR-0005,BTG-0005,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0018,STF-002,BTR-0005,BTG-0005,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0019,STF-002,BTR-0005,BTG-0005,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0020,STF-002,BTR-0005,BTG-0005,"Check claim of KKH Kaufmännische Krankenkasse (EUR 3,774.40)",Debts,2026-12-24,medium,open,automatic
+AUF-0021,STF-002,BTR-0006,BTG-0006,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0022,STF-002,BTR-0006,BTG-0006,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0023,STF-002,BTR-0006,BTG-0006,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0024,STF-002,BTR-0006,BTG-0006,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0025,STF-002,BTR-0006,BTG-0006,Buy winter clothes (release budget),Other,2027-01-13,low,open,manual
+AUF-0026,STF-002,BTR-0007,BTG-0007,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0027,STF-002,BTR-0007,BTG-0007,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0028,STF-002,BTR-0007,BTG-0007,Cancel mobile phone contract,Other,2026-11-19,low,open,manual
+AUF-0029,STF-002,BTR-0007,BTG-0007,Talk to GP about medication,Other,2026-12-05,low,open,manual
+AUF-0030,STF-002,BTR-0008,BTG-0008,Answer court query on initial report 2025,Court,2026-12-16,high,open,automatic
+AUF-0031,STF-002,BTR-0008,BTG-0008,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0032,STF-002,BTR-0008,BTG-0008,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0033,STF-002,BTR-0008,BTG-0008,Plan home visit,Other,2026-11-19,low,done,manual
+AUF-0034,STF-002,BTR-0008,BTG-0008,Talk to GP about medication,Other,2026-11-14,low,open,manual
+AUF-0035,STF-002,BTR-0009,BTG-0009,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0036,STF-002,BTR-0009,BTG-0009,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0037,STF-002,BTR-0009,BTG-0009,Apply for renewal: Long-term care assistance,Benefits,2026-12-01,high,open,automatic
+AUF-0038,STF-002,BTR-0009,BTG-0009,Birthday card,Other,2026-12-22,low,done,manual
+AUF-0039,STF-002,BTR-0009,BTG-0009,Talk to GP about medication,Other,2026-11-19,low,open,manual
+AUF-0040,STF-002,BTR-0010,BTG-0010,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0041,STF-002,BTR-0010,BTG-0010,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0042,STF-002,BTR-0011,BTG-0011,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0043,STF-002,BTR-0011,BTG-0011,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0044,STF-002,BTR-0011,BTG-0011,Cancel mobile phone contract,Other,2026-11-18,low,done,manual
+AUF-0045,STF-002,BTR-0012,BTG-0012,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0046,STF-002,BTR-0012,BTG-0012,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0047,STF-002,BTR-0012,BTG-0012,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0048,STF-002,BTR-0012,BTG-0012,Apply for renewal: Basic income support for reduced earning capacity,Benefits,2026-12-01,high,open,automatic
+AUF-0049,STF-002,BTR-0013,BTG-0013,OVERDUE: Annual report for 2025,Court,2026-03-31,high,open,automatic
+AUF-0050,STF-002,BTR-0013,BTG-0013,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0051,STF-002,BTR-0013,BTG-0013,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0052,STF-002,BTR-0013,BTG-0013,Renew identity card (book appointment at Bürgeramt),Authorities,2027-02-28,medium,open,automatic
+AUF-0053,STF-002,BTR-0014,BTG-0014,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0054,STF-002,BTR-0014,BTG-0014,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0055,STF-002,BTR-0014,BTG-0014,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0056,STF-002,BTR-0015,BTG-0015,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0057,STF-002,BTR-0015,BTG-0015,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0058,STF-002,BTR-0015,BTG-0015,Cancel mobile phone contract,Other,2026-12-14,low,open,manual
+AUF-0059,STF-002,BTR-0015,BTG-0015,Talk to GP about medication,Other,2026-12-11,low,open,manual
+AUF-0060,STF-002,BTR-0016,BTG-0016,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0061,STF-002,BTR-0016,BTG-0016,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0062,STF-002,BTR-0016,BTG-0016,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0063,STF-002,BTR-0016,BTG-0016,Cancel mobile phone contract,Other,2026-12-27,low,done,manual
+AUF-0064,STF-002,BTR-0017,BTG-0017,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0065,STF-002,BTR-0017,BTG-0017,Talk to GP about medication,Other,2026-12-31,low,done,manual
+AUF-0066,STF-003,BTR-0019,BTG-0019,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0067,STF-003,BTR-0019,BTG-0019,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0068,STF-003,BTR-0019,BTG-0019,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0069,STF-003,BTR-0019,BTG-0019,"Check claim of DAK-Gesundheit (EUR 4,411.80)",Debts,2026-12-06,medium,open,automatic
+AUF-0070,STF-003,BTR-0019,BTG-0019,Cancel mobile phone contract,Other,2026-12-03,low,open,manual
+AUF-0071,STF-003,BTR-0019,BTG-0019,Buy winter clothes (release budget),Other,2027-01-08,low,done,manual
+AUF-0072,STF-003,BTR-0020,BTG-0020,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0073,STF-003,BTR-0020,BTG-0020,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0074,STF-003,BTR-0021,BTG-0021,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0075,STF-003,BTR-0021,BTG-0021,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0076,STF-003,BTR-0021,BTG-0021,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0077,STF-003,BTR-0021,BTG-0021,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0078,STF-003,BTR-0022,BTG-0022,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0079,STF-003,BTR-0022,BTG-0022,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0080,STF-003,BTR-0022,BTG-0022,Apply for renewal: Citizen's income,Benefits,2026-12-01,high,open,automatic
+AUF-0081,STF-003,BTR-0022,BTG-0022,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0082,STF-003,BTR-0023,BTG-0023,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0083,STF-003,BTR-0023,BTG-0023,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0084,STF-003,BTR-0023,BTG-0023,Renew identity card (book appointment at Bürgeramt),Authorities,2027-02-15,medium,open,automatic
+AUF-0085,STF-003,BTR-0023,BTG-0023,Plan home visit,Other,2026-12-21,low,open,manual
+AUF-0086,STF-003,BTR-0024,BTG-0024,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0087,STF-003,BTR-0024,BTG-0024,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0088,STF-003,BTR-0024,BTG-0024,Organise transport for specialist appointment,Other,2026-12-30,low,done,manual
+AUF-0089,STF-003,BTR-0025,BTG-0025,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0090,STF-003,BTR-0025,BTG-0025,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0091,STF-003,BTR-0025,BTG-0025,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0092,STF-003,BTR-0025,BTG-0025,"Check claim of Stadt Köln – Bußgeldstelle (EUR 3,768.27)",Debts,2026-12-15,medium,open,automatic
+AUF-0093,STF-003,BTR-0025,BTG-0025,"Check claim of Stadtwerke Köln (EUR 3,221.14)",Debts,2026-12-28,medium,open,automatic
+AUF-0094,STF-003,BTR-0025,BTG-0025,Organise transport for specialist appointment,Other,2026-11-29,low,open,manual
+AUF-0095,STF-003,BTR-0025,BTG-0025,Plan home visit,Other,2027-01-04,low,open,manual
+AUF-0096,STF-003,BTR-0026,BTG-0026,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0097,STF-003,BTR-0026,BTG-0026,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0098,STF-003,BTR-0026,BTG-0026,"Check claim of Stadt Köln – Bußgeldstelle (EUR 3,056.00)",Debts,2026-12-24,medium,open,automatic
+AUF-0099,STF-003,BTR-0026,BTG-0026,Birthday card,Other,2026-12-10,low,open,manual
+AUF-0100,STF-003,BTR-0027,BTG-0027,Prepare initial report for 2026,Court,2027-01-04,medium,open,automatic
+AUF-0101,STF-003,BTR-0027,BTG-0027,Prepare asset inventory for 2026,Court,2027-01-04,medium,open,automatic
+AUF-0102,STF-003,BTR-0027,BTG-0027,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0103,STF-003,BTR-0027,BTG-0027,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0104,STF-003,BTR-0027,BTG-0027,Apply for renewal: Basic income support for reduced earning capacity,Benefits,2026-12-01,high,open,automatic
+AUF-0105,STF-003,BTR-0027,BTG-0027,Organise transport for specialist appointment,Other,2027-01-16,low,done,manual
+AUF-0106,STF-003,BTR-0028,BTG-0028,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0107,STF-003,BTR-0028,BTG-0028,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0108,STF-003,BTR-0028,BTG-0028,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0109,STF-003,BTR-0028,BTG-0028,Talk to GP about medication,Other,2027-01-04,low,open,manual
+AUF-0110,STF-003,BTR-0029,BTG-0029,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0111,STF-003,BTR-0029,BTG-0029,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0112,STF-003,BTR-0029,BTG-0029,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0113,STF-003,BTR-0029,BTG-0029,Plan home visit,Other,2027-01-05,low,open,manual
+AUF-0114,STF-003,BTR-0030,BTG-0030,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0115,STF-003,BTR-0030,BTG-0030,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0116,STF-003,BTR-0030,BTG-0030,Birthday card,Other,2026-12-31,low,done,manual
+AUF-0117,STF-003,BTR-0031,BTG-0031,Answer court query on asset inventory 2025,Court,2026-12-16,high,open,automatic
+AUF-0118,STF-003,BTR-0031,BTG-0031,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0119,STF-003,BTR-0031,BTG-0031,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0120,STF-003,BTR-0031,BTG-0031,Birthday card,Other,2027-01-14,low,done,manual
+AUF-0121,STF-003,BTR-0032,BTG-0032,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0122,STF-003,BTR-0032,BTG-0032,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0123,STF-003,BTR-0032,BTG-0032,Talk to GP about medication,Other,2026-11-28,low,open,manual
+AUF-0124,STF-003,BTR-0033,BTG-0033,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0125,STF-003,BTR-0033,BTG-0033,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0126,STF-003,BTR-0033,BTG-0033,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0127,STF-003,BTR-0033,BTG-0033,Apply for renewal: Long-term care assistance,Benefits,2026-12-01,high,open,automatic
+AUF-0128,STF-003,BTR-0033,BTG-0033,Talk to GP about medication,Other,2026-12-13,low,open,manual
+AUF-0129,STF-003,BTR-0034,BTG-0034,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0130,STF-003,BTR-0034,BTG-0034,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0131,STF-003,BTR-0034,BTG-0034,Prepare statement on extension of the guardianship,Court,2027-02-17,medium,open,automatic
+AUF-0132,STF-003,BTR-0035,BTG-0035,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0133,STF-003,BTR-0035,BTG-0035,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0134,STF-003,BTR-0035,BTG-0035,Prepare statement on extension of the guardianship,Court,2027-01-05,medium,open,automatic
+AUF-0135,STF-003,BTR-0035,BTG-0035,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0136,STF-003,BTR-0036,BTG-0036,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0137,STF-003,BTR-0036,BTG-0036,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0138,STF-003,BTR-0036,BTG-0036,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0139,STF-003,BTR-0036,BTG-0036,"Check claim of Sofortkredit Bank AG (EUR 8,061.57)",Debts,2026-12-25,medium,open,automatic
+AUF-0140,STF-003,BTR-0037,BTG-0037,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0141,STF-003,BTR-0037,BTG-0037,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0142,STF-003,BTR-0038,BTG-0038,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0143,STF-003,BTR-0038,BTG-0038,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0144,STF-003,BTR-0038,BTG-0038,"Check claim of Evi Kraushaar (private landlord) (EUR 5,462.70)",Debts,2026-12-28,medium,open,automatic
+AUF-0145,STF-003,BTR-0039,BTG-0039,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0146,STF-003,BTR-0039,BTG-0039,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0147,STF-003,BTR-0039,BTG-0039,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0148,STF-003,BTR-0040,BTG-0040,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0149,STF-003,BTR-0040,BTG-0040,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0150,STF-003,BTR-0040,BTG-0040,Plan home visit,Other,2026-12-07,low,done,manual
+AUF-0151,STF-003,BTR-0041,BTG-0041,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0152,STF-003,BTR-0041,BTG-0041,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0153,STF-003,BTR-0041,BTG-0041,Cancel mobile phone contract,Other,2026-11-07,low,open,manual
+AUF-0154,STF-003,BTR-0042,BTG-0042,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0155,STF-003,BTR-0042,BTG-0042,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0156,STF-003,BTR-0042,BTG-0042,Buy winter clothes (release budget),Other,2026-11-20,low,done,manual
+AUF-0157,STF-003,BTR-0042,BTG-0042,Birthday card,Other,2026-11-21,low,done,manual
+AUF-0158,STF-003,BTR-0043,BTG-0043,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0159,STF-003,BTR-0043,BTG-0043,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0160,STF-003,BTR-0043,BTG-0043,Organise transport for specialist appointment,Other,2026-12-15,low,done,manual
+AUF-0161,STF-003,BTR-0043,BTG-0043,Buy winter clothes (release budget),Other,2026-12-07,low,done,manual
+AUF-0162,STF-003,BTR-0044,BTG-0044,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0163,STF-003,BTR-0044,BTG-0044,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0164,STF-003,BTR-0044,BTG-0044,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0165,STF-003,BTR-0045,BTG-0045,OVERDUE: Annual accounts for 2025,Court,2026-03-31,high,open,automatic
+AUF-0166,STF-003,BTR-0045,BTG-0045,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0167,STF-003,BTR-0045,BTG-0045,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0168,STF-003,BTR-0045,BTG-0045,Talk to GP about medication,Other,2027-01-06,low,open,manual
+AUF-0169,STF-003,BTR-0046,BTG-0046,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0170,STF-003,BTR-0046,BTG-0046,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0171,STF-003,BTR-0046,BTG-0046,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0172,STF-003,BTR-0047,BTG-0047,Prepare initial report for 2026,Court,2027-02-10,medium,open,automatic
+AUF-0173,STF-003,BTR-0047,BTG-0047,Prepare asset inventory for 2026,Court,2027-02-10,medium,open,automatic
+AUF-0174,STF-003,BTR-0047,BTG-0047,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0175,STF-003,BTR-0047,BTG-0047,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0176,STF-003,BTR-0047,BTG-0047,"Check claim of ARD ZDF Deutschlandradio Beitragsservice (EUR 3,512.75)",Debts,2026-12-28,medium,open,automatic
+AUF-0177,STF-003,BTR-0047,BTG-0047,Buy winter clothes (release budget),Other,2026-11-09,low,open,manual
+AUF-0178,STF-003,BTR-0047,BTG-0047,Plan home visit,Other,2026-11-18,low,open,manual
+AUF-0179,STF-003,BTR-0048,BTG-0048,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0180,STF-003,BTR-0048,BTG-0048,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0181,STF-003,BTR-0048,BTG-0048,Birthday card,Other,2026-12-06,low,done,manual
+AUF-0182,STF-003,BTR-0049,BTG-0049,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0183,STF-003,BTR-0049,BTG-0049,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0184,STF-003,BTR-0049,BTG-0049,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0185,STF-003,BTR-0049,BTG-0049,Buy winter clothes (release budget),Other,2026-11-04,low,open,manual
+AUF-0186,STF-003,BTR-0050,BTG-0050,OVERDUE: Annual accounts for 2025,Court,2026-03-31,high,open,automatic
+AUF-0187,STF-003,BTR-0050,BTG-0050,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0188,STF-003,BTR-0050,BTG-0050,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0189,STF-003,BTR-0050,BTG-0050,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0190,STF-003,BTR-0050,BTG-0050,Plan home visit,Other,2026-12-01,low,open,manual
+AUF-0191,STF-003,BTR-0051,BTG-0051,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0192,STF-003,BTR-0051,BTG-0051,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0193,STF-003,BTR-0051,BTG-0051,Organise transport for specialist appointment,Other,2027-01-05,low,open,manual
+AUF-0194,STF-003,BTR-0052,BTG-0052,OVERDUE: Asset inventory for 2025,Court,2025-12-12,high,open,automatic
+AUF-0195,STF-003,BTR-0052,BTG-0052,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0196,STF-003,BTR-0052,BTG-0052,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0197,STF-003,BTR-0052,BTG-0052,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0198,STF-003,BTR-0052,BTG-0052,Renew identity card (book appointment at Bürgeramt),Authorities,2026-10-17,medium,open,automatic
+AUF-0199,STF-003,BTR-0053,BTG-0053,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0200,STF-003,BTR-0053,BTG-0053,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0201,STF-003,BTR-0053,BTG-0053,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0202,STF-003,BTR-0053,BTG-0053,Cancel mobile phone contract,Other,2026-12-01,low,open,manual
+AUF-0203,STF-003,BTR-0054,BTG-0054,OVERDUE: Asset inventory for 2025,Court,2025-12-29,high,open,automatic
+AUF-0204,STF-003,BTR-0054,BTG-0054,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0205,STF-003,BTR-0054,BTG-0054,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0206,STF-003,BTR-0055,BTG-0055,OVERDUE: Annual report for 2025,Court,2026-03-31,high,open,automatic
+AUF-0207,STF-003,BTR-0055,BTG-0055,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0208,STF-003,BTR-0055,BTG-0055,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0209,STF-003,BTR-0055,BTG-0055,Renew identity card (book appointment at Bürgeramt),Authorities,2026-12-29,medium,open,automatic
+AUF-0210,STF-003,BTR-0055,BTG-0055,Birthday card,Other,2026-11-02,low,open,manual
+AUF-0211,STF-003,BTR-0055,BTG-0055,Organise transport for specialist appointment,Other,2026-12-20,low,done,manual
+AUF-0212,STF-003,BTR-0056,BTG-0056,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0213,STF-003,BTR-0056,BTG-0056,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0214,STF-003,BTR-0056,BTG-0056,Renew identity card (book appointment at Bürgeramt),Authorities,2027-02-28,medium,open,automatic
+AUF-0215,STF-003,BTR-0056,BTG-0056,Buy winter clothes (release budget),Other,2026-11-25,low,done,manual
+AUF-0216,STF-003,BTR-0056,BTG-0056,Talk to GP about medication,Other,2026-11-16,low,done,manual
+AUF-0217,STF-003,BTR-0057,BTG-0057,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0218,STF-003,BTR-0057,BTG-0057,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0219,STF-003,BTR-0057,BTG-0057,Organise transport for specialist appointment,Other,2026-12-30,low,done,manual
+AUF-0220,STF-003,BTR-0058,BTG-0058,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0221,STF-003,BTR-0058,BTG-0058,Birthday card,Other,2026-11-13,low,open,manual
+AUF-0222,STF-003,BTR-0059,BTG-0059,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0223,STF-003,BTR-0059,BTG-0059,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0224,STF-003,BTR-0059,BTG-0059,Birthday card,Other,2027-01-01,low,done,manual
+AUF-0225,STF-003,BTR-0060,BTG-0060,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0226,STF-003,BTR-0060,BTG-0060,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0227,STF-003,BTR-0060,BTG-0060,Apply for renewal: Long-term care assistance,Benefits,2026-12-01,high,open,automatic
+AUF-0228,STF-003,BTR-0060,BTG-0060,Plan home visit,Other,2027-01-11,low,done,manual
+AUF-0229,STF-004,BTR-0064,BTG-0064,Answer court query on initial report 2026,Court,2026-12-16,high,open,automatic
+AUF-0230,STF-004,BTR-0064,BTG-0064,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0231,STF-004,BTR-0064,BTG-0064,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0232,STF-004,BTR-0064,BTG-0064,Talk to GP about medication,Other,2026-12-23,low,open,manual
+AUF-0233,STF-004,BTR-0065,BTG-0065,OVERDUE: Annual report for 2025,Court,2026-03-31,high,open,automatic
+AUF-0234,STF-004,BTR-0065,BTG-0065,OVERDUE: Annual accounts for 2025,Court,2026-03-31,high,open,automatic
+AUF-0235,STF-004,BTR-0065,BTG-0065,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0236,STF-004,BTR-0065,BTG-0065,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0237,STF-004,BTR-0065,BTG-0065,"Check claim of Credita Forderungsmanagement GmbH (EUR 3,975.13)",Debts,2026-12-06,medium,open,automatic
+AUF-0238,STF-004,BTR-0065,BTG-0065,"Check claim of FitPoint Studios GmbH (EUR 5,033.62)",Debts,2026-12-27,medium,open,automatic
+AUF-0239,STF-004,BTR-0065,BTG-0065,Organise transport for specialist appointment,Other,2026-11-16,low,open,manual
+AUF-0240,STF-004,BTR-0065,BTG-0065,Buy winter clothes (release budget),Other,2026-11-05,low,done,manual
+AUF-0241,STF-004,BTR-0066,BTG-0066,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0242,STF-004,BTR-0066,BTG-0066,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0243,STF-004,BTR-0066,BTG-0066,"Check claim of FitPoint Studios GmbH (EUR 3,866.36)",Debts,2026-12-13,medium,open,automatic
+AUF-0244,STF-004,BTR-0066,BTG-0066,"Check claim of FitPoint Studios GmbH (EUR 5,426.45)",Debts,2026-12-31,medium,open,automatic
+AUF-0245,STF-004,BTR-0067,BTG-0067,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0246,STF-004,BTR-0067,BTG-0067,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0247,STF-004,BTR-0067,BTG-0067,Cancel mobile phone contract,Other,2026-11-07,low,open,manual
+AUF-0248,STF-004,BTR-0068,BTG-0068,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0249,STF-004,BTR-0068,BTG-0068,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0250,STF-004,BTR-0068,BTG-0068,Organise transport for specialist appointment,Other,2026-11-12,low,open,manual
+AUF-0251,STF-004,BTR-0068,BTG-0068,Cancel mobile phone contract,Other,2027-01-05,low,open,manual
+AUF-0252,STF-004,BTR-0069,BTG-0069,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0253,STF-004,BTR-0069,BTG-0069,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0254,STF-004,BTR-0069,BTG-0069,Cancel mobile phone contract,Other,2026-12-31,low,open,manual
+AUF-0255,STF-004,BTR-0069,BTG-0069,Birthday card,Other,2026-11-29,low,done,manual
+AUF-0256,STF-004,BTR-0070,BTG-0070,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0257,STF-004,BTR-0070,BTG-0070,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0258,STF-004,BTR-0070,BTG-0070,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0259,STF-004,BTR-0070,BTG-0070,Apply for renewal: Long-term care assistance,Benefits,2026-12-01,high,open,automatic
+AUF-0260,STF-004,BTR-0070,BTG-0070,"Apply for renewal: Severe disability pass, degree of disability 50",Benefits,2026-10-05,high,open,automatic
+AUF-0261,STF-004,BTR-0070,BTG-0070,"Check claim of Credita Forderungsmanagement GmbH (EUR 1,230.53)",Debts,2026-12-31,medium,open,automatic
+AUF-0262,STF-004,BTR-0070,BTG-0070,Low balance – check expenses and standing orders,Finance,2026-12-04,high,open,automatic
+AUF-0263,STF-004,BTR-0070,BTG-0070,Buy winter clothes (release budget),Other,2026-11-08,low,open,manual
+AUF-0264,STF-004,BTR-0070,BTG-0070,Plan home visit,Other,2026-12-17,low,open,manual
+AUF-0265,STF-004,BTR-0071,BTG-0071,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0266,STF-004,BTR-0071,BTG-0071,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0267,STF-004,BTR-0071,BTG-0071,"Check claim of Stadt Köln – Bußgeldstelle (EUR 3,840.74)",Debts,2026-12-26,medium,open,automatic
+AUF-0268,STF-004,BTR-0072,BTG-0072,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0269,STF-004,BTR-0072,BTG-0072,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0270,STF-004,BTR-0072,BTG-0072,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0271,STF-004,BTR-0073,BTG-0073,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0272,STF-004,BTR-0073,BTG-0073,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0273,STF-004,BTR-0073,BTG-0073,Talk to GP about medication,Other,2026-12-13,low,done,manual
+AUF-0274,STF-004,BTR-0074,BTG-0074,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0275,STF-004,BTR-0074,BTG-0074,OVERDUE: Annual accounts for 2025,Court,2026-04-30,high,open,automatic
+AUF-0276,STF-004,BTR-0074,BTG-0074,Renew identity card (book appointment at Bürgeramt),Authorities,2026-11-22,medium,open,automatic
+AUF-0277,STF-004,BTR-0074,BTG-0074,Talk to GP about medication,Other,2026-11-27,low,open,manual
+AUF-0278,STF-004,BTR-0074,BTG-0074,Birthday card,Other,2026-12-24,low,open,manual
+AUF-0279,STF-004,BTR-0075,BTG-0075,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0280,STF-004,BTR-0075,BTG-0075,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0281,STF-004,BTR-0075,BTG-0075,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0282,STF-004,BTR-0076,BTG-0076,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0283,STF-004,BTR-0076,BTG-0076,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0284,STF-004,BTR-0076,BTG-0076,Plan home visit,Other,2026-11-20,low,open,manual
+AUF-0285,STF-004,BTR-0076,BTG-0076,Buy winter clothes (release budget),Other,2026-12-10,low,open,manual
+AUF-0286,STF-004,BTR-0077,BTG-0077,OVERDUE: Annual accounts for 2025,Court,2026-03-31,high,open,automatic
+AUF-0287,STF-004,BTR-0077,BTG-0077,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0288,STF-004,BTR-0077,BTG-0077,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0289,STF-004,BTR-0077,BTG-0077,"Check claim of Sofortkredit Bank AG (EUR 14,252.62)",Debts,2026-12-19,medium,open,automatic
+AUF-0290,STF-004,BTR-0077,BTG-0077,"Check claim of Rhein-Ruhr Inkasso GmbH (EUR 3,346.64)",Debts,2026-12-24,medium,open,automatic
+AUF-0291,STF-004,BTR-0077,BTG-0077,Cancel mobile phone contract,Other,2026-12-17,low,open,manual
+AUF-0292,STF-004,BTR-0078,BTG-0078,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0293,STF-004,BTR-0078,BTG-0078,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0294,STF-004,BTR-0078,BTG-0078,Plan home visit,Other,2026-12-23,low,done,manual
+AUF-0295,STF-004,BTR-0078,BTG-0078,Birthday card,Other,2026-11-03,low,open,manual
+AUF-0296,STF-004,BTR-0079,BTG-0079,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0297,STF-004,BTR-0079,BTG-0079,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0298,STF-004,BTR-0080,BTG-0080,OVERDUE: Annual accounts for 2025,Court,2026-03-31,high,open,automatic
+AUF-0299,STF-004,BTR-0080,BTG-0080,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0300,STF-004,BTR-0080,BTG-0080,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0301,STF-004,BTR-0080,BTG-0080,Organise transport for specialist appointment,Other,2027-01-03,low,done,manual
+AUF-0302,STF-004,BTR-0081,BTG-0081,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0303,STF-004,BTR-0081,BTG-0081,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0304,STF-004,BTR-0081,BTG-0081,"Check claim of Rhein-Ruhr Inkasso GmbH (EUR 1,356.91)",Debts,2026-12-15,medium,open,automatic
+AUF-0305,STF-004,BTR-0082,BTG-0082,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0306,STF-004,BTR-0082,BTG-0082,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0307,STF-004,BTR-0082,BTG-0082,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0308,STF-004,BTR-0082,BTG-0082,Cancel mobile phone contract,Other,2026-12-14,low,open,manual
+AUF-0309,STF-004,BTR-0083,BTG-0083,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0310,STF-004,BTR-0083,BTG-0083,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0311,STF-004,BTR-0083,BTG-0083,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0312,STF-004,BTR-0083,BTG-0083,Cancel mobile phone contract,Other,2027-01-14,low,open,manual
+AUF-0313,STF-004,BTR-0083,BTG-0083,Organise transport for specialist appointment,Other,2026-11-04,low,open,manual
+AUF-0314,STF-004,BTR-0084,BTG-0084,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0315,STF-004,BTR-0084,BTG-0084,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0316,STF-004,BTR-0084,BTG-0084,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0317,STF-004,BTR-0084,BTG-0084,"Check claim of Sofortkredit Bank AG (EUR 10,355.26)",Debts,2026-12-28,medium,open,automatic
+AUF-0318,STF-004,BTR-0085,BTG-0085,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0319,STF-004,BTR-0085,BTG-0085,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0320,STF-004,BTR-0085,BTG-0085,Renew identity card (book appointment at Bürgeramt),Authorities,2026-11-28,medium,open,automatic
+AUF-0321,STF-004,BTR-0085,BTG-0085,Cancel mobile phone contract,Other,2026-11-21,low,done,manual
+AUF-0322,STF-004,BTR-0085,BTG-0085,Organise transport for specialist appointment,Other,2026-12-20,low,open,manual
+AUF-0323,STF-004,BTR-0086,BTG-0086,Cancel mobile phone contract,Other,2026-12-01,low,done,manual
+AUF-0324,STF-004,BTR-0087,BTG-0087,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0325,STF-004,BTR-0087,BTG-0087,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0326,STF-004,BTR-0088,BTG-0088,OVERDUE: Asset inventory for 2026,Court,2026-06-28,high,open,automatic
+AUF-0327,STF-004,BTR-0088,BTG-0088,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0328,STF-004,BTR-0088,BTG-0088,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0329,STF-004,BTR-0088,BTG-0088,"Check claim of Credita Forderungsmanagement GmbH (EUR 1,367.60)",Debts,2026-12-24,medium,open,automatic
+AUF-0330,STF-004,BTR-0088,BTG-0088,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0331,STF-004,BTR-0089,BTG-0089,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0332,STF-004,BTR-0089,BTG-0089,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0333,STF-004,BTR-0089,BTG-0089,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0334,STF-004,BTR-0089,BTG-0089,Cancel mobile phone contract,Other,2026-12-29,low,open,manual
+AUF-0335,STF-004,BTR-0090,BTG-0090,OVERDUE: Annual accounts for 2025,Court,2026-03-31,high,open,automatic
+AUF-0336,STF-004,BTR-0090,BTG-0090,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0337,STF-004,BTR-0090,BTG-0090,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0338,STF-004,BTR-0090,BTG-0090,"Check claim of FunkNetz Mobil GmbH (EUR 2,933.80)",Debts,2026-12-30,medium,open,automatic
+AUF-0339,STF-004,BTR-0090,BTG-0090,Buy winter clothes (release budget),Other,2026-12-16,low,done,manual
+AUF-0340,STF-004,BTR-0091,BTG-0091,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0341,STF-004,BTR-0091,BTG-0091,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0342,STF-004,BTR-0091,BTG-0091,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0343,STF-004,BTR-0091,BTG-0091,Prepare statement on extension of the guardianship,Court,2026-12-11,high,open,automatic
+AUF-0344,STF-004,BTR-0092,BTG-0092,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0345,STF-004,BTR-0092,BTG-0092,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0346,STF-004,BTR-0092,BTG-0092,Birthday card,Other,2026-12-08,low,open,manual
+AUF-0347,STF-004,BTR-0092,BTG-0092,Plan home visit,Other,2026-11-09,low,open,manual
+AUF-0348,STF-004,BTR-0093,BTG-0093,Prepare initial report for 2026,Court,2027-01-12,medium,open,automatic
+AUF-0349,STF-004,BTR-0093,BTG-0093,Prepare asset inventory for 2026,Court,2027-01-12,medium,open,automatic
+AUF-0350,STF-004,BTR-0093,BTG-0093,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0351,STF-004,BTR-0093,BTG-0093,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0352,STF-004,BTR-0093,BTG-0093,Talk to GP about medication,Other,2026-12-23,low,open,manual
+AUF-0353,STF-004,BTR-0093,BTG-0093,Birthday card,Other,2026-11-19,low,open,manual
+AUF-0354,STF-004,BTR-0094,BTG-0094,OVERDUE: Annual accounts for 2025,Court,2026-03-31,high,open,automatic
+AUF-0355,STF-004,BTR-0094,BTG-0094,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0356,STF-004,BTR-0094,BTG-0094,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0357,STF-004,BTR-0095,BTG-0095,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0358,STF-004,BTR-0095,BTG-0095,Plan home visit,Other,2026-12-12,low,open,manual
+AUF-0359,STF-004,BTR-0096,BTG-0096,Prepare initial report for 2026,Court,2027-01-25,medium,open,automatic
+AUF-0360,STF-004,BTR-0096,BTG-0096,Prepare asset inventory for 2026,Court,2027-01-25,medium,open,automatic
+AUF-0361,STF-004,BTR-0096,BTG-0096,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0362,STF-004,BTR-0096,BTG-0096,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0363,STF-004,BTR-0096,BTG-0096,Renew identity card (book appointment at Bürgeramt),Authorities,2026-12-31,medium,open,automatic
+AUF-0364,STF-004,BTR-0096,BTG-0096,Plan home visit,Other,2026-11-05,low,done,manual
+AUF-0365,STF-004,BTR-0097,BTG-0097,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0366,STF-004,BTR-0097,BTG-0097,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0367,STF-004,BTR-0097,BTG-0097,Organise transport for specialist appointment,Other,2026-12-09,low,open,manual
+AUF-0368,STF-004,BTR-0097,BTG-0097,Talk to GP about medication,Other,2027-01-06,low,done,manual
+AUF-0369,STF-004,BTR-0098,BTG-0098,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0370,STF-004,BTR-0098,BTG-0098,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0371,STF-004,BTR-0098,BTG-0098,Buy winter clothes (release budget),Other,2027-01-12,low,done,manual
+AUF-0372,STF-004,BTR-0098,BTG-0098,Plan home visit,Other,2027-01-08,low,done,manual
+AUF-0373,STF-004,BTR-0099,BTG-0099,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0374,STF-004,BTR-0099,BTG-0099,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0375,STF-004,BTR-0099,BTG-0099,"Check claim of Rheinblick Immobilien GmbH (EUR 2,021.09)",Debts,2026-12-16,medium,open,automatic
+AUF-0376,STF-004,BTR-0099,BTG-0099,Cancel mobile phone contract,Other,2027-01-05,low,done,manual
+AUF-0377,STF-004,BTR-0100,BTG-0100,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0378,STF-004,BTR-0100,BTG-0100,Organise transport for specialist appointment,Other,2026-11-30,low,done,manual
+AUF-0379,STF-004,BTR-0100,BTG-0100,Plan home visit,Other,2026-11-20,low,open,manual
+AUF-0380,STF-004,BTR-0101,BTG-0101,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0381,STF-004,BTR-0101,BTG-0101,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0382,STF-004,BTR-0101,BTG-0101,Talk to GP about medication,Other,2026-11-06,low,done,manual
+AUF-0383,STF-004,BTR-0101,BTG-0101,Plan home visit,Other,2027-01-07,low,open,manual
+AUF-0384,STF-004,BTR-0102,BTG-0102,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0385,STF-004,BTR-0102,BTG-0102,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0386,STF-004,BTR-0102,BTG-0102,Prepare statement on extension of the guardianship,Court,2026-11-04,high,open,automatic
+AUF-0387,STF-004,BTR-0102,BTG-0102,"Check claim of ARD ZDF Deutschlandradio Beitragsservice (EUR 2,596.41)",Debts,2026-12-12,medium,open,automatic
+AUF-0388,STF-004,BTR-0102,BTG-0102,Check claim of FunkNetz Mobil GmbH (EUR 943.29),Debts,2026-12-19,medium,open,automatic
+AUF-0389,STF-004,BTR-0102,BTG-0102,Cancel mobile phone contract,Other,2026-12-16,low,done,manual
+AUF-0390,STF-004,BTR-0103,BTG-0103,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0391,STF-004,BTR-0103,BTG-0103,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0392,STF-004,BTR-0103,BTG-0103,"Apply for renewal: Severe disability pass, degree of disability 60, marks G",Benefits,2026-11-22,high,open,automatic
+AUF-0393,STF-004,BTR-0103,BTG-0103,Buy winter clothes (release budget),Other,2026-12-08,low,open,manual
+AUF-0394,STF-004,BTR-0104,BTG-0104,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0395,STF-004,BTR-0104,BTG-0104,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0396,STF-004,BTR-0104,BTG-0104,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0397,STF-004,BTR-0104,BTG-0104,Renew identity card (book appointment at Bürgeramt),Authorities,2027-01-19,medium,open,automatic
+AUF-0398,STF-004,BTR-0104,BTG-0104,Organise transport for specialist appointment,Other,2026-11-04,low,open,manual
+AUF-0399,STF-004,BTR-0105,BTG-0105,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0400,STF-004,BTR-0105,BTG-0105,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0401,STF-004,BTR-0105,BTG-0105,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0402,STF-004,BTR-0105,BTG-0105,Cancel mobile phone contract,Other,2026-11-23,low,open,manual
+AUF-0403,STF-004,BTR-0105,BTG-0105,Buy winter clothes (release budget),Other,2026-12-13,low,done,manual
+AUF-0404,STF-004,BTR-0106,BTG-0106,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0405,STF-004,BTR-0106,BTG-0106,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0406,STF-004,BTR-0106,BTG-0106,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0407,STF-004,BTR-0106,BTG-0106,Cancel mobile phone contract,Other,2026-12-15,low,open,manual
+AUF-0408,STF-004,BTR-0106,BTG-0106,Talk to GP about medication,Other,2026-11-26,low,done,manual
+AUF-0409,STF-005,BTR-0109,BTG-0109,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0410,STF-005,BTR-0109,BTG-0109,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0411,STF-005,BTR-0109,BTG-0109,Talk to GP about medication,Other,2026-12-24,low,open,manual
+AUF-0412,STF-005,BTR-0109,BTG-0109,Talk to GP about medication,Other,2026-12-04,low,done,manual
+AUF-0413,STF-005,BTR-0110,BTG-0110,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0414,STF-005,BTR-0110,BTG-0110,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0415,STF-005,BTR-0111,BTG-0111,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0416,STF-005,BTR-0111,BTG-0111,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0417,STF-005,BTR-0112,BTG-0112,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0418,STF-005,BTR-0112,BTG-0112,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0419,STF-005,BTR-0112,BTG-0112,Talk to GP about medication,Other,2026-11-26,low,open,manual
+AUF-0420,STF-005,BTR-0113,BTG-0113,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0421,STF-005,BTR-0113,BTG-0113,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0422,STF-005,BTR-0113,BTG-0113,Birthday card,Other,2026-11-26,low,done,manual
+AUF-0423,STF-005,BTR-0113,BTG-0113,Buy winter clothes (release budget),Other,2027-01-04,low,open,manual
+AUF-0424,STF-005,BTR-0114,BTG-0114,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0425,STF-005,BTR-0114,BTG-0114,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0426,STF-005,BTR-0114,BTG-0114,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0427,STF-005,BTR-0115,BTG-0115,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0428,STF-005,BTR-0115,BTG-0115,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0429,STF-005,BTR-0115,BTG-0115,Buy winter clothes (release budget),Other,2026-11-09,low,done,manual
+AUF-0430,STF-005,BTR-0116,BTG-0116,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0431,STF-005,BTR-0116,BTG-0116,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0432,STF-005,BTR-0116,BTG-0116,Cancel mobile phone contract,Other,2026-11-26,low,open,manual
+AUF-0433,STF-005,BTR-0116,BTG-0116,Plan home visit,Other,2026-12-29,low,done,manual
+AUF-0434,STF-005,BTR-0117,BTG-0117,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0435,STF-005,BTR-0117,BTG-0117,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0436,STF-005,BTR-0117,BTG-0117,"Check claim of KKH Kaufmännische Krankenkasse (EUR 5,012.55)",Debts,2027-01-01,medium,open,automatic
+AUF-0437,STF-005,BTR-0117,BTG-0117,Plan home visit,Other,2026-11-29,low,open,manual
+AUF-0438,STF-005,BTR-0118,BTG-0118,OVERDUE: Annual accounts for 2025,Court,2026-03-31,high,open,automatic
+AUF-0439,STF-005,BTR-0118,BTG-0118,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0440,STF-005,BTR-0118,BTG-0118,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0441,STF-005,BTR-0118,BTG-0118,Birthday card,Other,2027-01-07,low,open,manual
+AUF-0442,STF-005,BTR-0118,BTG-0118,Buy winter clothes (release budget),Other,2026-12-10,low,done,manual
+AUF-0443,STF-005,BTR-0119,BTG-0119,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0444,STF-005,BTR-0119,BTG-0119,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0445,STF-005,BTR-0119,BTG-0119,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0446,STF-005,BTR-0119,BTG-0119,"Check claim of ARD ZDF Deutschlandradio Beitragsservice (EUR 4,682.14)",Debts,2026-12-11,medium,open,automatic
+AUF-0447,STF-005,BTR-0119,BTG-0119,"Check claim of Sofortkredit Bank AG (EUR 11,361.95)",Debts,2026-12-22,medium,open,automatic
+AUF-0448,STF-005,BTR-0119,BTG-0119,Buy winter clothes (release budget),Other,2026-12-14,low,open,manual
+AUF-0449,STF-005,BTR-0119,BTG-0119,Talk to GP about medication,Other,2026-12-04,low,open,manual
+AUF-0450,STF-005,BTR-0120,BTG-0120,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0451,STF-005,BTR-0120,BTG-0120,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0452,STF-005,BTR-0120,BTG-0120,Buy winter clothes (release budget),Other,2027-01-09,low,open,manual
+AUF-0453,STF-005,BTR-0120,BTG-0120,Plan home visit,Other,2026-11-23,low,open,manual
+AUF-0454,STF-005,BTR-0121,BTG-0121,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0455,STF-005,BTR-0121,BTG-0121,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0456,STF-005,BTR-0121,BTG-0121,Talk to GP about medication,Other,2026-11-28,low,done,manual
+AUF-0457,STF-005,BTR-0121,BTG-0121,Plan home visit,Other,2026-11-13,low,done,manual
+AUF-0458,STF-005,BTR-0122,BTG-0122,OVERDUE: Annual report for 2025,Court,2026-03-31,high,open,automatic
+AUF-0459,STF-005,BTR-0122,BTG-0122,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0460,STF-005,BTR-0122,BTG-0122,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0461,STF-005,BTR-0122,BTG-0122,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0462,STF-005,BTR-0123,BTG-0123,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0463,STF-005,BTR-0123,BTG-0123,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0464,STF-005,BTR-0123,BTG-0123,Plan home visit,Other,2026-11-13,low,done,manual
+AUF-0465,STF-005,BTR-0123,BTG-0123,Birthday card,Other,2026-11-05,low,open,manual
+AUF-0466,STF-005,BTR-0124,BTG-0124,OVERDUE: Annual report for 2025,Court,2026-03-31,high,open,automatic
+AUF-0467,STF-005,BTR-0124,BTG-0124,OVERDUE: Annual accounts for 2025,Court,2026-03-31,high,open,automatic
+AUF-0468,STF-005,BTR-0124,BTG-0124,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0469,STF-005,BTR-0124,BTG-0124,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0470,STF-005,BTR-0124,BTG-0124,Plan home visit,Other,2026-12-23,low,open,manual
+AUF-0471,STF-005,BTR-0125,BTG-0125,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0472,STF-005,BTR-0125,BTG-0125,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0473,STF-005,BTR-0125,BTG-0125,Prepare statement on extension of the guardianship,Court,2026-12-18,high,open,automatic
+AUF-0474,STF-005,BTR-0126,BTG-0126,OVERDUE: Annual report for 2025,Court,2026-03-31,high,open,automatic
+AUF-0475,STF-005,BTR-0126,BTG-0126,OVERDUE: Annual accounts for 2025,Court,2026-03-31,high,open,automatic
+AUF-0476,STF-005,BTR-0126,BTG-0126,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0477,STF-005,BTR-0126,BTG-0126,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0478,STF-005,BTR-0127,BTG-0127,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0479,STF-005,BTR-0127,BTG-0127,OVERDUE: Annual accounts for 2025,Court,2026-03-31,high,open,automatic
+AUF-0480,STF-005,BTR-0127,BTG-0127,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0481,STF-005,BTR-0127,BTG-0127,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0482,STF-005,BTR-0127,BTG-0127,Prepare statement on extension of the guardianship,Court,2027-01-08,medium,open,automatic
+AUF-0483,STF-005,BTR-0128,BTG-0128,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0484,STF-005,BTR-0128,BTG-0128,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0485,STF-005,BTR-0129,BTG-0129,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0486,STF-005,BTR-0129,BTG-0129,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0487,STF-005,BTR-0130,BTG-0130,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0488,STF-005,BTR-0130,BTG-0130,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0489,STF-005,BTR-0130,BTG-0130,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0490,STF-005,BTR-0130,BTG-0130,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0491,STF-005,BTR-0130,BTG-0130,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0492,STF-005,BTR-0130,BTG-0130,Organise transport for specialist appointment,Other,2026-12-03,low,done,manual
+AUF-0493,STF-005,BTR-0130,BTG-0130,Plan home visit,Other,2026-11-18,low,open,manual
+AUF-0494,STF-005,BTR-0131,BTG-0131,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0495,STF-005,BTR-0131,BTG-0131,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0496,STF-005,BTR-0131,BTG-0131,"Apply for renewal: Severe disability pass, degree of disability 100, marks G B",Benefits,2027-01-25,high,open,automatic
+AUF-0497,STF-005,BTR-0131,BTG-0131,Check claim of Versandhaus Weststern GmbH (EUR 459.46),Debts,2026-12-30,medium,open,automatic
+AUF-0498,STF-005,BTR-0132,BTG-0132,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0499,STF-005,BTR-0132,BTG-0132,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0500,STF-005,BTR-0132,BTG-0132,Buy winter clothes (release budget),Other,2026-11-05,low,open,manual
+AUF-0501,STF-005,BTR-0133,BTG-0133,OVERDUE: Annual accounts for 2025,Court,2026-03-31,high,open,automatic
+AUF-0502,STF-005,BTR-0133,BTG-0133,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0503,STF-005,BTR-0133,BTG-0133,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0504,STF-005,BTR-0133,BTG-0133,Renew identity card (book appointment at Bürgeramt),Authorities,2026-10-18,medium,open,automatic
+AUF-0505,STF-005,BTR-0133,BTG-0133,Organise transport for specialist appointment,Other,2026-11-05,low,open,manual
+AUF-0506,STF-005,BTR-0134,BTG-0134,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0507,STF-005,BTR-0134,BTG-0134,Plan home visit,Other,2026-12-04,low,open,manual
+AUF-0508,STF-005,BTR-0135,BTG-0135,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0509,STF-005,BTR-0135,BTG-0135,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0510,STF-005,BTR-0135,BTG-0135,Buy winter clothes (release budget),Other,2027-01-11,low,done,manual
+AUF-0511,STF-005,BTR-0135,BTG-0135,Talk to GP about medication,Other,2027-01-04,low,open,manual
+AUF-0512,STF-005,BTR-0136,BTG-0136,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0513,STF-005,BTR-0136,BTG-0136,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0514,STF-005,BTR-0136,BTG-0136,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0515,STF-005,BTR-0136,BTG-0136,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0516,STF-005,BTR-0136,BTG-0136,Buy winter clothes (release budget),Other,2026-12-16,low,open,manual
+AUF-0517,STF-005,BTR-0137,BTG-0137,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0518,STF-005,BTR-0137,BTG-0137,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0519,STF-005,BTR-0137,BTG-0137,Plan home visit,Other,2027-01-10,low,done,manual
+AUF-0520,STF-005,BTR-0137,BTG-0137,Cancel mobile phone contract,Other,2027-01-07,low,done,manual
+AUF-0521,STF-005,BTR-0138,BTG-0138,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0522,STF-005,BTR-0138,BTG-0138,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0523,STF-005,BTR-0138,BTG-0138,Organise transport for specialist appointment,Other,2026-12-18,low,done,manual
+AUF-0524,STF-005,BTR-0139,BTG-0139,"Check claim of Versandhaus Weststern GmbH (EUR 1,680.08)",Debts,2026-12-20,medium,open,automatic
+AUF-0525,STF-005,BTR-0140,BTG-0140,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0526,STF-005,BTR-0140,BTG-0140,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0527,STF-005,BTR-0140,BTG-0140,Plan home visit,Other,2026-12-16,low,open,manual
+AUF-0528,STF-007,BTR-0144,BTG-0144,OVERDUE: Annual accounts for 2024,Court,2025-03-31,high,open,automatic
+AUF-0529,STF-007,BTR-0144,BTG-0144,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0530,STF-007,BTR-0144,BTG-0144,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0531,STF-007,BTR-0144,BTG-0144,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0532,STF-007,BTR-0144,BTG-0144,"Check claim of Wohnungsgenossenschaft Am Dom eG (EUR 3,161.36)",Debts,2026-12-17,medium,open,automatic
+AUF-0533,STF-007,BTR-0144,BTG-0144,Plan home visit,Other,2027-01-01,low,open,manual
+AUF-0534,STF-007,BTR-0145,BTG-0145,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0535,STF-007,BTR-0145,BTG-0145,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0536,STF-007,BTR-0145,BTG-0145,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0537,STF-007,BTR-0145,BTG-0145,"Check claim of FunkNetz Mobil GmbH (EUR 4,420.61)",Debts,2026-12-15,medium,open,automatic
+AUF-0538,STF-007,BTR-0145,BTG-0145,Check claim of ARD ZDF Deutschlandradio Beitragsservice (EUR 243.76),Debts,2026-12-05,medium,open,automatic
+AUF-0539,STF-007,BTR-0145,BTG-0145,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0540,STF-007,BTR-0146,BTG-0146,OVERDUE: Annual report for 2024,Court,2025-03-31,high,open,automatic
+AUF-0541,STF-007,BTR-0146,BTG-0146,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0542,STF-007,BTR-0146,BTG-0146,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0543,STF-007,BTR-0147,BTG-0147,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0544,STF-007,BTR-0147,BTG-0147,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0545,STF-007,BTR-0148,BTG-0148,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0546,STF-007,BTR-0148,BTG-0148,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0547,STF-007,BTR-0148,BTG-0148,Organise transport for specialist appointment,Other,2026-12-01,low,done,manual
+AUF-0548,STF-007,BTR-0148,BTG-0148,Plan home visit,Other,2027-01-16,low,open,manual
+AUF-0549,STF-007,BTR-0149,BTG-0149,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0550,STF-007,BTR-0149,BTG-0149,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0551,STF-007,BTR-0150,BTG-0150,OVERDUE: Annual report for 2025,Court,2026-03-31,high,open,automatic
+AUF-0552,STF-007,BTR-0150,BTG-0150,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0553,STF-007,BTR-0150,BTG-0150,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0554,STF-007,BTR-0150,BTG-0150,Check claim of Rhein-Ruhr Inkasso GmbH (EUR 808.91),Debts,2026-12-05,medium,open,automatic
+AUF-0555,STF-007,BTR-0151,BTG-0151,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0556,STF-007,BTR-0151,BTG-0151,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0557,STF-007,BTR-0151,BTG-0151,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0558,STF-007,BTR-0151,BTG-0151,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0559,STF-007,BTR-0151,BTG-0151,Cancel mobile phone contract,Other,2026-11-30,low,done,manual
+AUF-0560,STF-007,BTR-0151,BTG-0151,Organise transport for specialist appointment,Other,2026-11-07,low,open,manual
+AUF-0561,STF-007,BTR-0152,BTG-0152,OVERDUE: Asset inventory for 2025,Court,2025-04-23,high,open,automatic
+AUF-0562,STF-007,BTR-0152,BTG-0152,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0563,STF-007,BTR-0152,BTG-0152,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0564,STF-007,BTR-0152,BTG-0152,Birthday card,Other,2026-12-25,low,open,manual
+AUF-0565,STF-007,BTR-0152,BTG-0152,Talk to GP about medication,Other,2026-11-10,low,done,manual
+AUF-0566,STF-007,BTR-0153,BTG-0153,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0567,STF-007,BTR-0153,BTG-0153,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0568,STF-007,BTR-0153,BTG-0153,"Check claim of Credita Forderungsmanagement GmbH (EUR 4,550.18)",Debts,2026-12-09,medium,open,automatic
+AUF-0569,STF-007,BTR-0154,BTG-0154,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0570,STF-007,BTR-0154,BTG-0154,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0571,STF-007,BTR-0154,BTG-0154,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0572,STF-007,BTR-0154,BTG-0154,Plan home visit,Other,2026-12-23,low,open,manual
+AUF-0573,STF-007,BTR-0154,BTG-0154,Organise transport for specialist appointment,Other,2026-12-22,low,open,manual
+AUF-0574,STF-007,BTR-0155,BTG-0155,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0575,STF-007,BTR-0155,BTG-0155,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0576,STF-007,BTR-0155,BTG-0155,"Check claim of Rhein-Ruhr Inkasso GmbH (EUR 4,523.98)",Debts,2026-12-20,medium,open,automatic
+AUF-0577,STF-007,BTR-0155,BTG-0155,Plan home visit,Other,2026-11-22,low,open,manual
+AUF-0578,STF-007,BTR-0155,BTG-0155,Cancel mobile phone contract,Other,2027-01-12,low,open,manual
+AUF-0579,STF-007,BTR-0156,BTG-0156,OVERDUE: Annual report for 2025,Court,2026-03-31,high,open,automatic
+AUF-0580,STF-007,BTR-0156,BTG-0156,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0581,STF-007,BTR-0156,BTG-0156,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0582,STF-007,BTR-0156,BTG-0156,"Check claim of Stadtwerke Köln (EUR 3,685.80)",Debts,2026-12-06,medium,open,automatic
+AUF-0583,STF-007,BTR-0157,BTG-0157,OVERDUE: Annual report for 2025,Court,2026-03-31,high,open,automatic
+AUF-0584,STF-007,BTR-0157,BTG-0157,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0585,STF-007,BTR-0157,BTG-0157,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0586,STF-007,BTR-0157,BTG-0157,Plan home visit,Other,2026-12-30,low,open,manual
+AUF-0587,STF-007,BTR-0157,BTG-0157,Birthday card,Other,2026-11-21,low,done,manual
+AUF-0588,STF-007,BTR-0158,BTG-0158,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0589,STF-007,BTR-0158,BTG-0158,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0590,STF-007,BTR-0158,BTG-0158,Birthday card,Other,2026-12-11,low,open,manual
+AUF-0591,STF-007,BTR-0158,BTG-0158,Organise transport for specialist appointment,Other,2026-12-20,low,open,manual
+AUF-0592,STF-007,BTR-0159,BTG-0159,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0593,STF-007,BTR-0159,BTG-0159,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0594,STF-007,BTR-0159,BTG-0159,Buy winter clothes (release budget),Other,2026-11-23,low,open,manual
+AUF-0595,STF-007,BTR-0159,BTG-0159,Buy winter clothes (release budget),Other,2026-12-11,low,open,manual
+AUF-0596,STF-007,BTR-0160,BTG-0160,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0597,STF-007,BTR-0160,BTG-0160,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0598,STF-007,BTR-0160,BTG-0160,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0599,STF-007,BTR-0160,BTG-0160,Cancel mobile phone contract,Other,2027-01-05,low,done,manual
+AUF-0600,STF-007,BTR-0160,BTG-0160,Birthday card,Other,2027-01-14,low,open,manual
+AUF-0601,STF-007,BTR-0161,BTG-0161,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0602,STF-007,BTR-0161,BTG-0161,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0603,STF-007,BTR-0161,BTG-0161,"Check claim of Credita Forderungsmanagement GmbH (EUR 1,535.80)",Debts,2026-12-23,medium,open,automatic
+AUF-0604,STF-007,BTR-0161,BTG-0161,"Check claim of Versandhaus Weststern GmbH (EUR 2,981.94)",Debts,2026-12-29,medium,open,automatic
+AUF-0605,STF-007,BTR-0161,BTG-0161,Check claim of Credita Forderungsmanagement GmbH (EUR 565.95),Debts,2026-12-25,medium,open,automatic
+AUF-0606,STF-007,BTR-0161,BTG-0161,Organise transport for specialist appointment,Other,2026-11-23,low,open,manual
+AUF-0607,STF-007,BTR-0162,BTG-0162,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0608,STF-007,BTR-0162,BTG-0162,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0609,STF-007,BTR-0162,BTG-0162,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0610,STF-007,BTR-0162,BTG-0162,Organise transport for specialist appointment,Other,2026-11-05,low,open,manual
+AUF-0611,STF-007,BTR-0163,BTG-0163,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0612,STF-007,BTR-0163,BTG-0163,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0613,STF-007,BTR-0163,BTG-0163,Buy winter clothes (release budget),Other,2026-12-04,low,open,manual
+AUF-0614,STF-007,BTR-0163,BTG-0163,Cancel mobile phone contract,Other,2026-12-08,low,open,manual
+AUF-0615,STF-007,BTR-0164,BTG-0164,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0616,STF-007,BTR-0164,BTG-0164,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0617,STF-007,BTR-0164,BTG-0164,Prepare statement on extension of the guardianship,Court,2027-02-19,medium,open,automatic
+AUF-0618,STF-007,BTR-0164,BTG-0164,Apply for renewal: Citizen's income,Benefits,2026-12-01,high,open,automatic
+AUF-0619,STF-007,BTR-0164,BTG-0164,"Check claim of FitPoint Studios GmbH (EUR 4,275.72)",Debts,2026-12-06,medium,open,automatic
+AUF-0620,STF-007,BTR-0164,BTG-0164,Organise transport for specialist appointment,Other,2026-11-08,low,done,manual
+AUF-0621,STF-007,BTR-0164,BTG-0164,Plan home visit,Other,2026-12-30,low,open,manual
+AUF-0622,STF-007,BTR-0165,BTG-0165,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0623,STF-007,BTR-0165,BTG-0165,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0624,STF-007,BTR-0165,BTG-0165,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0625,STF-007,BTR-0165,BTG-0165,Plan home visit,Other,2026-11-26,low,done,manual
+AUF-0626,STF-007,BTR-0165,BTG-0165,Organise transport for specialist appointment,Other,2026-11-05,low,open,manual
+AUF-0627,STF-007,BTR-0166,BTG-0166,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0628,STF-007,BTR-0166,BTG-0166,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0629,STF-007,BTR-0166,BTG-0166,"Check claim of Rhein-Ruhr Inkasso GmbH (EUR 2,459.45)",Debts,2026-12-21,medium,open,automatic
+AUF-0630,STF-007,BTR-0166,BTG-0166,Talk to GP about medication,Other,2026-12-16,low,open,manual
+AUF-0631,STF-007,BTR-0166,BTG-0166,Organise transport for specialist appointment,Other,2027-01-07,low,open,manual
+AUF-0632,STF-007,BTR-0167,BTG-0167,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0633,STF-007,BTR-0167,BTG-0167,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0634,STF-007,BTR-0167,BTG-0167,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0635,STF-007,BTR-0167,BTG-0167,Talk to GP about medication,Other,2026-11-07,low,open,manual
+AUF-0636,STF-007,BTR-0167,BTG-0167,Buy winter clothes (release budget),Other,2026-11-07,low,open,manual
+AUF-0637,STF-007,BTR-0168,BTG-0168,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0638,STF-007,BTR-0168,BTG-0168,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0639,STF-007,BTR-0168,BTG-0168,Renew identity card (book appointment at Bürgeramt),Authorities,2026-11-30,medium,open,automatic
+AUF-0640,STF-007,BTR-0168,BTG-0168,Cancel mobile phone contract,Other,2026-11-28,low,open,manual
+AUF-0641,STF-007,BTR-0168,BTG-0168,Buy winter clothes (release budget),Other,2026-11-25,low,open,manual
+AUF-0642,STF-007,BTR-0169,BTG-0169,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0643,STF-007,BTR-0169,BTG-0169,OVERDUE: Annual accounts for 2025,Court,2026-03-31,high,open,automatic
+AUF-0644,STF-007,BTR-0169,BTG-0169,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0645,STF-007,BTR-0169,BTG-0169,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0646,STF-007,BTR-0169,BTG-0169,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0647,STF-007,BTR-0169,BTG-0169,Birthday card,Other,2026-11-09,low,open,manual
+AUF-0648,STF-007,BTR-0169,BTG-0169,Plan home visit,Other,2027-01-08,low,open,manual
+AUF-0649,STF-007,BTR-0170,BTG-0170,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0650,STF-007,BTR-0170,BTG-0170,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0651,STF-007,BTR-0171,BTG-0171,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0652,STF-007,BTR-0171,BTG-0171,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0653,STF-007,BTR-0171,BTG-0171,Cancel mobile phone contract,Other,2027-01-08,low,open,manual
+AUF-0654,STF-007,BTR-0171,BTG-0171,Organise transport for specialist appointment,Other,2026-11-07,low,open,manual
+AUF-0655,STF-007,BTR-0172,BTG-0172,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0656,STF-007,BTR-0172,BTG-0172,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0657,STF-007,BTR-0172,BTG-0172,Organise transport for specialist appointment,Other,2027-01-11,low,done,manual
+AUF-0658,STF-007,BTR-0172,BTG-0172,Plan home visit,Other,2027-01-13,low,done,manual
+AUF-0659,STF-007,BTR-0173,BTG-0173,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0660,STF-007,BTR-0173,BTG-0173,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0661,STF-007,BTR-0174,BTG-0174,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0662,STF-007,BTR-0174,BTG-0174,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0663,STF-007,BTR-0174,BTG-0174,Cancel mobile phone contract,Other,2026-11-11,low,done,manual
+AUF-0664,STF-007,BTR-0175,BTG-0175,OVERDUE: Annual accounts for 2025,Court,2026-03-31,high,open,automatic
+AUF-0665,STF-007,BTR-0175,BTG-0175,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0666,STF-007,BTR-0175,BTG-0175,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0667,STF-007,BTR-0175,BTG-0175,Renew identity card (book appointment at Bürgeramt),Authorities,2026-12-01,medium,open,automatic
+AUF-0668,STF-007,BTR-0175,BTG-0175,Birthday card,Other,2026-12-07,low,open,manual
+AUF-0669,STF-007,BTR-0175,BTG-0175,Cancel mobile phone contract,Other,2026-12-09,low,done,manual
+AUF-0670,STF-007,BTR-0176,BTG-0176,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0671,STF-007,BTR-0176,BTG-0176,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0672,STF-007,BTR-0177,BTG-0177,OVERDUE: Asset inventory for 2025,Court,2025-04-14,high,open,automatic
+AUF-0673,STF-007,BTR-0177,BTG-0177,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0674,STF-007,BTR-0177,BTG-0177,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0675,STF-007,BTR-0177,BTG-0177,Prepare statement on extension of the guardianship,Court,2026-11-15,high,open,automatic
+AUF-0676,STF-007,BTR-0177,BTG-0177,Organise transport for specialist appointment,Other,2026-11-17,low,done,manual
+AUF-0677,STF-007,BTR-0177,BTG-0177,Plan home visit,Other,2027-01-11,low,done,manual
+AUF-0678,STF-007,BTR-0178,BTG-0178,OVERDUE: Initial report for 2025,Court,2025-07-14,high,open,automatic
+AUF-0679,STF-007,BTR-0178,BTG-0178,OVERDUE: Annual accounts for 2025,Court,2026-03-31,high,open,automatic
+AUF-0680,STF-007,BTR-0178,BTG-0178,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0681,STF-007,BTR-0178,BTG-0178,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0682,STF-007,BTR-0178,BTG-0178,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0683,STF-007,BTR-0178,BTG-0178,Organise transport for specialist appointment,Other,2027-01-15,low,done,manual
+AUF-0684,STF-007,BTR-0178,BTG-0178,Organise transport for specialist appointment,Other,2026-11-19,low,done,manual
+AUF-0685,STF-007,BTR-0179,BTG-0179,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0686,STF-007,BTR-0179,BTG-0179,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0687,STF-007,BTR-0179,BTG-0179,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0688,STF-007,BTR-0179,BTG-0179,Apply for renewal: Long-term care assistance,Benefits,2026-12-01,high,open,automatic
+AUF-0689,STF-007,BTR-0179,BTG-0179,Plan home visit,Other,2026-11-27,low,done,manual
+AUF-0690,STF-007,BTR-0179,BTG-0179,Cancel mobile phone contract,Other,2026-11-17,low,done,manual
+AUF-0691,STF-007,BTR-0180,BTG-0180,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0692,STF-007,BTR-0180,BTG-0180,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0693,STF-007,BTR-0180,BTG-0180,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0694,STF-007,BTR-0180,BTG-0180,Plan home visit,Other,2026-11-21,low,open,manual
+AUF-0695,STF-007,BTR-0180,BTG-0180,Buy winter clothes (release budget),Other,2026-11-18,low,open,manual
+AUF-0696,STF-007,BTR-0181,BTG-0181,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0697,STF-007,BTR-0181,BTG-0181,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0698,STF-007,BTR-0181,BTG-0181,"Apply for renewal: Severe disability pass, degree of disability 70, marks G",Benefits,2026-10-07,high,open,automatic
+AUF-0699,STF-007,BTR-0181,BTG-0181,Renew identity card (book appointment at Bürgeramt),Authorities,2026-12-08,medium,open,automatic
+AUF-0700,STF-007,BTR-0181,BTG-0181,Talk to GP about medication,Other,2026-11-12,low,done,manual
+AUF-0701,STF-007,BTR-0181,BTG-0181,Cancel mobile phone contract,Other,2026-11-14,low,done,manual
+AUF-0702,STF-007,BTR-0182,BTG-0182,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0703,STF-007,BTR-0182,BTG-0182,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0704,STF-007,BTR-0182,BTG-0182,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0705,STF-007,BTR-0182,BTG-0182,Organise transport for specialist appointment,Other,2027-01-10,low,open,manual
+AUF-0706,STF-007,BTR-0183,BTG-0183,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0707,STF-007,BTR-0183,BTG-0183,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0708,STF-007,BTR-0183,BTG-0183,Check claim of Credita Forderungsmanagement GmbH (EUR 231.21),Debts,2026-12-12,medium,open,automatic
+AUF-0709,STF-007,BTR-0183,BTG-0183,Organise transport for specialist appointment,Other,2026-11-04,low,done,manual
+AUF-0710,STF-008,BTR-0186,BTG-0186,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0711,STF-008,BTR-0186,BTG-0186,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0712,STF-008,BTR-0186,BTG-0186,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0713,STF-008,BTR-0186,BTG-0186,Prepare statement on extension of the guardianship,Court,2026-12-15,high,open,automatic
+AUF-0714,STF-008,BTR-0186,BTG-0186,Talk to GP about medication,Other,2027-01-06,low,done,manual
+AUF-0715,STF-008,BTR-0187,BTG-0187,Cancel mobile phone contract,Other,2026-12-28,low,done,manual
+AUF-0716,STF-008,BTR-0187,BTG-0187,Buy winter clothes (release budget),Other,2026-12-09,low,open,manual
+AUF-0717,STF-008,BTR-0188,BTG-0188,Talk to GP about medication,Other,2026-11-06,low,done,manual
+AUF-0718,STF-008,BTR-0189,BTG-0189,Buy winter clothes (release budget),Other,2026-11-24,low,open,manual
+AUF-0719,STF-008,BTR-0190,BTG-0190,Prepare statement on extension of the guardianship,Court,2026-12-31,high,open,automatic
+AUF-0720,STF-008,BTR-0190,BTG-0190,Cancel mobile phone contract,Other,2026-11-19,low,done,manual
+AUF-0721,STF-008,BTR-0190,BTG-0190,Cancel mobile phone contract,Other,2026-11-07,low,open,manual
+AUF-0722,STF-008,BTR-0191,BTG-0191,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0723,STF-008,BTR-0191,BTG-0191,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0724,STF-008,BTR-0191,BTG-0191,Buy winter clothes (release budget),Other,2026-12-27,low,open,manual
+AUF-0725,STF-008,BTR-0192,BTG-0192,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0726,STF-008,BTR-0192,BTG-0192,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0727,STF-008,BTR-0192,BTG-0192,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0728,STF-008,BTR-0193,BTG-0193,Plan home visit,Other,2026-11-14,low,done,manual
+AUF-0729,STF-008,BTR-0195,BTG-0195,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0730,STF-008,BTR-0195,BTG-0195,Organise transport for specialist appointment,Other,2026-11-17,low,open,manual
+AUF-0731,STF-008,BTR-0196,BTG-0196,OVERDUE: Asset inventory for 2025,Court,2025-07-23,high,open,automatic
+AUF-0732,STF-008,BTR-0198,BTG-0198,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0733,STF-008,BTR-0198,BTG-0198,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0734,STF-008,BTR-0198,BTG-0198,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0735,STF-008,BTR-0198,BTG-0198,Buy winter clothes (release budget),Other,2026-12-22,low,done,manual
+AUF-0736,STF-008,BTR-0199,BTG-0199,Apply for renewal: Broadcasting fee exemption,Benefits,2026-12-01,high,open,automatic
+AUF-0737,STF-008,BTR-0199,BTG-0199,"Check claim of Rheinblick Immobilien GmbH (EUR 2,423.20)",Debts,2026-12-15,medium,open,automatic
+AUF-0738,STF-008,BTR-0199,BTG-0199,"Check claim of Versandhaus Weststern GmbH (EUR 3,713.23)",Debts,2026-12-24,medium,open,automatic
+AUF-0739,STF-008,BTR-0199,BTG-0199,Cancel mobile phone contract,Other,2026-12-01,low,open,manual
+AUF-0740,STF-008,BTR-0199,BTG-0199,Buy winter clothes (release budget),Other,2026-12-01,low,open,manual
+AUF-0741,STF-008,BTR-0200,BTG-0200,Answer court query on asset inventory 2026,Court,2026-12-16,high,open,automatic
+AUF-0742,STF-008,BTR-0200,BTG-0200,"Check claim of FitPoint Studios GmbH (EUR 4,957.37)",Debts,2026-12-17,medium,open,automatic
+AUF-0743,STF-008,BTR-0200,BTG-0200,Birthday card,Other,2026-12-07,low,open,manual
+AUF-0744,STF-008,BTR-0201,BTG-0201,Cancel mobile phone contract,Other,2026-12-17,low,open,manual
+AUF-0745,STF-008,BTR-0201,BTG-0201,Cancel mobile phone contract,Other,2027-01-04,low,open,manual
+AUF-0746,STF-008,BTR-0202,BTG-0202,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0747,STF-008,BTR-0202,BTG-0202,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0748,STF-008,BTR-0202,BTG-0202,Plan home visit,Other,2026-11-11,low,done,manual
+AUF-0749,STF-008,BTR-0202,BTG-0202,Plan home visit,Other,2026-12-08,low,done,manual
+AUF-0750,STF-008,BTR-0203,BTG-0203,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0751,STF-008,BTR-0203,BTG-0203,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0752,STF-008,BTR-0203,BTG-0203,Prepare statement on extension of the guardianship,Court,2027-03-23,medium,open,automatic
+AUF-0753,STF-008,BTR-0203,BTG-0203,Birthday card,Other,2026-11-17,low,open,manual
+AUF-0754,STF-008,BTR-0203,BTG-0203,Talk to GP about medication,Other,2026-11-30,low,open,manual
+AUF-0755,STF-008,BTR-0204,BTG-0204,Cancel mobile phone contract,Other,2026-12-23,low,done,manual
+AUF-0756,STF-008,BTR-0205,BTG-0205,OVERDUE: Annual accounts for 2025,Court,2026-04-30,high,open,automatic
+AUF-0757,STF-008,BTR-0205,BTG-0205,Prepare statement on extension of the guardianship,Court,2026-11-19,high,open,automatic
+AUF-0758,STF-008,BTR-0205,BTG-0205,Apply for renewal: Broadcasting fee exemption,Benefits,2026-12-01,high,open,automatic
+AUF-0759,STF-008,BTR-0205,BTG-0205,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0760,STF-008,BTR-0205,BTG-0205,Cancel mobile phone contract,Other,2026-11-03,low,done,manual
+AUF-0761,STF-008,BTR-0205,BTG-0205,Birthday card,Other,2026-11-18,low,done,manual
+AUF-0762,STF-008,BTR-0206,BTG-0206,"Check claim of Versandhaus Weststern GmbH (EUR 1,793.07)",Debts,2026-12-28,medium,open,automatic
+AUF-0763,STF-008,BTR-0206,BTG-0206,"Check claim of Rhein-Ruhr Inkasso GmbH (EUR 4,936.70)",Debts,2026-12-17,medium,open,automatic
+AUF-0764,STF-008,BTR-0206,BTG-0206,Renew identity card (book appointment at Bürgeramt),Authorities,2026-12-05,medium,open,automatic
+AUF-0765,STF-008,BTR-0206,BTG-0206,Plan home visit,Other,2026-12-10,low,done,manual
+AUF-0766,STF-008,BTR-0207,BTG-0207,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0767,STF-008,BTR-0207,BTG-0207,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0768,STF-008,BTR-0207,BTG-0207,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0769,STF-008,BTR-0207,BTG-0207,Buy winter clothes (release budget),Other,2026-12-12,low,open,manual
+AUF-0770,STF-008,BTR-0207,BTG-0207,Plan home visit,Other,2026-11-23,low,done,manual
+AUF-0771,STF-008,BTR-0208,BTG-0208,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0772,STF-008,BTR-0208,BTG-0208,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0773,STF-008,BTR-0208,BTG-0208,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0774,STF-008,BTR-0208,BTG-0208,Talk to GP about medication,Other,2026-12-22,low,open,manual
+AUF-0775,STF-008,BTR-0208,BTG-0208,Talk to GP about medication,Other,2026-11-09,low,done,manual
+AUF-0776,STF-008,BTR-0209,BTG-0209,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0777,STF-008,BTR-0209,BTG-0209,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0778,STF-008,BTR-0209,BTG-0209,Apply for renewal: Broadcasting fee exemption,Benefits,2026-12-01,high,open,automatic
+AUF-0779,STF-008,BTR-0209,BTG-0209,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0780,STF-008,BTR-0209,BTG-0209,Birthday card,Other,2026-12-17,low,open,manual
+AUF-0781,STF-008,BTR-0210,BTG-0210,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0782,STF-008,BTR-0210,BTG-0210,Prepare statement on extension of the guardianship,Court,2027-03-30,medium,open,automatic
+AUF-0783,STF-008,BTR-0211,BTG-0211,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0784,STF-008,BTR-0211,BTG-0211,Buy winter clothes (release budget),Other,2026-12-30,low,open,manual
+AUF-0785,STF-008,BTR-0211,BTG-0211,Organise transport for specialist appointment,Other,2027-01-11,low,open,manual
+AUF-0786,STF-008,BTR-0212,BTG-0212,Prepare statement on extension of the guardianship,Court,2026-12-13,high,open,automatic
+AUF-0787,STF-008,BTR-0212,BTG-0212,Organise transport for specialist appointment,Other,2026-11-17,low,done,manual
+AUF-0788,STF-008,BTR-0213,BTG-0213,OVERDUE: Annual accounts for 2024,Court,2025-04-30,high,open,automatic
+AUF-0789,STF-008,BTR-0213,BTG-0213,Birthday card,Other,2027-01-02,low,open,manual
+AUF-0790,STF-008,BTR-0213,BTG-0213,Plan home visit,Other,2026-12-16,low,done,manual
+AUF-0791,STF-008,BTR-0214,BTG-0214,OVERDUE: Annual report for 2024,Court,2025-04-30,high,open,automatic
+AUF-0792,STF-008,BTR-0214,BTG-0214,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0793,STF-008,BTR-0214,BTG-0214,Prepare statement on extension of the guardianship,Court,2026-12-07,high,open,automatic
+AUF-0794,STF-008,BTR-0214,BTG-0214,"Check claim of Sofortkredit Bank AG (EUR 8,618.48)",Debts,2026-12-13,medium,open,automatic
+AUF-0795,STF-008,BTR-0214,BTG-0214,Renew identity card (book appointment at Bürgeramt),Authorities,2026-10-15,medium,open,automatic
+AUF-0796,STF-008,BTR-0215,BTG-0215,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0797,STF-008,BTR-0216,BTG-0216,OVERDUE: Asset inventory for 2025,Court,2025-07-05,high,open,automatic
+AUF-0798,STF-008,BTR-0216,BTG-0216,OVERDUE: Annual accounts for 2025,Court,2026-04-30,high,open,automatic
+AUF-0799,STF-008,BTR-0216,BTG-0216,Organise transport for specialist appointment,Other,2026-11-25,low,open,manual
+AUF-0800,STF-008,BTR-0217,BTG-0217,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0801,STF-008,BTR-0217,BTG-0217,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0802,STF-008,BTR-0217,BTG-0217,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0803,STF-008,BTR-0217,BTG-0217,Cancel mobile phone contract,Other,2027-01-06,low,open,manual
+AUF-0804,STF-008,BTR-0218,BTG-0218,Talk to GP about medication,Other,2027-01-01,low,done,manual
+AUF-0805,STF-008,BTR-0219,BTG-0219,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0806,STF-008,BTR-0219,BTG-0219,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0807,STF-008,BTR-0219,BTG-0219,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0808,STF-008,BTR-0220,BTG-0220,Answer court query on asset inventory 2026,Court,2026-12-16,high,open,automatic
+AUF-0809,STF-008,BTR-0220,BTG-0220,"Check claim of Rheinblick Immobilien GmbH (EUR 2,183.10)",Debts,2026-12-10,medium,open,automatic
+AUF-0810,STF-008,BTR-0220,BTG-0220,"Check claim of Versandhaus Weststern GmbH (EUR 1,193.98)",Debts,2027-01-01,medium,open,automatic
+AUF-0811,STF-008,BTR-0220,BTG-0220,"Check claim of FunkNetz Mobil GmbH (EUR 1,650.71)",Debts,2026-12-15,medium,open,automatic
+AUF-0812,STF-008,BTR-0220,BTG-0220,Renew identity card (book appointment at Bürgeramt),Authorities,2026-09-22,medium,open,automatic
+AUF-0813,STF-008,BTR-0220,BTG-0220,Cancel mobile phone contract,Other,2026-12-29,low,open,manual
+AUF-0814,STF-008,BTR-0221,BTG-0221,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0815,STF-008,BTR-0221,BTG-0221,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0816,STF-008,BTR-0221,BTG-0221,Cancel mobile phone contract,Other,2026-12-10,low,done,manual
+AUF-0817,STF-008,BTR-0222,BTG-0222,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0818,STF-008,BTR-0222,BTG-0222,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0819,STF-008,BTR-0222,BTG-0222,Apply for renewal: Long-term care assistance,Benefits,2026-12-01,high,open,automatic
+AUF-0820,STF-008,BTR-0222,BTG-0222,Plan home visit,Other,2027-01-01,low,open,manual
+AUF-0821,STF-008,BTR-0222,BTG-0222,Plan home visit,Other,2026-11-09,low,open,manual
+AUF-0822,STF-008,BTR-0223,BTG-0223,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0823,STF-008,BTR-0223,BTG-0223,Plan home visit,Other,2026-11-15,low,open,manual
+AUF-0824,STF-008,BTR-0223,BTG-0223,Organise transport for specialist appointment,Other,2026-12-02,low,open,manual
+AUF-0825,STF-008,BTR-0224,BTG-0224,Cancel mobile phone contract,Other,2026-12-05,low,open,manual
+AUF-0826,STF-008,BTR-0225,BTG-0225,Apply for renewal: Basic income support for reduced earning capacity,Benefits,2026-12-01,high,open,automatic
+AUF-0827,STF-009,BTR-0229,BTG-0229,Prepare statement on extension of the guardianship,Court,2027-01-28,medium,open,automatic
+AUF-0828,STF-009,BTR-0229,BTG-0229,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0829,STF-009,BTR-0229,BTG-0229,Cancel mobile phone contract,Other,2026-11-29,low,open,manual
+AUF-0830,STF-009,BTR-0230,BTG-0230,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0831,STF-009,BTR-0230,BTG-0230,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0832,STF-009,BTR-0230,BTG-0230,Renew identity card (book appointment at Bürgeramt),Authorities,2026-10-03,medium,open,automatic
+AUF-0833,STF-009,BTR-0230,BTG-0230,Talk to GP about medication,Other,2026-11-21,low,open,manual
+AUF-0834,STF-009,BTR-0231,BTG-0231,Answer court query on asset inventory 2026,Court,2026-12-16,high,open,automatic
+AUF-0835,STF-009,BTR-0232,BTG-0232,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0836,STF-009,BTR-0232,BTG-0232,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0837,STF-009,BTR-0232,BTG-0232,"Check claim of DAK-Gesundheit (EUR 3,025.65)",Debts,2026-12-23,medium,open,automatic
+AUF-0838,STF-009,BTR-0232,BTG-0232,Check claim of ARD ZDF Deutschlandradio Beitragsservice (EUR 407.45),Debts,2027-01-01,medium,open,automatic
+AUF-0839,STF-009,BTR-0232,BTG-0232,"Check claim of Versandhaus Weststern GmbH (EUR 4,824.56)",Debts,2026-12-11,medium,open,automatic
+AUF-0840,STF-009,BTR-0232,BTG-0232,"Check claim of Stadt Köln – Bußgeldstelle (EUR 2,017.97)",Debts,2026-12-07,medium,open,automatic
+AUF-0841,STF-009,BTR-0232,BTG-0232,Renew identity card (book appointment at Bürgeramt),Authorities,2027-01-27,medium,open,automatic
+AUF-0842,STF-009,BTR-0232,BTG-0232,Plan home visit,Other,2027-01-15,low,open,manual
+AUF-0843,STF-009,BTR-0234,BTG-0234,Prepare statement on extension of the guardianship,Court,2026-11-09,high,open,automatic
+AUF-0844,STF-009,BTR-0235,BTG-0235,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0845,STF-009,BTR-0235,BTG-0235,Renew identity card (book appointment at Bürgeramt),Authorities,2026-09-06,medium,open,automatic
+AUF-0846,STF-009,BTR-0235,BTG-0235,Talk to GP about medication,Other,2027-01-07,low,open,manual
+AUF-0847,STF-009,BTR-0236,BTG-0236,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0848,STF-009,BTR-0236,BTG-0236,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0849,STF-009,BTR-0236,BTG-0236,Cancel mobile phone contract,Other,2027-01-02,low,open,manual
+AUF-0850,STF-009,BTR-0236,BTG-0236,Plan home visit,Other,2026-12-06,low,done,manual
+AUF-0851,STF-009,BTR-0237,BTG-0237,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0852,STF-009,BTR-0237,BTG-0237,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0853,STF-009,BTR-0237,BTG-0237,Plan home visit,Other,2027-01-04,low,done,manual
+AUF-0854,STF-009,BTR-0238,BTG-0238,Birthday card,Other,2027-01-09,low,open,manual
+AUF-0855,STF-009,BTR-0239,BTG-0239,OVERDUE: Annual accounts for 2025,Court,2026-03-31,high,open,automatic
+AUF-0856,STF-009,BTR-0239,BTG-0239,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0857,STF-009,BTR-0239,BTG-0239,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0858,STF-009,BTR-0239,BTG-0239,Prepare statement on extension of the guardianship,Court,2027-01-17,medium,open,automatic
+AUF-0859,STF-009,BTR-0241,BTG-0241,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0860,STF-009,BTR-0241,BTG-0241,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0861,STF-009,BTR-0241,BTG-0241,Renew identity card (book appointment at Bürgeramt),Authorities,2026-12-02,medium,open,automatic
+AUF-0862,STF-009,BTR-0241,BTG-0241,Organise transport for specialist appointment,Other,2027-01-14,low,open,manual
+AUF-0863,STF-009,BTR-0242,BTG-0242,OVERDUE: Annual report for 2025,Court,2026-04-30,high,open,automatic
+AUF-0864,STF-009,BTR-0242,BTG-0242,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0865,STF-009,BTR-0242,BTG-0242,Prepare statement on extension of the guardianship,Court,2026-11-21,high,open,automatic
+AUF-0866,STF-009,BTR-0242,BTG-0242,Check claim of FunkNetz Mobil GmbH (EUR 986.96),Debts,2026-12-27,medium,open,automatic
+AUF-0867,STF-009,BTR-0243,BTG-0243,OVERDUE: Annual report for 2024,Court,2025-03-31,high,open,automatic
+AUF-0868,STF-009,BTR-0243,BTG-0243,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0869,STF-009,BTR-0243,BTG-0243,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0870,STF-009,BTR-0243,BTG-0243,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0871,STF-009,BTR-0243,BTG-0243,Birthday card,Other,2027-01-07,low,open,manual
+AUF-0872,STF-009,BTR-0243,BTG-0243,Birthday card,Other,2027-01-03,low,open,manual
+AUF-0873,STF-009,BTR-0244,BTG-0244,OVERDUE: Annual report for 2025,Court,2026-04-30,high,open,automatic
+AUF-0874,STF-009,BTR-0244,BTG-0244,"Check claim of Wohnungsgenossenschaft Am Dom eG (EUR 1,617.21)",Debts,2026-12-23,medium,open,automatic
+AUF-0875,STF-009,BTR-0244,BTG-0244,Plan home visit,Other,2026-11-20,low,done,manual
+AUF-0876,STF-009,BTR-0245,BTG-0245,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0877,STF-009,BTR-0245,BTG-0245,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0878,STF-009,BTR-0245,BTG-0245,Renew identity card (book appointment at Bürgeramt),Authorities,2026-11-02,medium,open,automatic
+AUF-0879,STF-009,BTR-0245,BTG-0245,Birthday card,Other,2026-11-06,low,done,manual
+AUF-0880,STF-009,BTR-0246,BTG-0246,Prepare statement on extension of the guardianship,Court,2026-12-05,high,open,automatic
+AUF-0881,STF-009,BTR-0247,BTG-0247,OVERDUE: Annual accounts for 2025,Court,2026-03-31,high,open,automatic
+AUF-0882,STF-009,BTR-0247,BTG-0247,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0883,STF-009,BTR-0247,BTG-0247,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0884,STF-009,BTR-0248,BTG-0248,"Assets close to protected limit (EUR 10,000) – inform benefits agency?",Finance,2026-12-16,low,open,automatic
+AUF-0885,STF-009,BTR-0248,BTG-0248,Cancel mobile phone contract,Other,2026-12-27,low,done,manual
+AUF-0886,STF-009,BTR-0249,BTG-0249,Answer court query on asset inventory 2026,Court,2026-12-16,high,open,automatic
+AUF-0887,STF-009,BTR-0249,BTG-0249,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0888,STF-009,BTR-0249,BTG-0249,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0889,STF-009,BTR-0249,BTG-0249,Talk to GP about medication,Other,2026-11-04,low,open,manual
+AUF-0890,STF-009,BTR-0250,BTG-0250,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0891,STF-009,BTR-0250,BTG-0250,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0892,STF-009,BTR-0250,BTG-0250,Prepare statement on extension of the guardianship,Court,2026-10-11,high,open,automatic
+AUF-0893,STF-009,BTR-0250,BTG-0250,Talk to GP about medication,Other,2026-12-23,low,open,manual
+AUF-0894,STF-009,BTR-0250,BTG-0250,Buy winter clothes (release budget),Other,2026-11-03,low,open,manual
+AUF-0895,STF-009,BTR-0251,BTG-0251,OVERDUE: Annual report for 2025,Court,2026-04-30,high,open,automatic
+AUF-0896,STF-009,BTR-0251,BTG-0251,Talk to GP about medication,Other,2026-12-04,low,open,manual
+AUF-0897,STF-009,BTR-0252,BTG-0252,Apply for renewal: Broadcasting fee exemption,Benefits,2026-12-01,high,open,automatic
+AUF-0898,STF-009,BTR-0254,BTG-0254,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0899,STF-009,BTR-0254,BTG-0254,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0900,STF-009,BTR-0254,BTG-0254,Cancel mobile phone contract,Other,2026-12-26,low,open,manual
+AUF-0901,STF-009,BTR-0254,BTG-0254,Cancel mobile phone contract,Other,2026-11-22,low,open,manual
+AUF-0902,STF-009,BTR-0255,BTG-0255,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0903,STF-009,BTR-0255,BTG-0255,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0904,STF-009,BTR-0256,BTG-0256,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0905,STF-009,BTR-0256,BTG-0256,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0906,STF-009,BTR-0256,BTG-0256,Organise transport for specialist appointment,Other,2026-12-04,low,open,manual
+AUF-0907,STF-009,BTR-0256,BTG-0256,Cancel mobile phone contract,Other,2027-01-02,low,open,manual
+AUF-0908,STF-009,BTR-0257,BTG-0257,OVERDUE: Annual accounts for 2025,Court,2026-04-30,high,open,automatic
+AUF-0909,STF-009,BTR-0257,BTG-0257,Renew identity card (book appointment at Bürgeramt),Authorities,2027-02-09,medium,open,automatic
+AUF-0910,STF-009,BTR-0257,BTG-0257,Organise transport for specialist appointment,Other,2026-12-15,low,done,manual
+AUF-0911,STF-009,BTR-0257,BTG-0257,Organise transport for specialist appointment,Other,2026-11-04,low,open,manual
+AUF-0912,STF-009,BTR-0258,BTG-0258,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0913,STF-009,BTR-0258,BTG-0258,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0914,STF-009,BTR-0259,BTG-0259,Answer court query on annual report 2025,Court,2026-12-16,high,open,automatic
+AUF-0915,STF-009,BTR-0259,BTG-0259,Renew identity card (book appointment at Bürgeramt),Authorities,2026-11-10,medium,open,automatic
+AUF-0916,STF-009,BTR-0259,BTG-0259,Talk to GP about medication,Other,2026-12-23,low,open,manual
+AUF-0917,STF-009,BTR-0259,BTG-0259,Organise transport for specialist appointment,Other,2026-11-05,low,open,manual
+AUF-0918,STF-009,BTR-0260,BTG-0260,Renew identity card (book appointment at Bürgeramt),Authorities,2027-01-31,medium,open,automatic
+AUF-0919,STF-009,BTR-0260,BTG-0260,Buy winter clothes (release budget),Other,2026-11-17,low,done,manual
+AUF-0920,STF-007,BTR-0263,BTG-0263,OVERDUE: Initial report for 2025,Court,2026-03-28,high,open,automatic
+AUF-0921,STF-007,BTR-0263,BTG-0263,Answer court query on annual accounts 2025,Court,2026-12-16,high,open,automatic
+AUF-0922,STF-007,BTR-0263,BTG-0263,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0923,STF-007,BTR-0263,BTG-0263,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0924,STF-007,BTR-0264,BTG-0264,Prepare initial report for 2026,Court,2027-02-10,medium,open,automatic
+AUF-0925,STF-007,BTR-0264,BTG-0264,Prepare asset inventory for 2026,Court,2027-02-10,medium,open,automatic
+AUF-0926,STF-007,BTR-0264,BTG-0264,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0927,STF-007,BTR-0264,BTG-0264,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0928,STF-007,BTR-0265,BTG-0265,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0929,STF-007,BTR-0265,BTG-0265,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0930,STF-007,BTR-0265,BTG-0265,Talk to GP about medication,Other,2026-11-07,low,open,manual
+AUF-0931,STF-007,BTR-0266,BTG-0266,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0932,STF-007,BTR-0266,BTG-0266,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0933,STF-007,BTR-0266,BTG-0266,Apply for renewal: Citizen's income,Benefits,2026-12-01,high,open,automatic
+AUF-0934,STF-007,BTR-0266,BTG-0266,Cancel mobile phone contract,Other,2027-01-07,low,open,manual
+AUF-0935,STF-007,BTR-0266,BTG-0266,Cancel mobile phone contract,Other,2026-11-09,low,open,manual
+AUF-0936,STF-007,BTR-0267,BTG-0267,Answer court query on asset inventory 2026,Court,2026-12-16,high,open,automatic
+AUF-0937,STF-007,BTR-0267,BTG-0267,Prepare annual report for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0938,STF-007,BTR-0267,BTG-0267,Prepare annual accounts for 2026,Court,2027-03-31,medium,open,automatic
+AUF-0939,STF-007,BTR-0267,BTG-0267,Buy winter clothes (release budget),Other,2026-11-25,low,done,manual
+AUF-0940,STF-007,BTR-0267,BTG-0267,Talk to GP about medication,Other,2026-11-03,low,done,manual

@@ -1,0 +1,461 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0059",
+    "salutation": "Ms",
+    "first_name": "Helga",
+    "last_name": "Huhn",
+    "birth_name": "",
+    "birth_date": "2005-08-08",
+    "place_of_birth": "Aachen",
+    "age": 21,
+    "gender": "female",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Protestant",
+    "street": "Strohring 5-9",
+    "postcode": "51101",
+    "city": "Köln",
+    "registered_since": "2025-11-14",
+    "residence_type": "Supported housing (besondere Wohnform, Eingliederungshilfe)",
+    "facility_id": "ORG-0108",
+    "phone": "+49 221 899452",
+    "health_insurance": "BARMER",
+    "insurance_number": "W315846335",
+    "pension_insurance_number": "34 080805 H 583",
+    "tax_id": "75 323 501 970",
+    "id_card_number": "LR2885510",
+    "id_card_valid_until": "2030-08-13",
+    "pflegegrad": 0,
+    "gdb": 90,
+    "merkzeichen": [
+      "H"
+    ],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Cannot read – explain important content verbally.",
+    "wishes": "Wants to keep working in the workshop.",
+    "profile": "intellectual_disability",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0059",
+    "ward_id": "BTR-0059",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 1693/26",
+    "judge": "Sigfried Beckmann",
+    "rechtspfleger": "Alwine Schleich",
+    "start_date": "2026-05-22",
+    "last_decision": "2026-05-22",
+    "review_due": "2033-05-22",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Dealings with care facilities (Heim- und Wohnvertragsangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B",
+      "A",
+      "H"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-003",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0059",
+        "guardianship_id": "BTG-0059",
+        "staff_id": "STF-003",
+        "from": "2026-05-22",
+        "to": "",
+        "court_decision": "2026-05-22"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0087",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Postbank",
+      "bic": "PBNKDEFFXXX",
+      "iban": "DE46420218840218404763",
+      "holder": "Helga Huhn",
+      "opened": "1997-03-21",
+      "opening_balance": 1157.39,
+      "opening_balance_date": "2026-05-22",
+      "balance": 2451.29,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0110",
+      "type": "Current account",
+      "description": "Postbank, DE46420218840218404763",
+      "value_at_start": 1157.39,
+      "value_current": 2451.29,
+      "valuation_date_start": "2026-05-22",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0087"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0286",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 946.08,
+      "approved_from": "2026-03-01",
+      "approved_until": "2027-02-28",
+      "status": "approved",
+      "file_number": "90051/352D",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0287",
+      "type": "Integration assistance – support services (Eingliederungshilfe, SGB IX)",
+      "provider": "Landschaftsverband Rheinland (LVR)",
+      "amount_monthly": null,
+      "approved_from": "2025-10-01",
+      "approved_until": "2027-09-30",
+      "status": "approved",
+      "file_number": "85249/993D",
+      "notes": "paid directly to the service provider"
+    },
+    {
+      "id": "LST-0288",
+      "type": "Severe disability pass, degree of disability 90, marks H",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2020-05-22",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "13903/795H",
+      "notes": ""
+    },
+    {
+      "id": "LST-0289",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "BARMER",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "32788/917B",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0169",
+      "icd10": "F72.0",
+      "description": "Severe intellectual disability",
+      "kind": "Primary diagnosis",
+      "since": "2012-08-08",
+      "treated_by": "Praxis Dr. med. Babette Mohaupt"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0881",
+      "guardianship_id": "BTG-0059",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2026-05-22",
+      "period_to": "2026-05-22",
+      "due_date": "2026-08-20",
+      "submitted": "2026-08-14",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0882",
+      "guardianship_id": "BTG-0059",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2026-05-22",
+      "period_to": "2026-05-22",
+      "due_date": "2026-08-20",
+      "submitted": "2026-09-03",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0883",
+      "guardianship_id": "BTG-0059",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-05-22",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0884",
+      "guardianship_id": "BTG-0059",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-05-22",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0325",
+      "role": "GP",
+      "name": "Praxis Dr. med. Andree Bien",
+      "relation": "",
+      "organization_id": "ORG-0062",
+      "phone": "+49 152 7789850",
+      "email": "praxis@praxis-dr-med-andree-bien.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0326",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Babette Mohaupt",
+      "relation": "",
+      "organization_id": "ORG-0070",
+      "phone": "+49 221 3217625",
+      "email": "praxis@praxis-dr-med-babette-mohaupt.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0327",
+      "role": "Relative",
+      "name": "Heidrun Huhn",
+      "relation": "Brother",
+      "organization_id": "",
+      "phone": "+49 221 8592077",
+      "email": "",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-0328",
+      "role": "Relative",
+      "name": "Anna-Maria Huhn",
+      "relation": "Mother",
+      "organization_id": "",
+      "phone": "+49 221 3587242",
+      "email": "anna-maria.huhn@example.org",
+      "emergency_contact": false,
+      "notes": "lives abroad"
+    },
+    {
+      "id": "KON-0329",
+      "role": "Relative",
+      "name": "Damian Huhn",
+      "relation": "Father",
+      "organization_id": "",
+      "phone": "+49 221 2231111",
+      "email": "damian.huhn@example.org",
+      "emergency_contact": false,
+      "notes": "occasional contact"
+    },
+    {
+      "id": "KON-0330",
+      "role": "Facility / key worker",
+      "name": "Theodor Liebelt (Wohnheim Am Mühlenbach)",
+      "relation": "",
+      "organization_id": "ORG-0108",
+      "phone": "+49 221 5138571",
+      "email": "kontakt@wohnheim-am-muhlenbach.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0331",
+      "role": "Workshop social services",
+      "name": "Yusuf Mitschke (Lindenhof-Werkstätten gGmbH)",
+      "relation": "",
+      "organization_id": "ORG-0113",
+      "phone": "+49 221 9830529",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0332",
+      "role": "Benefits caseworker",
+      "name": "Hanspeter Karge (Stadt Köln – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0002",
+      "phone": "+49 221 9249732",
+      "email": "h.karge@stadt-koln-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0333",
+      "role": "Social psychiatric service",
+      "name": "Edeltrud Fechner (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0376",
+      "staff_id": "STF-003",
+      "date": "2026-12-15",
+      "time": "10:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Andree Bien",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0377",
+      "staff_id": "STF-003",
+      "date": "2026-10-23",
+      "time": "13:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Andree Bien",
+      "guardian_attends": false,
+      "status": "no-show",
+      "notes": ""
+    },
+    {
+      "id": "TER-0378",
+      "staff_id": "STF-003",
+      "date": "2026-11-02",
+      "time": "12:15",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Babette Mohaupt",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0379",
+      "staff_id": "STF-003",
+      "date": "2027-02-24",
+      "time": "10:30",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Babette Mohaupt",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0380",
+      "staff_id": "STF-003",
+      "date": "2027-02-05",
+      "time": "09:45",
+      "type": "Needs assessment meeting (Gesamtplankonferenz, Eingliederungshilfe)",
+      "location": "Wohnheim Am Mühlenbach",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0381",
+      "staff_id": "STF-003",
+      "date": "2026-12-22",
+      "time": "11:00",
+      "type": "Home visit by guardian",
+      "location": "Strohring 5-9, Köln",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0222",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0059",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0223",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0059",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0224",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0059",
+      "title": "Birthday card",
+      "category": "Other",
+      "due_date": "2027-01-01",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00353",
+      "guardianship_id": "BTG-0059",
+      "period_from": "2026-05-22",
+      "period_to": "2026-06-30",
+      "months": 1.32,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 514.48,
+      "submitted": "2026-07-21",
+      "status": "paid",
+      "paid_date": "2026-09-23",
+      "amount_paid": 514.48,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00354",
+      "guardianship_id": "BTG-0059",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 953.0,
+      "submitted": "2026-10-16",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-003"
+    }
+  ],
+  "activity_summary": {
+    "count": 21,
+    "home_visits": 3
+  }
+}

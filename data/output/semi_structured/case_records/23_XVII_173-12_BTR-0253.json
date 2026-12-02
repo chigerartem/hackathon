@@ -1,0 +1,542 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0253",
+    "salutation": "Mr",
+    "first_name": "Andreas",
+    "last_name": "Speer",
+    "birth_name": "",
+    "birth_date": "1995-01-21",
+    "place_of_birth": "Düsseldorf",
+    "age": 31,
+    "gender": "male",
+    "marital_status": "divorced",
+    "nationality": "Russian",
+    "languages": "Russian, German",
+    "religion": "none",
+    "street": "Georgia-Bärer-Gasse 86",
+    "postcode": "53212",
+    "city": "Bonn",
+    "registered_since": "2013-01-21",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 228 2440371",
+    "health_insurance": "KKH Kaufmännische Krankenkasse",
+    "insurance_number": "E223142719",
+    "pension_insurance_number": "44 210195 S 315",
+    "tax_id": "39 769 642 559",
+    "id_card_number": "LY1227199",
+    "id_card_valid_until": "2027-04-19",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Distrustful of authorities; announce appointments in writing.",
+    "wishes": "Wants to work again (supported employment).",
+    "profile": "psychiatric",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0253",
+    "ward_id": "BTR-0253",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 173/12",
+    "judge": "Marie Beckmann",
+    "rechtspfleger": "Sigrid Rosenow",
+    "start_date": "2012-11-02",
+    "last_decision": "2026-09-16",
+    "review_due": "2033-09-16",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "B",
+      "W"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-009",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0294",
+        "guardianship_id": "BTG-0253",
+        "staff_id": "STF-009",
+        "from": "2012-11-02",
+        "to": "",
+        "court_decision": "2012-11-02"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0406",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE80170662620141212446",
+      "holder": "Andreas Speer",
+      "opened": "2012-04-20",
+      "opening_balance": 1816.11,
+      "opening_balance_date": "2025-01-01",
+      "balance": 3419.12,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0407",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE50817052980669152858",
+      "holder": "Andreas Speer",
+      "opened": "1992-05-25",
+      "opening_balance": 7336.65,
+      "opening_balance_date": "2025-01-01",
+      "balance": 7391.67,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0548",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE80170662620141212446",
+      "value_at_start": 1816.11,
+      "value_current": 3419.12,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0406"
+    },
+    {
+      "id": "VRM-0549",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Sparkasse KölnBonn, DE50817052980669152858",
+      "value_at_start": 7336.65,
+      "value_current": 7391.67,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0407"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1336",
+      "type": "Full disability pension (Rente wegen voller Erwerbsminderung)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1291.37,
+      "approved_from": "2020-02-25",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "47121/590C",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-1337",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Bonn – Wohngeldstelle",
+      "amount_monthly": 191.29,
+      "approved_from": "2023-09-01",
+      "approved_until": "2025-02-28",
+      "status": "expired – renewed",
+      "file_number": "97263/698C",
+      "notes": ""
+    },
+    {
+      "id": "LST-1338",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Bonn – Wohngeldstelle",
+      "amount_monthly": 191.29,
+      "approved_from": "2025-03-01",
+      "approved_until": "2026-08-31",
+      "status": "expired – renewed",
+      "file_number": "74456/452D",
+      "notes": ""
+    },
+    {
+      "id": "LST-1339",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Bonn – Wohngeldstelle",
+      "amount_monthly": 191.29,
+      "approved_from": "2026-09-01",
+      "approved_until": "2028-02-29",
+      "status": "approved",
+      "file_number": "77349/839D",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0783",
+      "icd10": "F60.31",
+      "description": "Emotionally unstable personality disorder, borderline type",
+      "kind": "Primary diagnosis",
+      "since": "2013-03-13",
+      "treated_by": "Praxis Dr. med. Senta Kreusel"
+    },
+    {
+      "id": "DIA-0784",
+      "icd10": "F17.2",
+      "description": "Tobacco dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2013-03-22",
+      "treated_by": "Praxis Dr. med. Agatha Kuhl"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0744",
+      "drug": "Quetiapine",
+      "dose": "25 mg",
+      "schedule": "as needed",
+      "indication_icd10": "F60.31",
+      "prescribed_by": "Praxis Dr. med. Senta Kreusel",
+      "since": "2018-04-09",
+      "administered_by": "relatives",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0109",
+      "clinic_id": "ORG-0118",
+      "clinic": "Fachklinik für Psychiatrie und Psychotherapie Am Waldrand",
+      "department": "General psychiatry",
+      "admission": "2026-06-24",
+      "discharge": "2026-08-16",
+      "reason": "Acute exacerbation of the underlying psychiatric illness",
+      "legal_basis": "PsychKG NRW (public-law placement)"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1982",
+      "guardianship_id": "BTG-0253",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-05-07",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1983",
+      "guardianship_id": "BTG-0253",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-04-13",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1984",
+      "guardianship_id": "BTG-0253",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-04-12",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1985",
+      "guardianship_id": "BTG-0253",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-04-06",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1986",
+      "guardianship_id": "BTG-0253",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1987",
+      "guardianship_id": "BTG-0253",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1506",
+      "role": "GP",
+      "name": "Praxis Dr. med. Agatha Kuhl",
+      "relation": "",
+      "organization_id": "ORG-0063",
+      "phone": "+49 152 32726318",
+      "email": "praxis@praxis-dr-med-agatha-kuhl.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1507",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Senta Kreusel",
+      "relation": "",
+      "organization_id": "ORG-0074",
+      "phone": "+49 160 90889098",
+      "email": "praxis@praxis-dr-med-senta-kreusel.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1508",
+      "role": "Relative",
+      "name": "Bernadette Speer",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 151 14461012",
+      "email": "bernadette.speer@example.org",
+      "emergency_contact": true,
+      "notes": "visits weekly"
+    },
+    {
+      "id": "KON-1509",
+      "role": "Relative",
+      "name": "Felix Speer",
+      "relation": "Brother",
+      "organization_id": "",
+      "phone": "+49 228 2502541",
+      "email": "felix.speer@example.org",
+      "emergency_contact": false,
+      "notes": "lives abroad"
+    },
+    {
+      "id": "KON-1510",
+      "role": "Social psychiatric service",
+      "name": "Willi Tintzmann (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1511",
+      "role": "Landlord",
+      "name": "Rheinische Wohnungsbau eG",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 228 8410394",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1608",
+      "staff_id": "STF-009",
+      "date": "2027-01-11",
+      "time": "11:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Agatha Kuhl",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1609",
+      "staff_id": "STF-009",
+      "date": "2026-10-23",
+      "time": "10:00",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Senta Kreusel",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1610",
+      "staff_id": "STF-009",
+      "date": "2026-11-27",
+      "time": "10:30",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Senta Kreusel",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1611",
+      "staff_id": "STF-009",
+      "date": "2026-11-04",
+      "time": "14:30",
+      "type": "Home visit by guardian",
+      "location": "Georgia-Bärer-Gasse 86, Bonn",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1612",
+      "staff_id": "STF-009",
+      "date": "2026-09-07",
+      "time": "15:15",
+      "type": "Home visit by guardian",
+      "location": "Georgia-Bärer-Gasse 86, Bonn",
+      "guardian_attends": true,
+      "status": "no-show",
+      "notes": ""
+    },
+    {
+      "id": "TER-1613",
+      "staff_id": "STF-009",
+      "date": "2027-02-01",
+      "time": "16:15",
+      "type": "Home visit by guardian",
+      "location": "Georgia-Bärer-Gasse 86, Bonn",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01565",
+      "guardianship_id": "BTG-0253",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-08",
+      "status": "paid (reduced by court)",
+      "paid_date": "2025-06-16",
+      "amount_paid": 755.7,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01566",
+      "guardianship_id": "BTG-0253",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-17",
+      "status": "paid (reduced by court)",
+      "paid_date": "2025-08-19",
+      "amount_paid": 704.83,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01567",
+      "guardianship_id": "BTG-0253",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-13",
+      "status": "paid",
+      "paid_date": "2025-11-17",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01568",
+      "guardianship_id": "BTG-0253",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-19",
+      "status": "paid",
+      "paid_date": "2026-03-17",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01569",
+      "guardianship_id": "BTG-0253",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-16",
+      "status": "paid",
+      "paid_date": "2026-05-04",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01570",
+      "guardianship_id": "BTG-0253",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-09",
+      "status": "paid",
+      "paid_date": "2026-07-27",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01571",
+      "guardianship_id": "BTG-0253",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-15",
+      "status": "paid",
+      "paid_date": "2026-11-09",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    }
+  ],
+  "activity_summary": {
+    "count": 81,
+    "home_visits": 13
+  }
+}

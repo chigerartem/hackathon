@@ -1,0 +1,620 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0074",
+    "salutation": "Mr",
+    "first_name": "Karl-Jürgen",
+    "last_name": "Junk",
+    "birth_name": "",
+    "birth_date": "1990-08-16",
+    "place_of_birth": "Essen",
+    "age": 36,
+    "gender": "male",
+    "marital_status": "divorced",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Muslim",
+    "street": "c/o emergency shelter, Krokerplatz 8/6",
+    "postcode": "51445",
+    "city": "Bergisch Gladbach",
+    "registered_since": "2012-07-30",
+    "residence_type": "Homeless – emergency shelter (Notunterkunft)",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "DAK-Gesundheit",
+    "insurance_number": "C137543016",
+    "pension_insurance_number": "12 160890 J 121",
+    "tax_id": "29 964 649 184",
+    "id_card_number": "L01658510",
+    "id_card_valid_until": "2026-11-22",
+    "pflegegrad": 1,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "In a crisis, contact via the social psychiatric service.",
+    "wishes": "Wants to work again (supported employment).",
+    "profile": "psychiatric",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0074",
+    "ward_id": "BTR-0074",
+    "court_id": "CRT-04",
+    "case_number": "64 XVII 2181/13",
+    "judge": "Thorsten Rogner",
+    "rechtspfleger": "Gaby Reuter",
+    "start_date": "2013-01-17",
+    "last_decision": "2026-06-22",
+    "review_due": "2028-06-22",
+    "against_declared_will": true,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "B"
+    ],
+    "consent_reservation": "Consent reservation for asset management (Einwilligungsvorbehalt, § 1825 BGB)",
+    "current_guardian_id": "STF-004",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0074",
+        "guardianship_id": "BTG-0074",
+        "staff_id": "STF-004",
+        "from": "2013-01-17",
+        "to": "",
+        "court_decision": "2013-01-17"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0111",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Volksbank Köln Bonn eG",
+      "bic": "GENODED1VBK",
+      "iban": "DE32625435226073032692",
+      "holder": "Karl-Jürgen Junk",
+      "opened": "1995-02-27",
+      "opening_balance": 909.92,
+      "opening_balance_date": "2025-01-01",
+      "balance": 2104.97,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0147",
+      "type": "Current account",
+      "description": "Volksbank Köln Bonn eG, DE32625435226073032692",
+      "value_at_start": 909.92,
+      "value_current": 2104.97,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0111"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0356",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Bergisch Gladbach",
+      "amount_monthly": 733.84,
+      "approved_from": "2024-02-01",
+      "approved_until": "2025-01-31",
+      "status": "expired – renewed",
+      "file_number": "63523/811G",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0357",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Bergisch Gladbach",
+      "amount_monthly": 733.84,
+      "approved_from": "2025-02-01",
+      "approved_until": "2026-01-31",
+      "status": "expired – renewed",
+      "file_number": "79239/801C",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0358",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Bergisch Gladbach",
+      "amount_monthly": 733.84,
+      "approved_from": "2026-02-01",
+      "approved_until": "2027-01-31",
+      "status": "approved",
+      "file_number": "34851/724H",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0359",
+      "type": "Care level 1 (Pflegegrad 1)",
+      "provider": "DAK-Gesundheit – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2023-01-30",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "94905/233H",
+      "notes": "care in kind via home care service"
+    },
+    {
+      "id": "LST-0360",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "DAK-Gesundheit",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "79359/502A",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0219",
+      "icd10": "F33.2",
+      "description": "Recurrent depressive disorder, current episode severe",
+      "kind": "Primary diagnosis",
+      "since": "2011-07-28",
+      "treated_by": "Praxis Dr. med. Senta Kreusel"
+    },
+    {
+      "id": "DIA-0220",
+      "icd10": "F17.2",
+      "description": "Tobacco dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2010-09-05",
+      "treated_by": "Praxis Dr. med. Amelie Jessel"
+    },
+    {
+      "id": "DIA-0221",
+      "icd10": "F12.2",
+      "description": "Cannabis dependence syndrome",
+      "kind": "Secondary diagnosis",
+      "since": "2012-04-19",
+      "treated_by": "Praxis Dr. med. Senta Kreusel"
+    },
+    {
+      "id": "DIA-0222",
+      "icd10": "E66.90",
+      "description": "Obesity",
+      "kind": "Secondary diagnosis",
+      "since": "2009-01-02",
+      "treated_by": "Praxis Dr. med. Amelie Jessel"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0206",
+      "drug": "Sertraline",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "F33.2",
+      "prescribed_by": "Praxis Dr. med. Senta Kreusel",
+      "since": "2018-01-26",
+      "administered_by": "facility staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0207",
+      "drug": "Mirtazapine",
+      "dose": "15 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "F33.2",
+      "prescribed_by": "Praxis Dr. med. Senta Kreusel",
+      "since": "2020-11-01",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0031",
+      "clinic_id": "ORG-0118",
+      "clinic": "Fachklinik für Psychiatrie und Psychotherapie Am Waldrand",
+      "department": "General psychiatry",
+      "admission": "2025-09-26",
+      "discharge": "2025-11-13",
+      "reason": "Acute exacerbation of the underlying psychiatric illness",
+      "legal_basis": "voluntary"
+    },
+    {
+      "id": "KH-0032",
+      "clinic_id": "ORG-0118",
+      "clinic": "Fachklinik für Psychiatrie und Psychotherapie Am Waldrand",
+      "department": "General psychiatry",
+      "admission": "2025-11-26",
+      "discharge": "2025-12-13",
+      "reason": "Acute exacerbation of the underlying psychiatric illness",
+      "legal_basis": "voluntary"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0963",
+      "guardianship_id": "BTG-0074",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-05-06",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-0964",
+      "guardianship_id": "BTG-0074",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-04-03",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-0965",
+      "guardianship_id": "BTG-0074",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-05-09",
+      "status": "court query",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-0966",
+      "guardianship_id": "BTG-0074",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "",
+      "status": "overdue",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-0967",
+      "guardianship_id": "BTG-0074",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-0968",
+      "guardianship_id": "BTG-0074",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-004"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0411",
+      "role": "GP",
+      "name": "Praxis Dr. med. Amelie Jessel",
+      "relation": "",
+      "organization_id": "ORG-0057",
+      "phone": "+49 221 6997151",
+      "email": "praxis@praxis-dr-med-amelie-jessel.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0412",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Senta Kreusel",
+      "relation": "",
+      "organization_id": "ORG-0074",
+      "phone": "+49 160 90889098",
+      "email": "praxis@praxis-dr-med-senta-kreusel.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0413",
+      "role": "Relative",
+      "name": "Pierre Junk",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "",
+      "email": "pierre.junk@example.org",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-0414",
+      "role": "Benefits caseworker",
+      "name": "Lukas Gerlach (Jobcenter Bergisch Gladbach)",
+      "relation": "",
+      "organization_id": "ORG-0028",
+      "phone": "+49 2202 3779591",
+      "email": "l.gerlach@jobcenter-bergisch-gladbach.example",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0459",
+      "staff_id": "STF-004",
+      "date": "2026-10-26",
+      "time": "15:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Amelie Jessel",
+      "guardian_attends": false,
+      "status": "cancelled",
+      "notes": ""
+    },
+    {
+      "id": "TER-0460",
+      "staff_id": "STF-004",
+      "date": "2026-10-28",
+      "time": "14:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Amelie Jessel",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0461",
+      "staff_id": "STF-004",
+      "date": "2027-01-11",
+      "time": "14:30",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Senta Kreusel",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0462",
+      "staff_id": "STF-004",
+      "date": "2026-11-18",
+      "time": "14:00",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Senta Kreusel",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0463",
+      "staff_id": "STF-004",
+      "date": "2027-02-15",
+      "time": "15:15",
+      "type": "Jobcenter appointment",
+      "location": "Jobcenter Bergisch Gladbach",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0464",
+      "staff_id": "STF-004",
+      "date": "2026-09-10",
+      "time": "15:30",
+      "type": "Home visit by guardian",
+      "location": "c/o emergency shelter, Krokerplatz 8/6, Bergisch Gladbach",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0465",
+      "staff_id": "STF-004",
+      "date": "2027-01-18",
+      "time": "09:30",
+      "type": "Home visit by guardian",
+      "location": "c/o emergency shelter, Krokerplatz 8/6, Bergisch Gladbach",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0466",
+      "staff_id": "STF-004",
+      "date": "2027-02-22",
+      "time": "12:15",
+      "type": "Home visit by guardian",
+      "location": "c/o emergency shelter, Krokerplatz 8/6, Bergisch Gladbach",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0274",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0074",
+      "title": "Answer court query on annual report 2025",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0275",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0074",
+      "title": "OVERDUE: Annual accounts for 2025",
+      "category": "Court",
+      "due_date": "2026-04-30",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0276",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0074",
+      "title": "Renew identity card (book appointment at Bürgeramt)",
+      "category": "Authorities",
+      "due_date": "2026-11-22",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0277",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0074",
+      "title": "Talk to GP about medication",
+      "category": "Other",
+      "due_date": "2026-11-27",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0278",
+      "staff_id": "STF-004",
+      "guardianship_id": "BTG-0074",
+      "title": "Birthday card",
+      "category": "Other",
+      "due_date": "2026-12-24",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00436",
+      "guardianship_id": "BTG-0074",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-14",
+      "status": "paid",
+      "paid_date": "2025-05-08",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00437",
+      "guardianship_id": "BTG-0074",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-14",
+      "status": "paid",
+      "paid_date": "2025-08-15",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00438",
+      "guardianship_id": "BTG-0074",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-20",
+      "status": "paid",
+      "paid_date": "2025-12-31",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00439",
+      "guardianship_id": "BTG-0074",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-16",
+      "status": "paid",
+      "paid_date": "2026-03-13",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00440",
+      "guardianship_id": "BTG-0074",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-13",
+      "status": "paid",
+      "paid_date": "2026-05-07",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00441",
+      "guardianship_id": "BTG-0074",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-17",
+      "status": "paid",
+      "paid_date": "2026-08-10",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    },
+    {
+      "id": "VRG-00442",
+      "guardianship_id": "BTG-0074",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-15",
+      "status": "paid",
+      "paid_date": "2026-11-30",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-004"
+    }
+  ],
+  "activity_summary": {
+    "count": 60,
+    "home_visits": 14
+  }
+}

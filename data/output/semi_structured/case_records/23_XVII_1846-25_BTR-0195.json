@@ -1,0 +1,649 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0195",
+    "salutation": "Ms",
+    "first_name": "Antonia",
+    "last_name": "Kabus",
+    "birth_name": "Oestrovsky",
+    "birth_date": "1951-07-23",
+    "place_of_birth": "Kronach",
+    "age": 75,
+    "gender": "female",
+    "marital_status": "married",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "none",
+    "street": "Augustin-Misicher-Gasse 796",
+    "postcode": "53142",
+    "city": "Bonn",
+    "registered_since": "1988-01-19",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "IKK classic",
+    "insurance_number": "P948983741",
+    "pension_insurance_number": "16 230751 K 346",
+    "tax_id": "78 176 601 516",
+    "id_card_number": "LF5808013",
+    "id_card_valid_until": "2028-02-15",
+    "pflegegrad": 3,
+    "gdb": 90,
+    "merkzeichen": [
+      "G"
+    ],
+    "aids": [
+      "Glasses",
+      "Hearing aid"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Hard of hearing – speak loudly, slowly and face to face.",
+    "wishes": "No life-prolonging measures (see advance directive).",
+    "profile": "senior_dementia",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0195",
+    "ward_id": "BTR-0195",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 1846/25",
+    "judge": "Marie Beckmann",
+    "rechtspfleger": "Sigrid Rosenow",
+    "start_date": "2025-05-31",
+    "last_decision": "2025-05-31",
+    "review_due": "2032-05-31",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Housing matters (Wohnungsangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)",
+      "Decisions on placement and measures depriving liberty (Unterbringung, § 1831 BGB)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "W",
+      "P",
+      "U"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-008",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0236",
+        "guardianship_id": "BTG-0195",
+        "staff_id": "STF-008",
+        "from": "2025-05-31",
+        "to": "",
+        "court_decision": "2025-05-31"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0305",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Postbank",
+      "bic": "PBNKDEFFXXX",
+      "iban": "DE54459419803398090743",
+      "holder": "Antonia Kabus",
+      "opened": "2010-08-08",
+      "opening_balance": 1284.87,
+      "opening_balance_date": "2025-05-31",
+      "balance": 3652.24,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0306",
+      "type": "Savings book (Sparbuch)",
+      "bank": "Postbank",
+      "bic": "PBNKDEFFXXX",
+      "iban": "DE59759962596053385389",
+      "holder": "Antonia Kabus",
+      "opened": "2012-10-16",
+      "opening_balance": 8858.85,
+      "opening_balance_date": "2025-05-31",
+      "balance": 8925.29,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0407",
+      "type": "Current account",
+      "description": "Postbank, DE54459419803398090743",
+      "value_at_start": 1284.87,
+      "value_current": 3652.24,
+      "valuation_date_start": "2025-05-31",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0305"
+    },
+    {
+      "id": "VRM-0408",
+      "type": "Savings book (Sparbuch)",
+      "description": "Postbank, DE59759962596053385389",
+      "value_at_start": 8858.85,
+      "value_current": 8925.29,
+      "valuation_date_start": "2025-05-31",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0306"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1019",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1189.96,
+      "approved_from": "2018-01-01",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "69070/372H",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-1020",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Bonn – Wohngeldstelle",
+      "amount_monthly": 95.27,
+      "approved_from": "2025-05-01",
+      "approved_until": "2026-10-31",
+      "status": "expired – renewed",
+      "file_number": "91288/524B",
+      "notes": ""
+    },
+    {
+      "id": "LST-1021",
+      "type": "Housing benefit (Wohngeld)",
+      "provider": "Stadt Bonn – Wohngeldstelle",
+      "amount_monthly": 95.27,
+      "approved_from": "2026-11-01",
+      "approved_until": "2028-04-30",
+      "status": "approved",
+      "file_number": "39658/997B",
+      "notes": ""
+    },
+    {
+      "id": "LST-1022",
+      "type": "Care level 3 (Pflegegrad 3)",
+      "provider": "IKK classic – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2021-09-20",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "81777/779D",
+      "notes": "care in kind via home care service"
+    },
+    {
+      "id": "LST-1023",
+      "type": "Severe disability pass, degree of disability 90, marks G",
+      "provider": "Stadt Bonn – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2021-10-19",
+      "approved_until": "",
+      "status": "valid",
+      "file_number": "60878/678F",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0601",
+      "icd10": "F01.3",
+      "description": "Mixed cortical and subcortical vascular dementia",
+      "kind": "Primary diagnosis",
+      "since": "2019-04-02",
+      "treated_by": "Praxis Dr. med. Jann Butte"
+    },
+    {
+      "id": "DIA-0602",
+      "icd10": "I48.9",
+      "description": "Atrial fibrillation, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2021-12-28",
+      "treated_by": "Praxis Dr. med. Nick Reichmann"
+    },
+    {
+      "id": "DIA-0603",
+      "icd10": "E78.0",
+      "description": "Pure hypercholesterolaemia",
+      "kind": "Secondary diagnosis",
+      "since": "2021-04-01",
+      "treated_by": "Praxis Dr. med. Kreszenz Wulff"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0564",
+      "drug": "Acetylsalicylic acid",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "F01.3",
+      "prescribed_by": "Praxis Dr. med. Jann Butte",
+      "since": "2026-04-06",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0565",
+      "drug": "Apixaban",
+      "dose": "5 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "I48.9",
+      "prescribed_by": "Praxis Dr. med. Nick Reichmann",
+      "since": "2022-03-06",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0566",
+      "drug": "Bisoprolol",
+      "dose": "2.5 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "I48.9",
+      "prescribed_by": "Praxis Dr. med. Nick Reichmann",
+      "since": "2022-09-26",
+      "administered_by": "home care service",
+      "notes": ""
+    },
+    {
+      "id": "MED-0567",
+      "drug": "Atorvastatin",
+      "dose": "20 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "E78.0",
+      "prescribed_by": "Praxis Dr. med. Kreszenz Wulff",
+      "since": "2025-03-01",
+      "administered_by": "home care service",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0081",
+      "clinic_id": "ORG-0117",
+      "clinic": "Evangelisches Klinikum Domblick",
+      "department": "Neurology",
+      "admission": "2025-10-26",
+      "discharge": "2025-10-30",
+      "reason": "Epileptic seizure",
+      "legal_basis": "voluntary"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1654",
+      "guardianship_id": "BTG-0195",
+      "type": "Initial report (Anfangsbericht, § 1863 Abs. 1 BGB)",
+      "period_from": "2025-05-31",
+      "period_to": "2025-05-31",
+      "due_date": "2025-08-29",
+      "submitted": "2025-08-21",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1655",
+      "guardianship_id": "BTG-0195",
+      "type": "Asset inventory (Vermögensverzeichnis, § 1835 BGB)",
+      "period_from": "2025-05-31",
+      "period_to": "2025-05-31",
+      "due_date": "2025-08-29",
+      "submitted": "2025-08-26",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1656",
+      "guardianship_id": "BTG-0195",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-05-31",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-05-02",
+      "status": "approved",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1657",
+      "guardianship_id": "BTG-0195",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-05-31",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-05-06",
+      "status": "court query",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1658",
+      "guardianship_id": "BTG-0195",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    },
+    {
+      "id": "BER-1659",
+      "guardianship_id": "BTG-0195",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-008"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1169",
+      "role": "GP",
+      "name": "Praxis Dr. med. Kreszenz Wulff",
+      "relation": "",
+      "organization_id": "ORG-0067",
+      "phone": "+49 176 21776478",
+      "email": "praxis@praxis-dr-med-kreszenz-wulff.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1170",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Jann Butte",
+      "relation": "",
+      "organization_id": "ORG-0076",
+      "phone": "+49 228 1317071",
+      "email": "praxis@praxis-dr-med-jann-butte.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1171",
+      "role": "Specialist (Internal medicine)",
+      "name": "Praxis Dr. med. Nick Reichmann",
+      "relation": "",
+      "organization_id": "ORG-0083",
+      "phone": "+49 228 3633779",
+      "email": "praxis@praxis-dr-med-nick-reichmann.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1172",
+      "role": "Relative",
+      "name": "Hedda Kabus",
+      "relation": "Wife",
+      "organization_id": "",
+      "phone": "+49 228 5362013",
+      "email": "hedda.kabus@example.org",
+      "emergency_contact": true,
+      "notes": "lives abroad"
+    },
+    {
+      "id": "KON-1173",
+      "role": "Home care service",
+      "name": "Ambulanter Pflegedienst Dobes",
+      "relation": "",
+      "organization_id": "ORG-0096",
+      "phone": "+49 228 749691",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1174",
+      "role": "Landlord",
+      "name": "Gemeinnützige Wohnstätten Rhein eG",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 228 8931439",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1230",
+      "staff_id": "STF-008",
+      "date": "2026-12-30",
+      "time": "13:00",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Kreszenz Wulff",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1231",
+      "staff_id": "STF-008",
+      "date": "2026-09-15",
+      "time": "11:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Kreszenz Wulff",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1232",
+      "staff_id": "STF-008",
+      "date": "2026-11-25",
+      "time": "14:30",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Jann Butte",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1233",
+      "staff_id": "STF-008",
+      "date": "2026-10-13",
+      "time": "15:15",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Jann Butte",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1234",
+      "staff_id": "STF-008",
+      "date": "2026-09-04",
+      "time": "16:15",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Nick Reichmann",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1235",
+      "staff_id": "STF-008",
+      "date": "2026-12-11",
+      "time": "08:45",
+      "type": "Specialist appointment (Internal medicine)",
+      "location": "Praxis Dr. med. Nick Reichmann",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1236",
+      "staff_id": "STF-008",
+      "date": "2026-09-07",
+      "time": "13:00",
+      "type": "Home visit by guardian",
+      "location": "Augustin-Misicher-Gasse 796, Bonn",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1237",
+      "staff_id": "STF-008",
+      "date": "2026-09-15",
+      "time": "12:00",
+      "type": "Home visit by guardian",
+      "location": "Augustin-Misicher-Gasse 796, Bonn",
+      "guardian_attends": true,
+      "status": "cancelled",
+      "notes": ""
+    },
+    {
+      "id": "TER-1238",
+      "staff_id": "STF-008",
+      "date": "2026-11-02",
+      "time": "08:30",
+      "type": "Home visit by guardian",
+      "location": "Augustin-Misicher-Gasse 796, Bonn",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0729",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0195",
+      "title": "Answer court query on annual accounts 2025",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0730",
+      "staff_id": "STF-008",
+      "guardianship_id": "BTG-0195",
+      "title": "Organise transport for specialist appointment",
+      "category": "Other",
+      "due_date": "2026-11-17",
+      "priority": "low",
+      "status": "open",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01202",
+      "guardianship_id": "BTG-0195",
+      "period_from": "2025-05-31",
+      "period_to": "2025-06-30",
+      "months": 1.03,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 549.16,
+      "submitted": "2025-07-25",
+      "status": "paid",
+      "paid_date": "2025-09-22",
+      "amount_paid": 549.16,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01203",
+      "guardianship_id": "BTG-0195",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1334.0,
+      "submitted": "2025-10-21",
+      "status": "paid",
+      "paid_date": "2025-12-02",
+      "amount_paid": 1334.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01204",
+      "guardianship_id": "BTG-0195",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1111.0,
+      "submitted": "2026-01-12",
+      "status": "paid",
+      "paid_date": "2026-02-03",
+      "amount_paid": 1111.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01205",
+      "guardianship_id": "BTG-0195",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 1065.0,
+      "submitted": "2026-04-09",
+      "status": "paid",
+      "paid_date": "2026-06-02",
+      "amount_paid": 1065.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01206",
+      "guardianship_id": "BTG-0195",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 953.0,
+      "submitted": "2026-07-21",
+      "status": "paid",
+      "paid_date": "2026-09-29",
+      "amount_paid": 953.0,
+      "guardian_id": "STF-008"
+    },
+    {
+      "id": "VRG-01207",
+      "guardianship_id": "BTG-0195",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 897.0,
+      "submitted": "2026-10-14",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-008"
+    }
+  ],
+  "activity_summary": {
+    "count": 64,
+    "home_visits": 14
+  }
+}

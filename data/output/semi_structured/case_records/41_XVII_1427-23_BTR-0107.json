@@ -1,0 +1,401 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0107",
+    "salutation": "Mr",
+    "first_name": "Hans-Georg",
+    "last_name": "Johann",
+    "birth_name": "",
+    "birth_date": "1951-03-27",
+    "place_of_birth": "Bad Mergentheim",
+    "age": 75,
+    "gender": "male",
+    "marital_status": "widowed",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Mareile-Rose-Ring 23",
+    "postcode": "50765",
+    "city": "Köln",
+    "registered_since": "2021-08-22",
+    "residence_type": "Nursing home (Pflegeheim)",
+    "facility_id": "ORG-0099",
+    "phone": "+49 221 5469643",
+    "health_insurance": "AOK Rheinland/Hamburg",
+    "insurance_number": "F716361580",
+    "pension_insurance_number": "66 270351 J 771",
+    "tax_id": "23 566 779 307",
+    "id_card_number": "LW1134528",
+    "id_card_valid_until": "2029-09-27",
+    "pflegegrad": 3,
+    "gdb": 70,
+    "merkzeichen": [
+      "G"
+    ],
+    "aids": [
+      "Care bed",
+      "Home emergency call system"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Hard of hearing – speak loudly, slowly and face to face.",
+    "wishes": "No life-prolonging measures (see advance directive).",
+    "profile": "senior_dementia",
+    "date_of_death": "2025-03-07"
+  },
+  "guardianship": {
+    "id": "BTG-0107",
+    "ward_id": "BTR-0107",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 1427/23",
+    "judge": "Dieter Schäfer",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2023-01-26",
+    "last_decision": "2023-01-26",
+    "review_due": "2030-01-26",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Dealings with care facilities (Heim- und Wohnvertragsangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B",
+      "H",
+      "P"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-004",
+    "status": "closed",
+    "end_date": "2025-03-07",
+    "end_reason": "Death of the ward",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "stationary",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0107",
+        "guardianship_id": "BTG-0107",
+        "staff_id": "STF-004",
+        "from": "2023-01-26",
+        "to": "2025-03-07",
+        "court_decision": "2023-01-26"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0159",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE26402918336944705542",
+      "holder": "Hans-Georg Johann",
+      "opened": "2000-07-04",
+      "opening_balance": 2158.54,
+      "opening_balance_date": "2025-01-01",
+      "balance": 611.33,
+      "balance_date": "2025-03-07",
+      "online_banking_by_guardian": true,
+      "closed": "2025-03-07"
+    },
+    {
+      "id": "KTO-0160",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE35675508571241002809",
+      "holder": "Hans-Georg Johann",
+      "opened": "1993-07-17",
+      "opening_balance": 6686.28,
+      "opening_balance_date": "2025-01-01",
+      "balance": 6686.28,
+      "balance_date": "2025-03-07",
+      "online_banking_by_guardian": true,
+      "closed": "2025-03-07"
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0203",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE26402918336944705542",
+      "value_at_start": 2158.54,
+      "value_current": 611.33,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2025-03-07",
+      "account_id": "KTO-0159"
+    },
+    {
+      "id": "VRM-0204",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Sparkasse KölnBonn, DE35675508571241002809",
+      "value_at_start": 6686.28,
+      "value_current": 6686.28,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2025-03-07",
+      "account_id": "KTO-0160"
+    },
+    {
+      "id": "VRM-0205",
+      "type": "Personal allowance account (Verwahrgeld)",
+      "description": "Held by Seniorenresidenz Sonnenhof",
+      "value_at_start": 223.29,
+      "value_current": 378.78,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2025-03-07",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0529",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 1710.91,
+      "approved_from": "2019-07-11",
+      "approved_until": "",
+      "status": "ended (case closed)",
+      "file_number": "36344/971H",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-0530",
+      "type": "Care level 3 (Pflegegrad 3)",
+      "provider": "AOK Rheinland/Hamburg – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2024-06-17",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "12283/208E",
+      "notes": "full inpatient care"
+    },
+    {
+      "id": "LST-0531",
+      "type": "Long-term care assistance (Hilfe zur Pflege, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 1930.03,
+      "approved_from": "2024-05-01",
+      "approved_until": "2025-04-30",
+      "status": "expired – renewed",
+      "file_number": "26377/871A",
+      "notes": "paid directly to the care home"
+    },
+    {
+      "id": "LST-0532",
+      "type": "Severe disability pass, degree of disability 70, marks G",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2022-06-30",
+      "approved_until": "2027-10-14",
+      "status": "valid",
+      "file_number": "13612/868D",
+      "notes": ""
+    },
+    {
+      "id": "LST-0533",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "AOK Rheinland/Hamburg",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "62054/994E",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0301",
+      "icd10": "F01.3",
+      "description": "Mixed cortical and subcortical vascular dementia",
+      "kind": "Primary diagnosis",
+      "since": "2009-10-28",
+      "treated_by": "Praxis Dr. med. Hans-Walter Bärer"
+    },
+    {
+      "id": "DIA-0302",
+      "icd10": "E78.0",
+      "description": "Pure hypercholesterolaemia",
+      "kind": "Secondary diagnosis",
+      "since": "2010-11-05",
+      "treated_by": "Praxis Dr. med. Marjan Rogge"
+    },
+    {
+      "id": "DIA-0303",
+      "icd10": "N39.48",
+      "description": "Other specified urinary incontinence",
+      "kind": "Secondary diagnosis",
+      "since": "2009-12-29",
+      "treated_by": "Praxis Dr. med. Andy Oderwald"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0279",
+      "drug": "Acetylsalicylic acid",
+      "dose": "100 mg",
+      "schedule": "1-0-0",
+      "indication_icd10": "F01.3",
+      "prescribed_by": "Praxis Dr. med. Hans-Walter Bärer",
+      "since": "2025-07-22",
+      "administered_by": "care home staff",
+      "notes": ""
+    },
+    {
+      "id": "MED-0280",
+      "drug": "Atorvastatin",
+      "dose": "20 mg",
+      "schedule": "0-0-1",
+      "indication_icd10": "E78.0",
+      "prescribed_by": "Praxis Dr. med. Marjan Rogge",
+      "since": "2012-05-11",
+      "administered_by": "care home staff",
+      "notes": ""
+    }
+  ],
+  "court_approvals": [
+    {
+      "id": "GEN-0019",
+      "guardianship_id": "BTG-0107",
+      "type": "Approval of termination of the ward's tenancy (§ 1833 BGB)",
+      "decided": "2026-09-18",
+      "valid_until": "",
+      "status": "granted",
+      "related_record": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1143",
+      "guardianship_id": "BTG-0107",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-13",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1144",
+      "guardianship_id": "BTG-0107",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-21",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1145",
+      "guardianship_id": "BTG-0107",
+      "type": "Final report (Schlussbericht, § 1872 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-07",
+      "due_date": "2025-04-18",
+      "submitted": "2025-05-10",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    },
+    {
+      "id": "BER-1146",
+      "guardianship_id": "BTG-0107",
+      "type": "Final accounts (Schlussrechnung, § 1872 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-07",
+      "due_date": "2025-04-18",
+      "submitted": "2025-04-19",
+      "status": "approved",
+      "prepared_by": "STF-004"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0596",
+      "role": "GP",
+      "name": "Praxis Dr. med. Marjan Rogge",
+      "relation": "",
+      "organization_id": "ORG-0066",
+      "phone": "+49 162 57775103",
+      "email": "praxis@praxis-dr-med-marjan-rogge.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0597",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Hans-Walter Bärer",
+      "relation": "",
+      "organization_id": "ORG-0078",
+      "phone": "+49 221 5955396",
+      "email": "praxis@praxis-dr-med-hans-walter-barer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0598",
+      "role": "Specialist (Urology)",
+      "name": "Praxis Dr. med. Andy Oderwald",
+      "relation": "",
+      "organization_id": "ORG-0087",
+      "phone": "+49 221 4494880",
+      "email": "praxis@praxis-dr-med-andy-oderwald.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0599",
+      "role": "Relative",
+      "name": "Carin Johann",
+      "relation": "Niece",
+      "organization_id": "",
+      "phone": "",
+      "email": "carin.johann@example.org",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-0600",
+      "role": "Facility / key worker",
+      "name": "Nicole Hartung (Seniorenresidenz Sonnenhof)",
+      "relation": "",
+      "organization_id": "ORG-0099",
+      "phone": "+49 221 4774183",
+      "email": "kontakt@seniorenresidenz-sonnenhof.example",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00628",
+      "guardianship_id": "BTG-0107",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-07",
+      "months": 2.23,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 422.9,
+      "submitted": "2025-03-21",
+      "status": "paid",
+      "paid_date": "2025-05-09",
+      "amount_paid": 422.9,
+      "guardian_id": "STF-004"
+    }
+  ],
+  "activity_summary": {
+    "count": 5,
+    "home_visits": 0
+  }
+}

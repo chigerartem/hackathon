@@ -1,0 +1,536 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0016",
+    "salutation": "Ms",
+    "first_name": "Natascha",
+    "last_name": "Kambs",
+    "birth_name": "",
+    "birth_date": "1994-10-24",
+    "place_of_birth": "Düsseldorf",
+    "age": 32,
+    "gender": "female",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Roman Catholic",
+    "street": "Meinhard-Wulff-Platz 28",
+    "postcode": "51101",
+    "city": "Köln",
+    "registered_since": "2017-10-26",
+    "residence_type": "Living with relatives",
+    "facility_id": "",
+    "phone": "+49 221 4854387",
+    "health_insurance": "KKH Kaufmännische Krankenkasse",
+    "insurance_number": "K534244788",
+    "pension_insurance_number": "65 241094 K 552",
+    "tax_id": "28 833 154 197",
+    "id_card_number": "L13314386",
+    "id_card_valid_until": "2029-08-31",
+    "pflegegrad": 0,
+    "gdb": 50,
+    "merkzeichen": [
+      "G",
+      "B",
+      "H"
+    ],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "Cannot read – explain important content verbally.",
+    "wishes": "Wants to keep working in the workshop.",
+    "profile": "intellectual_disability",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0016",
+    "ward_id": "BTR-0016",
+    "court_id": "CRT-01",
+    "case_number": "41 XVII 670/23",
+    "judge": "Ansgar Davids",
+    "rechtspfleger": "Heinz-Jürgen Heintze",
+    "start_date": "2023-03-31",
+    "last_decision": "2023-03-31",
+    "review_due": "2030-03-31",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Determination of residence (Aufenthaltsbestimmung)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B",
+      "A"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-002",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0016",
+        "guardianship_id": "BTG-0016",
+        "staff_id": "STF-002",
+        "from": "2023-03-31",
+        "to": "",
+        "court_decision": "2023-03-31"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0026",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Commerzbank",
+      "bic": "COBADEFFXXX",
+      "iban": "DE09487870394158155350",
+      "holder": "Natascha Kambs",
+      "opened": "2001-09-11",
+      "opening_balance": 796.21,
+      "opening_balance_date": "2025-01-01",
+      "balance": 2517.05,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0033",
+      "type": "Current account",
+      "description": "Commerzbank, DE09487870394158155350",
+      "value_at_start": 796.21,
+      "value_current": 2517.05,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0026"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0069",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 738.88,
+      "approved_from": "2024-02-01",
+      "approved_until": "2025-01-31",
+      "status": "expired – renewed",
+      "file_number": "43888/419G",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0070",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 738.88,
+      "approved_from": "2025-02-01",
+      "approved_until": "2026-01-31",
+      "status": "expired – renewed",
+      "file_number": "16029/996E",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0071",
+      "type": "Basic income support for reduced earning capacity (Grundsicherung bei Erwerbsminderung, SGB XII)",
+      "provider": "Stadt Köln – Amt für Soziales",
+      "amount_monthly": 738.88,
+      "approved_from": "2026-02-01",
+      "approved_until": "2027-01-31",
+      "status": "approved",
+      "file_number": "95864/281C",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0072",
+      "type": "Severe disability pass, degree of disability 50, marks G B H",
+      "provider": "Stadt Köln – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2019-05-17",
+      "approved_until": "2029-03-09",
+      "status": "valid",
+      "file_number": "93101/407G",
+      "notes": ""
+    },
+    {
+      "id": "LST-0073",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "KKH Kaufmännische Krankenkasse",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "13296/209B",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0046",
+      "icd10": "F72.0",
+      "description": "Severe intellectual disability",
+      "kind": "Primary diagnosis",
+      "since": "1997-10-24",
+      "treated_by": "Praxis Dr. med. Herwig Kraus"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0635",
+      "guardianship_id": "BTG-0016",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-29",
+      "status": "approved",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0636",
+      "guardianship_id": "BTG-0016",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-04-02",
+      "status": "approved",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0637",
+      "guardianship_id": "BTG-0016",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-27",
+      "status": "approved",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0638",
+      "guardianship_id": "BTG-0016",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-23",
+      "status": "court query",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0639",
+      "guardianship_id": "BTG-0016",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-002"
+    },
+    {
+      "id": "BER-0640",
+      "guardianship_id": "BTG-0016",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-002"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0079",
+      "role": "GP",
+      "name": "Praxis Dr. med. Hans-Joachim Linke",
+      "relation": "",
+      "organization_id": "ORG-0058",
+      "phone": "+49 221 1751177",
+      "email": "praxis@praxis-dr-med-hans-joachim-linke.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0080",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Herwig Kraus",
+      "relation": "",
+      "organization_id": "ORG-0069",
+      "phone": "+49 221 9010817",
+      "email": "praxis@praxis-dr-med-herwig-kraus.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0081",
+      "role": "Relative",
+      "name": "Nikola Kambs",
+      "relation": "Father",
+      "organization_id": "",
+      "phone": "",
+      "email": "nikola.kambs@example.org",
+      "emergency_contact": true,
+      "notes": "ward lives with this relative"
+    },
+    {
+      "id": "KON-0082",
+      "role": "Relative",
+      "name": "Ottmar Kambs",
+      "relation": "Father",
+      "organization_id": "",
+      "phone": "+49 221 8340448",
+      "email": "",
+      "emergency_contact": false,
+      "notes": "occasional contact"
+    },
+    {
+      "id": "KON-0083",
+      "role": "Relative",
+      "name": "Wolf Kambs",
+      "relation": "Father",
+      "organization_id": "",
+      "phone": "+49 221 2217579",
+      "email": "",
+      "emergency_contact": false,
+      "notes": "occasional contact"
+    },
+    {
+      "id": "KON-0084",
+      "role": "Benefits caseworker",
+      "name": "Maria-Luise Seidel (Stadt Köln – Amt für Soziales)",
+      "relation": "",
+      "organization_id": "ORG-0002",
+      "phone": "+49 221 9249732",
+      "email": "m.seidel@stadt-koln-amt-fur-soziales.example",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0094",
+      "staff_id": "STF-002",
+      "date": "2026-10-05",
+      "time": "13:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Hans-Joachim Linke",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0095",
+      "staff_id": "STF-002",
+      "date": "2026-10-01",
+      "time": "15:45",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Hans-Joachim Linke",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0096",
+      "staff_id": "STF-002",
+      "date": "2026-09-28",
+      "time": "15:00",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Herwig Kraus",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0097",
+      "staff_id": "STF-002",
+      "date": "2026-11-30",
+      "time": "08:45",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Herwig Kraus",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0098",
+      "staff_id": "STF-002",
+      "date": "2026-11-02",
+      "time": "08:15",
+      "type": "Home visit by guardian",
+      "location": "Meinhard-Wulff-Platz 28, Köln",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0060",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0016",
+      "title": "Answer court query on annual accounts 2025",
+      "category": "Court",
+      "due_date": "2026-12-16",
+      "priority": "high",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0061",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0016",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0062",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0016",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0063",
+      "staff_id": "STF-002",
+      "guardianship_id": "BTG-0016",
+      "title": "Cancel mobile phone contract",
+      "category": "Other",
+      "due_date": "2026-12-27",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00086",
+      "guardianship_id": "BTG-0016",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 877.0,
+      "submitted": "2025-04-22",
+      "status": "paid (reduced by court)",
+      "paid_date": "2025-05-15",
+      "amount_paid": 748.25,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00087",
+      "guardianship_id": "BTG-0016",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-14",
+      "status": "paid",
+      "paid_date": "2025-08-13",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00088",
+      "guardianship_id": "BTG-0016",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-13",
+      "status": "paid",
+      "paid_date": "2025-12-08",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00089",
+      "guardianship_id": "BTG-0016",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-21",
+      "status": "paid",
+      "paid_date": "2026-02-12",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00090",
+      "guardianship_id": "BTG-0016",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-13",
+      "status": "paid",
+      "paid_date": "2026-05-04",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00091",
+      "guardianship_id": "BTG-0016",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-16",
+      "status": "paid",
+      "paid_date": "2026-09-07",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-002"
+    },
+    {
+      "id": "VRG-00092",
+      "guardianship_id": "BTG-0016",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-08",
+      "status": "paid",
+      "paid_date": "2026-11-26",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-002"
+    }
+  ],
+  "activity_summary": {
+    "count": 82,
+    "home_visits": 17
+  }
+}

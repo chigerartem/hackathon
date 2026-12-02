@@ -1,0 +1,109 @@
+id,date,start_time,title,type,venue,speaker_staff_id,attendees,registered,status
+EVT-001,2025-01-20,18:00,Exchange evening for volunteer guardians (Erfahrungsaustausch),Peer exchange,Online (video conference),STF-010,13,5,held
+EVT-002,2025-01-27,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Bürgerhaus Leverkusen-Opladen,STF-003,30,5,held
+EVT-003,2025-01-22,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Bürgerhaus Leverkusen-Opladen,STF-006,27,10,held
+EVT-004,2025-02-10,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 1/3",Training,Online (video conference),STF-010,9,16,held
+EVT-005,2025-02-17,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 2/3",Training,Online (video conference),STF-010,9,22,held
+EVT-006,2025-02-24,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 3/3",Training,Bürgerhaus Leverkusen-Opladen,STF-010,8,20,held
+EVT-007,2025-02-20,18:00,Exchange evening for volunteer guardians (Erfahrungsaustausch),Peer exchange,Bürgerhaus Leverkusen-Opladen,STF-010,6,16,held
+EVT-008,2025-02-26,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Stadtbibliothek Köln – Zentralbibliothek,STF-010,34,16,held
+EVT-009,2025-02-10,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Rhein-Hilfe branch office Bonn,STF-002,49,9,held
+EVT-010,2025-03-20,18:00,Exchange evening for volunteer guardians (Erfahrungsaustausch),Peer exchange,Rhein-Hilfe branch office Bonn,STF-010,6,22,held
+EVT-011,2025-03-24,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Ev. Gemeindezentrum Bergisch Gladbach,STF-003,55,27,held
+EVT-012,2025-03-18,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Stadtbibliothek Köln – Zentralbibliothek,STF-003,20,27,held
+EVT-013,2025-03-25,17:00,Workshop: Applying for social benefits as a guardian,Training,"Rhein-Hilfe head office, meeting room",STF-009,8,11,held
+EVT-014,2025-04-21,18:00,Exchange evening for volunteer guardians (Erfahrungsaustausch),Peer exchange,Haus der Familie Bonn,STF-010,6,6,held
+EVT-015,2025-04-14,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Online (video conference),STF-009,37,20,held
+EVT-016,2025-04-11,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Haus der Familie Bonn,STF-010,60,14,held
+EVT-017,2025-05-08,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 1/3",Training,"Gemeindesaal St. Severin, Köln",STF-010,13,25,held
+EVT-018,2025-05-15,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 2/3",Training,"Rhein-Hilfe head office, meeting room",STF-010,13,8,held
+EVT-019,2025-05-22,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 3/3",Training,Bürgerhaus Leverkusen-Opladen,STF-010,13,17,held
+EVT-020,2025-05-20,18:00,Exchange evening for volunteer guardians (Erfahrungsaustausch),Peer exchange,Bürgerhaus Leverkusen-Opladen,STF-010,13,15,held
+EVT-021,2025-05-19,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Online (video conference),STF-008,35,13,held
+EVT-022,2025-05-05,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Bürgerhaus Leverkusen-Opladen,STF-007,17,24,held
+EVT-023,2025-06-20,18:00,Exchange evening for volunteer guardians (Erfahrungsaustausch),Peer exchange,Online (video conference),STF-010,8,14,held
+EVT-024,2025-06-06,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,"Rhein-Hilfe head office, meeting room",STF-002,32,14,held
+EVT-025,2025-06-17,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Bürgerhaus Leverkusen-Opladen,STF-010,57,10,held
+EVT-026,2025-06-16,17:00,Workshop: Communicating with people living with dementia,Training,Ev. Gemeindezentrum Bergisch Gladbach,STF-009,13,6,held
+EVT-027,2025-07-22,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,"Gemeindesaal St. Severin, Köln",STF-007,29,7,held
+EVT-028,2025-07-24,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Online (video conference),STF-007,35,30,held
+EVT-029,2025-08-04,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Ev. Gemeindezentrum Bergisch Gladbach,STF-003,50,6,held
+EVT-030,2025-08-07,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Rhein-Hilfe branch office Bonn,STF-002,27,16,held
+EVT-031,2025-09-08,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 1/3",Training,"Gemeindesaal St. Severin, Köln",STF-010,14,24,held
+EVT-032,2025-09-15,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 2/3",Training,Ev. Gemeindezentrum Bergisch Gladbach,STF-010,10,16,held
+EVT-033,2025-09-22,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 3/3",Training,Ev. Gemeindezentrum Bergisch Gladbach,STF-010,13,29,held
+EVT-034,2025-09-22,18:00,Exchange evening for volunteer guardians (Erfahrungsaustausch),Peer exchange,Seniorennetzwerk Köln-Nippes,STF-010,7,21,held
+EVT-035,2025-09-15,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,"Rhein-Hilfe head office, meeting room",STF-006,53,12,held
+EVT-036,2025-09-08,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Seniorennetzwerk Köln-Nippes,STF-010,59,20,held
+EVT-037,2025-10-20,18:00,Exchange evening for volunteer guardians (Erfahrungsaustausch),Peer exchange,Bürgerhaus Leverkusen-Opladen,STF-010,14,22,held
+EVT-038,2025-10-13,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Ev. Gemeindezentrum Bergisch Gladbach,STF-005,57,11,held
+EVT-039,2025-10-27,17:00,Workshop: Applying for social benefits as a guardian,Training,Ev. Gemeindezentrum Bergisch Gladbach,STF-006,19,11,held
+EVT-040,2025-11-10,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 1/3",Training,Seniorennetzwerk Köln-Nippes,STF-010,9,7,held
+EVT-041,2025-11-17,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 2/3",Training,Seniorennetzwerk Köln-Nippes,STF-010,15,27,held
+EVT-042,2025-11-24,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 3/3",Training,Stadtbibliothek Köln – Zentralbibliothek,STF-010,15,30,held
+EVT-043,2025-11-20,18:00,Exchange evening for volunteer guardians (Erfahrungsaustausch),Peer exchange,Rhein-Hilfe branch office Bonn,STF-010,16,26,held
+EVT-044,2025-11-25,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Online (video conference),STF-002,47,14,held
+EVT-045,2025-11-12,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Seniorennetzwerk Köln-Nippes,STF-003,57,30,held
+EVT-046,2025-11-14,17:00,Workshop: Communicating with people living with dementia,Training,Haus der Familie Bonn,STF-007,16,8,held
+EVT-047,2025-12-08,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,"Gemeindesaal St. Severin, Köln",STF-004,43,16,held
+EVT-048,2025-12-22,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Ev. Gemeindezentrum Bergisch Gladbach,STF-010,35,30,held
+EVT-049,2026-01-20,18:00,Exchange evening for volunteer guardians (Erfahrungsaustausch),Peer exchange,Seniorennetzwerk Köln-Nippes,STF-010,14,24,held
+EVT-050,2026-01-05,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Ev. Gemeindezentrum Bergisch Gladbach,STF-005,37,21,held
+EVT-051,2026-02-09,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 1/3",Training,Bürgerhaus Leverkusen-Opladen,STF-010,14,23,held
+EVT-052,2026-02-16,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 2/3",Training,Seniorennetzwerk Köln-Nippes,STF-010,9,15,held
+EVT-053,2026-02-23,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 3/3",Training,Ev. Gemeindezentrum Bergisch Gladbach,STF-010,9,19,held
+EVT-054,2026-02-20,18:00,Exchange evening for volunteer guardians (Erfahrungsaustausch),Peer exchange,Online (video conference),STF-010,16,16,held
+EVT-055,2026-02-27,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Seniorennetzwerk Köln-Nippes,STF-009,52,29,held
+EVT-056,2026-02-09,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,"Gemeindesaal St. Severin, Köln",STF-007,44,8,held
+EVT-057,2026-03-20,18:00,Exchange evening for volunteer guardians (Erfahrungsaustausch),Peer exchange,Seniorennetzwerk Köln-Nippes,STF-010,14,14,held
+EVT-058,2026-03-09,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Haus der Familie Bonn,STF-006,57,16,held
+EVT-059,2026-03-19,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,"Rhein-Hilfe head office, meeting room",STF-005,17,11,held
+EVT-060,2026-03-25,17:00,Workshop: Applying for social benefits as a guardian,Training,Seniorennetzwerk Köln-Nippes,STF-010,12,25,held
+EVT-061,2026-04-20,18:00,Exchange evening for volunteer guardians (Erfahrungsaustausch),Peer exchange,Online (video conference),STF-010,10,7,held
+EVT-062,2026-04-21,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Seniorennetzwerk Köln-Nippes,STF-010,21,26,held
+EVT-063,2026-04-22,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,"Gemeindesaal St. Severin, Köln",STF-010,33,5,held
+EVT-064,2026-05-08,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 1/3",Training,"Gemeindesaal St. Severin, Köln",STF-010,9,25,held
+EVT-065,2026-05-15,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 2/3",Training,Haus der Familie Bonn,STF-010,12,29,held
+EVT-066,2026-05-22,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 3/3",Training,"Gemeindesaal St. Severin, Köln",STF-010,14,20,held
+EVT-067,2026-05-20,18:00,Exchange evening for volunteer guardians (Erfahrungsaustausch),Peer exchange,Online (video conference),STF-010,16,14,held
+EVT-068,2026-05-18,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Bürgerhaus Leverkusen-Opladen,STF-004,55,14,held
+EVT-069,2026-05-18,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,"Gemeindesaal St. Severin, Köln",STF-002,56,10,held
+EVT-070,2026-06-22,18:00,Exchange evening for volunteer guardians (Erfahrungsaustausch),Peer exchange,Bürgerhaus Leverkusen-Opladen,STF-010,13,20,held
+EVT-071,2026-06-09,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Seniorennetzwerk Köln-Nippes,STF-006,50,15,held
+EVT-072,2026-06-25,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Rhein-Hilfe branch office Bonn,STF-006,58,17,held
+EVT-073,2026-06-08,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Online (video conference),STF-006,44,8,held
+EVT-074,2026-06-15,17:00,Workshop: Communicating with people living with dementia,Training,Ev. Gemeindezentrum Bergisch Gladbach,STF-007,11,8,held
+EVT-075,2026-07-17,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Stadtbibliothek Köln – Zentralbibliothek,STF-004,21,6,held
+EVT-076,2026-07-13,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Bürgerhaus Leverkusen-Opladen,STF-007,51,12,held
+EVT-077,2026-08-13,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Rhein-Hilfe branch office Bonn,STF-010,58,11,held
+EVT-078,2026-08-27,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Online (video conference),STF-003,43,19,held
+EVT-079,2026-09-08,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 1/3",Training,"Rhein-Hilfe head office, meeting room",STF-010,15,20,held
+EVT-080,2026-09-15,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 2/3",Training,Stadtbibliothek Köln – Zentralbibliothek,STF-010,8,17,held
+EVT-081,2026-09-22,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 3/3",Training,Haus der Familie Bonn,STF-010,15,11,held
+EVT-082,2026-09-21,18:00,Exchange evening for volunteer guardians (Erfahrungsaustausch),Peer exchange,Rhein-Hilfe branch office Bonn,STF-010,15,6,held
+EVT-083,2026-09-14,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Ev. Gemeindezentrum Bergisch Gladbach,STF-008,50,14,held
+EVT-084,2026-10-20,18:00,Exchange evening for volunteer guardians (Erfahrungsaustausch),Peer exchange,"Gemeindesaal St. Severin, Köln",STF-010,14,8,held
+EVT-085,2026-10-07,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Rhein-Hilfe branch office Bonn,STF-005,58,29,held
+EVT-086,2026-10-15,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Bürgerhaus Leverkusen-Opladen,STF-006,14,6,held
+EVT-087,2026-10-21,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Rhein-Hilfe branch office Bonn,STF-009,24,22,held
+EVT-088,2026-10-26,17:00,Workshop: Applying for social benefits as a guardian,Training,Bürgerhaus Leverkusen-Opladen,STF-006,9,21,held
+EVT-089,2026-11-09,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 1/3",Training,Online (video conference),STF-010,15,13,held
+EVT-090,2026-11-16,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 2/3",Training,Seniorennetzwerk Köln-Nippes,STF-010,9,8,held
+EVT-091,2026-11-23,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 3/3",Training,Rhein-Hilfe branch office Bonn,STF-010,14,30,held
+EVT-092,2026-11-20,18:00,Exchange evening for volunteer guardians (Erfahrungsaustausch),Peer exchange,Online (video conference),STF-010,11,16,held
+EVT-093,2026-11-09,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Bürgerhaus Leverkusen-Opladen,STF-010,44,21,held
+EVT-094,2026-11-04,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Seniorennetzwerk Köln-Nippes,STF-010,14,27,held
+EVT-095,2026-11-16,17:00,Workshop: Communicating with people living with dementia,Training,Ev. Gemeindezentrum Bergisch Gladbach,STF-007,20,21,held
+EVT-096,2026-12-07,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Seniorennetzwerk Köln-Nippes,STF-010,,44,planned
+EVT-097,2026-12-14,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Seniorennetzwerk Köln-Nippes,STF-010,,32,planned
+EVT-098,2026-12-15,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,"Rhein-Hilfe head office, meeting room",STF-010,,59,planned
+EVT-099,2027-01-20,18:00,Exchange evening for volunteer guardians (Erfahrungsaustausch),Peer exchange,Rhein-Hilfe branch office Bonn,STF-010,,15,planned
+EVT-100,2027-01-25,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Ev. Gemeindezentrum Bergisch Gladbach,STF-010,,31,planned
+EVT-101,2027-01-04,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Stadtbibliothek Köln – Zentralbibliothek,STF-006,,33,planned
+EVT-102,2027-01-18,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,"Gemeindesaal St. Severin, Köln",STF-010,,31,planned
+EVT-103,2027-02-08,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 1/3",Training,"Rhein-Hilfe head office, meeting room",STF-010,,15,planned
+EVT-104,2027-02-15,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 2/3",Training,"Gemeindesaal St. Severin, Köln",STF-010,,11,planned
+EVT-105,2027-02-22,18:00,"Introductory course for volunteer guardians (Einführungskurs), session 3/3",Training,Seniorennetzwerk Köln-Nippes,STF-010,,15,planned
+EVT-106,2027-02-22,18:00,Exchange evening for volunteer guardians (Erfahrungsaustausch),Peer exchange,Bürgerhaus Leverkusen-Opladen,STF-010,,14,planned
+EVT-107,2027-02-24,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Stadtbibliothek Köln – Zentralbibliothek,STF-004,,14,planned
+EVT-108,2027-02-09,18:00,Information evening: Lasting power of attorney and advance directive (Vorsorgevollmacht & Patientenverfügung),Public information,Rhein-Hilfe branch office Bonn,STF-010,,40,planned

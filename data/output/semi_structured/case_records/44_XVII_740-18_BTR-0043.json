@@ -1,0 +1,622 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0043",
+    "salutation": "Ms",
+    "first_name": "Natalija",
+    "last_name": "Mans",
+    "birth_name": "",
+    "birth_date": "2001-04-12",
+    "place_of_birth": "Wesel",
+    "age": 25,
+    "gender": "female",
+    "marital_status": "single",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Orthodox",
+    "street": "Kambsplatz 97-55",
+    "postcode": "51376",
+    "city": "Leverkusen",
+    "registered_since": "2019-04-12",
+    "residence_type": "Own flat",
+    "facility_id": "",
+    "phone": "+49 214 8173915",
+    "health_insurance": "AOK Rheinland/Hamburg",
+    "insurance_number": "M107117010",
+    "pension_insurance_number": "57 120401 M 511",
+    "tax_id": "79 615 753 163",
+    "id_card_number": "LL5594782",
+    "id_card_valid_until": "2033-12-06",
+    "pflegegrad": 0,
+    "gdb": 0,
+    "merkzeichen": [],
+    "aids": [],
+    "advance_directive": false,
+    "communication_notes": "In a crisis, contact via the social psychiatric service.",
+    "wishes": "Wants the weekly allowance in two instalments.",
+    "profile": "psychiatric",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0043",
+    "ward_id": "BTR-0043",
+    "court_id": "CRT-03",
+    "case_number": "44 XVII 740/18",
+    "judge": "Trude Budig",
+    "rechtspfleger": "Zeljko Bohnbach",
+    "start_date": "2018-10-08",
+    "last_decision": "2025-09-05",
+    "review_due": "2032-09-05",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)",
+      "Receiving, opening and withholding mail (Postangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "B",
+      "P"
+    ],
+    "consent_reservation": "Consent reservation for asset management (Einwilligungsvorbehalt, § 1825 BGB)",
+    "current_guardian_id": "STF-003",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "31 March",
+    "assignments": [
+      {
+        "id": "ZUW-0043",
+        "guardianship_id": "BTG-0043",
+        "staff_id": "STF-003",
+        "from": "2018-10-08",
+        "to": "",
+        "court_decision": "2018-10-08"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0065",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Kreissparkasse Köln",
+      "bic": "COKSDE33XXX",
+      "iban": "DE07755939299042281553",
+      "holder": "Natalija Mans",
+      "opened": "2006-02-19",
+      "opening_balance": 1230.74,
+      "opening_balance_date": "2025-01-01",
+      "balance": 4349.6,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0085",
+      "type": "Current account",
+      "description": "Kreissparkasse Köln, DE07755939299042281553",
+      "value_at_start": 1230.74,
+      "value_current": 4349.6,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0065"
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-0204",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Leverkusen",
+      "amount_monthly": 1105.74,
+      "approved_from": "2024-12-01",
+      "approved_until": "2025-11-30",
+      "status": "expired – renewed",
+      "file_number": "95745/426B",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0205",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Leverkusen",
+      "amount_monthly": 1105.74,
+      "approved_from": "2025-12-01",
+      "approved_until": "2026-11-30",
+      "status": "expired – renewed",
+      "file_number": "77120/116B",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0206",
+      "type": "Citizen's income (Bürgergeld, SGB II)",
+      "provider": "Jobcenter Leverkusen",
+      "amount_monthly": 1105.74,
+      "approved_from": "2026-12-01",
+      "approved_until": "2027-11-30",
+      "status": "approved",
+      "file_number": "62168/512E",
+      "notes": "includes housing costs (Kosten der Unterkunft)"
+    },
+    {
+      "id": "LST-0207",
+      "type": "Broadcasting fee exemption (Rundfunkbeitragsbefreiung)",
+      "provider": "ARD ZDF Deutschlandradio Beitragsservice",
+      "amount_monthly": null,
+      "approved_from": "2026-05-01",
+      "approved_until": "2027-04-30",
+      "status": "approved",
+      "file_number": "11485/261D",
+      "notes": ""
+    },
+    {
+      "id": "LST-0208",
+      "type": "Exemption from prescription co-payments 2026 (Zuzahlungsbefreiung)",
+      "provider": "AOK Rheinland/Hamburg",
+      "amount_monthly": null,
+      "approved_from": "2026-01-01",
+      "approved_until": "2026-12-31",
+      "status": "approved",
+      "file_number": "65492/238A",
+      "notes": "apply for 2027 in December"
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0123",
+      "icd10": "F20.0",
+      "description": "Paranoid schizophrenia",
+      "kind": "Primary diagnosis",
+      "since": "2019-04-21",
+      "treated_by": "Praxis Dr. med. Senta Kreusel"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0112",
+      "drug": "Paliperidone palmitate (depot)",
+      "dose": "100 mg",
+      "schedule": "every 4 weeks i.m.",
+      "indication_icd10": "F20.0",
+      "prescribed_by": "Praxis Dr. med. Senta Kreusel",
+      "since": "2025-03-24",
+      "administered_by": "facility staff",
+      "notes": ""
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-0790",
+      "guardianship_id": "BTG-0043",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-27",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0791",
+      "guardianship_id": "BTG-0043",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-03-31",
+      "submitted": "2025-03-16",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0792",
+      "guardianship_id": "BTG-0043",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-23",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0793",
+      "guardianship_id": "BTG-0043",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-03-31",
+      "submitted": "2026-03-10",
+      "status": "approved",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0794",
+      "guardianship_id": "BTG-0043",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    },
+    {
+      "id": "BER-0795",
+      "guardianship_id": "BTG-0043",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-03-31",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-003"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-0231",
+      "role": "GP",
+      "name": "Praxis Dr. med. Urban Eimer",
+      "relation": "",
+      "organization_id": "ORG-0065",
+      "phone": "+49 214 6650190",
+      "email": "praxis@praxis-dr-med-urban-eimer.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0232",
+      "role": "Specialist (Psychiatry)",
+      "name": "Praxis Dr. med. Senta Kreusel",
+      "relation": "",
+      "organization_id": "ORG-0074",
+      "phone": "+49 160 90889098",
+      "email": "praxis@praxis-dr-med-senta-kreusel.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0233",
+      "role": "Relative",
+      "name": "Silvester Mans",
+      "relation": "Sister",
+      "organization_id": "",
+      "phone": "+49 214 4142799",
+      "email": "",
+      "emergency_contact": true,
+      "notes": ""
+    },
+    {
+      "id": "KON-0234",
+      "role": "Relative",
+      "name": "Annelise Mans",
+      "relation": "Mother",
+      "organization_id": "",
+      "phone": "+49 214 5427115",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0235",
+      "role": "Benefits caseworker",
+      "name": "Steffen Schleich (Jobcenter Leverkusen)",
+      "relation": "",
+      "organization_id": "ORG-0019",
+      "phone": "+49 214 2971230",
+      "email": "s.schleich@jobcenter-leverkusen.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0236",
+      "role": "Social psychiatric service",
+      "name": "Marie-Louise Girschner (SpDi)",
+      "relation": "",
+      "organization_id": "ORG-0133",
+      "phone": "+49 221 3979923",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-0237",
+      "role": "Landlord",
+      "name": "Wohnungsgenossenschaft Am Dom eG",
+      "relation": "",
+      "organization_id": "",
+      "phone": "+49 214 7252244",
+      "email": "",
+      "emergency_contact": false,
+      "notes": ""
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-0274",
+      "staff_id": "STF-003",
+      "date": "2027-01-22",
+      "time": "10:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Urban Eimer",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0275",
+      "staff_id": "STF-003",
+      "date": "2026-09-22",
+      "time": "11:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Urban Eimer",
+      "guardian_attends": true,
+      "status": "cancelled",
+      "notes": ""
+    },
+    {
+      "id": "TER-0276",
+      "staff_id": "STF-003",
+      "date": "2026-11-19",
+      "time": "09:00",
+      "type": "Specialist appointment (Psychiatry)",
+      "location": "Praxis Dr. med. Senta Kreusel",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0277",
+      "staff_id": "STF-003",
+      "date": "2026-11-24",
+      "time": "15:30",
+      "type": "Depot injection",
+      "location": "Praxis Dr. med. Senta Kreusel",
+      "guardian_attends": false,
+      "status": "cancelled",
+      "notes": ""
+    },
+    {
+      "id": "TER-0278",
+      "staff_id": "STF-003",
+      "date": "2026-12-22",
+      "time": "12:45",
+      "type": "Depot injection",
+      "location": "Praxis Dr. med. Senta Kreusel",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0279",
+      "staff_id": "STF-003",
+      "date": "2027-01-19",
+      "time": "14:15",
+      "type": "Depot injection",
+      "location": "Praxis Dr. med. Senta Kreusel",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0280",
+      "staff_id": "STF-003",
+      "date": "2027-02-16",
+      "time": "12:15",
+      "type": "Depot injection",
+      "location": "Praxis Dr. med. Senta Kreusel",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0281",
+      "staff_id": "STF-003",
+      "date": "2026-09-18",
+      "time": "12:15",
+      "type": "Jobcenter appointment",
+      "location": "Jobcenter Leverkusen",
+      "guardian_attends": false,
+      "status": "cancelled",
+      "notes": ""
+    },
+    {
+      "id": "TER-0282",
+      "staff_id": "STF-003",
+      "date": "2026-09-21",
+      "time": "14:30",
+      "type": "Home visit by guardian",
+      "location": "Kambsplatz 97-55, Leverkusen",
+      "guardian_attends": true,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-0283",
+      "staff_id": "STF-003",
+      "date": "2026-12-14",
+      "time": "08:15",
+      "type": "Home visit by guardian",
+      "location": "Kambsplatz 97-55, Leverkusen",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-0284",
+      "staff_id": "STF-003",
+      "date": "2027-01-13",
+      "time": "13:00",
+      "type": "Home visit by guardian",
+      "location": "Kambsplatz 97-55, Leverkusen",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "tasks": [
+    {
+      "id": "AUF-0158",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0043",
+      "title": "Prepare annual report for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0159",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0043",
+      "title": "Prepare annual accounts for 2026",
+      "category": "Court",
+      "due_date": "2027-03-31",
+      "priority": "medium",
+      "status": "open",
+      "source": "automatic"
+    },
+    {
+      "id": "AUF-0160",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0043",
+      "title": "Organise transport for specialist appointment",
+      "category": "Other",
+      "due_date": "2026-12-15",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    },
+    {
+      "id": "AUF-0161",
+      "staff_id": "STF-003",
+      "guardianship_id": "BTG-0043",
+      "title": "Buy winter clothes (release budget)",
+      "category": "Other",
+      "due_date": "2026-12-07",
+      "priority": "low",
+      "status": "done",
+      "source": "manual"
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-00255",
+      "guardianship_id": "BTG-0043",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-08",
+      "status": "paid",
+      "paid_date": "2025-06-09",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00256",
+      "guardianship_id": "BTG-0043",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-21",
+      "status": "paid",
+      "paid_date": "2025-09-18",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00257",
+      "guardianship_id": "BTG-0043",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-22",
+      "status": "paid",
+      "paid_date": "2025-12-22",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00258",
+      "guardianship_id": "BTG-0043",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-13",
+      "status": "paid",
+      "paid_date": "2026-02-02",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00259",
+      "guardianship_id": "BTG-0043",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-20",
+      "status": "paid",
+      "paid_date": "2026-05-15",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00260",
+      "guardianship_id": "BTG-0043",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-14",
+      "status": "paid",
+      "paid_date": "2026-09-25",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-003"
+    },
+    {
+      "id": "VRG-00261",
+      "guardianship_id": "BTG-0043",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-22",
+      "status": "submitted – awaiting payment",
+      "paid_date": "",
+      "amount_paid": 0.0,
+      "guardian_id": "STF-003"
+    }
+  ],
+  "activity_summary": {
+    "count": 92,
+    "home_visits": 27
+  }
+}

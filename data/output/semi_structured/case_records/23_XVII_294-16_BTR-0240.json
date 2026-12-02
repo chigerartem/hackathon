@@ -1,0 +1,516 @@
+{
+  "record_type": "guardianship_case",
+  "schema_version": "1.2",
+  "exported_from": "CuraDesk 5 (fictional SaaS, hosted in Frankfurt am Main)",
+  "exported_at": "2026-12-02T07:30:00+01:00",
+  "ward": {
+    "id": "BTR-0240",
+    "salutation": "Mr",
+    "first_name": "Günther",
+    "last_name": "van der Dussen",
+    "birth_name": "",
+    "birth_date": "1955-10-25",
+    "place_of_birth": "Aachen",
+    "age": 71,
+    "gender": "male",
+    "marital_status": "divorced",
+    "nationality": "German",
+    "languages": "German",
+    "religion": "Protestant",
+    "street": "Heidelinde-Reinhardt-Allee 55-38",
+    "postcode": "53226",
+    "city": "Bonn",
+    "registered_since": "2015-01-08",
+    "residence_type": "Living with relatives",
+    "facility_id": "",
+    "phone": "",
+    "health_insurance": "Techniker Krankenkasse",
+    "insurance_number": "W136407225",
+    "pension_insurance_number": "54 251055 V 360",
+    "tax_id": "53 663 981 760",
+    "id_card_number": "L13853057",
+    "id_card_valid_until": "2031-07-03",
+    "pflegegrad": 3,
+    "gdb": 90,
+    "merkzeichen": [
+      "G"
+    ],
+    "aids": [
+      "Hearing aid",
+      "Shower chair",
+      "Incontinence supplies"
+    ],
+    "advance_directive": false,
+    "communication_notes": "Tires quickly; conversations max. 20 minutes.",
+    "wishes": "Wants to drive a car again.",
+    "profile": "brain_injury",
+    "date_of_death": ""
+  },
+  "guardianship": {
+    "id": "BTG-0240",
+    "ward_id": "BTR-0240",
+    "court_id": "CRT-02",
+    "case_number": "23 XVII 294/16",
+    "judge": "Rolf-Dieter Heuser",
+    "rechtspfleger": "Sigrid Rosenow",
+    "start_date": "2016-04-10",
+    "last_decision": "2023-03-29",
+    "review_due": "2030-03-29",
+    "against_declared_will": false,
+    "scope": [
+      "Asset management (Vermögenssorge)",
+      "Health care (Gesundheitssorge)",
+      "Determination of residence (Aufenthaltsbestimmung)",
+      "Representation before authorities, insurers and benefit agencies (Behördenangelegenheiten)"
+    ],
+    "scope_codes": [
+      "V",
+      "G",
+      "A",
+      "B"
+    ],
+    "consent_reservation": "",
+    "current_guardian_id": "STF-009",
+    "status": "active",
+    "end_date": "",
+    "end_reason": "",
+    "means_status": "mittellos (no assets above EUR 10,000)",
+    "residence_category": "ambulant",
+    "annual_report_period": "calendar year",
+    "annual_report_due_day": "30 April",
+    "assignments": [
+      {
+        "id": "ZUW-0281",
+        "guardianship_id": "BTG-0240",
+        "staff_id": "STF-009",
+        "from": "2016-04-10",
+        "to": "",
+        "court_decision": "2016-04-10"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "KTO-0384",
+      "type": "Current account (Girokonto, guardianship account)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE03567845657933464972",
+      "holder": "Günther van der Dussen",
+      "opened": "2022-11-06",
+      "opening_balance": 797.41,
+      "opening_balance_date": "2025-01-01",
+      "balance": 2362.87,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    },
+    {
+      "id": "KTO-0385",
+      "type": "Savings account (Tagesgeld)",
+      "bank": "Sparkasse KölnBonn",
+      "bic": "COLSDE33XXX",
+      "iban": "DE29325397390814228009",
+      "holder": "Günther van der Dussen",
+      "opened": "2023-08-11",
+      "opening_balance": 1738.73,
+      "opening_balance_date": "2025-01-01",
+      "balance": 1751.77,
+      "balance_date": "2026-12-02",
+      "online_banking_by_guardian": true,
+      "closed": ""
+    }
+  ],
+  "assets": [
+    {
+      "id": "VRM-0512",
+      "type": "Current account",
+      "description": "Sparkasse KölnBonn, DE03567845657933464972",
+      "value_at_start": 797.41,
+      "value_current": 2362.87,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0384"
+    },
+    {
+      "id": "VRM-0513",
+      "type": "Savings account (Tagesgeld)",
+      "description": "Sparkasse KölnBonn, DE29325397390814228009",
+      "value_at_start": 1738.73,
+      "value_current": 1751.77,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": "KTO-0385"
+    },
+    {
+      "id": "VRM-0514",
+      "type": "Funeral provision (Bestattungsvorsorge)",
+      "description": "Trust agreement with Bestattungshaus Rheinfrieden (protected asset)",
+      "value_at_start": 4515.82,
+      "value_current": 4515.82,
+      "valuation_date_start": "2025-01-01",
+      "valuation_date_current": "2026-12-02",
+      "account_id": ""
+    }
+  ],
+  "benefits": [
+    {
+      "id": "LST-1260",
+      "type": "Old-age pension (Altersrente)",
+      "provider": "Deutsche Rentenversicherung Rheinland",
+      "amount_monthly": 906.87,
+      "approved_from": "2014-07-11",
+      "approved_until": "",
+      "status": "current",
+      "file_number": "22960/415C",
+      "notes": "Amount after pension adjustments of 1 July 2025 (+3.74 %) and 1 July 2026 (+4.24 %)"
+    },
+    {
+      "id": "LST-1261",
+      "type": "Care level 3 (Pflegegrad 3)",
+      "provider": "Techniker Krankenkasse – Pflegekasse",
+      "amount_monthly": null,
+      "approved_from": "2023-08-19",
+      "approved_until": "",
+      "status": "assessed",
+      "file_number": "67332/577E",
+      "notes": "care in kind via home care service"
+    },
+    {
+      "id": "LST-1262",
+      "type": "Severe disability pass, degree of disability 90, marks G",
+      "provider": "Stadt Bonn – Schwerbehindertenangelegenheiten",
+      "amount_monthly": null,
+      "approved_from": "2023-03-20",
+      "approved_until": "2029-03-19",
+      "status": "valid",
+      "file_number": "22224/125B",
+      "notes": ""
+    }
+  ],
+  "diagnoses": [
+    {
+      "id": "DIA-0740",
+      "icd10": "T90.5",
+      "description": "Sequelae of intracranial injury",
+      "kind": "Primary diagnosis",
+      "since": "2014-10-21",
+      "treated_by": "Praxis Dr. med. Jann Butte"
+    },
+    {
+      "id": "DIA-0741",
+      "icd10": "G40.9",
+      "description": "Epilepsy, unspecified",
+      "kind": "Secondary diagnosis",
+      "since": "2011-07-22",
+      "treated_by": "Praxis Dr. med. Jann Butte"
+    }
+  ],
+  "medications": [
+    {
+      "id": "MED-0707",
+      "drug": "Levetiracetam",
+      "dose": "500 mg",
+      "schedule": "1-0-1",
+      "indication_icd10": "T90.5",
+      "prescribed_by": "Praxis Dr. med. Jann Butte",
+      "since": "2024-06-16",
+      "administered_by": "self",
+      "notes": ""
+    }
+  ],
+  "hospital_stays": [
+    {
+      "id": "KH-0099",
+      "clinic_id": "ORG-0115",
+      "clinic": "Klinikum Rheinufer",
+      "department": "Geriatrics",
+      "admission": "2026-01-16",
+      "discharge": "2026-01-28",
+      "reason": "Urinary tract infection with delirium",
+      "legal_basis": "voluntary"
+    }
+  ],
+  "court_reports": [
+    {
+      "id": "BER-1906",
+      "guardianship_id": "BTG-0240",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-05-25",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1907",
+      "guardianship_id": "BTG-0240",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2024-01-01",
+      "period_to": "2024-12-31",
+      "due_date": "2025-04-30",
+      "submitted": "2025-04-21",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1908",
+      "guardianship_id": "BTG-0240",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-05-02",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1909",
+      "guardianship_id": "BTG-0240",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2025-01-01",
+      "period_to": "2025-12-31",
+      "due_date": "2026-04-30",
+      "submitted": "2026-05-14",
+      "status": "approved",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1910",
+      "guardianship_id": "BTG-0240",
+      "type": "Annual report (Jahresbericht, § 1863 Abs. 3 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    },
+    {
+      "id": "BER-1911",
+      "guardianship_id": "BTG-0240",
+      "type": "Annual accounts (Rechnungslegung, § 1865 BGB)",
+      "period_from": "2026-01-01",
+      "period_to": "2026-12-31",
+      "due_date": "2027-04-30",
+      "submitted": "",
+      "status": "due",
+      "prepared_by": "STF-009"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "KON-1433",
+      "role": "GP",
+      "name": "Praxis Dr. med. Stephanie Renner",
+      "relation": "",
+      "organization_id": "ORG-0056",
+      "phone": "+49 228 1682524",
+      "email": "praxis@praxis-dr-med-stephanie-renner.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1434",
+      "role": "Specialist (Neurology)",
+      "name": "Praxis Dr. med. Jann Butte",
+      "relation": "",
+      "organization_id": "ORG-0076",
+      "phone": "+49 228 1317071",
+      "email": "praxis@praxis-dr-med-jann-butte.example",
+      "emergency_contact": false,
+      "notes": ""
+    },
+    {
+      "id": "KON-1435",
+      "role": "Relative",
+      "name": "Eberhard van der Dussen",
+      "relation": "Mother",
+      "organization_id": "",
+      "phone": "+49 228 8145280",
+      "email": "",
+      "emergency_contact": true,
+      "notes": "ward lives with this relative"
+    },
+    {
+      "id": "KON-1436",
+      "role": "Relative",
+      "name": "Isabell van der Dussen",
+      "relation": "Mother",
+      "organization_id": "",
+      "phone": "+49 228 8601055",
+      "email": "",
+      "emergency_contact": false,
+      "notes": "occasional contact"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "TER-1512",
+      "staff_id": "STF-009",
+      "date": "2026-12-10",
+      "time": "14:30",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Stephanie Renner",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1513",
+      "staff_id": "STF-009",
+      "date": "2027-02-19",
+      "time": "10:15",
+      "type": "GP appointment",
+      "location": "Praxis Dr. med. Stephanie Renner",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1514",
+      "staff_id": "STF-009",
+      "date": "2027-02-24",
+      "time": "13:00",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Jann Butte",
+      "guardian_attends": false,
+      "status": "planned",
+      "notes": ""
+    },
+    {
+      "id": "TER-1515",
+      "staff_id": "STF-009",
+      "date": "2026-10-26",
+      "time": "11:15",
+      "type": "Specialist appointment (Neurology)",
+      "location": "Praxis Dr. med. Jann Butte",
+      "guardian_attends": false,
+      "status": "done",
+      "notes": ""
+    },
+    {
+      "id": "TER-1516",
+      "staff_id": "STF-009",
+      "date": "2026-12-10",
+      "time": "08:30",
+      "type": "Home visit by guardian",
+      "location": "Heidelinde-Reinhardt-Allee 55-38, Bonn",
+      "guardian_attends": true,
+      "status": "planned",
+      "notes": ""
+    }
+  ],
+  "vbvg_invoices": [
+    {
+      "id": "VRG-01485",
+      "guardianship_id": "BTG-0240",
+      "period_from": "2025-01-01",
+      "period_to": "2025-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-04-17",
+      "status": "paid",
+      "paid_date": "2025-06-23",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01486",
+      "guardianship_id": "BTG-0240",
+      "period_from": "2025-04-01",
+      "period_to": "2025-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-07-24",
+      "status": "paid",
+      "paid_date": "2025-09-01",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01487",
+      "guardianship_id": "BTG-0240",
+      "period_from": "2025-07-01",
+      "period_to": "2025-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2025-10-15",
+      "status": "paid",
+      "paid_date": "2025-11-17",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01488",
+      "guardianship_id": "BTG-0240",
+      "period_from": "2025-10-01",
+      "period_to": "2025-12-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-01-21",
+      "status": "paid",
+      "paid_date": "2026-02-13",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01489",
+      "guardianship_id": "BTG-0240",
+      "period_from": "2026-01-01",
+      "period_to": "2026-03-31",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-04-20",
+      "status": "paid (reduced by court)",
+      "paid_date": "2026-06-08",
+      "amount_paid": 538.6,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01490",
+      "guardianship_id": "BTG-0240",
+      "period_from": "2026-04-01",
+      "period_to": "2026-06-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-07-13",
+      "status": "paid",
+      "paid_date": "2026-08-17",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    },
+    {
+      "id": "VRG-01491",
+      "guardianship_id": "BTG-0240",
+      "period_from": "2026-07-01",
+      "period_to": "2026-09-30",
+      "months": 3.0,
+      "rate_table": "C",
+      "payer": "State treasury (Landeskasse NRW)",
+      "amount_claimed": 837.0,
+      "submitted": "2026-10-09",
+      "status": "paid",
+      "paid_date": "2026-11-19",
+      "amount_paid": 837.0,
+      "guardian_id": "STF-009"
+    }
+  ],
+  "activity_summary": {
+    "count": 59,
+    "home_visits": 15
+  }
+}
