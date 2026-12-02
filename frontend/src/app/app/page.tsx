@@ -16,13 +16,15 @@ function greeting() {
 
 export default async function HomePage() {
   const { supabase, user } = await requireUser();
-  const [{ data: wards }, { data: events }, { data: recent }, { count: inbox }, { count: docCount }] = await Promise.all([
+  const [{ data: wards }, { data: events }, { data: recent }, { count: inbox }, { count: docCount }, { data: openLinks }] = await Promise.all([
     supabase.from("wards").select("id, first_name, last_name").order("last_name"),
     supabase.from("events").select("*").eq("status", "open").lte("due_date", isoInDays(14)).order("due_date"),
     supabase.from("documents").select("*").order("created_at", { ascending: false }).limit(6),
     supabase.from("documents").select("id", { count: "exact", head: true }).is("ward_id", null),
     supabase.from("documents").select("id", { count: "exact", head: true }),
+    supabase.from("events").select("document_id").eq("status", "open").not("document_id", "is", null),
   ]);
+  const openDocIds = new Set((openLinks ?? []).map((e) => e.document_id as string));
   const name = user.user_metadata?.sandbox ? "" : String(user.user_metadata?.full_name ?? "").split(" ")[0];
 
   if (!wards?.length) {
@@ -49,11 +51,11 @@ export default async function HomePage() {
   const overdue = E.filter((e) => e.due_date < t);
   const soon = E.filter((e) => e.due_date >= t);
   const names = Object.fromEntries(wards.map((w) => [w.id, `${w.first_name} ${w.last_name}`]));
-  const tiles: [string, number, string, string][] = [
-    ["Overdue", overdue.length, "text-danger", "/app/deadlines"],
-    ["Due in 14 days", soon.length, "text-accent", "/app/deadlines"],
-    ["Unassigned letters", inbox ?? 0, inbox ? "text-accent" : "text-fg", "/app/inbox"],
-    ["Letters on file", docCount ?? 0, "text-fg", "/app/deadlines"],
+  const tiles: [string, number, string, string, string][] = [
+    ["Overdue", overdue.length, "text-danger", "/app/deadlines", "missed – act now"],
+    ["Due in 14 days", soon.length, "text-accent", "/app/deadlines", "coming up"],
+    ["Unassigned", inbox ?? 0, inbox ? "text-accent" : "text-fg", "/app/inbox", "letters without a person"],
+    ["Letters on file", docCount ?? 0, "text-fg", "/app/deadlines", `for ${wards.length} people`],
   ];
 
   return (
@@ -80,10 +82,11 @@ export default async function HomePage() {
         </div>
 
         <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-2">
-          {tiles.map(([label, n, tone, href]) => (
-            <Link key={label} href={href} className="rounded-xl border border-line px-3.5 py-3 hover:bg-panel transition-colors">
-              <span className={`block text-[22px] leading-none ${n ? tone : "text-faint"}`}>{n}</span>
-              <span className="block mt-1.5 text-[12px] text-faint">{label}</span>
+          {tiles.map(([label, n, tone, href, hint]) => (
+            <Link key={label} href={href} className="rounded-xl bg-panel border border-line px-4 py-3.5 hover:border-line-strong transition-colors">
+              <span className={`block text-[26px] leading-none font-medium ${n ? tone : "text-faint"}`}>{n}</span>
+              <span className="block mt-2 text-[13px] text-fg">{label}</span>
+              <span className="block text-[12px] text-faint">{hint}</span>
             </Link>
           ))}
         </div>
@@ -91,19 +94,22 @@ export default async function HomePage() {
         <div className="mt-12 space-y-10">
           {overdue.length > 0 && (
             <section>
-              <Heading>Overdue · act now</Heading>
+              <Heading hint="These dates have passed. Tick a box when it is done.">Overdue · act now</Heading>
               <EventList events={overdue} wardNames={names} />
             </section>
           )}
           <section>
-            <Heading action={<Link href="/app/deadlines" className="text-[12px] text-faint hover:text-fg">All dates →</Link>}>
+            <Heading
+              hint="Deadlines, appointments and payments the AI found in the post."
+              action={<Link href="/app/deadlines" className="text-[13px] text-muted hover:text-fg">All dates →</Link>}
+            >
               Next two weeks
             </Heading>
             <EventList events={soon} wardNames={names} empty="Nothing due in the next two weeks" />
           </section>
           <section>
-            <Heading>Recently filed</Heading>
-            <DocList docs={(recent ?? []) as DocumentRow[]} wardNames={names} empty="Nothing uploaded yet" />
+            <Heading hint="The last letters you uploaded and where the AI filed them.">Recently filed</Heading>
+            <DocList docs={(recent ?? []) as DocumentRow[]} wardNames={names} openDocIds={openDocIds} empty="Nothing uploaded yet" />
           </section>
         </div>
       </div>

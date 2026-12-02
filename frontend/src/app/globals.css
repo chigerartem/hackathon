@@ -2,25 +2,28 @@
 
 /*
   Scene: a guardian at a laptop before heading out, emptying the post tray into one box and checking what is due.
-  Theme: modelled on the Claude desktop app – warm dark greys, soft hairlines, calm sans type, one centred box.
+  Theme: modelled on the Claude desktop app – neutral near-black (#181818), soft hairlines, calm sans type, one centred box.
   Colour only as status: red = overdue, amber = due soon, green = done.
 */
 @theme {
-  --color-bg: #262624;
-  --color-side: #1f1e1d;
-  --color-panel: #30302e;
-  --color-raise: #3a3a37;
-  --color-line: #3a3936;
-  --color-line-strong: #4a4945;
-  --color-fg: #faf9f5;
-  --color-muted: #c2c0b6;
-  --color-faint: #8f8d85;
-  --color-danger: #e5766b;
-  --color-danger-dim: rgb(229 118 107 / 0.14);
+  --color-bg: #181818;
+  --color-side: #1f1f1f;
+  --color-panel: #242424;
+  --color-raise: #333333;
+  --color-line: #2c2c2c;
+  --color-line-strong: #424242;
+  --color-fg: #f4f4f4;
+  --color-muted: #b8b8b8;
+  --color-faint: #8a8a8a;
+  --color-danger: #f07a6e;
+  --color-danger-dim: rgb(240 122 110 / 0.15);
   /* status colours only: due soon / done */
-  --color-accent: #e1b45a;
-  --color-accent-dim: rgb(225 180 90 / 0.14);
-  --color-ok: #7fbf8e;
+  --color-accent: #f0bf5c;
+  --color-accent-dim: rgb(240 191 92 / 0.15);
+  --color-ok: #6fcf8a;
+  --color-ok-dim: rgb(111 207 138 / 0.14);
+  /* the composer-like upload box */
+  --color-box: #2a2a2a;
   /* brand mark only */
   --color-clay: #d97757;
 

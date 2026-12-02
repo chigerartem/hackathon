@@ -15,13 +15,15 @@ export async function proxy(request: NextRequest) {
       },
     },
   });
-  const { data } = await supabase.auth.getUser();
+  // getClaims verifies the JWT locally (asymmetric keys) and refreshes an expiring session.
+  const { data } = await supabase.auth.getClaims();
+  const signedIn = Boolean(data?.claims?.sub);
   const path = request.nextUrl.pathname;
   // "/" is the public entry where visitors choose working or trainee guardian.
-  if (!data.user && (path.startsWith("/app") || path === "/login")) {
+  if (!signedIn && (path.startsWith("/app") || path === "/login")) {
     return NextResponse.redirect(new URL("/", request.url));
   }
-  if (data.user && path === "/login") {
+  if (signedIn && path === "/login") {
     return NextResponse.redirect(new URL("/app", request.url));
   }
   return response;

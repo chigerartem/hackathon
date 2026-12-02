@@ -11,7 +11,7 @@ export default function DropBox({ hint }: { hint: string }) {
       onDragEnter={() => setOver(true)}
       onDragLeave={() => setOver(false)}
       onDrop={() => setOver(false)}
-      className={`rounded-2xl border bg-panel transition-colors shadow-[0_2px_16px_rgb(0_0_0/0.25)] ${over ? "border-muted" : "border-line hover:border-line-strong"}`}
+      className={`rounded-2xl border bg-box transition-colors shadow-[0_4px_24px_rgb(0_0_0/0.35)] ${over ? "border-muted" : "border-line-strong/70 hover:border-line-strong"}`}
     >
       <button type="button" onClick={pick} className="w-full text-left px-5 pt-5 pb-3 cursor-pointer">
         <span className="block text-[16px] text-fg/90">Drop scans, photos, PDFs or e-mails here</span>

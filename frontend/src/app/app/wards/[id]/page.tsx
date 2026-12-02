@@ -14,8 +14,7 @@ export const instant = false;
 
 const TABS = [
   ["letters", "Folders"],
-  ["graph", "Connections"],
-  ["dates", "Dates"],
+  ["dates", "All dates"],
   ["emails", "E-mails"],
   ["details", "Details"],
 ] as const;
@@ -45,46 +44,59 @@ export default async function WardPage({ params, searchParams }: PageProps<"/app
   const counts: Record<string, number> = { letters: D.length, dates: open.length, emails: M.length };
   const soon = open.filter((e) => e.due_date >= t && e.due_date <= isoInDays(14));
   const later = open.filter((e) => e.due_date > isoInDays(14));
-  const openDocIds = new Set(open.map((e) => e.document_id).filter(Boolean));
+  const openDocIds = new Set(open.map((e) => e.document_id).filter((x): x is string => !!x));
   const needAction = D.filter((d) => d.action_required && openDocIds.has(d.id));
   const byFolder = new Map(FOLDERS.map((f) => [f.key, D.filter((d) => folderOf(d.doc_type) === f.key)]));
   const shownFolders = FOLDERS.filter((f) => (folder === "all" ? byFolder.get(f.key)!.length > 0 : f.key === folder));
-  const tiles: [string, number, string][] = [
-    ["Overdue", overdue.length, "text-danger"],
-    ["Due in 14 days", soon.length, "text-accent"],
-    ["Letters needing action", needAction.length, "text-accent"],
-    ["Open later", later.length, "text-fg"],
+  const tiles: [string, number, string, string][] = [
+    ["Overdue", overdue.length, "text-danger", "missed – act now"],
+    ["Due in 14 days", soon.length, "text-accent", "coming up"],
+    ["Letters to act on", needAction.length, "text-accent", "reply, pay or send"],
+    ["Later", later.length, "text-fg", "more than 2 weeks away"],
   ];
+  const todo = [...overdue, ...soon];
 
   return (
     <main className="flex-1 flex flex-col min-w-0">
-      <header className="shrink-0 flex flex-wrap items-end justify-between gap-3 px-8 pt-8 pb-5">
+      <header className="shrink-0 flex flex-wrap items-end justify-between gap-3 px-8 pt-8 pb-6">
         <div className="min-w-0">
-          <h1 className="font-serif text-[28px] tracking-tight leading-tight">
+          <h1 className="font-serif text-[30px] tracking-tight leading-tight">
             {ward.first_name} {ward.last_name}
           </h1>
-          <p className="mt-1 text-[13px] text-faint truncate">
+          <p className="mt-1.5 text-[13px] text-muted truncate">
             {[a !== null ? `${a} years` : null, ward.residence?.split(" (")[0], ward.court?.split(" – ")[0], ward.case_number].filter(Boolean).join(" · ")}
           </p>
         </div>
         <UploadButton label="Upload for this person" />
       </header>
 
-      <section className="px-8 pb-8" aria-label="Status">
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-2 max-w-4xl">
-          {tiles.map(([label, n, tone]) => (
-            <div key={label} className="rounded-xl border border-line px-3.5 py-3">
-              <span className={`block text-[22px] leading-none ${n ? tone : "text-faint"}`}>{n}</span>
-              <span className="block mt-1.5 text-[12px] text-faint">{label}</span>
+      <section className="px-8" aria-label="Status">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-2">
+          {tiles.map(([label, n, tone, hint]) => (
+            <div key={label} className="rounded-xl bg-panel border border-line px-4 py-3.5">
+              <span className={`block text-[26px] leading-none font-medium ${n ? tone : "text-faint"}`}>{n}</span>
+              <span className="block mt-2 text-[13px] text-fg">{label}</span>
+              <span className="block text-[12px] text-faint">{hint}</span>
             </div>
           ))}
         </div>
-        <div className="mt-6 max-w-4xl">
-          <Heading>What needs doing</Heading>
-          {overdue.length + soon.length > 0 ? (
-            <EventList events={[...overdue, ...soon]} />
+      </section>
+
+      <section className="px-8 pt-6 pb-10 grid gap-6 xl:grid-cols-[minmax(0,1fr)_380px]">
+        <div className="min-w-0">
+          <Heading hint={`Who writes to ${ward.first_name} and about what. Hover a dot to highlight its links, click a letter to open it.`}>
+            Connections
+          </Heading>
+          <div className="mt-3 rounded-2xl border border-line bg-[#141414] overflow-hidden">
+            <Graph nodes={nodes} links={links} height={500} />
+          </div>
+        </div>
+        <div className="min-w-0">
+          <Heading hint="Overdue first, then the next two weeks. Tick a box when it is done.">What needs doing</Heading>
+          {todo.length > 0 ? (
+            <EventList events={todo} />
           ) : (
-            <p className="py-3 text-[14px] text-ok">Nothing to do in the next two weeks.</p>
+            <p className="mt-3 rounded-xl bg-ok-dim text-ok px-4 py-3 text-[14px]">All clear – nothing due in the next two weeks.</p>
           )}
         </div>
       </section>
@@ -94,8 +106,9 @@ export default async function WardPage({ params, searchParams }: PageProps<"/app
           <Link
             key={key}
             href={`/app/wards/${id}?tab=${key}`}
+            scroll={false}
             aria-current={tab === key ? "page" : undefined}
-            className={`h-10 inline-flex items-center gap-1.5 text-[14px] border-b-2 -mb-px transition-colors ${
+            className={`h-11 inline-flex items-center gap-1.5 text-[14px] border-b-2 -mb-px transition-colors ${
               tab === key ? "border-fg text-fg" : "border-transparent text-muted hover:text-fg"
             }`}
           >
@@ -105,9 +118,10 @@ export default async function WardPage({ params, searchParams }: PageProps<"/app
         ))}
       </nav>
 
-      <div className={`px-8 py-6 ${tab === "graph" ? "" : "max-w-4xl"}`}>
+      <div className="px-8 py-6 max-w-5xl">
         {tab === "letters" && (
           <>
+            <p className="text-[13px] text-muted pb-3">Every letter is sorted into a folder automatically when it is uploaded.</p>
             <div className="flex flex-wrap gap-1.5 pb-6">
               {[{ key: "all", label: "All" }, ...FOLDERS].map((f) => {
                 const n = f.key === "all" ? D.length : byFolder.get(f.key as (typeof FOLDERS)[number]["key"])!.length;
@@ -116,8 +130,9 @@ export default async function WardPage({ params, searchParams }: PageProps<"/app
                   <Link
                     key={f.key}
                     href={`/app/wards/${id}?tab=letters&folder=${f.key}`}
+                    scroll={false}
                     className={`h-8 px-3 inline-flex items-center gap-1.5 rounded-full text-[13px] border transition-colors ${
-                      active ? "bg-fg text-bg border-fg" : n ? "border-line text-muted hover:text-fg hover:border-line-strong" : "border-line/50 text-faint"
+                      active ? "bg-fg text-bg border-fg" : n ? "bg-panel border-line text-fg/90 hover:border-line-strong" : "border-line/60 text-faint"
                     }`}
                   >
                     <FolderIcon />
@@ -136,18 +151,12 @@ export default async function WardPage({ params, searchParams }: PageProps<"/app
                     <Heading>
                       {f.label} · {byFolder.get(f.key)!.length}
                     </Heading>
-                    <DocList docs={byFolder.get(f.key)!} empty="Nothing in this folder" />
+                    <DocList docs={byFolder.get(f.key)!} openDocIds={openDocIds} empty="Nothing in this folder" />
                   </section>
                 ))}
               </div>
             )}
           </>
-        )}
-
-        {tab === "graph" && (
-          <div className="rounded-2xl border border-line overflow-hidden -mx-2">
-            <Graph nodes={nodes} links={links} height={620} />
-          </div>
         )}
 
         {tab === "dates" && (
