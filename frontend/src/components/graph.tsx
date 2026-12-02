@@ -79,7 +79,8 @@ export default function Graph({ nodes, links, height = 560, legend = true }: { n
           .id((d) => d.id)
           .distance((l) => {
             const s = l.source as SimNode, t = l.target as SimNode;
-            if (s.kind === "self" || t.kind === "self") return 70;
+            if (s.kind === "self" || t.kind === "self") return 90;
+            if (s.kind === "org" || t.kind === "org") return s.kind === "ward" || t.kind === "ward" ? 85 : 40;
             if (s.kind === "doc" && t.kind === "event") return 18;
             if (t.kind === "event" || s.kind === "event") return 26;
             if (t.kind === "doc" || s.kind === "doc") return 34;
@@ -87,8 +88,8 @@ export default function Graph({ nodes, links, height = 560, legend = true }: { n
           })
           .strength(0.7),
       )
-      .force("charge", forceManyBody<SimNode>().strength((n) => (n.kind === "ward" || n.kind === "self" ? -260 : n.kind === "org" ? -90 : -40)))
-      .force("collide", forceCollide<SimNode>().radius((n) => radius(n) + 3))
+      .force("charge", forceManyBody<SimNode>().strength((n) => (n.kind === "ward" || n.kind === "self" ? -420 : n.kind === "org" ? -140 : -50)))
+      .force("collide", forceCollide<SimNode>().radius((n) => radius(n) + (n.kind === "ward" || n.kind === "self" ? 16 : 4)))
       .force("x", forceX(0).strength(0.04))
       .force("y", forceY(0).strength(0.06))
       .force("center", forceCenter(0, 0))
@@ -165,7 +166,9 @@ export default function Graph({ nodes, links, height = 560, legend = true }: { n
   const focus = hover ? new Set([hover, ...(neighbours.get(hover) ?? [])]) : null;
   const hovered = hover ? simNodes.find((n) => n.id === hover) : null;
   const showLabel = (n: SimNode) =>
-    focus ? focus.has(n.id) : n.kind === "self" || n.kind === "ward" || (n.kind === "org" && (view.k > 1.15 || n.degree > 3)) || view.k > 2.2;
+    focus
+      ? focus.has(n.id)
+      : n.kind === "self" || n.kind === "ward" || (n.kind === "org" && ((n.degree >= 3 && view.k > 0.8) || view.k > 1.8)) || view.k > 2.6;
   void tick;
 
   return (
@@ -215,9 +218,14 @@ export default function Graph({ nodes, links, height = 560, legend = true }: { n
                 ) : n.kind === "event" ? (
                   <path d={`M0 ${-r * 1.25} L${r * 1.25} 0 L0 ${r * 1.25} L${-r * 1.25} 0Z`} fill={fill(n)} />
                 ) : (
-                  <circle r={r} fill={fill(n)} stroke={n.kind === "org" ? COLOR.muted : n.kind === "ward" && n.status === "overdue" ? COLOR.danger : "none"} strokeWidth={n.kind === "ward" ? 2 : 1.2} />
+                  <circle
+                    r={r}
+                    fill={fill(n)}
+                    stroke={n.kind === "org" ? (n.degree > 1 ? COLOR.muted : COLOR.faint) : n.kind === "ward" && n.status === "overdue" ? COLOR.danger : "none"}
+                    strokeWidth={n.kind === "ward" ? 1.6 : 1.1}
+                  />
                 )}
-                {n.kind === "ward" && n.status === "overdue" && <circle r={r + 3.2} fill="none" stroke={COLOR.danger} strokeOpacity={0.45} strokeWidth={1} />}
+                {n.kind === "ward" && n.status === "overdue" && <circle r={1.6} fill={COLOR.danger} />}
                 {showLabel(n) && (
                   <text
                     y={r + 11 / Math.sqrt(view.k)}
