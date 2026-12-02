@@ -16,7 +16,7 @@ turns deadlines into calendar events. UI language: English. Team of two; user sp
   radius 0.5rem, Geist + Geist Mono). Colour only as status: red = overdue, amber = due ≤14 days, green = done. Keep it minimal.
 - Relationship graphs (Obsidian-style, d3-force + SVG) in `src/components/graph.tsx`; data built in `src/lib/graph.ts`.
 - No login: visitors get a private sandbox account with example data (`src/app/start/route.ts`, reset via `src/app/reset/route.ts`).
-- Supabase: auth (email+password, accounts created confirmed via admin API in `src/app/actions/auth.ts`),
+- Supabase: auth (sandbox accounts created confirmed via admin API in `src/app/start/route.ts`),
   Postgres with RLS (every row has `guardian_id = auth.uid()`), private storage bucket `documents/<user id>/...`.
 - Schema: `frontend/supabase/migrations/*.sql`, applied automatically on Vercel build (`npm run build` runs
   `scripts/migrate.mjs` first). Add new migrations as new numbered files; new tables need explicit GRANTs to `authenticated`.
