@@ -1,0 +1,33 @@
+{
+  "generated_for_date": "2026-12-02",
+  "seed": 42,
+  "wards": 150,
+  "transactions_period": [
+    "2025-12-01",
+    "2026-12-02"
+  ],
+  "counts": {
+    "organizations": 121,
+    "courts": 4,
+    "guardians": 56,
+    "wards": 150,
+    "guardianships": 150,
+    "contacts": 855,
+    "accounts": 235,
+    "transactions": 20632,
+    "assets": 307,
+    "debts": 103,
+    "benefits": 582,
+    "diagnoses": 468,
+    "medications": 438,
+    "hospital_stays": 88,
+    "court_approvals": 32,
+    "appointments": 1019,
+    "activities": 3943,
+    "court_reports": 785,
+    "mail": 600,
+    "documents": 1786,
+    "tasks": 315
+  },
+  "note": "Vollständig synthetische Daten. Alle Personen, Konten und Aktenzeichen sind frei erfunden."
+}

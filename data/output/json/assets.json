@@ -1,0 +1,2765 @@
+[
+ {
+  "id": "VRM-0001",
+  "ward_id": "BTR-0001",
+  "type": "Girokonto",
+  "description": "Postbank, DE80800306204276345770",
+  "value": 415.23,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0001"
+ },
+ {
+  "id": "VRM-0002",
+  "ward_id": "BTR-0002",
+  "type": "Girokonto",
+  "description": "Postbank, DE37266667448129026739",
+  "value": 1451.56,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0002"
+ },
+ {
+  "id": "VRM-0003",
+  "ward_id": "BTR-0003",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE11208801236355929233",
+  "value": 2567.44,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0003"
+ },
+ {
+  "id": "VRM-0004",
+  "ward_id": "BTR-0004",
+  "type": "Girokonto",
+  "description": "Postbank, DE88580453481661083050",
+  "value": 1300.5,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0004"
+ },
+ {
+  "id": "VRM-0005",
+  "ward_id": "BTR-0004",
+  "type": "Tagesgeldkonto",
+  "description": "Postbank, DE44137410176356407384",
+  "value": 21380.05,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0005"
+ },
+ {
+  "id": "VRM-0006",
+  "ward_id": "BTR-0004",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Altenzentrum Lindenhof",
+  "value": 115.16,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0007",
+  "ward_id": "BTR-0005",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE57620920266481786488",
+  "value": 2922.89,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0006"
+ },
+ {
+  "id": "VRM-0008",
+  "ward_id": "BTR-0005",
+  "type": "Tagesgeldkonto",
+  "description": "Commerzbank, DE30875118713752728579",
+  "value": 621.89,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0007"
+ },
+ {
+  "id": "VRM-0009",
+  "ward_id": "BTR-0006",
+  "type": "Girokonto",
+  "description": "Postbank, DE10705236035002945875",
+  "value": 834.59,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0008"
+ },
+ {
+  "id": "VRM-0010",
+  "ward_id": "BTR-0006",
+  "type": "Tagesgeldkonto",
+  "description": "Postbank, DE81552470293524134708",
+  "value": 4320.86,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0009"
+ },
+ {
+  "id": "VRM-0011",
+  "ward_id": "BTR-0007",
+  "type": "Girokonto",
+  "description": "Postbank, DE94751216830432971971",
+  "value": 2240.68,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0010"
+ },
+ {
+  "id": "VRM-0012",
+  "ward_id": "BTR-0008",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE11821435145089063141",
+  "value": 2987.7,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0011"
+ },
+ {
+  "id": "VRM-0013",
+  "ward_id": "BTR-0009",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE73203628486306885001",
+  "value": 2359.51,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0012"
+ },
+ {
+  "id": "VRM-0014",
+  "ward_id": "BTR-0009",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Haus Rosengarten",
+  "value": 397.5,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0015",
+  "ward_id": "BTR-0010",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE68686241548632590108",
+  "value": 2367.72,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0013"
+ },
+ {
+  "id": "VRM-0016",
+  "ward_id": "BTR-0010",
+  "type": "Tagesgeldkonto",
+  "description": "Kreissparkasse Köln, DE27769921836253461596",
+  "value": 5663.66,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0014"
+ },
+ {
+  "id": "VRM-0017",
+  "ward_id": "BTR-0011",
+  "type": "Girokonto",
+  "description": "Postbank, DE38115486202548153398",
+  "value": 6016.68,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0015"
+ },
+ {
+  "id": "VRM-0018",
+  "ward_id": "BTR-0011",
+  "type": "Sparbuch",
+  "description": "Postbank, DE51601921263519045785",
+  "value": 1604.05,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0016"
+ },
+ {
+  "id": "VRM-0019",
+  "ward_id": "BTR-0011",
+  "type": "Bestattungsvorsorge",
+  "description": "Treuhandvertrag Bestattungsvorsorge (Schonvermögen)",
+  "value": 3668.8,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0020",
+  "ward_id": "BTR-0012",
+  "type": "Girokonto",
+  "description": "Postbank, DE59781727841433400257",
+  "value": 1534.03,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0017"
+ },
+ {
+  "id": "VRM-0021",
+  "ward_id": "BTR-0012",
+  "type": "Tagesgeldkonto",
+  "description": "Postbank, DE18840110444851013429",
+  "value": 8373.77,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0018"
+ },
+ {
+  "id": "VRM-0022",
+  "ward_id": "BTR-0012",
+  "type": "Lebensversicherung",
+  "description": "Kapitallebensversicherung, Rückkaufswert",
+  "value": 2818.8,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0023",
+  "ward_id": "BTR-0013",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE36682606958013302138",
+  "value": 199.6,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0019"
+ },
+ {
+  "id": "VRM-0024",
+  "ward_id": "BTR-0013",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Haus St. Anna",
+  "value": 154.27,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0025",
+  "ward_id": "BTR-0014",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE38755473604405679981",
+  "value": 1813.99,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0020"
+ },
+ {
+  "id": "VRM-0026",
+  "ward_id": "BTR-0015",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE82762297775474778646",
+  "value": 3077.88,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0021"
+ },
+ {
+  "id": "VRM-0027",
+  "ward_id": "BTR-0016",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE14888039829939826641",
+  "value": 7194.68,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0022"
+ },
+ {
+  "id": "VRM-0028",
+  "ward_id": "BTR-0016",
+  "type": "Sparbuch",
+  "description": "Kreissparkasse Köln, DE78754117009004413592",
+  "value": 1224.93,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0023"
+ },
+ {
+  "id": "VRM-0029",
+  "ward_id": "BTR-0017",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE77653411329713035387",
+  "value": 2935.56,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0024"
+ },
+ {
+  "id": "VRM-0030",
+  "ward_id": "BTR-0017",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Seniorenzentrum Am Rheinpark",
+  "value": 311.19,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0031",
+  "ward_id": "BTR-0018",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE79374980288219434313",
+  "value": 1567.24,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0025"
+ },
+ {
+  "id": "VRM-0032",
+  "ward_id": "BTR-0018",
+  "type": "Bestattungsvorsorge",
+  "description": "Treuhandvertrag Bestattungsvorsorge (Schonvermögen)",
+  "value": 6436.15,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0033",
+  "ward_id": "BTR-0018",
+  "type": "Kfz",
+  "description": "Ford Fiesta, Bj. 2014",
+  "value": 3664.21,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0034",
+  "ward_id": "BTR-0019",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE12276988562133209823",
+  "value": 2311.93,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0026"
+ },
+ {
+  "id": "VRM-0035",
+  "ward_id": "BTR-0019",
+  "type": "Sparbuch",
+  "description": "Sparkasse KölnBonn, DE56472305795984037689",
+  "value": 3434.76,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0027"
+ },
+ {
+  "id": "VRM-0036",
+  "ward_id": "BTR-0020",
+  "type": "Girokonto",
+  "description": "Postbank, DE36301844041632786090",
+  "value": 2445.46,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0028"
+ },
+ {
+  "id": "VRM-0037",
+  "ward_id": "BTR-0020",
+  "type": "Tagesgeldkonto",
+  "description": "Postbank, DE42112381777007402185",
+  "value": 4098.86,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0029"
+ },
+ {
+  "id": "VRM-0038",
+  "ward_id": "BTR-0021",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE55215996594261135749",
+  "value": 180.73,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0030"
+ },
+ {
+  "id": "VRM-0039",
+  "ward_id": "BTR-0021",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Haus St. Anna",
+  "value": 157.76,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0040",
+  "ward_id": "BTR-0022",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE54861223710460073271",
+  "value": 1876.29,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0031"
+ },
+ {
+  "id": "VRM-0041",
+  "ward_id": "BTR-0022",
+  "type": "Sparbuch",
+  "description": "Sparkasse KölnBonn, DE30261433678552635305",
+  "value": 8631.81,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0032"
+ },
+ {
+  "id": "VRM-0042",
+  "ward_id": "BTR-0022",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Haus St. Anna",
+  "value": 99.45,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0043",
+  "ward_id": "BTR-0023",
+  "type": "Girokonto",
+  "description": "Postbank, DE80275168066564088904",
+  "value": 1706.75,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0033"
+ },
+ {
+  "id": "VRM-0044",
+  "ward_id": "BTR-0023",
+  "type": "Sparbuch",
+  "description": "Sparkasse KölnBonn, DE19831064383982151132",
+  "value": 7898.96,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0034"
+ },
+ {
+  "id": "VRM-0045",
+  "ward_id": "BTR-0023",
+  "type": "Lebensversicherung",
+  "description": "Kapitallebensversicherung, Rückkaufswert",
+  "value": 21539.55,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0046",
+  "ward_id": "BTR-0024",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE57238381985756055349",
+  "value": 2609.07,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0035"
+ },
+ {
+  "id": "VRM-0047",
+  "ward_id": "BTR-0025",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE94595041071236578071",
+  "value": 2663.75,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0036"
+ },
+ {
+  "id": "VRM-0048",
+  "ward_id": "BTR-0025",
+  "type": "Tagesgeldkonto",
+  "description": "Kreissparkasse Köln, DE09713598802952716334",
+  "value": 15817.09,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0037"
+ },
+ {
+  "id": "VRM-0049",
+  "ward_id": "BTR-0025",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Seniorenzentrum Am Rheinpark",
+  "value": 234.5,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0050",
+  "ward_id": "BTR-0026",
+  "type": "Girokonto",
+  "description": "Postbank, DE11188607283997329298",
+  "value": 4088.46,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0038"
+ },
+ {
+  "id": "VRM-0051",
+  "ward_id": "BTR-0026",
+  "type": "Tagesgeldkonto",
+  "description": "Volksbank Köln Bonn eG, DE59722039220362645516",
+  "value": 581.62,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0039"
+ },
+ {
+  "id": "VRM-0052",
+  "ward_id": "BTR-0026",
+  "type": "Bestattungsvorsorge",
+  "description": "Treuhandvertrag Bestattungsvorsorge (Schonvermögen)",
+  "value": 5764.82,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0053",
+  "ward_id": "BTR-0027",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE33135308595215560249",
+  "value": 2263.7,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0040"
+ },
+ {
+  "id": "VRM-0054",
+  "ward_id": "BTR-0027",
+  "type": "Tagesgeldkonto",
+  "description": "Kreissparkasse Köln, DE85705712988089319009",
+  "value": 1219.51,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0041"
+ },
+ {
+  "id": "VRM-0055",
+  "ward_id": "BTR-0028",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE03683723656147558500",
+  "value": 3197.03,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0042"
+ },
+ {
+  "id": "VRM-0056",
+  "ward_id": "BTR-0028",
+  "type": "Sparbuch",
+  "description": "Commerzbank, DE51890196407428129738",
+  "value": 7435.66,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0043"
+ },
+ {
+  "id": "VRM-0057",
+  "ward_id": "BTR-0029",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE70895096281930718638",
+  "value": 1789.04,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0044"
+ },
+ {
+  "id": "VRM-0058",
+  "ward_id": "BTR-0029",
+  "type": "Tagesgeldkonto",
+  "description": "Kreissparkasse Köln, DE31361707675647288607",
+  "value": 5241.71,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0045"
+ },
+ {
+  "id": "VRM-0059",
+  "ward_id": "BTR-0029",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Haus Rosengarten",
+  "value": 336.18,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0060",
+  "ward_id": "BTR-0030",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE74306331666918221102",
+  "value": 1580.32,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0046"
+ },
+ {
+  "id": "VRM-0061",
+  "ward_id": "BTR-0031",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE21578042601049197365",
+  "value": 2181.87,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0047"
+ },
+ {
+  "id": "VRM-0062",
+  "ward_id": "BTR-0031",
+  "type": "Tagesgeldkonto",
+  "description": "Sparkasse KölnBonn, DE50889926708077650488",
+  "value": 30144.86,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0048"
+ },
+ {
+  "id": "VRM-0063",
+  "ward_id": "BTR-0031",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Pflegeheim Kastanienhof",
+  "value": 287.51,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0064",
+  "ward_id": "BTR-0032",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE25682290020504534748",
+  "value": 2442.01,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0049"
+ },
+ {
+  "id": "VRM-0065",
+  "ward_id": "BTR-0032",
+  "type": "Sparbuch",
+  "description": "Kreissparkasse Köln, DE64856606117194669427",
+  "value": 2524.82,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0050"
+ },
+ {
+  "id": "VRM-0066",
+  "ward_id": "BTR-0032",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Seniorenresidenz Sonnenhof",
+  "value": 242.99,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0067",
+  "ward_id": "BTR-0033",
+  "type": "Girokonto",
+  "description": "Postbank, DE22176718731619318385",
+  "value": 1785.66,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0051"
+ },
+ {
+  "id": "VRM-0068",
+  "ward_id": "BTR-0033",
+  "type": "Tagesgeldkonto",
+  "description": "Volksbank Köln Bonn eG, DE94204009565764794940",
+  "value": 3689.62,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0052"
+ },
+ {
+  "id": "VRM-0069",
+  "ward_id": "BTR-0033",
+  "type": "Bestattungsvorsorge",
+  "description": "Treuhandvertrag Bestattungsvorsorge (Schonvermögen)",
+  "value": 6347.88,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0070",
+  "ward_id": "BTR-0034",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE85898468771681936367",
+  "value": 2195.23,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0053"
+ },
+ {
+  "id": "VRM-0071",
+  "ward_id": "BTR-0034",
+  "type": "Tagesgeldkonto",
+  "description": "Volksbank Köln Bonn eG, DE20319270868350791048",
+  "value": 57085.02,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0054"
+ },
+ {
+  "id": "VRM-0072",
+  "ward_id": "BTR-0034",
+  "type": "Immobilie",
+  "description": "Eigentumswohnung Birnbaumstr. 2584, Bonn (vermietet)",
+  "value": 320385.55,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0073",
+  "ward_id": "BTR-0034",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Haus Rosengarten",
+  "value": 306.48,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0074",
+  "ward_id": "BTR-0035",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE74505393804374517318",
+  "value": 4926.31,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0055"
+ },
+ {
+  "id": "VRM-0075",
+  "ward_id": "BTR-0035",
+  "type": "Tagesgeldkonto",
+  "description": "Volksbank Köln Bonn eG, DE58337270393652885723",
+  "value": 25795.44,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0056"
+ },
+ {
+  "id": "VRM-0076",
+  "ward_id": "BTR-0035",
+  "type": "Immobilie",
+  "description": "Eigentumswohnung Kösterallee 38/45, Köln (vermietet)",
+  "value": 158304.67,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0077",
+  "ward_id": "BTR-0036",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE60369945513865766655",
+  "value": 2982.32,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0057"
+ },
+ {
+  "id": "VRM-0078",
+  "ward_id": "BTR-0036",
+  "type": "Tagesgeldkonto",
+  "description": "Kreissparkasse Köln, DE72877565674391495878",
+  "value": 894.16,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0058"
+ },
+ {
+  "id": "VRM-0079",
+  "ward_id": "BTR-0037",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE96689990023406459668",
+  "value": 2074.5,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0059"
+ },
+ {
+  "id": "VRM-0080",
+  "ward_id": "BTR-0037",
+  "type": "Bestattungsvorsorge",
+  "description": "Treuhandvertrag Bestattungsvorsorge (Schonvermögen)",
+  "value": 4078.28,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0081",
+  "ward_id": "BTR-0037",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Seniorenzentrum Am Rheinpark",
+  "value": 210.9,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0082",
+  "ward_id": "BTR-0038",
+  "type": "Girokonto",
+  "description": "Postbank, DE15377272451719966564",
+  "value": 1413.91,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0060"
+ },
+ {
+  "id": "VRM-0083",
+  "ward_id": "BTR-0038",
+  "type": "Sparbuch",
+  "description": "Postbank, DE08527565515473167257",
+  "value": 4919.09,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0061"
+ },
+ {
+  "id": "VRM-0084",
+  "ward_id": "BTR-0038",
+  "type": "Lebensversicherung",
+  "description": "Kapitallebensversicherung, Rückkaufswert",
+  "value": 21680.71,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0085",
+  "ward_id": "BTR-0039",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE71876021538848017137",
+  "value": 3816.54,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0062"
+ },
+ {
+  "id": "VRM-0086",
+  "ward_id": "BTR-0039",
+  "type": "Tagesgeldkonto",
+  "description": "Kreissparkasse Köln, DE51495308799266884224",
+  "value": 37174.57,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0063"
+ },
+ {
+  "id": "VRM-0087",
+  "ward_id": "BTR-0040",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE90234049366363499049",
+  "value": 1043.58,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0064"
+ },
+ {
+  "id": "VRM-0088",
+  "ward_id": "BTR-0041",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE34697666615616324532",
+  "value": 2994.48,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0065"
+ },
+ {
+  "id": "VRM-0089",
+  "ward_id": "BTR-0041",
+  "type": "Sparbuch",
+  "description": "Kreissparkasse Köln, DE83384915601962956522",
+  "value": 2728.06,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0066"
+ },
+ {
+  "id": "VRM-0090",
+  "ward_id": "BTR-0041",
+  "type": "Immobilie",
+  "description": "Eigentumswohnung Irmtraud-Birnbaum-Weg 72-38, Köln (vermietet)",
+  "value": 320586.04,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0091",
+  "ward_id": "BTR-0042",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE98853513339783660916",
+  "value": 2221.6,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0067"
+ },
+ {
+  "id": "VRM-0092",
+  "ward_id": "BTR-0042",
+  "type": "Tagesgeldkonto",
+  "description": "Kreissparkasse Köln, DE17824275978693587801",
+  "value": 6741.31,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0068"
+ },
+ {
+  "id": "VRM-0093",
+  "ward_id": "BTR-0043",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE09831511662524445831",
+  "value": 1777.67,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0069"
+ },
+ {
+  "id": "VRM-0094",
+  "ward_id": "BTR-0044",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE16896903422803500437",
+  "value": 5005.2,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0070"
+ },
+ {
+  "id": "VRM-0095",
+  "ward_id": "BTR-0044",
+  "type": "Sparbuch",
+  "description": "Commerzbank, DE73779597445012246059",
+  "value": 4953.78,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0071"
+ },
+ {
+  "id": "VRM-0096",
+  "ward_id": "BTR-0045",
+  "type": "Girokonto",
+  "description": "Postbank, DE98637912550568690057",
+  "value": 1776.16,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0072"
+ },
+ {
+  "id": "VRM-0097",
+  "ward_id": "BTR-0046",
+  "type": "Girokonto",
+  "description": "Postbank, DE79664679846426987253",
+  "value": 1281.04,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0073"
+ },
+ {
+  "id": "VRM-0098",
+  "ward_id": "BTR-0046",
+  "type": "Tagesgeldkonto",
+  "description": "Postbank, DE31896820880467181597",
+  "value": 7421.33,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0074"
+ },
+ {
+  "id": "VRM-0099",
+  "ward_id": "BTR-0047",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE23353144856080024940",
+  "value": 77.1,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0075"
+ },
+ {
+  "id": "VRM-0100",
+  "ward_id": "BTR-0048",
+  "type": "Girokonto",
+  "description": "Postbank, DE76256690763421401339",
+  "value": 1296.65,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0076"
+ },
+ {
+  "id": "VRM-0101",
+  "ward_id": "BTR-0048",
+  "type": "Tagesgeldkonto",
+  "description": "Kreissparkasse Köln, DE19642668827292722149",
+  "value": 7541.91,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0077"
+ },
+ {
+  "id": "VRM-0102",
+  "ward_id": "BTR-0048",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Seniorenresidenz Sonnenhof",
+  "value": 397.12,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0103",
+  "ward_id": "BTR-0049",
+  "type": "Girokonto",
+  "description": "Postbank, DE49218690326959658977",
+  "value": 2904.8,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0078"
+ },
+ {
+  "id": "VRM-0104",
+  "ward_id": "BTR-0049",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Seniorenresidenz Sonnenhof",
+  "value": 178.55,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0105",
+  "ward_id": "BTR-0050",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE07134749415407323241",
+  "value": 4848.98,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0079"
+ },
+ {
+  "id": "VRM-0106",
+  "ward_id": "BTR-0050",
+  "type": "Tagesgeldkonto",
+  "description": "Volksbank Köln Bonn eG, DE93504374248921511630",
+  "value": 1617.42,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0080"
+ },
+ {
+  "id": "VRM-0107",
+  "ward_id": "BTR-0051",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE13221662831901046408",
+  "value": 422.35,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0081"
+ },
+ {
+  "id": "VRM-0108",
+  "ward_id": "BTR-0051",
+  "type": "Bestattungsvorsorge",
+  "description": "Treuhandvertrag Bestattungsvorsorge (Schonvermögen)",
+  "value": 6780.67,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0109",
+  "ward_id": "BTR-0052",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE55384663643185499327",
+  "value": 686.51,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0082"
+ },
+ {
+  "id": "VRM-0110",
+  "ward_id": "BTR-0053",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE88771727421828183125",
+  "value": 1032.9,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0083"
+ },
+ {
+  "id": "VRM-0111",
+  "ward_id": "BTR-0054",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE43804925673476252444",
+  "value": 541.12,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0084"
+ },
+ {
+  "id": "VRM-0112",
+  "ward_id": "BTR-0055",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE34802003920865045737",
+  "value": 1007.56,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0085"
+ },
+ {
+  "id": "VRM-0113",
+  "ward_id": "BTR-0056",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE30810116659421237298",
+  "value": 94.9,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0086"
+ },
+ {
+  "id": "VRM-0114",
+  "ward_id": "BTR-0056",
+  "type": "Kfz",
+  "description": "Skoda Fabia, Bj. 2013",
+  "value": 4523.13,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0115",
+  "ward_id": "BTR-0056",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Haus St. Anna",
+  "value": 154.68,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0116",
+  "ward_id": "BTR-0057",
+  "type": "Girokonto",
+  "description": "Postbank, DE42103392603574252579",
+  "value": 990.64,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0087"
+ },
+ {
+  "id": "VRM-0117",
+  "ward_id": "BTR-0058",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE82363233260714025422",
+  "value": 2145.56,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0088"
+ },
+ {
+  "id": "VRM-0118",
+  "ward_id": "BTR-0058",
+  "type": "Bestattungsvorsorge",
+  "description": "Treuhandvertrag Bestattungsvorsorge (Schonvermögen)",
+  "value": 8230.59,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0119",
+  "ward_id": "BTR-0058",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Haus St. Anna",
+  "value": 119.19,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0120",
+  "ward_id": "BTR-0059",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE87562297461662224154",
+  "value": 547.98,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0089"
+ },
+ {
+  "id": "VRM-0121",
+  "ward_id": "BTR-0060",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE42644593506748047713",
+  "value": 2499.3,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0090"
+ },
+ {
+  "id": "VRM-0122",
+  "ward_id": "BTR-0060",
+  "type": "Tagesgeldkonto",
+  "description": "Kreissparkasse Köln, DE37510802809405323254",
+  "value": 56367.96,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0091"
+ },
+ {
+  "id": "VRM-0123",
+  "ward_id": "BTR-0061",
+  "type": "Girokonto",
+  "description": "Postbank, DE49521567018548572472",
+  "value": 1581.55,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0092"
+ },
+ {
+  "id": "VRM-0124",
+  "ward_id": "BTR-0062",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE07506730817432059726",
+  "value": 1954.81,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0093"
+ },
+ {
+  "id": "VRM-0125",
+  "ward_id": "BTR-0062",
+  "type": "Tagesgeldkonto",
+  "description": "Kreissparkasse Köln, DE46743120894692203566",
+  "value": 8875.05,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0094"
+ },
+ {
+  "id": "VRM-0126",
+  "ward_id": "BTR-0062",
+  "type": "Lebensversicherung",
+  "description": "Kapitallebensversicherung, Rückkaufswert",
+  "value": 23283.93,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0127",
+  "ward_id": "BTR-0063",
+  "type": "Girokonto",
+  "description": "Postbank, DE20461625972929982188",
+  "value": 30.67,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0095"
+ },
+ {
+  "id": "VRM-0128",
+  "ward_id": "BTR-0064",
+  "type": "Girokonto",
+  "description": "Postbank, DE18343708476283566543",
+  "value": 2396.44,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0096"
+ },
+ {
+  "id": "VRM-0129",
+  "ward_id": "BTR-0064",
+  "type": "Kfz",
+  "description": "Ford Fiesta, Bj. 2017",
+  "value": 3355.86,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0130",
+  "ward_id": "BTR-0065",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE30760256645230892252",
+  "value": 1168.9,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0097"
+ },
+ {
+  "id": "VRM-0131",
+  "ward_id": "BTR-0066",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE38313865313942626099",
+  "value": 2169.15,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0098"
+ },
+ {
+  "id": "VRM-0132",
+  "ward_id": "BTR-0067",
+  "type": "Girokonto",
+  "description": "Postbank, DE71446006745388374068",
+  "value": 1375.9,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0099"
+ },
+ {
+  "id": "VRM-0133",
+  "ward_id": "BTR-0067",
+  "type": "Sparbuch",
+  "description": "Postbank, DE89583970033623181072",
+  "value": 825.05,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0100"
+ },
+ {
+  "id": "VRM-0134",
+  "ward_id": "BTR-0068",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE88311180806163605416",
+  "value": 584.03,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0101"
+ },
+ {
+  "id": "VRM-0135",
+  "ward_id": "BTR-0069",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE06194126720190758672",
+  "value": 1368.04,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0102"
+ },
+ {
+  "id": "VRM-0136",
+  "ward_id": "BTR-0069",
+  "type": "Tagesgeldkonto",
+  "description": "Commerzbank, DE74133756493221248149",
+  "value": 2169.26,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0103"
+ },
+ {
+  "id": "VRM-0137",
+  "ward_id": "BTR-0070",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE38628522618305475174",
+  "value": 2136.23,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0104"
+ },
+ {
+  "id": "VRM-0138",
+  "ward_id": "BTR-0070",
+  "type": "Sparbuch",
+  "description": "Commerzbank, DE60276501856815604345",
+  "value": 461.37,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0105"
+ },
+ {
+  "id": "VRM-0139",
+  "ward_id": "BTR-0071",
+  "type": "Girokonto",
+  "description": "Postbank, DE34473251559229452202",
+  "value": 7669.51,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0106"
+ },
+ {
+  "id": "VRM-0140",
+  "ward_id": "BTR-0071",
+  "type": "Sparbuch",
+  "description": "Postbank, DE74717904566452826259",
+  "value": 6252.75,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0107"
+ },
+ {
+  "id": "VRM-0141",
+  "ward_id": "BTR-0071",
+  "type": "Lebensversicherung",
+  "description": "Kapitallebensversicherung, Rückkaufswert",
+  "value": 10108.92,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0142",
+  "ward_id": "BTR-0072",
+  "type": "Girokonto",
+  "description": "Postbank, DE53877184134306737103",
+  "value": 4136.73,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0108"
+ },
+ {
+  "id": "VRM-0143",
+  "ward_id": "BTR-0072",
+  "type": "Tagesgeldkonto",
+  "description": "Postbank, DE44762472782417226644",
+  "value": 1453.27,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0109"
+ },
+ {
+  "id": "VRM-0144",
+  "ward_id": "BTR-0073",
+  "type": "Girokonto",
+  "description": "Postbank, DE79572068442523767862",
+  "value": 2084.04,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0110"
+ },
+ {
+  "id": "VRM-0145",
+  "ward_id": "BTR-0074",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE73345659726627754407",
+  "value": 2225.67,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0111"
+ },
+ {
+  "id": "VRM-0146",
+  "ward_id": "BTR-0074",
+  "type": "Sparbuch",
+  "description": "Volksbank Köln Bonn eG, DE57294133704185986383",
+  "value": 57050.52,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0112"
+ },
+ {
+  "id": "VRM-0147",
+  "ward_id": "BTR-0074",
+  "type": "Bestattungsvorsorge",
+  "description": "Treuhandvertrag Bestattungsvorsorge (Schonvermögen)",
+  "value": 5661.3,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0148",
+  "ward_id": "BTR-0074",
+  "type": "Lebensversicherung",
+  "description": "Kapitallebensversicherung, Rückkaufswert",
+  "value": 19133.65,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0149",
+  "ward_id": "BTR-0074",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Pflegeheim Kastanienhof",
+  "value": 273.24,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0150",
+  "ward_id": "BTR-0075",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE93272862613392310975",
+  "value": 5725.82,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0113"
+ },
+ {
+  "id": "VRM-0151",
+  "ward_id": "BTR-0075",
+  "type": "Tagesgeldkonto",
+  "description": "Postbank, DE65112279378270246399",
+  "value": 2716.29,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0114"
+ },
+ {
+  "id": "VRM-0152",
+  "ward_id": "BTR-0076",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE18756056540440065572",
+  "value": 3724.44,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0115"
+ },
+ {
+  "id": "VRM-0153",
+  "ward_id": "BTR-0076",
+  "type": "Sparbuch",
+  "description": "Sparkasse KölnBonn, DE04463371782665431815",
+  "value": 6939.09,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0116"
+ },
+ {
+  "id": "VRM-0154",
+  "ward_id": "BTR-0076",
+  "type": "Bestattungsvorsorge",
+  "description": "Treuhandvertrag Bestattungsvorsorge (Schonvermögen)",
+  "value": 5476.46,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0155",
+  "ward_id": "BTR-0077",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE35447043405802957919",
+  "value": 2995.8,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0117"
+ },
+ {
+  "id": "VRM-0156",
+  "ward_id": "BTR-0077",
+  "type": "Tagesgeldkonto",
+  "description": "Kreissparkasse Köln, DE73126599533851888832",
+  "value": 69745.59,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0118"
+ },
+ {
+  "id": "VRM-0157",
+  "ward_id": "BTR-0078",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE17172622521999868288",
+  "value": 2585.84,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0119"
+ },
+ {
+  "id": "VRM-0158",
+  "ward_id": "BTR-0078",
+  "type": "Sparbuch",
+  "description": "Commerzbank, DE90250219340470909871",
+  "value": 19141.24,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0120"
+ },
+ {
+  "id": "VRM-0159",
+  "ward_id": "BTR-0078",
+  "type": "Immobilie",
+  "description": "Eigentumswohnung Kösterstraße 26-96, Bonn (vermietet)",
+  "value": 307236.21,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0160",
+  "ward_id": "BTR-0079",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE15652763710054146880",
+  "value": 1381.48,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0121"
+ },
+ {
+  "id": "VRM-0161",
+  "ward_id": "BTR-0079",
+  "type": "Kfz",
+  "description": "VW Golf, Bj. 2012",
+  "value": 1962.79,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0162",
+  "ward_id": "BTR-0080",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE17706927280046363383",
+  "value": 2511.78,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0122"
+ },
+ {
+  "id": "VRM-0163",
+  "ward_id": "BTR-0080",
+  "type": "Tagesgeldkonto",
+  "description": "Commerzbank, DE18109474865065992907",
+  "value": 8183.19,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0123"
+ },
+ {
+  "id": "VRM-0164",
+  "ward_id": "BTR-0080",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Seniorenhaus St. Josef",
+  "value": 352.38,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0165",
+  "ward_id": "BTR-0081",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE19554096154850075959",
+  "value": 3930.73,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0124"
+ },
+ {
+  "id": "VRM-0166",
+  "ward_id": "BTR-0081",
+  "type": "Sparbuch",
+  "description": "Commerzbank, DE82337636061784998487",
+  "value": 953.38,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0125"
+ },
+ {
+  "id": "VRM-0167",
+  "ward_id": "BTR-0082",
+  "type": "Girokonto",
+  "description": "Postbank, DE02425270717515984579",
+  "value": 6542.86,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0126"
+ },
+ {
+  "id": "VRM-0168",
+  "ward_id": "BTR-0082",
+  "type": "Tagesgeldkonto",
+  "description": "Postbank, DE71242063931776421701",
+  "value": 8615.04,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0127"
+ },
+ {
+  "id": "VRM-0169",
+  "ward_id": "BTR-0082",
+  "type": "Lebensversicherung",
+  "description": "Kapitallebensversicherung, Rückkaufswert",
+  "value": 13208.53,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0170",
+  "ward_id": "BTR-0083",
+  "type": "Girokonto",
+  "description": "Postbank, DE38286214192840332082",
+  "value": 1992.61,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0128"
+ },
+ {
+  "id": "VRM-0171",
+  "ward_id": "BTR-0084",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE02494340899303123037",
+  "value": 805.75,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0129"
+ },
+ {
+  "id": "VRM-0172",
+  "ward_id": "BTR-0085",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE14229615403962163038",
+  "value": 208.23,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0130"
+ },
+ {
+  "id": "VRM-0173",
+  "ward_id": "BTR-0085",
+  "type": "Sparbuch",
+  "description": "Volksbank Köln Bonn eG, DE92701318417857471107",
+  "value": 4623.14,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0131"
+ },
+ {
+  "id": "VRM-0174",
+  "ward_id": "BTR-0086",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE82352851821213333917",
+  "value": 3266.81,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0132"
+ },
+ {
+  "id": "VRM-0175",
+  "ward_id": "BTR-0086",
+  "type": "Sparbuch",
+  "description": "Volksbank Köln Bonn eG, DE53209003327955026859",
+  "value": 1428.14,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0133"
+ },
+ {
+  "id": "VRM-0176",
+  "ward_id": "BTR-0086",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Seniorenhaus St. Josef",
+  "value": 244.98,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0177",
+  "ward_id": "BTR-0087",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE17687341252573825782",
+  "value": 3513.25,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0134"
+ },
+ {
+  "id": "VRM-0178",
+  "ward_id": "BTR-0087",
+  "type": "Sparbuch",
+  "description": "Kreissparkasse Köln, DE46798862878318792329",
+  "value": 7846.83,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0135"
+ },
+ {
+  "id": "VRM-0179",
+  "ward_id": "BTR-0088",
+  "type": "Girokonto",
+  "description": "Postbank, DE80288045313740176476",
+  "value": 3998.15,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0136"
+ },
+ {
+  "id": "VRM-0180",
+  "ward_id": "BTR-0088",
+  "type": "Tagesgeldkonto",
+  "description": "Postbank, DE89255114820621956500",
+  "value": 1769.54,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0137"
+ },
+ {
+  "id": "VRM-0181",
+  "ward_id": "BTR-0089",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE48803445193067476034",
+  "value": 1586.8,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0138"
+ },
+ {
+  "id": "VRM-0182",
+  "ward_id": "BTR-0089",
+  "type": "Tagesgeldkonto",
+  "description": "Volksbank Köln Bonn eG, DE29141141388863315055",
+  "value": 8618.77,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0139"
+ },
+ {
+  "id": "VRM-0183",
+  "ward_id": "BTR-0090",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE22515428703102810266",
+  "value": 2031.05,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0140"
+ },
+ {
+  "id": "VRM-0184",
+  "ward_id": "BTR-0090",
+  "type": "Tagesgeldkonto",
+  "description": "Sparkasse KölnBonn, DE98383372823132254319",
+  "value": 1910.68,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0141"
+ },
+ {
+  "id": "VRM-0185",
+  "ward_id": "BTR-0090",
+  "type": "Bestattungsvorsorge",
+  "description": "Treuhandvertrag Bestattungsvorsorge (Schonvermögen)",
+  "value": 4350.64,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0186",
+  "ward_id": "BTR-0090",
+  "type": "Lebensversicherung",
+  "description": "Kapitallebensversicherung, Rückkaufswert",
+  "value": 13134.2,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0187",
+  "ward_id": "BTR-0090",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Haus Rosengarten",
+  "value": 114.72,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0188",
+  "ward_id": "BTR-0091",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE63145910546963852748",
+  "value": 4619.53,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0142"
+ },
+ {
+  "id": "VRM-0189",
+  "ward_id": "BTR-0091",
+  "type": "Sparbuch",
+  "description": "Kreissparkasse Köln, DE55754198919623271414",
+  "value": 12927.45,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0143"
+ },
+ {
+  "id": "VRM-0190",
+  "ward_id": "BTR-0092",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE53539341088121573997",
+  "value": 1969.0,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0144"
+ },
+ {
+  "id": "VRM-0191",
+  "ward_id": "BTR-0092",
+  "type": "Sparbuch",
+  "description": "Sparkasse KölnBonn, DE92337268958563958420",
+  "value": 2678.27,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0145"
+ },
+ {
+  "id": "VRM-0192",
+  "ward_id": "BTR-0092",
+  "type": "Bestattungsvorsorge",
+  "description": "Treuhandvertrag Bestattungsvorsorge (Schonvermögen)",
+  "value": 4773.93,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0193",
+  "ward_id": "BTR-0092",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Seniorenhaus St. Josef",
+  "value": 234.11,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0194",
+  "ward_id": "BTR-0093",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE07338624245479982195",
+  "value": 2069.26,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0146"
+ },
+ {
+  "id": "VRM-0195",
+  "ward_id": "BTR-0093",
+  "type": "Sparbuch",
+  "description": "Kreissparkasse Köln, DE17671033135424051205",
+  "value": 8949.28,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0147"
+ },
+ {
+  "id": "VRM-0196",
+  "ward_id": "BTR-0093",
+  "type": "Lebensversicherung",
+  "description": "Kapitallebensversicherung, Rückkaufswert",
+  "value": 23713.15,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0197",
+  "ward_id": "BTR-0093",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Pflegezentrum Am Stadtwald",
+  "value": 38.15,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0198",
+  "ward_id": "BTR-0094",
+  "type": "Girokonto",
+  "description": "Postbank, DE95281861651661678777",
+  "value": 1251.65,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0148"
+ },
+ {
+  "id": "VRM-0199",
+  "ward_id": "BTR-0095",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE32383319221270533404",
+  "value": 1229.91,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0149"
+ },
+ {
+  "id": "VRM-0200",
+  "ward_id": "BTR-0096",
+  "type": "Girokonto",
+  "description": "Postbank, DE71292743933245846308",
+  "value": 2321.09,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0150"
+ },
+ {
+  "id": "VRM-0201",
+  "ward_id": "BTR-0096",
+  "type": "Sparbuch",
+  "description": "Postbank, DE44707873297065900580",
+  "value": 4303.61,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0151"
+ },
+ {
+  "id": "VRM-0202",
+  "ward_id": "BTR-0096",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Pflegeheim Kastanienhof",
+  "value": 146.23,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0203",
+  "ward_id": "BTR-0097",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE05188190046324442833",
+  "value": 1578.67,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0152"
+ },
+ {
+  "id": "VRM-0204",
+  "ward_id": "BTR-0097",
+  "type": "Sparbuch",
+  "description": "Sparkasse KölnBonn, DE64402321020182631487",
+  "value": 6324.79,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0153"
+ },
+ {
+  "id": "VRM-0205",
+  "ward_id": "BTR-0098",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE89844193629297415450",
+  "value": 2088.89,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0154"
+ },
+ {
+  "id": "VRM-0206",
+  "ward_id": "BTR-0098",
+  "type": "Tagesgeldkonto",
+  "description": "Volksbank Köln Bonn eG, DE60820376852272452599",
+  "value": 2138.19,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0155"
+ },
+ {
+  "id": "VRM-0207",
+  "ward_id": "BTR-0098",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Seniorenresidenz Sonnenhof",
+  "value": 97.96,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0208",
+  "ward_id": "BTR-0099",
+  "type": "Girokonto",
+  "description": "Postbank, DE76125278338649180242",
+  "value": 4511.49,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0156"
+ },
+ {
+  "id": "VRM-0209",
+  "ward_id": "BTR-0099",
+  "type": "Tagesgeldkonto",
+  "description": "Postbank, DE69416946176008382795",
+  "value": 217.59,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0157"
+ },
+ {
+  "id": "VRM-0210",
+  "ward_id": "BTR-0100",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE26781395359292247914",
+  "value": 2237.86,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0158"
+ },
+ {
+  "id": "VRM-0211",
+  "ward_id": "BTR-0100",
+  "type": "Sparbuch",
+  "description": "Volksbank Köln Bonn eG, DE39794267493631850207",
+  "value": 5426.22,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0159"
+ },
+ {
+  "id": "VRM-0212",
+  "ward_id": "BTR-0101",
+  "type": "Girokonto",
+  "description": "Postbank, DE40245827019001011773",
+  "value": 3907.13,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0160"
+ },
+ {
+  "id": "VRM-0213",
+  "ward_id": "BTR-0101",
+  "type": "Sparbuch",
+  "description": "Kreissparkasse Köln, DE38753964844917622576",
+  "value": 31787.3,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0161"
+ },
+ {
+  "id": "VRM-0214",
+  "ward_id": "BTR-0101",
+  "type": "Bestattungsvorsorge",
+  "description": "Treuhandvertrag Bestattungsvorsorge (Schonvermögen)",
+  "value": 7019.16,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0215",
+  "ward_id": "BTR-0101",
+  "type": "Lebensversicherung",
+  "description": "Kapitallebensversicherung, Rückkaufswert",
+  "value": 20416.97,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0216",
+  "ward_id": "BTR-0102",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE09118802728598488806",
+  "value": 3032.58,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0162"
+ },
+ {
+  "id": "VRM-0217",
+  "ward_id": "BTR-0102",
+  "type": "Sparbuch",
+  "description": "Volksbank Köln Bonn eG, DE16571302112615664809",
+  "value": 653.29,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0163"
+ },
+ {
+  "id": "VRM-0218",
+  "ward_id": "BTR-0103",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE86565796714891032982",
+  "value": 1844.28,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0164"
+ },
+ {
+  "id": "VRM-0219",
+  "ward_id": "BTR-0104",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE88548020829823899011",
+  "value": 2848.97,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0165"
+ },
+ {
+  "id": "VRM-0220",
+  "ward_id": "BTR-0105",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE74203178598176990411",
+  "value": 2135.97,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0166"
+ },
+ {
+  "id": "VRM-0221",
+  "ward_id": "BTR-0105",
+  "type": "Tagesgeldkonto",
+  "description": "Volksbank Köln Bonn eG, DE73356349665821677881",
+  "value": 1967.95,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0167"
+ },
+ {
+  "id": "VRM-0222",
+  "ward_id": "BTR-0106",
+  "type": "Girokonto",
+  "description": "Postbank, DE82411180018748829301",
+  "value": 1535.18,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0168"
+ },
+ {
+  "id": "VRM-0223",
+  "ward_id": "BTR-0106",
+  "type": "Tagesgeldkonto",
+  "description": "Postbank, DE80802193755400877783",
+  "value": 7067.85,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0169"
+ },
+ {
+  "id": "VRM-0224",
+  "ward_id": "BTR-0107",
+  "type": "Girokonto",
+  "description": "Postbank, DE56372416461661393888",
+  "value": 2056.06,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0170"
+ },
+ {
+  "id": "VRM-0225",
+  "ward_id": "BTR-0107",
+  "type": "Bestattungsvorsorge",
+  "description": "Treuhandvertrag Bestattungsvorsorge (Schonvermögen)",
+  "value": 4671.82,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0226",
+  "ward_id": "BTR-0107",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Seniorenresidenz Sonnenhof",
+  "value": 135.88,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0227",
+  "ward_id": "BTR-0108",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE31859390351431285994",
+  "value": 1303.91,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0171"
+ },
+ {
+  "id": "VRM-0228",
+  "ward_id": "BTR-0108",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Seniorenresidenz Sonnenhof",
+  "value": 389.66,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0229",
+  "ward_id": "BTR-0109",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE91244783171852504099",
+  "value": 667.91,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0172"
+ },
+ {
+  "id": "VRM-0230",
+  "ward_id": "BTR-0110",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE70719665006428986695",
+  "value": 3628.79,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0173"
+ },
+ {
+  "id": "VRM-0231",
+  "ward_id": "BTR-0110",
+  "type": "Tagesgeldkonto",
+  "description": "Commerzbank, DE53289662087524800074",
+  "value": 92917.13,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0174"
+ },
+ {
+  "id": "VRM-0232",
+  "ward_id": "BTR-0111",
+  "type": "Girokonto",
+  "description": "Postbank, DE03357428298987838924",
+  "value": 3212.02,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0175"
+ },
+ {
+  "id": "VRM-0233",
+  "ward_id": "BTR-0112",
+  "type": "Girokonto",
+  "description": "Postbank, DE98363265566102863369",
+  "value": 950.89,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0176"
+ },
+ {
+  "id": "VRM-0234",
+  "ward_id": "BTR-0113",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE07452224320618007085",
+  "value": 2047.18,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0177"
+ },
+ {
+  "id": "VRM-0235",
+  "ward_id": "BTR-0113",
+  "type": "Tagesgeldkonto",
+  "description": "Postbank, DE05548727072015786318",
+  "value": 5582.68,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0178"
+ },
+ {
+  "id": "VRM-0236",
+  "ward_id": "BTR-0113",
+  "type": "Bestattungsvorsorge",
+  "description": "Treuhandvertrag Bestattungsvorsorge (Schonvermögen)",
+  "value": 4806.77,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0237",
+  "ward_id": "BTR-0114",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE15806845829815295945",
+  "value": 2104.5,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0179"
+ },
+ {
+  "id": "VRM-0238",
+  "ward_id": "BTR-0114",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Seniorenzentrum Am Rheinpark",
+  "value": 399.78,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0239",
+  "ward_id": "BTR-0115",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE43726488776174347155",
+  "value": 4522.96,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0180"
+ },
+ {
+  "id": "VRM-0240",
+  "ward_id": "BTR-0115",
+  "type": "Sparbuch",
+  "description": "Kreissparkasse Köln, DE02686516256116630700",
+  "value": 1101.34,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0181"
+ },
+ {
+  "id": "VRM-0241",
+  "ward_id": "BTR-0115",
+  "type": "Lebensversicherung",
+  "description": "Kapitallebensversicherung, Rückkaufswert",
+  "value": 11414.91,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0242",
+  "ward_id": "BTR-0116",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE73306284151143184596",
+  "value": 3503.74,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0182"
+ },
+ {
+  "id": "VRM-0243",
+  "ward_id": "BTR-0116",
+  "type": "Tagesgeldkonto",
+  "description": "Kreissparkasse Köln, DE15241614281541021390",
+  "value": 1025.97,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0183"
+ },
+ {
+  "id": "VRM-0244",
+  "ward_id": "BTR-0117",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE14186048849365759594",
+  "value": 366.35,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0184"
+ },
+ {
+  "id": "VRM-0245",
+  "ward_id": "BTR-0118",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE60836999645603046447",
+  "value": 3219.81,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0185"
+ },
+ {
+  "id": "VRM-0246",
+  "ward_id": "BTR-0118",
+  "type": "Sparbuch",
+  "description": "Commerzbank, DE95194831834268447342",
+  "value": 64836.38,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0186"
+ },
+ {
+  "id": "VRM-0247",
+  "ward_id": "BTR-0118",
+  "type": "Bestattungsvorsorge",
+  "description": "Treuhandvertrag Bestattungsvorsorge (Schonvermögen)",
+  "value": 8373.01,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0248",
+  "ward_id": "BTR-0118",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Seniorenresidenz Sonnenhof",
+  "value": 306.96,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0249",
+  "ward_id": "BTR-0119",
+  "type": "Girokonto",
+  "description": "Postbank, DE61875001307996405176",
+  "value": 2259.09,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0187"
+ },
+ {
+  "id": "VRM-0250",
+  "ward_id": "BTR-0119",
+  "type": "Kfz",
+  "description": "Opel Corsa, Bj. 2015",
+  "value": 3145.36,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0251",
+  "ward_id": "BTR-0120",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE49194452584455948296",
+  "value": 3868.31,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0188"
+ },
+ {
+  "id": "VRM-0252",
+  "ward_id": "BTR-0120",
+  "type": "Sparbuch",
+  "description": "Commerzbank, DE61232389679791554262",
+  "value": 1003.64,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0189"
+ },
+ {
+  "id": "VRM-0253",
+  "ward_id": "BTR-0121",
+  "type": "Girokonto",
+  "description": "Postbank, DE78154656524475992963",
+  "value": 1283.23,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0190"
+ },
+ {
+  "id": "VRM-0254",
+  "ward_id": "BTR-0121",
+  "type": "Tagesgeldkonto",
+  "description": "Volksbank Köln Bonn eG, DE32198914795589067817",
+  "value": 4829.64,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0191"
+ },
+ {
+  "id": "VRM-0255",
+  "ward_id": "BTR-0122",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE57696506098945834685",
+  "value": 1725.85,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0192"
+ },
+ {
+  "id": "VRM-0256",
+  "ward_id": "BTR-0122",
+  "type": "Sparbuch",
+  "description": "Volksbank Köln Bonn eG, DE88226195121511117597",
+  "value": 3264.39,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0193"
+ },
+ {
+  "id": "VRM-0257",
+  "ward_id": "BTR-0123",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE95882500035068374415",
+  "value": 1146.72,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0194"
+ },
+ {
+  "id": "VRM-0258",
+  "ward_id": "BTR-0123",
+  "type": "Sparbuch",
+  "description": "Commerzbank, DE34396708349879808176",
+  "value": 4759.48,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0195"
+ },
+ {
+  "id": "VRM-0259",
+  "ward_id": "BTR-0123",
+  "type": "Lebensversicherung",
+  "description": "Kapitallebensversicherung, Rückkaufswert",
+  "value": 2489.68,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0260",
+  "ward_id": "BTR-0124",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE22788892167067851956",
+  "value": 1840.21,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0196"
+ },
+ {
+  "id": "VRM-0261",
+  "ward_id": "BTR-0125",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE21850938668386690190",
+  "value": 3202.12,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0197"
+ },
+ {
+  "id": "VRM-0262",
+  "ward_id": "BTR-0125",
+  "type": "Tagesgeldkonto",
+  "description": "Commerzbank, DE22777836311310020361",
+  "value": 8785.63,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0198"
+ },
+ {
+  "id": "VRM-0263",
+  "ward_id": "BTR-0125",
+  "type": "Bestattungsvorsorge",
+  "description": "Treuhandvertrag Bestattungsvorsorge (Schonvermögen)",
+  "value": 8019.99,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0264",
+  "ward_id": "BTR-0125",
+  "type": "Lebensversicherung",
+  "description": "Kapitallebensversicherung, Rückkaufswert",
+  "value": 18044.5,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0265",
+  "ward_id": "BTR-0126",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE95766660363478889315",
+  "value": 1731.22,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0199"
+ },
+ {
+  "id": "VRM-0266",
+  "ward_id": "BTR-0127",
+  "type": "Girokonto",
+  "description": "Postbank, DE64359557558690893903",
+  "value": 1529.39,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0200"
+ },
+ {
+  "id": "VRM-0267",
+  "ward_id": "BTR-0127",
+  "type": "Kfz",
+  "description": "VW Golf, Bj. 2018",
+  "value": 2607.08,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0268",
+  "ward_id": "BTR-0128",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE25383977228803136219",
+  "value": 1711.62,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0201"
+ },
+ {
+  "id": "VRM-0269",
+  "ward_id": "BTR-0128",
+  "type": "Sparbuch",
+  "description": "Sparkasse KölnBonn, DE25488901886776803903",
+  "value": 55808.39,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0202"
+ },
+ {
+  "id": "VRM-0270",
+  "ward_id": "BTR-0128",
+  "type": "Bestattungsvorsorge",
+  "description": "Treuhandvertrag Bestattungsvorsorge (Schonvermögen)",
+  "value": 5710.2,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0271",
+  "ward_id": "BTR-0128",
+  "type": "Verwahrgeld",
+  "description": "Barbetragskonto bei Seniorenresidenz Sonnenhof",
+  "value": 43.73,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0272",
+  "ward_id": "BTR-0129",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE26826029548991026363",
+  "value": 2031.62,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0203"
+ },
+ {
+  "id": "VRM-0273",
+  "ward_id": "BTR-0129",
+  "type": "Tagesgeldkonto",
+  "description": "Kreissparkasse Köln, DE81214211506550815591",
+  "value": 8751.86,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0204"
+ },
+ {
+  "id": "VRM-0274",
+  "ward_id": "BTR-0130",
+  "type": "Girokonto",
+  "description": "Postbank, DE28705744533578935779",
+  "value": 3757.27,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0205"
+ },
+ {
+  "id": "VRM-0275",
+  "ward_id": "BTR-0130",
+  "type": "Sparbuch",
+  "description": "Postbank, DE82684803015827830492",
+  "value": 4472.17,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0206"
+ },
+ {
+  "id": "VRM-0276",
+  "ward_id": "BTR-0131",
+  "type": "Girokonto",
+  "description": "Postbank, DE38754632115245800207",
+  "value": 3644.98,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0207"
+ },
+ {
+  "id": "VRM-0277",
+  "ward_id": "BTR-0131",
+  "type": "Sparbuch",
+  "description": "Postbank, DE97753004114101563203",
+  "value": 1432.23,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0208"
+ },
+ {
+  "id": "VRM-0278",
+  "ward_id": "BTR-0132",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE07611349875292546988",
+  "value": 3111.04,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0209"
+ },
+ {
+  "id": "VRM-0279",
+  "ward_id": "BTR-0133",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE17632903042770296705",
+  "value": 2181.46,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0210"
+ },
+ {
+  "id": "VRM-0280",
+  "ward_id": "BTR-0133",
+  "type": "Sparbuch",
+  "description": "Volksbank Köln Bonn eG, DE49776222539842903444",
+  "value": 5642.6,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0211"
+ },
+ {
+  "id": "VRM-0281",
+  "ward_id": "BTR-0134",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE22847004509147833062",
+  "value": 1492.86,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0212"
+ },
+ {
+  "id": "VRM-0282",
+  "ward_id": "BTR-0135",
+  "type": "Girokonto",
+  "description": "Postbank, DE66158153540666991690",
+  "value": 2129.68,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0213"
+ },
+ {
+  "id": "VRM-0283",
+  "ward_id": "BTR-0135",
+  "type": "Kfz",
+  "description": "Opel Corsa, Bj. 2017",
+  "value": 3809.77,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0284",
+  "ward_id": "BTR-0136",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE75833249641613320164",
+  "value": 2961.8,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0214"
+ },
+ {
+  "id": "VRM-0285",
+  "ward_id": "BTR-0136",
+  "type": "Bestattungsvorsorge",
+  "description": "Treuhandvertrag Bestattungsvorsorge (Schonvermögen)",
+  "value": 5343.5,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0286",
+  "ward_id": "BTR-0137",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE11636936258659104396",
+  "value": 2639.88,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0215"
+ },
+ {
+  "id": "VRM-0287",
+  "ward_id": "BTR-0138",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE07630675314628617823",
+  "value": 8358.08,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0216"
+ },
+ {
+  "id": "VRM-0288",
+  "ward_id": "BTR-0138",
+  "type": "Sparbuch",
+  "description": "Kreissparkasse Köln, DE83528823585241114360",
+  "value": 779.49,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0217"
+ },
+ {
+  "id": "VRM-0289",
+  "ward_id": "BTR-0139",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE33723639654426102524",
+  "value": 2671.31,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0218"
+ },
+ {
+  "id": "VRM-0290",
+  "ward_id": "BTR-0140",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE12815673108934332576",
+  "value": 1833.7,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0219"
+ },
+ {
+  "id": "VRM-0291",
+  "ward_id": "BTR-0140",
+  "type": "Sparbuch",
+  "description": "Sparkasse KölnBonn, DE02715922966943335840",
+  "value": 1237.14,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0220"
+ },
+ {
+  "id": "VRM-0292",
+  "ward_id": "BTR-0141",
+  "type": "Girokonto",
+  "description": "Postbank, DE34265209500204755015",
+  "value": 2402.33,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0221"
+ },
+ {
+  "id": "VRM-0293",
+  "ward_id": "BTR-0142",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE51318852829968350897",
+  "value": 1748.63,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0222"
+ },
+ {
+  "id": "VRM-0294",
+  "ward_id": "BTR-0143",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE45238374659971270520",
+  "value": 1428.15,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0223"
+ },
+ {
+  "id": "VRM-0295",
+  "ward_id": "BTR-0143",
+  "type": "Sparbuch",
+  "description": "Volksbank Köln Bonn eG, DE24830197786323675917",
+  "value": 8512.49,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0224"
+ },
+ {
+  "id": "VRM-0296",
+  "ward_id": "BTR-0143",
+  "type": "Lebensversicherung",
+  "description": "Kapitallebensversicherung, Rückkaufswert",
+  "value": 4974.61,
+  "as_of": "2026-12-02",
+  "account_id": ""
+ },
+ {
+  "id": "VRM-0297",
+  "ward_id": "BTR-0144",
+  "type": "Girokonto",
+  "description": "Sparkasse KölnBonn, DE14175059493522091411",
+  "value": 2035.75,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0225"
+ },
+ {
+  "id": "VRM-0298",
+  "ward_id": "BTR-0144",
+  "type": "Tagesgeldkonto",
+  "description": "Sparkasse KölnBonn, DE44232620276718340150",
+  "value": 1677.62,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0226"
+ },
+ {
+  "id": "VRM-0299",
+  "ward_id": "BTR-0145",
+  "type": "Girokonto",
+  "description": "Kreissparkasse Köln, DE94473882320807770992",
+  "value": 50.85,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0227"
+ },
+ {
+  "id": "VRM-0300",
+  "ward_id": "BTR-0146",
+  "type": "Girokonto",
+  "description": "Postbank, DE50161833849097091252",
+  "value": 1447.16,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0228"
+ },
+ {
+  "id": "VRM-0301",
+  "ward_id": "BTR-0147",
+  "type": "Girokonto",
+  "description": "Commerzbank, DE32446855997248193187",
+  "value": 6737.93,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0229"
+ },
+ {
+  "id": "VRM-0302",
+  "ward_id": "BTR-0147",
+  "type": "Tagesgeldkonto",
+  "description": "Kreissparkasse Köln, DE50309191826920865142",
+  "value": 1688.82,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0230"
+ },
+ {
+  "id": "VRM-0303",
+  "ward_id": "BTR-0148",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE16824142812987721185",
+  "value": 3482.8,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0231"
+ },
+ {
+  "id": "VRM-0304",
+  "ward_id": "BTR-0148",
+  "type": "Sparbuch",
+  "description": "Kreissparkasse Köln, DE12719578005873359599",
+  "value": 1332.81,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0232"
+ },
+ {
+  "id": "VRM-0305",
+  "ward_id": "BTR-0149",
+  "type": "Girokonto",
+  "description": "Volksbank Köln Bonn eG, DE19510581867129370857",
+  "value": 1308.01,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0233"
+ },
+ {
+  "id": "VRM-0306",
+  "ward_id": "BTR-0150",
+  "type": "Girokonto",
+  "description": "Postbank, DE11348372996220403723",
+  "value": 3614.97,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0234"
+ },
+ {
+  "id": "VRM-0307",
+  "ward_id": "BTR-0150",
+  "type": "Sparbuch",
+  "description": "Postbank, DE33445024893001713285",
+  "value": 1635.81,
+  "as_of": "2026-12-02",
+  "account_id": "KTO-0235"
+ }
+]

@@ -1,0 +1,33 @@
+id,ward_id,guardianship_id,type,decided,valid_until,status,related
+GEN-0001,BTR-0004,BTG-0004,Genehmigung der Verfügung über Anlagevermögen (§ 1849 BGB),2026-03-02,,erteilt,Tagesgeldkonto
+GEN-0002,BTR-0009,BTG-0009,Genehmigung freiheitsentziehender Maßnahmen (§ 1831 Abs. 4 BGB): Bettgitter und Sensormatte,2025-06-03,2027-06-03,wirksam,
+GEN-0003,BTR-0012,BTG-0012,Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB),2026-02-01,2026-03-15,abgelaufen,KH-0007
+GEN-0004,BTR-0013,BTG-0013,Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB),2024-03-02,,erteilt,
+GEN-0005,BTR-0017,BTG-0017,Genehmigung freiheitsentziehender Maßnahmen (§ 1831 Abs. 4 BGB): Sitzgurt im Rollstuhl,2025-10-16,2027-10-16,wirksam,
+GEN-0006,BTR-0017,BTG-0017,Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB),2026-05-01,,erteilt,
+GEN-0007,BTR-0021,BTG-0021,Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB),2024-03-17,,erteilt,
+GEN-0008,BTR-0022,BTG-0022,Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB),2024-06-18,,erteilt,
+GEN-0009,BTR-0029,BTG-0029,Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB),2024-06-03,,erteilt,
+GEN-0010,BTR-0031,BTG-0031,Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB),2025-05-01,,erteilt,
+GEN-0011,BTR-0031,BTG-0031,Genehmigung der Verfügung über Anlagevermögen (§ 1849 BGB),2026-06-24,,erteilt,Tagesgeldkonto
+GEN-0012,BTR-0034,BTG-0034,Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB),2026-08-07,,erteilt,
+GEN-0013,BTR-0049,BTG-0049,Genehmigung freiheitsentziehender Maßnahmen (§ 1831 Abs. 4 BGB): Bettgitter beidseitig nachts,2026-04-08,2028-04-08,wirksam,
+GEN-0014,BTR-0052,BTG-0052,Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB),2026-10-06,2026-12-01,abgelaufen,KH-0025
+GEN-0015,BTR-0062,BTG-0062,Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB),2026-03-07,2026-09-05,abgelaufen,KH-0032
+GEN-0016,BTR-0062,BTG-0062,Genehmigung der Einwilligung in eine ärztliche Zwangsmaßnahme (§ 1832 BGB),2026-03-14,2026-04-18,abgelaufen,KH-0032
+GEN-0017,BTR-0069,BTG-0069,Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB),2026-08-10,2026-09-21,abgelaufen,KH-0038
+GEN-0018,BTR-0091,BTG-0091,Genehmigung der Verfügung über Anlagevermögen (§ 1849 BGB),2026-10-23,,erteilt,Tagesgeldkonto
+GEN-0019,BTR-0093,BTG-0093,Genehmigung freiheitsentziehender Maßnahmen (§ 1831 Abs. 4 BGB): Sitzgurt im Rollstuhl,2025-06-13,2027-06-13,wirksam,
+GEN-0020,BTR-0093,BTG-0093,Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB),2026-07-17,,erteilt,
+GEN-0021,BTR-0094,BTG-0094,Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB),2026-06-20,2026-09-12,abgelaufen,KH-0053
+GEN-0022,BTR-0098,BTG-0098,Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB),2026-05-13,,erteilt,
+GEN-0023,BTR-0101,BTG-0101,Genehmigung der Verfügung über Anlagevermögen (§ 1849 BGB),2026-02-22,,erteilt,Tagesgeldkonto
+GEN-0024,BTR-0108,BTG-0108,Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB),2025-02-09,,erteilt,
+GEN-0025,BTR-0109,BTG-0109,Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB),2026-04-24,2026-07-17,abgelaufen,KH-0058
+GEN-0026,BTR-0118,BTG-0118,Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB),2025-01-09,,erteilt,
+GEN-0027,BTR-0128,BTG-0128,Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB),2025-09-01,,erteilt,
+GEN-0028,BTR-0139,BTG-0139,Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB),2025-10-12,2025-11-23,abgelaufen,KH-0078
+GEN-0029,BTR-0139,BTG-0139,Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB),2025-10-18,2026-01-10,abgelaufen,KH-0079
+GEN-0030,BTR-0142,BTG-0142,Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB),2026-05-10,2026-06-21,abgelaufen,KH-0082
+GEN-0031,BTR-0144,BTG-0144,Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB),2026-10-28,2026-12-09,wirksam,KH-0084
+GEN-0032,BTR-0146,BTG-0146,Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB),2026-05-05,2026-07-28,abgelaufen,KH-0086

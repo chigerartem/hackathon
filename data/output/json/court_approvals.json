@@ -1,0 +1,322 @@
+[
+ {
+  "id": "GEN-0001",
+  "ward_id": "BTR-0004",
+  "guardianship_id": "BTG-0004",
+  "type": "Genehmigung der Verfügung über Anlagevermögen (§ 1849 BGB)",
+  "decided": "2026-03-02",
+  "valid_until": "",
+  "status": "erteilt",
+  "related": "Tagesgeldkonto"
+ },
+ {
+  "id": "GEN-0002",
+  "ward_id": "BTR-0009",
+  "guardianship_id": "BTG-0009",
+  "type": "Genehmigung freiheitsentziehender Maßnahmen (§ 1831 Abs. 4 BGB): Bettgitter und Sensormatte",
+  "decided": "2025-06-03",
+  "valid_until": "2027-06-03",
+  "status": "wirksam",
+  "related": ""
+ },
+ {
+  "id": "GEN-0003",
+  "ward_id": "BTR-0012",
+  "guardianship_id": "BTG-0012",
+  "type": "Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB)",
+  "decided": "2026-02-01",
+  "valid_until": "2026-03-15",
+  "status": "abgelaufen",
+  "related": "KH-0007"
+ },
+ {
+  "id": "GEN-0004",
+  "ward_id": "BTR-0013",
+  "guardianship_id": "BTG-0013",
+  "type": "Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB)",
+  "decided": "2024-03-02",
+  "valid_until": "",
+  "status": "erteilt",
+  "related": ""
+ },
+ {
+  "id": "GEN-0005",
+  "ward_id": "BTR-0017",
+  "guardianship_id": "BTG-0017",
+  "type": "Genehmigung freiheitsentziehender Maßnahmen (§ 1831 Abs. 4 BGB): Sitzgurt im Rollstuhl",
+  "decided": "2025-10-16",
+  "valid_until": "2027-10-16",
+  "status": "wirksam",
+  "related": ""
+ },
+ {
+  "id": "GEN-0006",
+  "ward_id": "BTR-0017",
+  "guardianship_id": "BTG-0017",
+  "type": "Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB)",
+  "decided": "2026-05-01",
+  "valid_until": "",
+  "status": "erteilt",
+  "related": ""
+ },
+ {
+  "id": "GEN-0007",
+  "ward_id": "BTR-0021",
+  "guardianship_id": "BTG-0021",
+  "type": "Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB)",
+  "decided": "2024-03-17",
+  "valid_until": "",
+  "status": "erteilt",
+  "related": ""
+ },
+ {
+  "id": "GEN-0008",
+  "ward_id": "BTR-0022",
+  "guardianship_id": "BTG-0022",
+  "type": "Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB)",
+  "decided": "2024-06-18",
+  "valid_until": "",
+  "status": "erteilt",
+  "related": ""
+ },
+ {
+  "id": "GEN-0009",
+  "ward_id": "BTR-0029",
+  "guardianship_id": "BTG-0029",
+  "type": "Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB)",
+  "decided": "2024-06-03",
+  "valid_until": "",
+  "status": "erteilt",
+  "related": ""
+ },
+ {
+  "id": "GEN-0010",
+  "ward_id": "BTR-0031",
+  "guardianship_id": "BTG-0031",
+  "type": "Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB)",
+  "decided": "2025-05-01",
+  "valid_until": "",
+  "status": "erteilt",
+  "related": ""
+ },
+ {
+  "id": "GEN-0011",
+  "ward_id": "BTR-0031",
+  "guardianship_id": "BTG-0031",
+  "type": "Genehmigung der Verfügung über Anlagevermögen (§ 1849 BGB)",
+  "decided": "2026-06-24",
+  "valid_until": "",
+  "status": "erteilt",
+  "related": "Tagesgeldkonto"
+ },
+ {
+  "id": "GEN-0012",
+  "ward_id": "BTR-0034",
+  "guardianship_id": "BTG-0034",
+  "type": "Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB)",
+  "decided": "2026-08-07",
+  "valid_until": "",
+  "status": "erteilt",
+  "related": ""
+ },
+ {
+  "id": "GEN-0013",
+  "ward_id": "BTR-0049",
+  "guardianship_id": "BTG-0049",
+  "type": "Genehmigung freiheitsentziehender Maßnahmen (§ 1831 Abs. 4 BGB): Bettgitter beidseitig nachts",
+  "decided": "2026-04-08",
+  "valid_until": "2028-04-08",
+  "status": "wirksam",
+  "related": ""
+ },
+ {
+  "id": "GEN-0014",
+  "ward_id": "BTR-0052",
+  "guardianship_id": "BTG-0052",
+  "type": "Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB)",
+  "decided": "2026-10-06",
+  "valid_until": "2026-12-01",
+  "status": "abgelaufen",
+  "related": "KH-0025"
+ },
+ {
+  "id": "GEN-0015",
+  "ward_id": "BTR-0062",
+  "guardianship_id": "BTG-0062",
+  "type": "Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB)",
+  "decided": "2026-03-07",
+  "valid_until": "2026-09-05",
+  "status": "abgelaufen",
+  "related": "KH-0032"
+ },
+ {
+  "id": "GEN-0016",
+  "ward_id": "BTR-0062",
+  "guardianship_id": "BTG-0062",
+  "type": "Genehmigung der Einwilligung in eine ärztliche Zwangsmaßnahme (§ 1832 BGB)",
+  "decided": "2026-03-14",
+  "valid_until": "2026-04-18",
+  "status": "abgelaufen",
+  "related": "KH-0032"
+ },
+ {
+  "id": "GEN-0017",
+  "ward_id": "BTR-0069",
+  "guardianship_id": "BTG-0069",
+  "type": "Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB)",
+  "decided": "2026-08-10",
+  "valid_until": "2026-09-21",
+  "status": "abgelaufen",
+  "related": "KH-0038"
+ },
+ {
+  "id": "GEN-0018",
+  "ward_id": "BTR-0091",
+  "guardianship_id": "BTG-0091",
+  "type": "Genehmigung der Verfügung über Anlagevermögen (§ 1849 BGB)",
+  "decided": "2026-10-23",
+  "valid_until": "",
+  "status": "erteilt",
+  "related": "Tagesgeldkonto"
+ },
+ {
+  "id": "GEN-0019",
+  "ward_id": "BTR-0093",
+  "guardianship_id": "BTG-0093",
+  "type": "Genehmigung freiheitsentziehender Maßnahmen (§ 1831 Abs. 4 BGB): Sitzgurt im Rollstuhl",
+  "decided": "2025-06-13",
+  "valid_until": "2027-06-13",
+  "status": "wirksam",
+  "related": ""
+ },
+ {
+  "id": "GEN-0020",
+  "ward_id": "BTR-0093",
+  "guardianship_id": "BTG-0093",
+  "type": "Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB)",
+  "decided": "2026-07-17",
+  "valid_until": "",
+  "status": "erteilt",
+  "related": ""
+ },
+ {
+  "id": "GEN-0021",
+  "ward_id": "BTR-0094",
+  "guardianship_id": "BTG-0094",
+  "type": "Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB)",
+  "decided": "2026-06-20",
+  "valid_until": "2026-09-12",
+  "status": "abgelaufen",
+  "related": "KH-0053"
+ },
+ {
+  "id": "GEN-0022",
+  "ward_id": "BTR-0098",
+  "guardianship_id": "BTG-0098",
+  "type": "Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB)",
+  "decided": "2026-05-13",
+  "valid_until": "",
+  "status": "erteilt",
+  "related": ""
+ },
+ {
+  "id": "GEN-0023",
+  "ward_id": "BTR-0101",
+  "guardianship_id": "BTG-0101",
+  "type": "Genehmigung der Verfügung über Anlagevermögen (§ 1849 BGB)",
+  "decided": "2026-02-22",
+  "valid_until": "",
+  "status": "erteilt",
+  "related": "Tagesgeldkonto"
+ },
+ {
+  "id": "GEN-0024",
+  "ward_id": "BTR-0108",
+  "guardianship_id": "BTG-0108",
+  "type": "Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB)",
+  "decided": "2025-02-09",
+  "valid_until": "",
+  "status": "erteilt",
+  "related": ""
+ },
+ {
+  "id": "GEN-0025",
+  "ward_id": "BTR-0109",
+  "guardianship_id": "BTG-0109",
+  "type": "Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB)",
+  "decided": "2026-04-24",
+  "valid_until": "2026-07-17",
+  "status": "abgelaufen",
+  "related": "KH-0058"
+ },
+ {
+  "id": "GEN-0026",
+  "ward_id": "BTR-0118",
+  "guardianship_id": "BTG-0118",
+  "type": "Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB)",
+  "decided": "2025-01-09",
+  "valid_until": "",
+  "status": "erteilt",
+  "related": ""
+ },
+ {
+  "id": "GEN-0027",
+  "ward_id": "BTR-0128",
+  "guardianship_id": "BTG-0128",
+  "type": "Genehmigung der Kündigung des Mietverhältnisses (§ 1833 BGB)",
+  "decided": "2025-09-01",
+  "valid_until": "",
+  "status": "erteilt",
+  "related": ""
+ },
+ {
+  "id": "GEN-0028",
+  "ward_id": "BTR-0139",
+  "guardianship_id": "BTG-0139",
+  "type": "Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB)",
+  "decided": "2025-10-12",
+  "valid_until": "2025-11-23",
+  "status": "abgelaufen",
+  "related": "KH-0078"
+ },
+ {
+  "id": "GEN-0029",
+  "ward_id": "BTR-0139",
+  "guardianship_id": "BTG-0139",
+  "type": "Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB)",
+  "decided": "2025-10-18",
+  "valid_until": "2026-01-10",
+  "status": "abgelaufen",
+  "related": "KH-0079"
+ },
+ {
+  "id": "GEN-0030",
+  "ward_id": "BTR-0142",
+  "guardianship_id": "BTG-0142",
+  "type": "Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB)",
+  "decided": "2026-05-10",
+  "valid_until": "2026-06-21",
+  "status": "abgelaufen",
+  "related": "KH-0082"
+ },
+ {
+  "id": "GEN-0031",
+  "ward_id": "BTR-0144",
+  "guardianship_id": "BTG-0144",
+  "type": "Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB)",
+  "decided": "2026-10-28",
+  "valid_until": "2026-12-09",
+  "status": "wirksam",
+  "related": "KH-0084"
+ },
+ {
+  "id": "GEN-0032",
+  "ward_id": "BTR-0146",
+  "guardianship_id": "BTG-0146",
+  "type": "Genehmigung der freiheitsentziehenden Unterbringung (§ 1831 Abs. 1 BGB)",
+  "decided": "2026-05-05",
+  "valid_until": "2026-07-28",
+  "status": "abgelaufen",
+  "related": "KH-0086"
+ }
+]
