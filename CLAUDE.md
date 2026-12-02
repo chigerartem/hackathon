@@ -53,3 +53,20 @@ e-mails, details), `/app/documents/[id]`, `/app/deadlines`, `/app/inbox` (unassi
 - Secrets only in Vercel env / `.env.local` (ignored). Never commit keys. Claude must not type API keys into configs.
 - Tools live in `~/.local` (node, npm, vercel, uv, python 3.13, go); PATH is set in `~/.zshrc`.
 - Next planned work: calendar sync (Google / iCal), Claude key instead of OpenAI.
+
+## Merging the trainee part (second half of the project)
+The teammate's trainee/learning part is pushed to GitHub separately, possibly straight to `main`, even force-pushed.
+Our guardian app is safe outside `main`:
+- branch `guardian-desk` – newest guardian work (includes changes not yet on production);
+- tag `guardian-desk-prod-2026-12-02` – exactly what was on production before the trainee part arrived.
+A push to `main` deploys at once (Vercel root `frontend/`). If their tree has no buildable `frontend/`, the build fails and
+Vercel keeps the last good deployment live. If it builds, production shows their part until the merge lands.
+
+Merge steps:
+1. `git fetch --all --tags`, look at `origin/main` (structure, framework, where their app lives).
+2. `git switch -c merge-trainee origin/main` and `git merge guardian-desk`
+   (`--allow-unrelated-histories` if they started a fresh repo). Keep both: our app stays in `frontend/`.
+3. Join the trainee part to the entry chooser: the dashed "I'm learning to be a guardian" card in
+   `frontend/src/app/page.tsx` becomes a link – to `/learn` if their code moves into the same Next app
+   (`frontend/src/app/learn/`), or to their own Vercel URL if it stays a separate app.
+4. Build (`npx next build` in `frontend/`), then merge into `main` only with the user's OK (= production deploy).
