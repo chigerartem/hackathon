@@ -138,7 +138,13 @@ export default function VoiceAssistant() {
       const sjson = (await session.json()) as { value?: string; error?: string };
       if (!session.ok || !sjson.value) throw new Error(sjson.error ?? "Could not start voice session");
 
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
+      // Without a microphone the call still works: typed questions, spoken answers.
+      let stream: MediaStream | null = null;
+      try {
+        stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
+      } catch {
+        setError("No microphone access – type your questions below; answers are still spoken.");
+      }
       mic.current = stream;
       const peer = new RTCPeerConnection();
       pc.current = peer;
@@ -149,7 +155,8 @@ export default function VoiceAssistant() {
       peer.ontrack = (e) => {
         if (audio.current) audio.current.srcObject = e.streams[0];
       };
-      peer.addTrack(stream.getAudioTracks()[0], stream);
+      if (stream) peer.addTrack(stream.getAudioTracks()[0], stream);
+      else peer.addTransceiver("audio", { direction: "recvonly" });
       peer.onconnectionstatechange = () => {
         if (peer.connectionState === "failed" || peer.connectionState === "disconnected") {
           setError("Connection lost");
@@ -178,13 +185,7 @@ export default function VoiceAssistant() {
       if (!answer.ok) throw new Error(`OpenAI refused the call (${answer.status}): ${(await answer.text()).slice(0, 200)}`);
       await peer.setRemoteDescription({ type: "answer", sdp: await answer.text() });
     } catch (err) {
-      const msg =
-        err instanceof DOMException && err.name === "NotAllowedError"
-          ? "Microphone access was blocked. Allow it in the browser, or type your question."
-          : err instanceof Error
-            ? err.message
-            : "Could not start";
-      setError(msg);
+      setError(err instanceof Error ? err.message : "Could not start");
       stop("error");
     }
   }
