@@ -14,11 +14,11 @@ export function EventList({ events, wardNames, empty = "nothing due" }: { events
         const soon = e.status === "open" && n >= 0 && n <= 14;
         const tone = overdue ? "text-danger" : soon ? "text-accent" : "text-faint";
         return (
-          <li key={e.id} className={`group grid grid-cols-[16px_64px_minmax(0,1fr)] gap-3 items-start py-2.5 border-b border-line/60 ${e.status === "done" ? "opacity-45" : ""}`}>
+          <li key={e.id} className={`group grid grid-cols-[16px_96px_minmax(0,1fr)] gap-3 items-start py-2.5 border-b border-line/60 ${e.status === "done" ? "opacity-45" : ""}`}>
             <EventToggle id={e.id} done={e.status === "done"} />
             <span className={`text-[12px] leading-5 ${tone}`}>
               {fmtDate(e.due_date, { day: "2-digit", month: "short" })}
-              <span className="block text-[11px] text-faint">{e.status === "open" ? relative(e.due_date) : "done"}</span>
+              <span className="block text-[11px] text-faint whitespace-nowrap">{e.status === "open" ? relative(e.due_date) : "done"}</span>
             </span>
             <span className="min-w-0 leading-5">
               <span className={`block text-[14px] ${e.status === "done" ? "line-through" : ""}`}>{e.title}</span>
@@ -56,7 +56,7 @@ export function DocList({ docs, wardNames, empty = "no letters yet" }: { docs: D
     <ul>
       {docs.map((d) => (
         <li key={d.id}>
-          <Link href={`/app/documents/${d.id}`} className="group grid grid-cols-[16px_64px_minmax(0,1fr)] gap-3 items-start py-2.5 border-b border-line/60">
+          <Link href={`/app/documents/${d.id}`} className="group grid grid-cols-[16px_96px_minmax(0,1fr)] gap-3 items-start py-2.5 border-b border-line/60">
             <Glyph kind="doc" className="size-3 mt-1" color={d.status === "failed" ? "var(--color-danger)" : d.action_required ? "var(--color-accent)" : "var(--color-faint)"} />
             <span className="text-[12px] leading-5 text-faint">{fmtDate(d.document_date ?? d.created_at, { day: "2-digit", month: "short", year: "2-digit" })}</span>
             <span className="min-w-0 leading-5">

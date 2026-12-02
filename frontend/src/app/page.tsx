@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { Mark } from "@/components/brand";
 
 export const metadata = { title: "Rhein-Hilfe Desk" };
@@ -15,7 +14,8 @@ export default function Home() {
         <p className="mt-3 text-center text-muted text-[15px]">The post of everyone you look after, read and filed for you.</p>
 
         <div className="mt-12 grid sm:grid-cols-2 gap-3">
-          <Link
+          {/* plain <a>: /start is a route handler that creates the sandbox and redirects */}
+          <a
             href="/start"
             className="group rounded-2xl bg-panel border border-line p-5 hover:border-line-strong hover:bg-raise/40 transition-colors"
           >
@@ -24,7 +24,7 @@ export default function Home() {
               Upload scans, photos and e-mails. The AI files each letter to the right person, sorts it into folders and turns deadlines into dates.
             </p>
             <p className="mt-5 text-[13px] text-fg group-hover:translate-x-0.5 transition-transform">Open my desk →</p>
-          </Link>
+          </a>
           <div className="rounded-2xl border border-line border-dashed p-5" aria-disabled>
             <div className="flex items-center justify-between">
               <p className="text-[15px] font-medium text-muted">I’m learning to be a guardian</p>

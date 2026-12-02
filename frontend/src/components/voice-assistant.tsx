@@ -242,7 +242,7 @@ export default function VoiceAssistant() {
     return (
       <button
         onClick={start}
-        className="fixed z-30 bottom-4 left-1/2 -translate-x-1/2 md:left-[calc(50%+8rem)] flex items-center gap-2 h-10 pl-3 pr-4 rounded-full border border-line-strong bg-panel text-fg hover:bg-raise transition-colors cursor-pointer shadow-[0_8px_30px_rgb(0_0_0/0.6)]"
+        className="fixed z-30 bottom-4 right-4 flex items-center gap-2 h-10 pl-3 pr-4 rounded-full border border-line-strong bg-panel text-fg hover:bg-raise transition-colors cursor-pointer shadow-[0_8px_30px_rgb(0_0_0/0.6)]"
         title="Ask about your caseload by voice"
       >
         <MicIcon />
