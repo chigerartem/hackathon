@@ -2,6 +2,7 @@ import Link from "next/link";
 import { requireUser } from "@/lib/supabase/server";
 import { Wordmark } from "@/components/brand";
 import Uploader from "@/components/uploader";
+import VoiceAssistant from "@/components/voice-assistant";
 import { today } from "@/lib/format";
 import WardNav from "./ward-nav";
 import NavLinks from "./nav-links";
@@ -47,6 +48,7 @@ export default async function AppLayout({ children }: LayoutProps<"/app">) {
       </aside>
       <div className="flex-1 min-w-0 flex flex-col">{children}</div>
       <Uploader userId={user.id} wardNames={names} />
+      <VoiceAssistant />
     </div>
   );
 }

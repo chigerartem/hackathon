@@ -23,6 +23,10 @@ turns deadlines into calendar events. UI language: English. Team of two; user sp
 - AI: `src/lib/analyze.ts` – Claude (`claude-opus-5-5`) if `ANTHROPIC_API_KEY` is set, else OpenAI (`OPENAI_MODEL`,
   default `gpt-5`). Structured output via Zod schema. Route: `src/app/api/documents/route.ts`.
   Currently OpenAI is used (OPENAI_API_KEY in Vercel production).
+- Voice assistant: OpenAI Realtime over WebRTC (`src/components/voice-assistant.tsx`, floating "Ask by voice" in `/app`).
+  `/api/voice/session` builds a caseload overview into the instructions and returns an ephemeral client secret
+  (model `OPENAI_REALTIME_MODEL`, default `gpt-realtime-2.1`, falls back to `gpt-realtime`); the model calls read-only
+  tools (`src/lib/voice.ts`) that the browser runs via `/api/voice/tool` with the guardian's RLS session.
 
 ## Main screens
 `/start` (sandbox), `/app` (caseload map graph + dates), `/app/wards/[id]` (tabs: overview, documents,
