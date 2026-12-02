@@ -12,7 +12,10 @@ turns deadlines into calendar events. UI language: English. Team of two; user sp
 ## Stack (frontend/)
 - Next.js 16 (App Router, Cache Components; read `frontend/node_modules/next/dist/docs/` before using Next APIs –
   middleware is `src/proxy.ts`, pages reading cookies use `export const instant = false`, `connection()` in `createClient`).
-- Tailwind 4, design tokens in `src/app/globals.css` (warm paper neutrals, brick accent, Newsreader + Instrument Sans).
+- Tailwind 4, design tokens in `src/app/globals.css`: **Vercel theme from 21st.dev** (pure black bg, white text, grey hairlines,
+  radius 0.5rem, Geist + Geist Mono). Colour only as status: red = overdue, amber = due ≤14 days, green = done. Keep it minimal.
+- Relationship graphs (Obsidian-style, d3-force + SVG) in `src/components/graph.tsx`; data built in `src/lib/graph.ts`.
+- No login: visitors get a private sandbox account with example data (`src/app/start/route.ts`, reset via `src/app/reset/route.ts`).
 - Supabase: auth (email+password, accounts created confirmed via admin API in `src/app/actions/auth.ts`),
   Postgres with RLS (every row has `guardian_id = auth.uid()`), private storage bucket `documents/<user id>/...`.
 - Schema: `frontend/supabase/migrations/*.sql`, applied automatically on Vercel build (`npm run build` runs
@@ -22,7 +25,7 @@ turns deadlines into calendar events. UI language: English. Team of two; user sp
   Currently OpenAI is used (OPENAI_API_KEY in Vercel production).
 
 ## Main screens
-`/login`, `/signup`, `/app` (overview + drop zone + example loader), `/app/wards/[id]` (tabs: overview, documents,
+`/start` (sandbox), `/app` (caseload map graph + dates), `/app/wards/[id]` (tabs: overview, documents,
 dates, e-mails, details), `/app/documents/[id]`, `/app/deadlines`, `/app/inbox` (unassigned post), `/app/wards/new`.
 
 ## Data
