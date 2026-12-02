@@ -62,7 +62,7 @@ export default async function Overview() {
           <>
             {" "}
             <Link href="/app/inbox" className="text-brick underline underline-offset-4">
-              {unassigned} letter{unassigned > 1 ? "s" : ""} need a person
+              {unassigned} letter{unassigned > 1 ? "s need" : " needs"} a person
             </Link>
             .
           </>
