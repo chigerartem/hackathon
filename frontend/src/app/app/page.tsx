@@ -1,54 +1,90 @@
-import { redirect } from "next/navigation";
-import { ROLE_LABEL, TODAY, findStaff } from "@/lib/demo";
-import { getPreferences, getSession } from "@/lib/session";
-import { logout, restartOnboarding } from "@/app/actions/auth";
-import { Avatar, Wordmark } from "@/components/brand";
+import Link from "next/link";
+import { requireUser } from "@/lib/supabase/server";
+import DropZone from "@/components/drop-zone";
+import { DocList, EventList, Section } from "@/components/lists";
+import { today, isoInDays } from "@/lib/format";
+import type { DocumentRow, EventRow } from "@/lib/types";
+import { loadExampleCaseload } from "@/app/actions/example";
 
-// Reads the session cookie on every request.
 export const instant = false;
+export const metadata = { title: "Overview · Rhein-Hilfe Desk" };
 
+export default async function Overview() {
+  const { supabase, user } = await requireUser();
+  const horizon = isoInDays(21);
+  const [{ data: wards }, { data: events }, { data: docs }, { count: unassigned }, { data: profile }] = await Promise.all([
+    supabase.from("wards").select("id, first_name, last_name"),
+    supabase.from("events").select("*").eq("status", "open").lte("due_date", horizon).order("due_date").limit(40),
+    supabase.from("documents").select("*").order("created_at", { ascending: false }).limit(8),
+    supabase.from("documents").select("id", { count: "exact", head: true }).is("ward_id", null),
+    supabase.from("profiles").select("full_name").eq("id", user.id).single(),
+  ]);
+  const names = Object.fromEntries((wards ?? []).map((w) => [w.id, `${w.first_name} ${w.last_name}`]));
+  const t = today();
+  const ev = (events ?? []) as EventRow[];
+  const overdue = ev.filter((e) => e.due_date < t);
+  const upcoming = ev.filter((e) => e.due_date >= t);
+  const first = (profile?.full_name || "").split(" ")[0];
+  const hour = new Date().getHours();
+  const greeting = hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening";
 
-export const metadata = { title: "Desk · Rhein-Hilfe" };
-
-export default async function AppHome() {
-  const session = await getSession();
-  const staff = findStaff(session?.staffId);
-  if (!staff) redirect("/login");
-  const prefs = await getPreferences(staff.id);
-  if (!prefs) redirect("/welcome");
-  const deputy = findStaff(prefs.deputyId);
-
-  return (
-    <main className="flex-1 flex flex-col">
-      <header className="px-6 sm:px-12 py-4 border-b border-rule flex items-center justify-between gap-4">
-        <Wordmark />
-        <div className="flex items-center gap-3">
-          <span className="hidden sm:block text-right leading-tight">
-            <span className="block text-sm">{staff.firstName} {staff.lastName}</span>
-            <span className="block text-[12px] text-ink-faint">{ROLE_LABEL[staff.role]}</span>
-          </span>
-          <Avatar first={staff.firstName} last={staff.lastName} />
-          <form action={logout}>
-            <button className="text-[13px] text-ink-soft hover:text-ink px-2 h-9 cursor-pointer">Sign out</button>
+  if (!wards?.length) {
+    return (
+      <main className="px-6 sm:px-12 py-12 max-w-3xl rise">
+        <h1 className="font-display text-4xl tracking-tight">{greeting}{first ? `, ${first}` : ""}.</h1>
+        <p className="mt-3 text-ink-soft max-w-prose">
+          Your desk is empty. Add the people you look after, then drop their post in. Each letter is read, summarised and filed, and its deadlines go into your calendar.
+        </p>
+        <div className="mt-10 grid sm:grid-cols-2 gap-px bg-rule rounded-lg overflow-hidden border border-rule">
+          <Link href="/app/wards/new" className="bg-sheet p-6 hover:bg-paper transition-colors">
+            <span className="block font-display text-2xl">Add a person</span>
+            <span className="block mt-2 text-sm text-ink-soft">Name, birth date, court file number. Takes a minute.</span>
+          </Link>
+          <form action={loadExampleCaseload} className="bg-sheet">
+            <button className="w-full h-full text-left p-6 hover:bg-paper transition-colors cursor-pointer">
+              <span className="block font-display text-2xl">Load an example caseload</span>
+              <span className="block mt-2 text-sm text-ink-soft">15 fictional people with letters, deadlines and e-mails, to see how it works.</span>
+            </button>
           </form>
         </div>
-      </header>
+      </main>
+    );
+  }
 
-      <section className="px-6 sm:px-12 py-12 max-w-3xl rise">
-        <h1 className="font-display text-4xl tracking-tight">You&apos;re set up, {staff.firstName}.</h1>
-        <p className="mt-3 text-ink-soft max-w-prose">
-          The desk opens on <strong className="font-medium text-ink">{{ cases: "My cases", deadlines: "Deadlines", calendar: "Calendar" }[prefs.startPage]}</strong>. Deadline digest:{" "}
-          <strong className="font-medium text-ink">{{ daily: "every morning", weekly: "Mondays", off: "off" }[prefs.digest]}</strong>. Deputy:{" "}
-          <strong className="font-medium text-ink">{deputy ? `${deputy.firstName} ${deputy.lastName}` : "none"}</strong>.
-        </p>
-        <p className="mt-8 text-[13px] text-ink-faint">
-          Case list, deadlines and calendar are the next screens we build. Data as of{" "}
-          {new Date(TODAY).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}.
-        </p>
-        <form action={restartOnboarding} className="mt-4">
-          <button className="text-[13px] text-brick hover:text-brick-deep underline underline-offset-4 cursor-pointer">Run the welcome steps again</button>
-        </form>
-      </section>
+  return (
+    <main className="px-6 sm:px-12 py-10 max-w-4xl w-full">
+      <h1 className="font-display text-4xl tracking-tight rise">{greeting}{first ? `, ${first}` : ""}.</h1>
+      <p className="mt-2 text-ink-soft rise">
+        {overdue.length ? `${overdue.length} overdue, ` : ""}
+        {upcoming.length} due in the next three weeks across {wards.length} people.
+        {unassigned ? (
+          <>
+            {" "}
+            <Link href="/app/inbox" className="text-brick underline underline-offset-4">
+              {unassigned} letter{unassigned > 1 ? "s" : ""} need a person
+            </Link>
+            .
+          </>
+        ) : null}
+      </p>
+      <div className="mt-8 rise">
+        <DropZone userId={user.id} />
+      </div>
+      <div className="mt-10 grid lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] gap-x-12">
+        <div>
+          {overdue.length > 0 && (
+            <Section title={`Overdue (${overdue.length})`}>
+              <EventList events={overdue} wardNames={names} />
+            </Section>
+          )}
+          <Section title="Next three weeks" action={<Link href="/app/deadlines" className="text-[13px] text-brick">All dates</Link>}>
+            <EventList events={upcoming} wardNames={names} empty="Nothing due in the next three weeks." />
+          </Section>
+        </div>
+        <Section title="Recently filed">
+          <DocList docs={(docs ?? []) as DocumentRow[]} wardNames={names} />
+        </Section>
+      </div>
     </main>
   );
 }

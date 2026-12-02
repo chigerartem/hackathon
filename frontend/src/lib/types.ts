@@ -1,0 +1,100 @@
+export type Ward = {
+  id: string;
+  first_name: string;
+  last_name: string;
+  birth_date: string | null;
+  address: string | null;
+  residence: string | null;
+  phone: string | null;
+  health_insurance: string | null;
+  court: string | null;
+  case_number: string | null;
+  guardianship_since: string | null;
+  review_due: string | null;
+  scope: string[];
+  notes: string | null;
+  created_at: string;
+};
+
+export type DocumentRow = {
+  id: string;
+  ward_id: string | null;
+  status: "processing" | "ready" | "failed";
+  error: string | null;
+  source: "upload" | "example";
+  file_path: string | null;
+  file_name: string;
+  mime_type: string | null;
+  size_bytes: number | null;
+  title: string | null;
+  doc_type: string | null;
+  sender: string | null;
+  sender_reference: string | null;
+  document_date: string | null;
+  summary: string | null;
+  key_points: string[];
+  amounts: { label: string; amount: number; currency: string }[];
+  action_required: boolean;
+  recommended_action: string | null;
+  urgency: "low" | "medium" | "high" | null;
+  ward_match_reason: string | null;
+  full_text: string | null;
+  created_at: string;
+  analyzed_at: string | null;
+};
+
+export type EventRow = {
+  id: string;
+  ward_id: string;
+  document_id: string | null;
+  title: string;
+  description: string | null;
+  due_date: string;
+  due_time: string | null;
+  kind: "deadline" | "appointment" | "hearing" | "payment" | "renewal" | "other";
+  is_hard_deadline: boolean;
+  status: "open" | "done";
+  source: "ai" | "manual" | "example";
+};
+
+export type EmailRow = {
+  id: string;
+  ward_id: string | null;
+  document_id: string | null;
+  direction: "in" | "out";
+  from_address: string | null;
+  to_address: string | null;
+  subject: string | null;
+  body: string | null;
+  sent_at: string | null;
+};
+
+export const DOC_TYPE_LABEL: Record<string, string> = {
+  court_decision: "Court decision",
+  court_letter: "Court letter",
+  benefit_notice: "Benefit notice",
+  pension_notice: "Pension notice",
+  medical_report: "Medical report",
+  invoice: "Invoice",
+  reminder_or_collection: "Reminder / collection",
+  contract: "Contract",
+  bank_statement: "Bank statement",
+  insurance: "Insurance",
+  authority_letter: "Letter from authority",
+  care_facility_letter: "Care facility",
+  registration_certificate: "Registration certificate",
+  application: "Application",
+  report_to_court: "Report to court",
+  email: "E-mail",
+  case_notes: "Case notes",
+  other: "Other",
+};
+
+export const KIND_LABEL: Record<EventRow["kind"], string> = {
+  deadline: "Deadline",
+  appointment: "Appointment",
+  hearing: "Hearing",
+  payment: "Payment",
+  renewal: "Renewal",
+  other: "Event",
+};
