@@ -17,15 +17,15 @@ export async function proxy(request: NextRequest) {
   });
   const { data } = await supabase.auth.getUser();
   const path = request.nextUrl.pathname;
-  if (!data.user && path.startsWith("/app")) {
-    return NextResponse.redirect(new URL("/login", request.url));
+  if (!data.user && (path.startsWith("/app") || path === "/" || path === "/login")) {
+    return NextResponse.redirect(new URL("/start", request.url));
   }
-  if (data.user && (path === "/login" || path === "/signup" || path === "/")) {
+  if (data.user && (path === "/" || path === "/login")) {
     return NextResponse.redirect(new URL("/app", request.url));
   }
   return response;
 }
 
 export const config = {
-  matcher: ["/((?!_next/static|_next/image|favicon.ico|api/).*)"],
+  matcher: ["/((?!_next/static|_next/image|favicon.ico|api/|start).*)"],
 };

@@ -1,35 +1,35 @@
-export function Mark({ className = "" }: { className?: string }) {
-  // Two strokes: a river bend and a supporting hand, drawn as one line.
+/** Mark: three linked nodes. */
+export function Mark({ className = "size-5" }: { className?: string }) {
   return (
-    <svg viewBox="0 0 32 32" aria-hidden className={className}>
-      <rect width="32" height="32" rx="7" fill="var(--color-brick)" />
-      <path d="M8 21c3.5 0 4-4 8-4s4.5 4 8 4" fill="none" stroke="var(--color-sheet)" strokeWidth="2.4" strokeLinecap="round" />
-      <path d="M8 13.5c3.5 0 4-3.5 8-3.5s4.5 3.5 8 3.5" fill="none" stroke="var(--color-sheet)" strokeOpacity=".55" strokeWidth="2.4" strokeLinecap="round" />
+    <svg viewBox="0 0 20 20" className={className} aria-hidden>
+      <path d="M5 14.5 10 5l5 9.5" fill="none" stroke="var(--color-line-strong)" strokeWidth="1.2" />
+      <path d="M5 14.5h10" fill="none" stroke="var(--color-line-strong)" strokeWidth="1.2" />
+      <circle cx="10" cy="5" r="2.4" fill="var(--color-accent)" />
+      <circle cx="5" cy="14.5" r="2" fill="var(--color-fg)" />
+      <circle cx="15" cy="14.5" r="2" fill="var(--color-muted)" />
     </svg>
   );
 }
 
 export function Wordmark() {
   return (
-    <span className="inline-flex items-center gap-2.5">
-      <Mark className="size-7" />
-      <span className="leading-none">
-        <span className="block text-[15px] font-semibold tracking-tight text-ink">Rhein-Hilfe Desk</span>
-        <span className="block text-[11px] text-ink-faint mt-1">Betreuungsverein e.V.</span>
-      </span>
+    <span className="inline-flex items-center gap-2">
+      <Mark />
+      <span className="text-[13px] font-medium tracking-tight">Rhein-Hilfe Desk</span>
     </span>
   );
 }
 
-export function initials(first: string, last: string) {
-  return `${first[0] ?? ""}${last[0] ?? ""}`.toUpperCase();
-}
-
-export function Avatar({ first, last, size = "md" }: { first: string; last: string; size?: "sm" | "md" | "lg" }) {
-  const s = { sm: "size-7 text-[11px]", md: "size-9 text-xs", lg: "size-14 text-base" }[size];
+/** Node glyphs shared by lists and the graph legend. */
+export function Glyph({ kind, className = "size-3", color }: { kind: "ward" | "org" | "doc" | "event" | "email"; className?: string; color?: string }) {
+  const c = color ?? "currentColor";
   return (
-    <span className={`${s} inline-grid place-items-center rounded-full bg-brick-wash text-brick-deep font-semibold shrink-0`} aria-hidden>
-      {initials(first, last)}
-    </span>
+    <svg viewBox="0 0 12 12" className={`${className} shrink-0`} aria-hidden>
+      {kind === "ward" && <circle cx="6" cy="6" r="4.5" fill={c} />}
+      {kind === "org" && <circle cx="6" cy="6" r="4" fill="none" stroke={c} strokeWidth="1.4" />}
+      {kind === "doc" && <rect x="2.5" y="1.5" width="7" height="9" rx="1" fill="none" stroke={c} strokeWidth="1.3" />}
+      {kind === "event" && <path d="M6 1.5 10.5 6 6 10.5 1.5 6Z" fill={c} />}
+      {kind === "email" && <path d="M1.5 3h9v6h-9zM1.5 3 6 6.5 10.5 3" fill="none" stroke={c} strokeWidth="1.2" />}
+    </svg>
   );
 }

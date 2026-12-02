@@ -28,7 +28,7 @@ export default function WardForm() {
         <div className="grid sm:grid-cols-2 gap-4">
           <label className="block">
             <span className="block text-[13px] font-medium mb-1.5">Lives in</span>
-            <select name="residence" className="w-full h-10 rounded-md border border-rule-strong bg-sheet px-2.5 text-[15px]">
+            <select name="residence" className="w-full h-8 rounded border border-line bg-panel px-2.5 text-[13px]">
               <option value="">–</option>
               <option>Own flat</option>
               <option>Assisted living</option>
@@ -53,7 +53,7 @@ export default function WardForm() {
           <div className="grid sm:grid-cols-2 gap-x-6 gap-y-2">
             {SCOPES.map((s) => (
               <label key={s} className="flex items-start gap-2 text-sm cursor-pointer">
-                <input type="checkbox" name="scope" value={s} className="mt-0.5 accent-[var(--color-brick)]" />
+                <input type="checkbox" name="scope" value={s} className="mt-0.5 accent-[var(--color-accent)]" />
                 {s}
               </label>
             ))}
@@ -61,11 +61,11 @@ export default function WardForm() {
         </fieldset>
         <label className="block">
           <span className="block text-[13px] font-medium mb-1.5">Notes</span>
-          <textarea name="notes" rows={3} className="w-full rounded-md border border-rule-strong bg-sheet px-3 py-2 text-[15px] outline-none focus:border-brick" />
+          <textarea name="notes" rows={3} className="w-full rounded border border-line bg-transparent px-3 py-2 text-[13px] outline-none focus:border-line-strong" />
         </label>
       </Group>
-      {state?.error && <p role="alert" className="text-sm text-alert bg-alert-wash rounded-md px-3 py-2.5">{state.error}</p>}
-      <button disabled={pending} className="h-11 px-6 rounded-md bg-brick text-sheet text-sm font-medium hover:bg-brick-deep disabled:opacity-60 cursor-pointer">
+      {state?.error && <p role="alert" className="text-sm text-danger rounded px-3 py-2.5">{state.error}</p>}
+      <button disabled={pending} className="h-8 px-4 rounded bg-fg text-bg text-sm font-medium disabled:opacity-60 cursor-pointer">
         {pending ? "Saving…" : "Add person"}
       </button>
     </form>
@@ -75,7 +75,7 @@ export default function WardForm() {
 function Group({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="space-y-4">
-      <h2 className="text-[13px] font-semibold border-b border-rule pb-2">{title}</h2>
+      <h2 className="font-mono text-[11px] uppercase tracking-wider text-faint border-b border-line pb-2">{title}</h2>
       {children}
     </section>
   );
@@ -86,9 +86,9 @@ function F({ label, ...p }: { label: string } & React.InputHTMLAttributes<HTMLIn
     <label className="block">
       <span className="block text-[13px] font-medium mb-1.5">
         {label}
-        {p.required && <span className="text-brick"> *</span>}
+        {p.required && <span className="text-accent"> *</span>}
       </span>
-      <input {...p} className="w-full h-10 rounded-md border border-rule-strong bg-sheet px-3 text-[15px] outline-none focus:border-brick focus:ring-3 focus:ring-brick/15" />
+      <input {...p} className="w-full h-8 rounded border border-line bg-transparent px-3 text-[13px] outline-none focus:border-line-strong" />
     </label>
   );
 }

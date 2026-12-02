@@ -18,13 +18,13 @@ export default function EventToggle({ id, done }: { id: string; done: boolean })
           await toggleEvent(id, !value);
         })
       }
-      className={`mt-0.5 size-[18px] rounded border grid place-items-center transition-colors cursor-pointer ${
-        value ? "bg-ink border-ink text-paper" : "border-rule-strong hover:border-brick bg-sheet"
+      className={`mt-1 size-3.5 rounded-[3px] border grid place-items-center transition-colors cursor-pointer ${
+        value ? "bg-ok border-ok text-bg" : "border-line-strong hover:border-accent"
       }`}
     >
       {value && (
-        <svg viewBox="0 0 12 12" className="size-3" aria-hidden>
-          <path d="M2.5 6.2 5 8.5l4.5-5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+        <svg viewBox="0 0 12 12" className="size-2.5" aria-hidden>
+          <path d="M2.5 6.2 5 8.5l4.5-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       )}
     </button>

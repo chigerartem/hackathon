@@ -1,97 +1,82 @@
 import Link from "next/link";
 import { requireUser } from "@/lib/supabase/server";
-import DropZone from "@/components/drop-zone";
-import { DocList, EventList, Section } from "@/components/lists";
-import { today, isoInDays } from "@/lib/format";
-import type { DocumentRow, EventRow } from "@/lib/types";
-import { loadExampleCaseload, removeExampleData } from "@/app/actions/example";
+import Graph from "@/components/graph";
+import { EventList, Heading } from "@/components/lists";
+import { UploadButton } from "@/components/uploader";
+import { caseloadGraph } from "@/lib/graph";
+import { EXAMPLE_GUARDIAN } from "@/lib/example";
+import { isoInDays, today } from "@/lib/format";
+import type { EventRow } from "@/lib/types";
+import { loadExampleCaseload } from "@/app/actions/example";
 
 export const instant = false;
-export const metadata = { title: "Overview · Rhein-Hilfe Desk" };
+export const metadata = { title: "Map · Rhein-Hilfe Desk" };
 
-export default async function Overview() {
+export default async function MapPage() {
   const { supabase, user } = await requireUser();
-  const horizon = isoInDays(21);
-  const [{ data: wards }, { data: events }, { data: docs }, { count: unassigned }, { data: profile }] = await Promise.all([
-    supabase.from("wards").select("id, first_name, last_name"),
-    supabase.from("events").select("*").eq("status", "open").lte("due_date", horizon).order("due_date").limit(40),
-    supabase.from("documents").select("*").order("created_at", { ascending: false }).order("document_date", { ascending: false, nullsFirst: false }).limit(8),
-    supabase.from("documents").select("id", { count: "exact", head: true }).is("ward_id", null),
+  const [{ data: wards }, { data: docs }, { data: events }, { data: profile }] = await Promise.all([
+    supabase.from("wards").select("id, first_name, last_name").order("last_name"),
+    supabase.from("documents").select("ward_id, sender, doc_type"),
+    supabase.from("events").select("*").order("due_date"),
     supabase.from("profiles").select("full_name").eq("id", user.id).single(),
   ]);
-  const { count: exampleDocs } = await supabase.from("documents").select("id", { count: "exact", head: true }).eq("source", "example");
-  const names = Object.fromEntries((wards ?? []).map((w) => [w.id, `${w.first_name} ${w.last_name}`]));
-  const t = today();
-  const ev = (events ?? []) as EventRow[];
-  const overdue = ev.filter((e) => e.due_date < t);
-  const upcoming = ev.filter((e) => e.due_date >= t);
-  const first = (profile?.full_name || "").split(" ")[0];
-  const hour = new Date().getHours();
-  const greeting = hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening";
 
   if (!wards?.length) {
     return (
-      <main className="px-6 sm:px-12 py-12 max-w-3xl rise">
-        <h1 className="font-display text-4xl tracking-tight">{greeting}{first ? `, ${first}` : ""}.</h1>
-        <p className="mt-3 text-ink-soft max-w-prose">
-          Your desk is empty. Add the people you look after, then drop their post in. Each letter is read, summarised and filed, and its deadlines go into your calendar.
-        </p>
-        <div className="mt-10 grid sm:grid-cols-2 gap-px bg-rule rounded-lg overflow-hidden border border-rule">
-          <Link href="/app/wards/new" className="bg-sheet p-6 hover:bg-paper transition-colors">
-            <span className="block font-display text-2xl">Add a person</span>
-            <span className="block mt-2 text-sm text-ink-soft">Name, birth date, court file number. Takes a minute.</span>
-          </Link>
-          <form action={loadExampleCaseload} className="bg-sheet">
-            <button className="w-full h-full text-left p-6 hover:bg-paper transition-colors cursor-pointer">
-              <span className="block font-display text-2xl">Load an example caseload</span>
-              <span className="block mt-2 text-sm text-ink-soft">15 fictional people with letters, deadlines and e-mails, to see how it works.</span>
-            </button>
-          </form>
+      <main className="flex-1 grid place-items-center p-10">
+        <div className="max-w-sm text-center">
+          <p className="text-[15px]">No people yet.</p>
+          <p className="mt-2 text-muted">Add the people you look after, or load the example caseload of 15 fictional wards.</p>
+          <div className="mt-6 flex justify-center gap-2">
+            <Link href="/app/wards/new" className="h-8 px-3 grid place-items-center rounded border border-line-strong text-[13px] hover:border-accent">
+              Add a person
+            </Link>
+            <form action={loadExampleCaseload}>
+              <button className="h-8 px-3 rounded bg-fg text-bg text-[13px] cursor-pointer">Load example</button>
+            </form>
+          </div>
         </div>
       </main>
     );
   }
 
+  const E = (events ?? []) as EventRow[];
+  const t = today();
+  const open = E.filter((e) => e.status === "open");
+  const overdue = open.filter((e) => e.due_date < t);
+  const soon = open.filter((e) => e.due_date >= t && e.due_date <= isoInDays(21));
+  const names = Object.fromEntries(wards.map((w) => [w.id, `${w.first_name} ${w.last_name}`]));
+  const { nodes, links, orgCount } = caseloadGraph(wards, docs ?? [], E, "You", [EXAMPLE_GUARDIAN, profile?.full_name ?? ""]);
+
   return (
-    <main className="px-6 sm:px-12 py-10 max-w-4xl w-full">
-      <h1 className="font-display text-4xl tracking-tight rise">{greeting}{first ? `, ${first}` : ""}.</h1>
-      <p className="mt-2 text-ink-soft rise">
-        {overdue.length ? `${overdue.length} overdue, ` : ""}
-        {upcoming.length} due in the next three weeks across {wards.length} people.
-        {unassigned ? (
-          <>
-            {" "}
-            <Link href="/app/inbox" className="text-brick underline underline-offset-4">
-              {unassigned} letter{unassigned > 1 ? "s need" : " needs"} a person
-            </Link>
-            .
-          </>
-        ) : null}
-      </p>
-      <div className="mt-8 rise">
-        <DropZone userId={user.id} />
-      </div>
-      <div className="mt-10 grid lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] gap-x-12">
-        <div>
-          {overdue.length > 0 && (
-            <Section title={`Overdue (${overdue.length})`}>
-              <EventList events={overdue} wardNames={names} />
-            </Section>
-          )}
-          <Section title="Next three weeks" action={<Link href="/app/deadlines" className="text-[13px] text-brick">All dates</Link>}>
-            <EventList events={upcoming} wardNames={names} empty="Nothing due in the next three weeks." />
-          </Section>
+    <main className="flex-1 flex flex-col min-h-0">
+      <header className="h-12 shrink-0 flex items-center justify-between px-5 border-b border-line">
+        <p className="font-mono text-[12px] text-faint">
+          <span className="text-fg">{wards.length}</span> people · <span className="text-fg">{orgCount}</span> authorities &amp; senders ·{" "}
+          <span className="text-fg">{docs?.length ?? 0}</span> letters · <span className="text-danger">{overdue.length}</span> overdue
+        </p>
+        <UploadButton label="Upload letters" />
+      </header>
+      <div className="flex-1 min-h-0 grid xl:grid-cols-[minmax(0,1fr)_340px]">
+        <div className="min-h-[520px] border-b xl:border-b-0 xl:border-r border-line">
+          <Graph nodes={nodes} links={links} height={720} />
         </div>
-        <Section title="Recently filed">
-          <DocList docs={(docs ?? []) as DocumentRow[]} wardNames={names} />
-        </Section>
+        <aside className="overflow-y-auto px-5 py-4 space-y-8 xl:max-h-[calc(100vh-3rem)]">
+          {overdue.length > 0 && (
+            <section>
+              <Heading>overdue · {overdue.length}</Heading>
+              <EventList events={overdue} wardNames={names} />
+            </section>
+          )}
+          <section>
+            <Heading action={<Link href="/app/deadlines" className="font-mono text-[11px] text-faint hover:text-accent">all →</Link>}>
+              next 3 weeks · {soon.length}
+            </Heading>
+            <EventList events={soon} wardNames={names} empty="nothing due in 3 weeks" />
+          </section>
+          <p className="font-mono text-[11px] text-faint leading-relaxed">Drop letters anywhere on this page. The AI reads them, finds the person and adds the dates.</p>
+        </aside>
       </div>
-      {exampleDocs ? (
-        <form action={removeExampleData} className="mt-16 border-t border-rule pt-4 text-[13px] text-ink-faint">
-          This desk contains example data from the synthetic dataset.{" "}
-          <button className="text-brick hover:text-brick-deep underline underline-offset-4 cursor-pointer">Remove example data</button>
-        </form>
-      ) : null}
     </main>
   );
 }
