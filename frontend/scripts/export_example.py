@@ -90,7 +90,27 @@ for g in picked:
         mails.append({"from": e["from"], "to": e["to"], "subject": e["subject"], "sent_at": e["datetime"],
                       "direction": "out" if "rhein-hilfe.example" in e["from"] else "in", "body": msg.get_body(("plain",)).get_content().strip()})
 
+    contacts = [{"role": c["role"], "name": c["name"], "relation": c["relation"] or None, "phone": c["phone"] or None, "email": c["email"] or None,
+                 "emergency": bool(c["emergency_contact"]), "notes": c["notes"] or None}
+                for c in q("select * from contacts where ward_id = ? order by role = 'Relative' desc, emergency_contact desc, role", wid)]
+    profile = {
+        "diagnoses": [{"icd10": d["icd10"], "description": d["description"], "kind": d["kind"], "since": d["since"]}
+                      for d in q("select * from diagnoses where ward_id = ? order by kind, since", wid)],
+        "medications": [{"drug": m["drug"], "dose": m["dose"], "schedule": m["schedule"], "prescribed_by": m["prescribed_by"]}
+                        for m in q("select * from medications where ward_id = ?", wid)],
+        "benefits": [{"type": b["type"], "provider": b["provider"], "amount_monthly": b["amount_monthly"], "approved_until": b["approved_until"] or None, "status": b["status"]}
+                     for b in q("select * from benefits where ward_id = ? and status not like 'ended%'", wid)],
+        "debts": [{"creditor": d["creditor"], "kind": d["kind"], "open_amount": d["open_amount"], "monthly_rate": d["monthly_rate"], "status": d["status"]}
+                  for d in q("select * from debts where ward_id = ? and open_amount > 0", wid)],
+        "accounts": [{"type": a["type"], "bank": a["bank"], "balance": a["balance"], "balance_date": a["balance_date"]}
+                     for a in q("select * from accounts where ward_id = ? and (closed is null or closed = '')", wid)],
+    }
     wards.append({
+        "gender": g["gender"], "marital_status": g["marital_status"], "nationality": g["nationality"],
+        "languages": [l.strip() for l in (g["languages"] or "").split(",") if l.strip()], "religion": g["religion"] or None,
+        "place_of_birth": g["place_of_birth"], "care_level": g["pflegegrad"], "disability_degree": g["gdb"] or None,
+        "aids": json.loads(g["aids"] or "[]"), "id_card_valid_until": g["id_card_valid_until"] or None,
+        "communication_notes": g["communication_notes"], "wishes": g["wishes"], "contacts": contacts, "profile": profile,
         "first_name": g["first_name"], "last_name": g["last_name"], "birth_date": g["birth_date"],
         "address": f"{g['street']}, {g['postcode']} {g['city']}", "residence": g["residence_type"], "phone": g["phone"] or None,
         "health_insurance": g["health_insurance"], "court": g["court_name"], "case_number": g["case_number"],

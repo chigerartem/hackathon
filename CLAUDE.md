@@ -15,8 +15,11 @@ turns deadlines into calendar events. UI language: English. Team of two; user sp
 - Tailwind 4, design tokens in `src/app/globals.css`: **modelled on the Claude desktop app** (warm dark greys, sidebar `bg-side`,
   system sans, serif for headings/greeting, clay only for the brand mark). Colour only as status: red = overdue, amber = due ≤14 days,
   green = done. Minimal, only what's needed.
-- Per-person relationship graph only (d3-force + SVG, `src/components/graph.tsx`, data `wardGraph` in `src/lib/graph.ts`).
-  No caseload-wide graph – the user explicitly does not want it.
+- Per-person relationship graph only (live d3-force + SVG, Obsidian-style: draggable, hover highlight; `src/components/graph.tsx`,
+  data `wardGraph` in `src/lib/graph.ts` incl. family/professional contacts). No caseload-wide graph – the user does not want it.
+- Person page = dashboard (`?tab=overview`): personal & contact, what needs doing, guardianship, family & contacts, graph,
+  document folders, health, money. Data: ward columns + `profile` jsonb + `contacts` table (migration 0003).
+- Dates are closed with "Mark done" + 5 s Undo (`src/components/done-button.tsx`), never with a bare checkbox.
 - Document folders (Finances, Health & care, Court, …) are derived from `doc_type` via `FOLDERS`/`folderOf` in `src/lib/types.ts`.
 - `/` lets visitors choose: working guardian (→ `/start`, private sandbox with example data) or trainee guardian (placeholder,
   to be designed later). Reset via `src/app/reset/route.ts`.

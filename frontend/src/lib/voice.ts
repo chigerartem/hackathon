@@ -29,7 +29,7 @@ export const VOICE_TOOLS = [
     type: "function" as const,
     name: "get_ward",
     description:
-      "Everything on file about one ward: personal details, court, scope of guardianship, notes, all documents with summaries, all deadlines/appointments and recent e-mails.",
+      "Everything on file about one ward: personal details (nationality, languages, care level), health (diagnoses, medications), money (benefits, debts, accounts), contacts (relatives with relation, doctors, caseworkers, phone numbers), court and scope, all documents with summaries, deadlines/appointments and recent e-mails.",
     parameters: {
       type: "object",
       properties: { ward_id: { type: "string", description: "Ward id from the caseload overview or find_ward" } },
@@ -169,7 +169,7 @@ export async function runVoiceTool(supabase: SupabaseClient, name: string, args:
 
     case "get_ward": {
       const id = String(args.ward_id ?? "");
-      const [{ data: ward }, { data: documents }, { data: events }, { data: emails }] = await Promise.all([
+      const [{ data: ward }, { data: documents }, { data: events }, { data: emails }, { data: contacts }] = await Promise.all([
         supabase.from("wards").select("*").eq("id", id).maybeSingle(),
         supabase
           .from("documents")
@@ -185,10 +185,12 @@ export async function runVoiceTool(supabase: SupabaseClient, name: string, args:
           .order("due_date")
           .limit(60),
         supabase.from("emails").select("direction, from_address, to_address, subject, body, sent_at").eq("ward_id", id).order("sent_at", { ascending: false }).limit(10),
+        supabase.from("contacts").select("role, name, relation, phone, email, emergency, notes").eq("ward_id", id),
       ]);
       if (!ward) return { error: "No ward with this id" };
       return {
         ward,
+        contacts,
         documents,
         events,
         emails: (emails ?? []).map((e) => ({ ...e, body: clip(e.body, 600) })),

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { requireUser } from "@/lib/supabase/server";
 import DropBox from "@/components/drop-box";
-import { DocList, EventList, Heading } from "@/components/lists";
+import { Agenda, DocList, EventsByPerson, Heading } from "@/components/lists";
 import { isoInDays, today } from "@/lib/format";
 import type { DocumentRow, EventRow } from "@/lib/types";
 import { loadExampleCaseload } from "@/app/actions/example";
@@ -60,7 +60,7 @@ export default async function HomePage() {
 
   return (
     <main className="flex-1 overflow-y-auto">
-      <div className="mx-auto w-full max-w-3xl px-6 pt-[9vh] pb-24">
+      <div className="mx-auto w-full max-w-4xl px-6 pt-[9vh] pb-24">
         <h1 className="font-serif text-[32px] tracking-tight text-center">
           {greeting()}
           {name ? `, ${name}` : ""}
@@ -94,8 +94,10 @@ export default async function HomePage() {
         <div className="mt-12 space-y-10">
           {overdue.length > 0 && (
             <section>
-              <Heading hint="These dates have passed. Tick a box when it is done.">Overdue · act now</Heading>
-              <EventList events={overdue} wardNames={names} />
+              <Heading hint="Grouped by person. “Mark done” can be undone for 5 seconds.">Overdue · act now</Heading>
+              <div className="mt-4">
+                <EventsByPerson events={overdue} wardNames={names} />
+              </div>
             </section>
           )}
           <section>
@@ -105,7 +107,9 @@ export default async function HomePage() {
             >
               Next two weeks
             </Heading>
-            <EventList events={soon} wardNames={names} empty="Nothing due in the next two weeks" />
+            <div className="mt-4">
+              <Agenda events={soon} wardNames={names} />
+            </div>
           </section>
           <section>
             <Heading hint="The last letters you uploaded and where the AI filed them.">Recently filed</Heading>

@@ -14,6 +14,40 @@ export type Ward = {
   scope: string[];
   notes: string | null;
   created_at: string;
+  gender: string | null;
+  marital_status: string | null;
+  nationality: string | null;
+  languages: string[];
+  religion: string | null;
+  place_of_birth: string | null;
+  email: string | null;
+  care_level: number | null;
+  disability_degree: number | null;
+  aids: string[];
+  id_card_valid_until: string | null;
+  communication_notes: string | null;
+  wishes: string | null;
+  profile: WardProfile;
+};
+
+export type WardProfile = {
+  diagnoses?: { icd10: string; description: string; kind: string; since: string | null }[];
+  medications?: { drug: string; dose: string; schedule: string; prescribed_by: string | null }[];
+  benefits?: { type: string; provider: string; amount_monthly: number | null; approved_until: string | null; status: string }[];
+  debts?: { creditor: string; kind: string; open_amount: number; monthly_rate: number | null; status: string }[];
+  accounts?: { type: string; bank: string; balance: number | null; balance_date: string | null }[];
+};
+
+export type ContactRow = {
+  id: string;
+  ward_id: string;
+  role: string;
+  name: string;
+  relation: string | null;
+  phone: string | null;
+  email: string | null;
+  emergency: boolean;
+  notes: string | null;
 };
 
 export type DocumentRow = {

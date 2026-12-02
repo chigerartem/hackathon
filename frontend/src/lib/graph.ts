@@ -1,6 +1,6 @@
 import "server-only";
 import type { GLink, GNode } from "@/components/graph";
-import type { DocumentRow, EmailRow, EventRow, Ward } from "@/lib/types";
+import type { ContactRow, DocumentRow, EmailRow, EventRow, Ward } from "@/lib/types";
 import { DOC_TYPE_LABEL } from "@/lib/types";
 import { fmtDate, isoInDays, today } from "@/lib/format";
 
@@ -23,10 +23,23 @@ export function orgOf(d: Pick<DocumentRow, "sender" | "doc_type">, ward: { first
   return s;
 }
 
-/** One person: senders -> letters -> dates, plus e-mails. */
-export function wardGraph(ward: Ward, docs: DocumentRow[], events: EventRow[], emails: EmailRow[], selfNames: string[]) {
-  const nodes: GNode[] = [{ id: ward.id, label: `${ward.first_name} ${ward.last_name}`, kind: "ward", sub: ward.case_number ?? undefined }];
+/** One person: family and professionals, senders -> letters -> dates, plus e-mails. */
+export function wardGraph(ward: Ward, docs: DocumentRow[], events: EventRow[], emails: EmailRow[], contacts: ContactRow[], selfNames: string[]) {
+  const overdue = events.some((e) => eventStatus(e) === "overdue");
+  const nodes: GNode[] = [
+    { id: ward.id, label: `${ward.first_name} ${ward.last_name}`, kind: "ward", sub: ward.case_number ?? undefined, status: overdue ? "overdue" : undefined },
+  ];
   const links: GLink[] = [];
+  for (const c of contacts) {
+    const family = c.role === "Relative";
+    nodes.push({
+      id: `contact:${c.id}`,
+      label: family ? `${c.name}${c.relation ? ` (${c.relation.toLowerCase()})` : ""}` : c.name.replace(/^Praxis /, ""),
+      kind: family ? "family" : "pro",
+      sub: [family ? c.relation : c.role, c.phone, c.emergency ? "emergency contact" : null].filter(Boolean).join(" · "),
+    });
+    links.push({ source: ward.id, target: `contact:${c.id}` });
+  }
   const orgs = new Set<string>();
   for (const d of docs) {
     const org = orgOf(d, ward, selfNames);
