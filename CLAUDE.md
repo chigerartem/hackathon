@@ -1,13 +1,15 @@
 # Hackathon project
 
 ## Idea
-TODO: one paragraph — what we build and for whom.
+Theme: guardians (опекуны). TODO: concrete product idea and target users.
 
 ## Stack
 TODO: languages, frameworks, DB, hosting.
 
 ## Structure
-TODO: where frontend / backend / shared code live.
+- `frontend/` — client app (stack TBD)
+- `backend/` — server / API (stack TBD)
+- `docs/` — API contract and other shared docs
 
 ## Team & ownership
 - chigerartem — TODO (e.g. backend)
