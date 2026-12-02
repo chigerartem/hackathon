@@ -54,6 +54,7 @@ export default function Graph({ nodes, links, height = 560, legend = true }: { n
   const [tick, setTick] = useState(0);
   const [view, setView] = useState({ x: 0, y: 0, k: 1 });
   const [hover, setHover] = useState<string | null>(null);
+  const touched = useRef(false);
   const drag = useRef<{ mode: "pan" | "node"; id?: string; sx: number; sy: number; vx: number; vy: number; moved: boolean } | null>(null);
 
   const { sim, simNodes, simLinks, neighbours } = useMemo(() => {
@@ -112,7 +113,11 @@ export default function Graph({ nodes, links, height = 560, legend = true }: { n
   useEffect(() => {
     const el = box.current;
     if (!el) return;
-    const ro = new ResizeObserver(() => setSize({ w: el.clientWidth, h: el.clientHeight }));
+    // Re-fit whenever the frame changes size, until the user pans or zooms themselves.
+    const ro = new ResizeObserver(() => {
+      setSize({ w: el.clientWidth, h: el.clientHeight });
+      if (!touched.current) fit();
+    });
     ro.observe(el);
     setSize({ w: el.clientWidth, h: el.clientHeight });
     fit();
@@ -126,6 +131,7 @@ export default function Graph({ nodes, links, height = 560, legend = true }: { n
     const onWheel = (e: WheelEvent) => {
       if (!e.ctrlKey && !e.metaKey) return;
       e.preventDefault();
+      touched.current = true;
       const r = el.getBoundingClientRect();
       const px = e.clientX - r.left, py = e.clientY - r.top;
       setView((v) => {
@@ -137,12 +143,14 @@ export default function Graph({ nodes, links, height = 560, legend = true }: { n
     return () => el.removeEventListener("wheel", onWheel);
   }, []);
 
-  const zoomBy = (f: number) =>
+  const zoomBy = (f: number) => {
+    touched.current = true;
     setView((v) => {
       const cx = size.w / 2, cy = size.h / 2;
       const k = Math.min(5, Math.max(0.25, v.k * f));
       return { k, x: cx - ((cx - v.x) / v.k) * k, y: cy - ((cy - v.y) / v.k) * k };
     });
+  };
 
   useEffect(() => {
     sim.on("tick", () => setTick((t) => t + 1));
@@ -166,7 +174,7 @@ export default function Graph({ nodes, links, height = 560, legend = true }: { n
   const onPointerMove = (e: React.PointerEvent) => {
     const d = drag.current;
     if (!d) return;
-    if (Math.abs(e.clientX - d.sx) + Math.abs(e.clientY - d.sy) > 3) d.moved = true;
+    if (Math.abs(e.clientX - d.sx) + Math.abs(e.clientY - d.sy) > 3) d.moved = touched.current = true;
     if (d.mode === "pan") setView((v) => ({ ...v, x: d.vx + e.clientX - d.sx, y: d.vy + e.clientY - d.sy }));
     else {
       const n = simNodes.find((n) => n.id === d.id)!;
@@ -288,7 +296,15 @@ export default function Graph({ nodes, links, height = 560, legend = true }: { n
         <span className="mr-2 text-[11px] text-faint hidden sm:inline">drag to move · pinch or ⌘ + scroll to zoom</span>
         <ZoomButton title="Zoom in" onClick={() => zoomBy(1.3)}>+</ZoomButton>
         <ZoomButton title="Zoom out" onClick={() => zoomBy(1 / 1.3)}>−</ZoomButton>
-        <ZoomButton title="Fit to frame" onClick={fit}>⤢</ZoomButton>
+        <ZoomButton
+          title="Fit to frame"
+          onClick={() => {
+            touched.current = false;
+            fit();
+          }}
+        >
+          ⤢
+        </ZoomButton>
       </div>
     </div>
   );
