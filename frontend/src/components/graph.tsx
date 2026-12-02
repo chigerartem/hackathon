@@ -75,12 +75,15 @@ export default function Graph({
   nodes,
   links,
   height = 560,
+  fill = false,
   legend = true,
   wheelZoom = false,
 }: {
   nodes: GNode[];
   links: GLink[];
   height?: number;
+  /** Grow to the parent's height (at least `height`), e.g. inside a dashboard card. */
+  fill?: boolean;
   legend?: boolean;
   /** Plain wheel zooms (dedicated graph view). Otherwise only pinch / ⌘ + wheel, so the page still scrolls. */
   wheelZoom?: boolean;
@@ -123,16 +126,16 @@ export default function Graph({
           .id((d) => d.id)
           .distance((l) => {
             const k = [l.source.kind, l.target.kind];
-            if (k.includes("event")) return 34;
-            if (k.includes("doc") || k.includes("email")) return k.includes("org") ? 46 : 70;
-            if (k.includes("family") || k.includes("pro")) return 95;
-            if (k.includes("org")) return 120;
-            return 80;
+            if (k.includes("event")) return 42;
+            if (k.includes("doc") || k.includes("email")) return k.includes("org") ? 62 : 120;
+            if (k.includes("family") || k.includes("pro")) return 150;
+            if (k.includes("org")) return 175;
+            return 110;
           })
           .strength(0.6),
       )
-      .force("charge", forceManyBody<N>().strength((n) => (n.kind === "ward" || n.kind === "self" ? -600 : n.kind === "org" ? -260 : -90)).distanceMax(420))
-      .force("collide", forceCollide<N>().radius((n) => radius(n) + 6).strength(0.8))
+      .force("charge", forceManyBody<N>().strength((n) => (n.kind === "ward" || n.kind === "self" ? -900 : n.kind === "org" ? -380 : n.kind === "family" || n.kind === "pro" ? -260 : -120)).distanceMax(600))
+      .force("collide", forceCollide<N>().radius((n) => radius(n) + (n.kind === "doc" || n.kind === "event" || n.kind === "email" ? 8 : 22)).strength(0.9))
       .force("x", forceX<N>(0).strength(0.035))
       .force("y", forceY<N>(0).strength(0.045))
       .alpha(1)
@@ -278,8 +281,8 @@ export default function Graph({
   return (
     <div
       ref={box}
-      className="relative w-full select-none touch-none overflow-hidden"
-      style={{ height, background: "radial-gradient(ellipse at center, #1c1c1c 0%, #121212 70%)" }}
+      className={`relative w-full select-none touch-none overflow-hidden ${fill ? "flex-1" : ""}`}
+      style={{ ...(fill ? { minHeight: height } : { height }), background: "radial-gradient(ellipse at center, #1c1c1c 0%, #121212 70%)" }}
       onPointerDown={(e) => onPointerDown(e)}
       onPointerMove={onPointerMove}
       onPointerUp={onPointerUp}

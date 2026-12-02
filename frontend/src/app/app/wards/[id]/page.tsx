@@ -205,7 +205,7 @@ export default async function WardPage({ params, searchParams }: PageProps<"/app
               }
               flush
             >
-              <GraphBlock ward={ward} D={D} E={E} M={M} C={C} selfName={profile?.full_name ?? ""} height={440} legend={false} />
+              <GraphBlock ward={ward} D={D} E={E} M={M} C={C} selfName={profile?.full_name ?? ""} height={440} fill legend={false} />
             </Card>
 
             <Card
@@ -414,6 +414,7 @@ function GraphBlock({
   C: ContactRow[];
   selfName: string;
   height: number;
+  fill?: boolean;
   legend: boolean;
   wheelZoom?: boolean;
 }) {
@@ -445,7 +446,7 @@ function Card({
         </div>
         {hint && <p className="mt-0.5 text-[12px] text-faint">{hint}</p>}
       </div>
-      <div className={flush ? "flex-1 border-t border-line" : "px-5 pb-5 flex-1"}>{children}</div>
+      <div className={flush ? "flex-1 flex flex-col border-t border-line" : "px-5 pb-5 flex-1"}>{children}</div>
     </section>
   );
 }
