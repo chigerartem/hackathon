@@ -98,3 +98,19 @@ export const KIND_LABEL: Record<EventRow["kind"], string> = {
   renewal: "Renewal",
   other: "Event",
 };
+
+/** Folders inside a person's file. Derived from the AI's document type, so new uploads are sorted automatically. */
+export const FOLDERS = [
+  { key: "finances", label: "Finances", types: ["invoice", "reminder_or_collection", "bank_statement"] },
+  { key: "benefits", label: "Benefits & pension", types: ["benefit_notice", "pension_notice", "application"] },
+  { key: "health", label: "Health & care", types: ["medical_report", "care_facility_letter", "insurance"] },
+  { key: "court", label: "Court", types: ["court_decision", "court_letter", "report_to_court"] },
+  { key: "authorities", label: "Authorities & ID", types: ["authority_letter", "registration_certificate"] },
+  { key: "contracts", label: "Housing & contracts", types: ["contract"] },
+  { key: "other", label: "Correspondence & notes", types: ["email", "case_notes", "other"] },
+] as const;
+export type FolderKey = (typeof FOLDERS)[number]["key"];
+
+export function folderOf(docType: string | null): FolderKey {
+  return FOLDERS.find((f) => (f.types as readonly string[]).includes(docType ?? ""))?.key ?? "other";
+}

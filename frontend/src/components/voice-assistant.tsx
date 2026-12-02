@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
 
 type Status = "idle" | "connecting" | "listening" | "hearing" | "thinking" | "speaking" | "error";
 type Line = { id: string; role: "user" | "assistant"; text: string };
@@ -48,7 +49,19 @@ export default function VoiceAssistant() {
   const audio = useRef<HTMLAudioElement | null>(null);
   const scroller = useRef<HTMLDivElement | null>(null);
 
-  useEffect(() => () => stop(), []);
+  const path = usePathname();
+  const startRef = useRef(start);
+  startRef.current = start;
+  useEffect(() => {
+    const open = () => {
+      if (!pc.current) void startRef.current();
+    };
+    window.addEventListener("rh:voice", open);
+    return () => {
+      window.removeEventListener("rh:voice", open);
+      stop();
+    };
+  }, []);
   useEffect(() => {
     scroller.current?.scrollTo({ top: scroller.current.scrollHeight });
   }, [lines, activity]);
@@ -225,10 +238,11 @@ export default function VoiceAssistant() {
   const live = status !== "idle" && status !== "error" && status !== "connecting";
 
   if (!open) {
+    if (path === "/app") return null; // the home screen has its own "Ask" button in the drop box
     return (
       <button
         onClick={start}
-        className="fixed z-30 bottom-4 left-1/2 -translate-x-1/2 md:left-[calc(50%+7.5rem)] flex items-center gap-2 h-10 pl-3 pr-4 rounded-full border border-line-strong bg-panel text-fg hover:bg-raise transition-colors cursor-pointer shadow-[0_8px_30px_rgb(0_0_0/0.6)]"
+        className="fixed z-30 bottom-4 left-1/2 -translate-x-1/2 md:left-[calc(50%+8rem)] flex items-center gap-2 h-10 pl-3 pr-4 rounded-full border border-line-strong bg-panel text-fg hover:bg-raise transition-colors cursor-pointer shadow-[0_8px_30px_rgb(0_0_0/0.6)]"
         title="Ask about your caseload by voice"
       >
         <MicIcon />
@@ -239,7 +253,7 @@ export default function VoiceAssistant() {
 
   return (
     <div
-      className="fixed z-30 bottom-4 left-1/2 -translate-x-1/2 md:left-[calc(50%+7.5rem)] w-[min(26rem,calc(100vw-2rem))] rounded-lg border border-line-strong bg-panel shadow-[0_8px_30px_rgb(0_0_0/0.6)] flex flex-col"
+      className="fixed z-30 bottom-4 left-1/2 -translate-x-1/2 md:left-[calc(50%+8rem)] w-[min(26rem,calc(100vw-2rem))] rounded-lg border border-line-strong bg-panel shadow-[0_8px_30px_rgb(0_0_0/0.6)] flex flex-col"
       role="dialog"
       aria-label="Voice assistant"
     >

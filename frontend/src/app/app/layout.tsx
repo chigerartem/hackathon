@@ -21,27 +21,33 @@ export default async function AppLayout({ children }: LayoutProps<"/app">) {
   const names = Object.fromEntries((wards ?? []).map((w) => [w.id, `${w.first_name} ${w.last_name}`]));
   const sandbox = Boolean(user.user_metadata?.sandbox);
 
+  const label = sandbox ? "Demo guardian" : (user.user_metadata?.full_name as string) || user.email || "Guardian";
+
   return (
     <div className="flex-1 flex min-h-screen">
-      <aside className="hidden md:flex w-60 shrink-0 flex-col border-r border-line sticky top-0 h-screen">
-        <div className="px-4 h-12 flex items-center border-b border-line">
+      <aside className="hidden md:flex w-64 shrink-0 flex-col bg-side sticky top-0 h-screen">
+        <div className="px-4 h-14 flex items-center">
           <Link href="/app">
             <Wordmark />
           </Link>
         </div>
         <NavLinks inbox={inbox ?? 0} overdue={(open ?? []).length} />
-        <div className="mt-5 px-4 flex items-baseline justify-between">
-          <span className="font-mono text-[11px] text-faint">people · {wards?.length ?? 0}</span>
-          <Link href="/app/wards/new" className="font-mono text-[11px] text-faint hover:text-fg">
-            + add
+        <div className="mt-6 mb-1 px-4 flex items-center justify-between">
+          <span className="text-[13px] text-faint">People · {wards?.length ?? 0}</span>
+          <Link href="/app/wards/new" className="text-faint hover:text-fg text-[18px] leading-none" title="Add a person" aria-label="Add a person">
+            +
           </Link>
         </div>
-        <WardNav wards={(wards ?? []).map((w) => ({ id: w.id, name: `${w.last_name}, ${w.first_name}`, overdue: overdue[w.id] ?? 0 }))} />
-        <div className="mt-auto border-t border-line px-4 py-3 flex items-center justify-between">
-          <span className="font-mono text-[11px] text-faint">{sandbox ? "demo sandbox" : user.email}</span>
+        <WardNav wards={(wards ?? []).map((w) => ({ id: w.id, name: `${w.first_name} ${w.last_name}`, overdue: overdue[w.id] ?? 0 }))} />
+        <div className="mt-auto px-3 py-3 flex items-center gap-2.5">
+          <span className="size-7 rounded-full bg-clay text-bg grid place-items-center text-[12px] font-medium shrink-0">{label.slice(0, 1).toUpperCase()}</span>
+          <span className="flex-1 min-w-0">
+            <span className="block text-[13px] truncate">{label}</span>
+            <span className="block text-[11px] text-faint truncate">{sandbox ? "Sandbox with example data" : user.email}</span>
+          </span>
           <form action="/reset" method="post">
-            <button className="font-mono text-[11px] text-faint hover:text-fg cursor-pointer" title="Start again with fresh example data">
-              reset
+            <button className="text-[12px] text-faint hover:text-fg cursor-pointer px-1.5 h-7 rounded-md hover:bg-raise" title="Start again with fresh example data">
+              Reset
             </button>
           </form>
         </div>

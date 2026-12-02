@@ -5,7 +5,7 @@ import { Glyph } from "./brand";
 import EventToggle from "./event-toggle";
 
 export function EventList({ events, wardNames, empty = "nothing due" }: { events: EventRow[]; wardNames?: Record<string, string>; empty?: string }) {
-  if (!events.length) return <p className="py-3 font-mono text-[12px] text-faint">{empty}</p>;
+  if (!events.length) return <p className="py-3 text-[12px] text-faint">{empty}</p>;
   return (
     <ul>
       {events.map((e) => {
@@ -14,15 +14,15 @@ export function EventList({ events, wardNames, empty = "nothing due" }: { events
         const soon = e.status === "open" && n >= 0 && n <= 14;
         const tone = overdue ? "text-danger" : soon ? "text-accent" : "text-faint";
         return (
-          <li key={e.id} className={`group grid grid-cols-[16px_64px_minmax(0,1fr)] gap-3 items-start py-2 border-b border-line ${e.status === "done" ? "opacity-45" : ""}`}>
+          <li key={e.id} className={`group grid grid-cols-[16px_64px_minmax(0,1fr)] gap-3 items-start py-2.5 border-b border-line/60 ${e.status === "done" ? "opacity-45" : ""}`}>
             <EventToggle id={e.id} done={e.status === "done"} />
-            <span className={`font-mono text-[12px] leading-5 ${tone}`}>
+            <span className={`text-[12px] leading-5 ${tone}`}>
               {fmtDate(e.due_date, { day: "2-digit", month: "short" })}
               <span className="block text-[11px] text-faint">{e.status === "open" ? relative(e.due_date) : "done"}</span>
             </span>
             <span className="min-w-0 leading-5">
-              <span className={`block text-[13px] ${e.status === "done" ? "line-through" : ""}`}>{e.title}</span>
-              <span className="block font-mono text-[11px] text-faint truncate">
+              <span className={`block text-[14px] ${e.status === "done" ? "line-through" : ""}`}>{e.title}</span>
+              <span className="block text-[12px] text-faint truncate">
                 {KIND_LABEL[e.kind].toLowerCase()}
                 {e.due_time ? ` ${e.due_time.slice(0, 5)}` : ""}
                 {wardNames && (
@@ -51,19 +51,19 @@ export function EventList({ events, wardNames, empty = "nothing due" }: { events
 }
 
 export function DocList({ docs, wardNames, empty = "no letters yet" }: { docs: DocumentRow[]; wardNames?: Record<string, string>; empty?: string }) {
-  if (!docs.length) return <p className="py-3 font-mono text-[12px] text-faint">{empty}</p>;
+  if (!docs.length) return <p className="py-3 text-[12px] text-faint">{empty}</p>;
   return (
     <ul>
       {docs.map((d) => (
         <li key={d.id}>
-          <Link href={`/app/documents/${d.id}`} className="group grid grid-cols-[16px_64px_minmax(0,1fr)] gap-3 items-start py-2 border-b border-line">
+          <Link href={`/app/documents/${d.id}`} className="group grid grid-cols-[16px_64px_minmax(0,1fr)] gap-3 items-start py-2.5 border-b border-line/60">
             <Glyph kind="doc" className="size-3 mt-1" color={d.status === "failed" ? "var(--color-danger)" : d.action_required ? "var(--color-accent)" : "var(--color-faint)"} />
-            <span className="font-mono text-[12px] leading-5 text-faint">{fmtDate(d.document_date ?? d.created_at, { day: "2-digit", month: "short", year: "2-digit" })}</span>
+            <span className="text-[12px] leading-5 text-faint">{fmtDate(d.document_date ?? d.created_at, { day: "2-digit", month: "short", year: "2-digit" })}</span>
             <span className="min-w-0 leading-5">
-              <span className="block text-[13px] truncate group-hover:text-fg transition-colors">
+              <span className="block text-[14px] truncate group-hover:text-fg transition-colors">
                 {d.status === "processing" ? `reading ${d.file_name}…` : d.status === "failed" ? `${d.file_name} · failed` : d.title ?? d.file_name}
               </span>
-              <span className="block font-mono text-[11px] text-faint truncate">
+              <span className="block text-[12px] text-faint truncate">
                 {d.doc_type ? (DOC_TYPE_LABEL[d.doc_type] ?? d.doc_type).toLowerCase() : "document"}
                 {d.sender ? ` · ${d.sender}` : ""}
                 {wardNames && d.ward_id ? ` · ${wardNames[d.ward_id]}` : ""}
@@ -79,7 +79,7 @@ export function DocList({ docs, wardNames, empty = "no letters yet" }: { docs: D
 export function Heading({ children, action }: { children: React.ReactNode; action?: React.ReactNode }) {
   return (
     <div className="flex items-baseline justify-between pb-2 border-b border-line">
-      <h2 className="font-mono text-[11px] uppercase tracking-wider text-faint">{children}</h2>
+      <h2 className="text-[13px] font-medium text-muted">{children}</h2>
       {action}
     </div>
   );

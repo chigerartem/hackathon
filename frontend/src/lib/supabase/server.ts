@@ -33,6 +33,6 @@ export function createAdminClient() {
 export async function requireUser() {
   const supabase = await createClient();
   const { data } = await supabase.auth.getUser();
-  if (!data.user) redirect("/start");
+  if (!data.user) redirect("/");
   return { supabase, user: data.user };
 }

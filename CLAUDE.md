@@ -12,10 +12,14 @@ turns deadlines into calendar events. UI language: English. Team of two; user sp
 ## Stack (frontend/)
 - Next.js 16 (App Router, Cache Components; read `frontend/node_modules/next/dist/docs/` before using Next APIs –
   middleware is `src/proxy.ts`, pages reading cookies use `export const instant = false`, `connection()` in `createClient`).
-- Tailwind 4, design tokens in `src/app/globals.css`: **Vercel theme from 21st.dev** (pure black bg, white text, grey hairlines,
-  radius 0.5rem, Geist + Geist Mono). Colour only as status: red = overdue, amber = due ≤14 days, green = done. Keep it minimal.
-- Relationship graphs (Obsidian-style, d3-force + SVG) in `src/components/graph.tsx`; data built in `src/lib/graph.ts`.
-- No login: visitors get a private sandbox account with example data (`src/app/start/route.ts`, reset via `src/app/reset/route.ts`).
+- Tailwind 4, design tokens in `src/app/globals.css`: **modelled on the Claude desktop app** (warm dark greys, sidebar `bg-side`,
+  system sans, serif for headings/greeting, clay only for the brand mark). Colour only as status: red = overdue, amber = due ≤14 days,
+  green = done. Minimal, only what's needed.
+- Per-person relationship graph only (d3-force + SVG, `src/components/graph.tsx`, data `wardGraph` in `src/lib/graph.ts`).
+  No caseload-wide graph – the user explicitly does not want it.
+- Document folders (Finances, Health & care, Court, …) are derived from `doc_type` via `FOLDERS`/`folderOf` in `src/lib/types.ts`.
+- `/` lets visitors choose: working guardian (→ `/start`, private sandbox with example data) or trainee guardian (placeholder,
+  to be designed later). Reset via `src/app/reset/route.ts`.
 - Supabase: auth (sandbox accounts created confirmed via admin API in `src/app/start/route.ts`),
   Postgres with RLS (every row has `guardian_id = auth.uid()`), private storage bucket `documents/<user id>/...`.
 - Schema: `frontend/supabase/migrations/*.sql`, applied automatically on Vercel build (`npm run build` runs
@@ -29,8 +33,9 @@ turns deadlines into calendar events. UI language: English. Team of two; user sp
   tools (`src/lib/voice.ts`) that the browser runs via `/api/voice/tool` with the guardian's RLS session.
 
 ## Main screens
-`/start` (sandbox), `/app` (caseload map graph + dates), `/app/wards/[id]` (tabs: overview, documents,
-dates, e-mails, details), `/app/documents/[id]`, `/app/deadlines`, `/app/inbox` (unassigned post), `/app/wards/new`.
+`/` (choose guardian type), `/start` (sandbox), `/app` (greeting, central upload box with voice "Ask", status tiles, overdue /
+next 2 weeks / recently filed), `/app/wards/[id]` (status tiles + what needs doing; tabs: folders, connections graph, dates,
+e-mails, details), `/app/documents/[id]`, `/app/deadlines`, `/app/inbox` (unassigned post), `/app/wards/new`.
 
 ## Data
 - `data/` – synthetic dataset of a fictional Betreuungsverein (generator in `data/generator/`, output in `data/output/`).

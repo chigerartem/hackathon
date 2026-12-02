@@ -17,10 +17,11 @@ export async function proxy(request: NextRequest) {
   });
   const { data } = await supabase.auth.getUser();
   const path = request.nextUrl.pathname;
-  if (!data.user && (path.startsWith("/app") || path === "/" || path === "/login")) {
-    return NextResponse.redirect(new URL("/start", request.url));
+  // "/" is the public entry where visitors choose working or trainee guardian.
+  if (!data.user && (path.startsWith("/app") || path === "/login")) {
+    return NextResponse.redirect(new URL("/", request.url));
   }
-  if (data.user && (path === "/" || path === "/login")) {
+  if (data.user && path === "/login") {
     return NextResponse.redirect(new URL("/app", request.url));
   }
   return response;

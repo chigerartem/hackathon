@@ -4,7 +4,7 @@ export function Mark({ className = "size-5" }: { className?: string }) {
     <svg viewBox="0 0 20 20" className={className} aria-hidden>
       <path d="M5 14.5 10 5l5 9.5" fill="none" stroke="var(--color-line-strong)" strokeWidth="1.2" />
       <path d="M5 14.5h10" fill="none" stroke="var(--color-line-strong)" strokeWidth="1.2" />
-      <circle cx="10" cy="5" r="2.4" fill="var(--color-fg)" />
+      <circle cx="10" cy="5" r="2.4" fill="var(--color-clay)" />
       <circle cx="5" cy="14.5" r="2" fill="var(--color-muted)" />
       <circle cx="15" cy="14.5" r="2" fill="var(--color-muted)" />
     </svg>
@@ -15,7 +15,7 @@ export function Wordmark() {
   return (
     <span className="inline-flex items-center gap-2">
       <Mark />
-      <span className="text-[13px] font-medium tracking-tight">Rhein-Hilfe Desk</span>
+      <span className="font-serif text-[17px] tracking-tight">Rhein-Hilfe Desk</span>
     </span>
   );
 }

@@ -23,42 +23,6 @@ export function orgOf(d: Pick<DocumentRow, "sender" | "doc_type">, ward: { first
   return s;
 }
 
-/** Caseload map: you, your people, and the authorities and senders they share. */
-export function caseloadGraph(
-  wards: Pick<Ward, "id" | "first_name" | "last_name">[],
-  docs: Pick<DocumentRow, "ward_id" | "sender" | "doc_type">[],
-  events: Pick<EventRow, "ward_id" | "status" | "due_date">[],
-  selfName: string,
-  selfNames: string[],
-) {
-  const nodes: GNode[] = [{ id: "self", label: selfName || "You", kind: "self", sub: `${wards.length} people` }];
-  const links: GLink[] = [];
-  const overdue = new Set(events.filter((e) => eventStatus(e) === "overdue").map((e) => e.ward_id));
-  const orgWards = new Map<string, Set<string>>();
-  const byWard = new Map(wards.map((w) => [w.id, w]));
-  for (const w of wards) {
-    const open = events.filter((e) => e.ward_id === w.id && e.status === "open").length;
-    nodes.push({
-      id: w.id, label: `${w.first_name} ${w.last_name}`, kind: "ward", href: `/app/wards/${w.id}`,
-      status: overdue.has(w.id) ? "overdue" : undefined, sub: `${open} open dates${overdue.has(w.id) ? " · overdue" : ""}`,
-    });
-    links.push({ source: "self", target: w.id });
-  }
-  for (const d of docs) {
-    const w = d.ward_id ? byWard.get(d.ward_id) : null;
-    if (!w) continue;
-    const org = orgOf(d, w, selfNames);
-    if (!org) continue;
-    if (!orgWards.has(org)) orgWards.set(org, new Set());
-    orgWards.get(org)!.add(w.id);
-  }
-  for (const [org, ws] of orgWards) {
-    nodes.push({ id: `org:${org}`, label: org, kind: "org", sub: `${ws.size} ${ws.size === 1 ? "person" : "people"}` });
-    ws.forEach((wid) => links.push({ source: `org:${org}`, target: wid }));
-  }
-  return { nodes, links, orgCount: orgWards.size };
-}
-
 /** One person: senders -> letters -> dates, plus e-mails. */
 export function wardGraph(ward: Ward, docs: DocumentRow[], events: EventRow[], emails: EmailRow[], selfNames: string[]) {
   const nodes: GNode[] = [{ id: ward.id, label: `${ward.first_name} ${ward.last_name}`, kind: "ward", sub: ward.case_number ?? undefined }];

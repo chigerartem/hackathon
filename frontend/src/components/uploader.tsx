@@ -105,7 +105,7 @@ export default function Uploader({ userId, wardNames }: { userId: string; wardNa
         </div>
       )}
       {items.length > 0 && (
-        <div className="fixed right-4 bottom-4 z-40 w-80 rounded-lg border border-line bg-panel" aria-live="polite">
+        <div className="fixed right-4 bottom-4 z-40 w-80 rounded-xl border border-line bg-panel shadow-[0_8px_30px_rgb(0_0_0/0.4)]" aria-live="polite">
           <div className="flex items-center justify-between px-3 py-2 border-b border-line">
             <span className="font-mono text-[11px] text-faint">uploads</span>
             <button onClick={() => setItems([])} className="font-mono text-[11px] text-faint hover:text-fg cursor-pointer">
@@ -144,7 +144,7 @@ export function UploadButton({ label = "Upload" }: { label?: string }) {
     <button
       type="button"
       onClick={() => window.dispatchEvent(new Event("rh:pick-files"))}
-      className="h-7 px-2.5 rounded-lg border border-line-strong text-[12px] text-fg hover:bg-fg hover:text-bg hover:border-fg transition-colors cursor-pointer"
+      className="h-9 px-3.5 rounded-lg border border-line-strong text-[13px] text-fg hover:bg-raise transition-colors cursor-pointer"
     >
       {label}
     </button>
