@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { requireUser } from "@/lib/supabase/server";
-import { resetSandbox } from "@/app/actions/auth";
 import { Wordmark } from "@/components/brand";
 import Uploader from "@/components/uploader";
 import { today } from "@/lib/format";
@@ -39,7 +38,7 @@ export default async function AppLayout({ children }: LayoutProps<"/app">) {
         <WardNav wards={(wards ?? []).map((w) => ({ id: w.id, name: `${w.last_name}, ${w.first_name}`, overdue: overdue[w.id] ?? 0 }))} />
         <div className="mt-auto border-t border-line px-4 py-3 flex items-center justify-between">
           <span className="font-mono text-[11px] text-faint">{sandbox ? "demo sandbox" : user.email}</span>
-          <form action={resetSandbox}>
+          <form action="/reset" method="post">
             <button className="font-mono text-[11px] text-faint hover:text-accent cursor-pointer" title="Start again with fresh example data">
               reset
             </button>
