@@ -154,7 +154,8 @@ export default function VoiceAssistant() {
       // Without a microphone the call still works: typed questions, spoken answers.
       let stream: MediaStream | null = null;
       try {
-        stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
+        // OpenAI does the noise reduction; the browser only removes our own voice output (echo).
+        stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: false, autoGainControl: true } });
       } catch {
         setError("No microphone access – type your questions below; answers are still spoken.");
       }

@@ -76,10 +76,15 @@ export const VOICE_TOOLS = [
   },
 ];
 
-/** Compact caseload overview that goes into the voice model's instructions. */
+const VOICE_TERMS = ["Betreuung", "Betreuungsgericht", "Jobcenter", "Sozialamt", "Bürgergeld", "Grundsicherung", "Widerspruch", "Bescheid", "Aktenzeichen", "Pflegegrad", "Krankenkasse", "Rentenversicherung"];
+
+/**
+ * Compact caseload overview for the voice model's instructions, plus the names and terms the speech
+ * recogniser should expect (ward names and German authorities are otherwise often misheard).
+ */
 export async function caseloadOverview(supabase: SupabaseClient) {
   const now = today();
-  const [{ data: wards }, { data: events }, { count: inbox }, { count: docs }] = await Promise.all([
+  const [{ data: wards }, { data: events }, { count: inbox }, { count: docs }, { data: senders }] = await Promise.all([
     supabase.from("wards").select("id, first_name, last_name, birth_date, residence, court, case_number, scope, review_due").order("last_name"),
     supabase
       .from("events")
@@ -89,7 +94,12 @@ export async function caseloadOverview(supabase: SupabaseClient) {
       .order("due_date"),
     supabase.from("documents").select("id", { count: "exact", head: true }).is("ward_id", null),
     supabase.from("documents").select("id", { count: "exact", head: true }),
+    supabase.from("documents").select("sender").not("sender", "is", null).limit(500),
   ]);
+  const senderCount = new Map<string, number>();
+  (senders ?? []).forEach((d) => senderCount.set(d.sender as string, (senderCount.get(d.sender as string) ?? 0) + 1));
+  const topSenders = [...senderCount.entries()].sort((a, b) => b[1] - a[1]).slice(0, 25).map(([s]) => s.split(" – ")[0].slice(0, 60));
+  const keywords = [...new Set([...(wards ?? []).map((w) => `${w.first_name} ${w.last_name}`), ...topSenders, ...VOICE_TERMS])].slice(0, 60);
   const names = Object.fromEntries((wards ?? []).map((w) => [w.id, `${w.first_name} ${w.last_name}`]));
   const wardLines = (wards ?? []).map((w) =>
     [
@@ -108,7 +118,7 @@ export async function caseloadOverview(supabase: SupabaseClient) {
   const overdue = (events ?? []).filter((e) => e.due_date < now);
   const upcoming = (events ?? []).filter((e) => e.due_date >= now);
 
-  return `Today is ${now}.
+  const text = `Today is ${now}.
 Caseload: ${wards?.length ?? 0} wards, ${docs ?? 0} documents on file, ${inbox ?? 0} unassigned documents in the inbox.
 
 Wards:
@@ -119,6 +129,7 @@ ${overdue.map(eventLine).join("\n") || "(none)"}
 
 Open items in the next 30 days (${upcoming.length}):
 ${upcoming.map(eventLine).join("\n") || "(none)"}`;
+  return { text, keywords };
 }
 
 export function voiceInstructions(overview: string) {
@@ -128,7 +139,8 @@ How to answer:
 - Speak in the language the guardian uses (English, German or Russian). Keep German names of authorities, legal terms and file numbers as they are (Jobcenter, Bescheid, Widerspruch, Aktenzeichen).
 - This is a spoken conversation: answer in one to three short sentences, lead with the answer, then offer more detail. No lists, markdown, ids or URLs read out loud. Say dates naturally ("next Tuesday, 14 January").
 - Base every factual statement about wards, documents, amounts and dates on the caseload overview below or on tool results. Call a tool whenever the overview does not contain the answer; say briefly that you are checking. Never invent facts; if the data does not say, say so.
-- Names may be misheard: use find_ward with part of the name, and ask back if several people match.
+- The guardian often speaks Russian or German, sometimes mixing in German names and terms. Listen to the meaning, not word by word. Names may be misheard: match them against the ward list below (sound-alikes count), use find_ward with part of the name, and ask back if several people match.
+- If you did not understand the question, say so briefly and ask to repeat it – never guess a different question.
 - You may explain general German guardianship and social law (BGB §§ 1814 ff., SGB II/XII, Widerspruch periods) but make clear when something is general knowledge rather than from the file, and do not give binding legal advice.
 - You can only read data; you cannot change, send or file anything. If asked, say the guardian can do it in the app.
 

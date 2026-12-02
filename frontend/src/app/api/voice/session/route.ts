@@ -13,9 +13,15 @@ export async function POST() {
   if (!auth.user) return NextResponse.json({ error: "Not signed in" }, { status: 401 });
   if (!process.env.OPENAI_API_KEY) return NextResponse.json({ error: "Voice needs OPENAI_API_KEY on the server" }, { status: 503 });
 
-  const instructions = voiceInstructions(await caseloadOverview(supabase));
+  const overview = await caseloadOverview(supabase);
+  const instructions = voiceInstructions(overview.text);
   const client = new OpenAI();
-  const create = (model: string) =>
+  // Speech recognition: the realtime-tuned recogniser with expected languages and names; older one as fallback.
+  const transcribers = [
+    { model: "gpt-live-transcribe", languages: ["ru", "de", "en"], keywords: overview.keywords },
+    { model: "gpt-4o-transcribe", prompt: `Guardianship case work in Germany. Speech in Russian, German or English. Names: ${overview.keywords.join(", ")}` },
+  ];
+  const create = (model: string, transcription: (typeof transcribers)[number]) =>
     client.realtime.clientSecrets.create({
       expires_after: { anchor: "created_at", seconds: 120 },
       session: {
@@ -23,11 +29,14 @@ export async function POST() {
         model,
         instructions,
         output_modalities: ["audio"],
+        reasoning: { effort: "low" },
         audio: {
           input: {
-            transcription: { model: "gpt-4o-mini-transcribe" },
-            noise_reduction: { type: "near_field" },
-            turn_detection: { type: "semantic_vad", eagerness: "auto", create_response: true, interrupt_response: true },
+            transcription,
+            // Laptop microphones are far-field; near_field (headsets) distorts them.
+            noise_reduction: { type: "far_field" },
+            // "low" waits up to 8 s, so a pause mid-sentence does not cut the question off.
+            turn_detection: { type: "semantic_vad", eagerness: "low", create_response: true, interrupt_response: true },
           },
           output: { voice: VOICE },
         },
@@ -36,16 +45,26 @@ export async function POST() {
       },
     });
 
+  const attempts: [string, (typeof transcribers)[number]][] = [
+    [VOICE_MODEL, transcribers[0]],
+    [VOICE_MODEL, transcribers[1]],
+    [VOICE_FALLBACK_MODEL, transcribers[1]],
+  ];
   try {
     let secret;
-    try {
-      secret = await create(VOICE_MODEL);
-    } catch (err) {
-      if (VOICE_MODEL === VOICE_FALLBACK_MODEL || !(err instanceof OpenAI.APIError) || err.status === 401) throw err;
-      console.warn(`voice: ${VOICE_MODEL} unavailable (${err.message}), falling back to ${VOICE_FALLBACK_MODEL}`);
-      secret = await create(VOICE_FALLBACK_MODEL);
+    for (const [i, [model, transcription]] of attempts.entries()) {
+      try {
+        secret = await create(model, transcription);
+        break;
+      } catch (err) {
+        const last = i === attempts.length - 1;
+        if (last || !(err instanceof OpenAI.APIError) || err.status === 401) throw err;
+        console.warn(`voice: ${model} + ${transcription.model} rejected (${err.message}), trying next`);
+      }
     }
-    return NextResponse.json({ value: secret.value, model: secret.session.type === "realtime" ? secret.session.model : null });
+    if (!secret) throw new Error("Could not start voice session");
+    const session = secret.session.type === "realtime" ? secret.session : null;
+    return NextResponse.json({ value: secret.value, model: session?.model ?? null, transcriber: session?.audio?.input?.transcription?.model ?? null });
   } catch (err) {
     console.error("voice session failed", err);
     return NextResponse.json({ error: err instanceof Error ? err.message : "Could not start voice session" }, { status: 502 });
