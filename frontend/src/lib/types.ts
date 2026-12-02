@@ -27,6 +27,8 @@ export type Ward = {
   id_card_valid_until: string | null;
   communication_notes: string | null;
   wishes: string | null;
+  occupation: string | null;
+  workplace: string | null;
   profile: WardProfile;
 };
 

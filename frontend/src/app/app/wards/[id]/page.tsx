@@ -8,6 +8,7 @@ import { addEvent, deleteWard } from "@/app/actions/data";
 import { wardGraph } from "@/lib/graph";
 import { EXAMPLE_GUARDIAN } from "@/lib/example";
 import { age, daysFrom, fmtDate, isoInDays, today } from "@/lib/format";
+import { ContactForm, EditLink, GuardianshipForm, HealthForm, PersonalForm } from "./edit-forms";
 import { FOLDERS, folderOf, type ContactRow, type DocumentRow, type EmailRow, type EventRow, type Ward } from "@/lib/types";
 
 export const instant = false;
@@ -28,6 +29,7 @@ export default async function WardPage({ params, searchParams }: PageProps<"/app
   const sp = await searchParams;
   const tab = String(sp.tab ?? "overview");
   const folder = String(sp.folder ?? "all");
+  const edit = String(sp.edit ?? "");
   const { supabase, user } = await requireUser();
   const { data: ward } = await supabase.from("wards").select("*").eq("id", id).single<Ward>();
   if (!ward) notFound();
@@ -51,7 +53,11 @@ export default async function WardPage({ params, searchParams }: PageProps<"/app
   const byFolder = new Map(FOLDERS.map((f) => [f.key, D.filter((d) => folderOf(d.doc_type) === f.key)]));
   const a = age(ward.birth_date);
   const name = `${ward.first_name} ${ward.last_name}`;
-  const counts: Record<string, number> = { documents: D.length, dates: open.length, emails: M.length };
+  const counts: Record<string, number> = {
+    documents: D.length,
+    dates: open.length,
+    emails: M.length,
+  };
 
   return (
     <main className="flex-1 flex flex-col min-w-0">
@@ -82,9 +88,7 @@ export default async function WardPage({ params, searchParams }: PageProps<"/app
             href={`/app/wards/${id}?tab=${key}`}
             scroll={false}
             aria-current={tab === key ? "page" : undefined}
-            className={`h-11 inline-flex items-center gap-1.5 text-[14px] border-b-2 -mb-px transition-colors ${
-              tab === key ? "border-fg text-fg" : "border-transparent text-muted hover:text-fg"
-            }`}
+            className={`h-11 inline-flex items-center gap-1.5 text-[14px] border-b-2 -mb-px transition-colors ${tab === key ? "border-fg text-fg" : "border-transparent text-muted hover:text-fg"}`}
           >
             {label}
             {counts[key] ? <span className="text-[12px] text-faint">{counts[key]}</span> : null}
@@ -95,37 +99,42 @@ export default async function WardPage({ params, searchParams }: PageProps<"/app
       <div className="px-8 py-6">
         {tab === "overview" && (
           <div className="grid gap-4 grid-cols-1 lg:grid-cols-12">
-            <Card title="Personal & contact" className="lg:col-span-4">
-              <Facts
-                rows={[
-                  ["Age", a !== null ? `${a} years` : null],
-                  ["Born", ward.birth_date ? `${fmtDate(ward.birth_date)}${ward.place_of_birth ? ` in ${ward.place_of_birth}` : ""}` : null],
-                  ["Gender", cap(ward.gender)],
-                  ["Nationality", ward.nationality],
-                  ["Languages", ward.languages?.length ? ward.languages.join(", ") : null],
-                  ["Marital status", cap(ward.marital_status)],
-                  ["Religion", ward.religion],
-                  ["Lives in", ward.residence],
-                  ["Address", ward.address],
-                  [
-                    "Phone",
-                    ward.phone ? (
-                      <a href={`tel:${ward.phone.replace(/\s/g, "")}`} className="hover:underline">
-                        {ward.phone}
-                      </a>
-                    ) : null,
-                  ],
-                  [
-                    "E-mail",
-                    ward.email ? (
-                      <a href={`mailto:${ward.email}`} className="hover:underline">
-                        {ward.email}
-                      </a>
-                    ) : null,
-                  ],
-                  ["Health insurance", ward.health_insurance],
-                ]}
-              />
+            <Card title="Personal & contact" className="lg:col-span-4" action={edit !== "personal" && <EditLink wardId={id} edit="personal" />}>
+              {edit === "personal" ? (
+                <PersonalForm ward={ward} />
+              ) : (
+                <Facts
+                  rows={[
+                    ["Age", a !== null ? `${a} years` : null],
+                    ["Born", ward.birth_date ? `${fmtDate(ward.birth_date)}${ward.place_of_birth ? ` in ${ward.place_of_birth}` : ""}` : null],
+                    ["Gender", cap(ward.gender)],
+                    ["Nationality", ward.nationality],
+                    ["Languages", ward.languages?.length ? ward.languages.join(", ") : null],
+                    ["Marital status", cap(ward.marital_status)],
+                    ["Religion", ward.religion],
+                    ["Work", [ward.occupation, ward.workplace].filter(Boolean).join(" · ") || null],
+                    ["Lives in", ward.residence],
+                    ["Address", ward.address],
+                    [
+                      "Phone",
+                      ward.phone ? (
+                        <a href={`tel:${ward.phone.replace(/\s/g, "")}`} className="hover:underline">
+                          {ward.phone}
+                        </a>
+                      ) : null,
+                    ],
+                    [
+                      "E-mail",
+                      ward.email ? (
+                        <a href={`mailto:${ward.email}`} className="hover:underline">
+                          {ward.email}
+                        </a>
+                      ) : null,
+                    ],
+                    ["Health insurance", ward.health_insurance],
+                  ]}
+                />
+              )}
             </Card>
 
             <Card
@@ -150,48 +159,71 @@ export default async function WardPage({ params, searchParams }: PageProps<"/app
               )}
             </Card>
 
-            <Card title="Guardianship" className="lg:col-span-3">
-              <Facts
-                rows={[
-                  ["Court", ward.court?.split(" – ")[0] ?? null],
-                  ["Case number", ward.case_number],
-                  ["Guardian since", ward.guardianship_since ? fmtDate(ward.guardianship_since) : null],
-                  ["Court review", ward.review_due ? fmtDate(ward.review_due) : null],
-                  ["ID card valid", ward.id_card_valid_until ? <Expiry date={ward.id_card_valid_until} /> : null],
-                ]}
-              />
-              {ward.scope.length > 0 && (
-                <div className="mt-3">
-                  <p className="text-[12px] text-faint">Scope</p>
-                  <div className="mt-1.5 flex flex-wrap gap-1.5">
-                    {ward.scope.map((s) => (
-                      <span key={s} className="rounded-md bg-raise px-2 py-0.5 text-[12px] text-fg/90">
-                        {s.split(" (")[0]}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              )}
-              {(ward.communication_notes || ward.wishes) && (
-                <div className="mt-4 space-y-2.5 text-[13px] leading-relaxed">
-                  {ward.communication_notes && (
-                    <p>
-                      <span className="block text-[12px] text-faint">How to talk to {ward.first_name}</span>
-                      {ward.communication_notes}
-                    </p>
+            <Card title="Guardianship" className="lg:col-span-3" action={edit !== "guardianship" && <EditLink wardId={id} edit="guardianship" />}>
+              {edit === "guardianship" ? (
+                <GuardianshipForm ward={ward} />
+              ) : (
+                <>
+                  <Facts
+                    rows={[
+                      ["Court", ward.court?.split(" – ")[0] ?? null],
+                      ["Case number", ward.case_number],
+                      ["Guardian since", ward.guardianship_since ? fmtDate(ward.guardianship_since) : null],
+                      ["Court review", ward.review_due ? fmtDate(ward.review_due) : null],
+                      ["ID card valid", ward.id_card_valid_until ? <Expiry date={ward.id_card_valid_until} /> : null],
+                    ]}
+                  />
+                  {ward.scope.length > 0 && (
+                    <div className="mt-3">
+                      <p className="text-[12px] text-faint">Scope</p>
+                      <div className="mt-1.5 flex flex-wrap gap-1.5">
+                        {ward.scope.map((s) => (
+                          <span key={s} className="rounded-md bg-raise px-2 py-0.5 text-[12px] text-fg/90">
+                            {s.split(" (")[0]}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
                   )}
-                  {ward.wishes && (
-                    <p>
-                      <span className="block text-[12px] text-faint">Wishes</span>
-                      {ward.wishes}
-                    </p>
+                  {(ward.communication_notes || ward.wishes) && (
+                    <div className="mt-4 space-y-2.5 text-[13px] leading-relaxed">
+                      {ward.communication_notes && (
+                        <p>
+                          <span className="block text-[12px] text-faint">How to talk to {ward.first_name}</span>
+                          {ward.communication_notes}
+                        </p>
+                      )}
+                      {ward.wishes && (
+                        <p>
+                          <span className="block text-[12px] text-faint">Wishes</span>
+                          {ward.wishes}
+                        </p>
+                      )}
+                    </div>
                   )}
-                </div>
+                </>
               )}
             </Card>
 
-            <Card title="Family & contacts" hint="Relatives first; the emergency contact is marked." className="lg:col-span-5">
-              <Contacts contacts={C} />
+            <Card
+              title="Family & contacts"
+              hint="Relatives first; the emergency contact is marked."
+              className="lg:col-span-5"
+              action={
+                !edit.startsWith("contact") && (
+                  <EditLink wardId={id} edit="contact-new">
+                    + Add
+                  </EditLink>
+                )
+              }
+            >
+              {edit === "contact-new" ? (
+                <ContactForm wardId={id} />
+              ) : edit.startsWith("contact-") && C.some((c) => `contact-${c.id}` === edit) ? (
+                <ContactForm wardId={id} contact={C.find((c) => `contact-${c.id}` === edit)} />
+              ) : (
+                <Contacts contacts={C} wardId={id} />
+              )}
             </Card>
 
             <Card
@@ -247,14 +279,17 @@ export default async function WardPage({ params, searchParams }: PageProps<"/app
               </div>
             </Card>
 
-            <Card title="Health" className="lg:col-span-3">
-              <Facts
-                rows={[
-                  ["Care level", ward.care_level ? `Pflegegrad ${ward.care_level}` : "none"],
-                  ["Disability", ward.disability_degree ? `GdB ${ward.disability_degree}` : null],
-                  ["Aids", ward.aids?.length ? ward.aids.join(", ") : null],
-                ]}
-              />
+            <Card title="Health" className="lg:col-span-3" action={edit !== "health" && <EditLink wardId={id} edit="health" />}>
+              {edit === "health" && <HealthForm ward={ward} />}
+              {edit !== "health" && (
+                <Facts
+                  rows={[
+                    ["Care level", ward.care_level ? `Pflegegrad ${ward.care_level}` : "none"],
+                    ["Disability", ward.disability_degree ? `GdB ${ward.disability_degree}` : null],
+                    ["Aids", ward.aids?.length ? ward.aids.join(", ") : null],
+                  ]}
+                />
+              )}
               {(ward.profile?.diagnoses?.length ?? 0) > 0 && (
                 <div className="mt-3">
                   <p className="text-[12px] text-faint">Diagnoses</p>
@@ -379,7 +414,13 @@ export default async function WardPage({ params, searchParams }: PageProps<"/app
                   <li key={m.id} className="border-b border-line">
                     <details className="group py-3">
                       <summary className="cursor-pointer list-none flex items-start gap-4">
-                        <span className="w-20 shrink-0 text-[12px] text-faint leading-5">{fmtDate(m.sent_at, { day: "2-digit", month: "short", year: "2-digit" })}</span>
+                        <span className="w-20 shrink-0 text-[12px] text-faint leading-5">
+                          {fmtDate(m.sent_at, {
+                            day: "2-digit",
+                            month: "short",
+                            year: "2-digit",
+                          })}
+                        </span>
                         <span className="min-w-0 leading-5">
                           <span className="block text-[14px] truncate group-open:whitespace-normal">{m.subject ?? "(no subject)"}</span>
                           <span className="block text-[12px] text-faint truncate">{m.direction === "out" ? `to ${m.to_address}` : `from ${m.from_address}`}</span>
@@ -492,12 +533,12 @@ function initials(name: string) {
     .join("");
 }
 
-function Contacts({ contacts }: { contacts: ContactRow[] }) {
-  if (!contacts.length) return <p className="text-[13px] text-faint">No contacts on file yet.</p>;
+function Contacts({ contacts, wardId }: { contacts: ContactRow[]; wardId: string }) {
+  if (!contacts.length) return <p className="text-[13px] text-faint">No contacts on file yet – add relatives, doctors or caseworkers with “+ Add”.</p>;
   const family = contacts.filter((c) => c.role === "Relative");
   const pros = contacts.filter((c) => c.role !== "Relative");
   const row = (c: ContactRow, isFamily: boolean) => (
-    <li key={c.id} className="flex items-start gap-3 py-2.5 border-b border-line last:border-0">
+    <li key={c.id} className="group flex items-start gap-3 py-2.5 border-b border-line last:border-0">
       <span
         className={`size-8 rounded-full grid place-items-center text-[12px] shrink-0 ${isFamily ? "bg-[#8fb4ff]/15 text-[#8fb4ff]" : "bg-[#6fd0c4]/15 text-[#6fd0c4]"}`}
       >
@@ -530,6 +571,13 @@ function Contacts({ contacts }: { contacts: ContactRow[] }) {
           )}
         </p>
       </div>
+      <Link
+        href={`/app/wards/${wardId}?tab=overview&edit=contact-${c.id}`}
+        scroll={false}
+        className="shrink-0 h-7 px-2 inline-flex items-center rounded-lg text-[12px] text-faint opacity-0 group-hover:opacity-100 focus:opacity-100 hover:text-fg hover:bg-raise transition-opacity"
+      >
+        Edit
+      </Link>
     </li>
   );
   return (
@@ -587,7 +635,11 @@ function Money({ ward }: { ward: Ward }) {
           </ul>
         </div>
       )}
-      {renewals.length > 0 && <Pill tone="accent">{renewals.length} benefit approval{renewals.length > 1 ? "s" : ""} ending soon</Pill>}
+      {renewals.length > 0 && (
+        <Pill tone="accent">
+          {renewals.length} benefit approval{renewals.length > 1 ? "s" : ""} ending soon
+        </Pill>
+      )}
     </div>
   );
 }
@@ -604,5 +656,7 @@ export async function generateMetadata({ params }: PageProps<"/app/wards/[id]">)
   const { id } = await params;
   const { supabase } = await requireUser();
   const { data } = await supabase.from("wards").select("first_name, last_name").eq("id", id).single();
-  return { title: data ? `${data.first_name} ${data.last_name} · Rhein-Hilfe Desk` : "Rhein-Hilfe Desk" };
+  return {
+    title: data ? `${data.first_name} ${data.last_name} · Rhein-Hilfe Desk` : "Rhein-Hilfe Desk",
+  };
 }

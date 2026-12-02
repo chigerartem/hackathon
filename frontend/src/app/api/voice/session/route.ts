@@ -3,6 +3,9 @@ import OpenAI from "openai";
 import { createClient } from "@/lib/supabase/server";
 import { caseloadOverview, VOICE, VOICE_FALLBACK_MODEL, VOICE_MODEL, VOICE_TOOLS, voiceInstructions } from "@/lib/voice";
 
+// Turn detection. The browser needs the same numbers to tell real speech from short noises.
+const VAD = { threshold: 0.65, prefixMs: 300, silenceMs: 800 };
+
 /**
  * Starts a voice conversation: builds the guardian's caseload context and returns a short-lived
  * OpenAI Realtime client secret. The browser then connects to OpenAI directly over WebRTC.
@@ -35,8 +38,16 @@ export async function POST() {
             transcription,
             // Laptop microphones are far-field; near_field (headsets) distorts them.
             noise_reduction: { type: "far_field" },
-            // "low" waits up to 8 s, so a pause mid-sentence does not cut the question off.
-            turn_detection: { type: "semantic_vad", eagerness: "low", create_response: true, interrupt_response: true },
+            // A higher threshold ignores background noise. The browser decides when to answer and when
+            // to stop talking (see voice-assistant.tsx), so a cough or a short "a" never cuts the reply off.
+            turn_detection: {
+              type: "server_vad",
+              threshold: VAD.threshold,
+              prefix_padding_ms: VAD.prefixMs,
+              silence_duration_ms: VAD.silenceMs,
+              create_response: false,
+              interrupt_response: false,
+            },
           },
           output: { voice: VOICE },
         },
@@ -64,7 +75,7 @@ export async function POST() {
     }
     if (!secret) throw new Error("Could not start voice session");
     const session = secret.session.type === "realtime" ? secret.session : null;
-    return NextResponse.json({ value: secret.value, model: session?.model ?? null, transcriber: session?.audio?.input?.transcription?.model ?? null });
+    return NextResponse.json({ value: secret.value, vad: VAD, model: session?.model ?? null, transcriber: session?.audio?.input?.transcription?.model ?? null });
   } catch (err) {
     console.error("voice session failed", err);
     return NextResponse.json({ error: err instanceof Error ? err.message : "Could not start voice session" }, { status: 502 });

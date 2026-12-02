@@ -5,16 +5,34 @@ import { usePathname } from "next/navigation";
 
 type Status = "idle" | "connecting" | "listening" | "hearing" | "thinking" | "speaking" | "error";
 type Line = { id: string; role: "user" | "assistant"; text: string };
-type FunctionCall = { type: "function_call"; call_id: string; name: string; arguments: string };
+type FunctionCall = {
+  type: "function_call";
+  call_id: string;
+  name: string;
+  arguments: string;
+};
 // Events from the OpenAI Realtime data channel; only the fields we read.
 type ServerEvent = {
   type: string;
   item_id?: string;
+  audio_start_ms?: number;
+  audio_end_ms?: number;
   delta?: string;
   transcript?: string;
-  error?: { message?: string };
-  response?: { status?: string; output?: Array<{ type: string } & Partial<FunctionCall>> };
+  error?: { message?: string; code?: string };
+  response?: {
+    status?: string;
+    output?: Array<{ type: string } & Partial<FunctionCall>>;
+  };
 };
+
+type Vad = { prefixMs: number; silenceMs: number };
+// Shorter sounds are noise ("a", a cough, a click) and are dropped without an answer.
+const MIN_SPEECH_MS = 300;
+// While the assistant is talking, only this much continuous speech interrupts it.
+const BARGE_IN_MS = 700;
+// Harmless races between cancelling and starting replies.
+const QUIET_ERRORS = new Set(["response_cancel_not_active", "conversation_already_has_active_response"]);
 
 const TOOL_LABEL: Record<string, string> = {
   find_ward: "looking up the person",
@@ -48,6 +66,14 @@ export default function VoiceAssistant() {
   const mic = useRef<MediaStream | null>(null);
   const audio = useRef<HTMLAudioElement | null>(null);
   const scroller = useRef<HTMLDivElement | null>(null);
+  // Turn-taking state, read inside data-channel callbacks (so refs, not state).
+  const vad = useRef<Vad>({ prefixMs: 300, silenceMs: 800 });
+  const speaking = useRef(false); // assistant audio is playing
+  const replying = useRef(false); // a response is being generated
+  const wantReply = useRef(false); // answer as soon as the current response has ended
+  const utterances = useRef(new Map<string, { start: number; end?: number; overReply: boolean; barged: boolean }>());
+  const bargeTimer = useRef<number | null>(null);
+  const dropped = useRef(new Set<string>());
 
   const path = usePathname();
   const startRef = useRef(start);
@@ -80,6 +106,27 @@ export default function VoiceAssistant() {
     if (dc.current?.readyState === "open") dc.current.send(JSON.stringify(event));
   }
 
+  /** Stops the assistant mid-sentence because the guardian has started talking. */
+  function interrupt() {
+    if (replying.current) send({ type: "response.cancel" });
+    if (speaking.current) send({ type: "output_audio_buffer.clear" });
+    setStatus("hearing");
+  }
+
+  /** Starts a reply now, or right after the current one has been cancelled. */
+  function reply() {
+    if (replying.current) wantReply.current = true;
+    else {
+      replying.current = true;
+      send({ type: "response.create" });
+    }
+  }
+
+  function clearBarge() {
+    if (bargeTimer.current) window.clearTimeout(bargeTimer.current);
+    bargeTimer.current = null;
+  }
+
   async function runTools(calls: FunctionCall[]) {
     setStatus("thinking");
     setActivity(calls.map((c) => TOOL_LABEL[c.name] ?? c.name).join(", "));
@@ -91,8 +138,16 @@ export default function VoiceAssistant() {
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ name: c.name, arguments: c.arguments }),
           });
-          const json = (await res.json()) as { result?: unknown; error?: string };
-          return { call: c, output: json.result ?? { error: json.error ?? `HTTP ${res.status}` } };
+          const json = (await res.json()) as {
+            result?: unknown;
+            error?: string;
+          };
+          return {
+            call: c,
+            output: json.result ?? {
+              error: json.error ?? `HTTP ${res.status}`,
+            },
+          };
         } catch {
           return { call: c, output: { error: "Network error" } };
         }
@@ -100,43 +155,103 @@ export default function VoiceAssistant() {
     );
     setActivity(null);
     for (const r of results) {
-      send({ type: "conversation.item.create", item: { type: "function_call_output", call_id: r.call.call_id, output: JSON.stringify(r.output) } });
+      send({
+        type: "conversation.item.create",
+        item: {
+          type: "function_call_output",
+          call_id: r.call.call_id,
+          output: JSON.stringify(r.output),
+        },
+      });
     }
-    send({ type: "response.create" });
+    reply();
   }
 
   function onEvent(ev: ServerEvent) {
     switch (ev.type) {
-      case "input_audio_buffer.speech_started":
-        setStatus("hearing");
+      case "input_audio_buffer.speech_started": {
+        if (!ev.item_id) break;
+        const id = ev.item_id;
+        const overReply = speaking.current || replying.current;
+        utterances.current.set(id, {
+          start: ev.audio_start_ms ?? 0,
+          overReply,
+          barged: false,
+        });
+        if (!overReply) {
+          setStatus("hearing");
+          break;
+        }
+        // The assistant is talking: keep talking unless this turns out to be real speech.
+        clearBarge();
+        bargeTimer.current = window.setTimeout(() => {
+          const u = utterances.current.get(id);
+          if (u && u.end === undefined) {
+            u.barged = true;
+            interrupt();
+          }
+        }, BARGE_IN_MS);
         break;
-      case "input_audio_buffer.committed":
-        if (ev.item_id) upsert(ev.item_id, "user", (t) => t || "…");
+      }
+      case "input_audio_buffer.speech_stopped": {
+        const u = ev.item_id ? utterances.current.get(ev.item_id) : undefined;
+        if (u) u.end = ev.audio_end_ms;
+        clearBarge();
+        break;
+      }
+      case "input_audio_buffer.committed": {
+        if (!ev.item_id) break;
+        const u = utterances.current.get(ev.item_id);
+        utterances.current.delete(ev.item_id);
+        const ms = u && u.end !== undefined ? u.end - u.start - vad.current.prefixMs - vad.current.silenceMs : Infinity;
+        const noise = u ? (u.overReply ? !u.barged && ms < BARGE_IN_MS : ms < MIN_SPEECH_MS) : false;
+        if (noise) {
+          dropped.current.add(ev.item_id);
+          send({ type: "conversation.item.delete", item_id: ev.item_id });
+          setStatus(speaking.current ? "speaking" : replying.current ? "thinking" : "listening");
+          break;
+        }
+        if (u?.overReply && !u.barged) interrupt(); // long speech that ended before the barge-in timer
+        upsert(ev.item_id, "user", (t) => t || "…");
         setStatus("thinking");
+        reply();
         break;
+      }
       case "conversation.item.input_audio_transcription.completed":
-        if (ev.item_id) upsert(ev.item_id, "user", () => (ev.transcript ?? "").trim() || "…");
+        if (ev.item_id && !dropped.current.has(ev.item_id)) upsert(ev.item_id, "user", () => (ev.transcript ?? "").trim() || "…");
         break;
       case "response.created":
-        setStatus("thinking");
+        replying.current = true;
+        setStatus((s) => (s === "speaking" ? s : "thinking"));
         break;
       case "response.output_audio_transcript.delta":
         if (ev.item_id && ev.delta) upsert(ev.item_id, "assistant", (t) => t + ev.delta);
         break;
       case "output_audio_buffer.started":
+        speaking.current = true;
         setStatus("speaking");
         break;
       case "output_audio_buffer.stopped":
       case "output_audio_buffer.cleared":
-        setStatus("listening");
+        speaking.current = false;
+        setStatus((s) => (s === "speaking" ? "listening" : s));
         break;
       case "response.done": {
-        const calls = (ev.response?.output ?? []).filter((o): o is FunctionCall => o.type === "function_call" && !!o.call_id && !!o.name);
-        if (calls.length) void runTools(calls);
-        else if (ev.response?.status !== "in_progress") setStatus((s) => (s === "thinking" ? "listening" : s));
+        replying.current = false;
+        const calls =
+          ev.response?.status === "cancelled" ? [] : (ev.response?.output ?? []).filter((o): o is FunctionCall => o.type === "function_call" && !!o.call_id && !!o.name);
+        if (calls.length) {
+          wantReply.current = false; // the tool round-trip answers the newest question too
+          void runTools(calls);
+        } else if (wantReply.current) {
+          wantReply.current = false;
+          reply();
+        } else setStatus((s) => (s === "thinking" ? "listening" : s));
         break;
       }
       case "error":
+        // Also quiet: deleting a noise item the server had already dropped.
+        if (QUIET_ERRORS.has(ev.error?.code ?? "") || [...dropped.current].some((id) => ev.error?.message?.includes(id))) break;
         setError(ev.error?.message ?? "Voice error");
         break;
     }
@@ -148,14 +263,25 @@ export default function VoiceAssistant() {
     setStatus("connecting");
     try {
       const session = await fetch("/api/voice/session", { method: "POST" });
-      const sjson = (await session.json()) as { value?: string; error?: string };
+      const sjson = (await session.json()) as {
+        value?: string;
+        vad?: Vad;
+        error?: string;
+      };
       if (!session.ok || !sjson.value) throw new Error(sjson.error ?? "Could not start voice session");
+      if (sjson.vad) vad.current = sjson.vad;
 
       // Without a microphone the call still works: typed questions, spoken answers.
       let stream: MediaStream | null = null;
       try {
         // OpenAI does the noise reduction; the browser only removes our own voice output (echo).
-        stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: false, autoGainControl: true } });
+        stream = await navigator.mediaDevices.getUserMedia({
+          audio: {
+            echoCancellation: true,
+            noiseSuppression: false,
+            autoGainControl: true,
+          },
+        });
       } catch {
         setError("No microphone access – type your questions below; answers are still spoken.");
       }
@@ -194,10 +320,16 @@ export default function VoiceAssistant() {
       const answer = await fetch("https://api.openai.com/v1/realtime/calls", {
         method: "POST",
         body: offer.sdp,
-        headers: { Authorization: `Bearer ${sjson.value}`, "Content-Type": "application/sdp" },
+        headers: {
+          Authorization: `Bearer ${sjson.value}`,
+          "Content-Type": "application/sdp",
+        },
       });
       if (!answer.ok) throw new Error(`OpenAI refused the call (${answer.status}): ${(await answer.text()).slice(0, 200)}`);
-      await peer.setRemoteDescription({ type: "answer", sdp: await answer.text() });
+      await peer.setRemoteDescription({
+        type: "answer",
+        sdp: await answer.text(),
+      });
     } catch (err) {
       setError(err instanceof Error ? err.message : "Could not start");
       stop("error");
@@ -212,6 +344,9 @@ export default function VoiceAssistant() {
     dc.current = null;
     pc.current = null;
     mic.current = null;
+    clearBarge();
+    speaking.current = replying.current = wantReply.current = false;
+    utterances.current.clear();
     if (audio.current) audio.current.srcObject = null;
     setActivity(null);
     setMuted(false);
@@ -228,11 +363,18 @@ export default function VoiceAssistant() {
     e.preventDefault();
     const text = draft.trim();
     if (!text || dc.current?.readyState !== "open") return;
-    if (status === "speaking") send({ type: "output_audio_buffer.clear" });
+    interrupt();
     const id = `typed-${Date.now()}`;
     setLines((ls) => [...ls, { id, role: "user", text }]);
-    send({ type: "conversation.item.create", item: { type: "message", role: "user", content: [{ type: "input_text", text }] } });
-    send({ type: "response.create" });
+    send({
+      type: "conversation.item.create",
+      item: {
+        type: "message",
+        role: "user",
+        content: [{ type: "input_text", text }],
+      },
+    });
+    reply();
     setDraft("");
   }
 
@@ -294,7 +436,9 @@ export default function VoiceAssistant() {
       <div ref={scroller} className="max-h-[45vh] min-h-24 overflow-y-auto px-3 py-3 space-y-3" aria-live="polite">
         {lines.length === 0 && !error && (
           <p className="text-muted text-[13px] leading-relaxed">
-            {status === "connecting" ? "Starting…" : "Ask anything about your people, post and dates, e.g. “What’s due this week?” or “Was hat das Jobcenter Herrn Becker geschrieben?”"}
+            {status === "connecting"
+              ? "Starting…"
+              : "Ask anything about your people, post and dates, e.g. “What’s due this week?” or “Was hat das Jobcenter Herrn Becker geschrieben?”"}
           </p>
         )}
         {lines.map((l) => (

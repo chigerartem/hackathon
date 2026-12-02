@@ -19,6 +19,8 @@ turns deadlines into calendar events. UI language: English. Team of two; user sp
   data `wardGraph` in `src/lib/graph.ts` incl. family/professional contacts). No caseload-wide graph – the user does not want it.
 - Person page = dashboard (`?tab=overview`): personal & contact, what needs doing, guardianship, family & contacts, graph,
   document folders, health, money. Data: ward columns + `profile` jsonb + `contacts` table (migration 0003).
+  Personal, guardianship and health cards and contacts are editable by hand (`?edit=…`, forms in
+  `src/app/app/wards/[id]/edit-forms.tsx`, actions `updateWard`/`saveContact`/`deleteContact`); work = migration 0004.
 - Dates are closed with "Mark done" + 5 s Undo (`src/components/done-button.tsx`), never with a bare checkbox.
 - Document folders (Finances, Health & care, Court, …) are derived from `doc_type` via `FOLDERS`/`folderOf` in `src/lib/types.ts`.
 - `/` lets visitors choose: working guardian (→ `/start`, private sandbox with example data) or trainee guardian (placeholder,
@@ -34,6 +36,8 @@ turns deadlines into calendar events. UI language: English. Team of two; user sp
   `/api/voice/session` builds a caseload overview into the instructions and returns an ephemeral client secret
   (model `OPENAI_REALTIME_MODEL`, default `gpt-realtime-2.1`, falls back to `gpt-realtime`); the model calls read-only
   tools (`src/lib/voice.ts`) that the browser runs via `/api/voice/tool` with the guardian's RLS session.
+  Turn-taking is done in the browser (server_vad with create/interrupt_response off): sounds < 0.3 s are dropped,
+  and only ≥ 0.7 s of speech interrupts the assistant. Instructions demand a native accent per language.
 
 ## Main screens
 `/` (choose guardian type), `/start` (sandbox), `/app` (greeting, central upload box with voice "Ask", status tiles, overdue /
