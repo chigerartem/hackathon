@@ -2,23 +2,26 @@
 
 /*
   Scene: a guardian at a laptop before heading out, reading their caseload as a map of people,
-  authorities and letters. Quiet graphite surface, hairlines, one warm accent; red only for overdue.
+  authorities and letters. Theme: Vercel (21st.dev). Pure black, white type, hairlines; amber/red only as status colours.
 */
 @theme {
-  --color-bg: oklch(0.175 0.006 255);
-  --color-panel: oklch(0.205 0.007 255);
-  --color-raise: oklch(0.235 0.008 255);
-  --color-line: oklch(0.29 0.008 255);
-  --color-line-strong: oklch(0.36 0.009 255);
-  --color-fg: oklch(0.93 0.004 255);
-  --color-muted: oklch(0.72 0.008 255);
-  --color-faint: oklch(0.55 0.009 255);
-  --color-accent: oklch(0.82 0.12 78);
-  --color-accent-dim: oklch(0.82 0.12 78 / 0.14);
-  --color-danger: oklch(0.7 0.16 25);
-  --color-danger-dim: oklch(0.7 0.16 25 / 0.14);
-  --color-ok: oklch(0.76 0.1 155);
+  /* Vercel shadcn theme (21st.dev, @serafimcloud), dark mode, mapped to our token names */
+  --color-bg: oklch(0 0 0);
+  --color-panel: oklch(0.14 0 0);
+  --color-raise: oklch(0.23 0 0);
+  --color-line: oklch(0.26 0 0);
+  --color-line-strong: oklch(0.32 0 0);
+  --color-fg: oklch(1 0 0);
+  --color-muted: oklch(0.72 0 0);
+  --color-faint: oklch(0.52 0 0);
+  --color-danger: oklch(0.69 0.2 23.91);
+  --color-danger-dim: oklch(0.69 0.2 23.91 / 0.14);
+  /* status colours only: due soon / done */
+  --color-accent: oklch(0.83 0.13 80);
+  --color-accent-dim: oklch(0.83 0.13 80 / 0.14);
+  --color-ok: oklch(0.77 0.12 155);
 
+  --radius-ui: 0.5rem;
   --font-sans: var(--font-geist);
   --font-mono: var(--font-geist-mono);
 
@@ -43,7 +46,7 @@ body {
 }
 
 :focus-visible {
-  outline: 1.5px solid var(--color-accent);
+  outline: 1.5px solid var(--color-muted);
   outline-offset: 2px;
 }
 

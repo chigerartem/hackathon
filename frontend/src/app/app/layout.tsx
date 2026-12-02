@@ -31,7 +31,7 @@ export default async function AppLayout({ children }: LayoutProps<"/app">) {
         <NavLinks inbox={inbox ?? 0} overdue={(open ?? []).length} />
         <div className="mt-5 px-4 flex items-baseline justify-between">
           <span className="font-mono text-[11px] text-faint">people · {wards?.length ?? 0}</span>
-          <Link href="/app/wards/new" className="font-mono text-[11px] text-faint hover:text-accent">
+          <Link href="/app/wards/new" className="font-mono text-[11px] text-faint hover:text-fg">
             + add
           </Link>
         </div>
@@ -39,7 +39,7 @@ export default async function AppLayout({ children }: LayoutProps<"/app">) {
         <div className="mt-auto border-t border-line px-4 py-3 flex items-center justify-between">
           <span className="font-mono text-[11px] text-faint">{sandbox ? "demo sandbox" : user.email}</span>
           <form action="/reset" method="post">
-            <button className="font-mono text-[11px] text-faint hover:text-accent cursor-pointer" title="Start again with fresh example data">
+            <button className="font-mono text-[11px] text-faint hover:text-fg cursor-pointer" title="Start again with fresh example data">
               reset
             </button>
           </form>

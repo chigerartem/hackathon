@@ -19,7 +19,7 @@ export default function WardNav({ wards }: { wards: W[] }) {
             onChange={(e) => setQ(e.target.value)}
             placeholder="filter"
             aria-label="Filter people"
-            className="w-full h-7 rounded bg-transparent border border-line px-2 font-mono text-[12px] placeholder:text-faint outline-none focus:border-line-strong"
+            className="w-full h-7 rounded-lg bg-transparent border border-line px-2 font-mono text-[12px] placeholder:text-faint outline-none focus:border-line-strong"
           />
         </div>
       )}
@@ -30,7 +30,7 @@ export default function WardNav({ wards }: { wards: W[] }) {
             <li key={w.id}>
               <Link
                 href={`/app/wards/${w.id}`}
-                className={`flex items-center gap-2 rounded px-2 h-7 text-[13px] transition-colors ${active ? "bg-raise text-fg" : "text-muted hover:text-fg"}`}
+                className={`flex items-center gap-2 rounded-lg px-2 h-7 text-[13px] transition-colors ${active ? "bg-raise text-fg" : "text-muted hover:text-fg"}`}
               >
                 <span className={`size-1.5 rounded-full shrink-0 ${w.overdue ? "bg-danger" : "bg-line-strong"}`} aria-hidden />
                 <span className="flex-1 truncate">{w.name}</span>

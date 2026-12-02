@@ -18,7 +18,7 @@ export default function NavLinks({ inbox, overdue }: { inbox: number; overdue: n
           <Link
             key={href}
             href={href}
-            className={`flex items-center justify-between rounded px-2 h-7 text-[13px] transition-colors ${active ? "bg-raise text-fg" : "text-muted hover:text-fg"}`}
+            className={`flex items-center justify-between rounded-lg px-2 h-7 text-[13px] transition-colors ${active ? "bg-raise text-fg" : "text-muted hover:text-fg"}`}
           >
             {label}
             {badge}

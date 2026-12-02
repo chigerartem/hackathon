@@ -4,8 +4,8 @@ export function Mark({ className = "size-5" }: { className?: string }) {
     <svg viewBox="0 0 20 20" className={className} aria-hidden>
       <path d="M5 14.5 10 5l5 9.5" fill="none" stroke="var(--color-line-strong)" strokeWidth="1.2" />
       <path d="M5 14.5h10" fill="none" stroke="var(--color-line-strong)" strokeWidth="1.2" />
-      <circle cx="10" cy="5" r="2.4" fill="var(--color-accent)" />
-      <circle cx="5" cy="14.5" r="2" fill="var(--color-fg)" />
+      <circle cx="10" cy="5" r="2.4" fill="var(--color-fg)" />
+      <circle cx="5" cy="14.5" r="2" fill="var(--color-muted)" />
       <circle cx="15" cy="14.5" r="2" fill="var(--color-muted)" />
     </svg>
   );

@@ -66,14 +66,14 @@ export default async function DocumentPage({ params }: PageProps<"/app/documents
             <form action={assignDocument} className="mt-5 flex items-center gap-2">
               <input type="hidden" name="document_id" value={doc.id} />
               <span className="font-mono text-[11px] text-accent">file under</span>
-              <select name="ward_id" className="flex-1 h-8 rounded border border-line bg-panel px-2 text-[13px]">
+              <select name="ward_id" className="flex-1 h-8 rounded-lg border border-line bg-panel px-2 text-[13px]">
                 {(wards ?? []).map((w) => (
                   <option key={w.id} value={w.id}>
                     {w.last_name}, {w.first_name}
                   </option>
                 ))}
               </select>
-              <button className="h-8 px-3 rounded bg-fg text-bg text-[12px] cursor-pointer">File</button>
+              <button className="h-8 px-3 rounded-lg bg-fg text-bg text-[12px] cursor-pointer">File</button>
             </form>
           )}
 
@@ -134,7 +134,7 @@ export default async function DocumentPage({ params }: PageProps<"/app/documents
           <div className="h-9 shrink-0 flex items-center justify-between px-4 border-b border-line font-mono text-[11px] text-faint">
             <span>original{doc.size_bytes ? ` · ${fileSize(doc.size_bytes)}` : ""}</span>
             {url && (
-              <a href={url} target="_blank" rel="noreferrer" className="hover:text-accent">
+              <a href={url} target="_blank" rel="noreferrer" className="hover:text-fg">
                 open ↗
               </a>
             )}

@@ -19,7 +19,7 @@ export default function EventToggle({ id, done }: { id: string; done: boolean })
         })
       }
       className={`mt-1 size-3.5 rounded-[3px] border grid place-items-center transition-colors cursor-pointer ${
-        value ? "bg-ok border-ok text-bg" : "border-line-strong hover:border-accent"
+        value ? "bg-ok border-ok text-bg" : "border-line-strong hover:border-muted"
       }`}
     >
       {value && (

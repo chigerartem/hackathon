@@ -36,7 +36,7 @@ export function EventList({ events, wardNames, empty = "nothing due" }: { events
                 {e.document_id && (
                   <>
                     {" · "}
-                    <Link href={`/app/documents/${e.document_id}`} className="hover:text-accent">
+                    <Link href={`/app/documents/${e.document_id}`} className="hover:text-fg">
                       ↗ letter
                     </Link>
                   </>
@@ -60,7 +60,7 @@ export function DocList({ docs, wardNames, empty = "no letters yet" }: { docs: D
             <Glyph kind="doc" className="size-3 mt-1" color={d.status === "failed" ? "var(--color-danger)" : d.action_required ? "var(--color-accent)" : "var(--color-faint)"} />
             <span className="font-mono text-[12px] leading-5 text-faint">{fmtDate(d.document_date ?? d.created_at, { day: "2-digit", month: "short", year: "2-digit" })}</span>
             <span className="min-w-0 leading-5">
-              <span className="block text-[13px] truncate group-hover:text-accent transition-colors">
+              <span className="block text-[13px] truncate group-hover:text-fg transition-colors">
                 {d.status === "processing" ? `reading ${d.file_name}…` : d.status === "failed" ? `${d.file_name} · failed` : d.title ?? d.file_name}
               </span>
               <span className="block font-mono text-[11px] text-faint truncate">

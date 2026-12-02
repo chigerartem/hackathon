@@ -28,11 +28,11 @@ export default async function MapPage() {
           <p className="text-[15px]">No people yet.</p>
           <p className="mt-2 text-muted">Add the people you look after, or load the example caseload of 15 fictional wards.</p>
           <div className="mt-6 flex justify-center gap-2">
-            <Link href="/app/wards/new" className="h-8 px-3 grid place-items-center rounded border border-line-strong text-[13px] hover:border-accent">
+            <Link href="/app/wards/new" className="h-8 px-3 grid place-items-center rounded-lg border border-line-strong text-[13px] hover:border-muted">
               Add a person
             </Link>
             <form action={loadExampleCaseload}>
-              <button className="h-8 px-3 rounded bg-fg text-bg text-[13px] cursor-pointer">Load example</button>
+              <button className="h-8 px-3 rounded-lg bg-fg text-bg text-[13px] cursor-pointer">Load example</button>
             </form>
           </div>
         </div>
@@ -69,7 +69,7 @@ export default async function MapPage() {
             </section>
           )}
           <section>
-            <Heading action={<Link href="/app/deadlines" className="font-mono text-[11px] text-faint hover:text-accent">all →</Link>}>
+            <Heading action={<Link href="/app/deadlines" className="font-mono text-[11px] text-faint hover:text-fg">all →</Link>}>
               next 3 weeks · {soon.length}
             </Heading>
             <EventList events={soon} wardNames={names} empty="nothing due in 3 weeks" />

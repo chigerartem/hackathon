@@ -97,16 +97,16 @@ export default async function WardPage({ params, searchParams }: PageProps<"/app
           <>
             <form action={addEvent} className="flex flex-wrap items-center gap-2 pb-4">
               <input type="hidden" name="ward_id" value={id} />
-              <input name="title" required placeholder="add a date by hand" className="flex-1 min-w-52 h-8 rounded border border-line bg-transparent px-2.5 text-[13px] placeholder:text-faint outline-none focus:border-line-strong" />
-              <input name="due_date" type="date" required className="h-8 rounded border border-line bg-transparent px-2 font-mono text-[12px] outline-none focus:border-line-strong" />
-              <select name="kind" className="h-8 rounded border border-line bg-panel px-2 text-[12px]">
+              <input name="title" required placeholder="add a date by hand" className="flex-1 min-w-52 h-8 rounded-lg border border-line bg-transparent px-2.5 text-[13px] placeholder:text-faint outline-none focus:border-line-strong" />
+              <input name="due_date" type="date" required className="h-8 rounded-lg border border-line bg-transparent px-2 font-mono text-[12px] outline-none focus:border-line-strong" />
+              <select name="kind" className="h-8 rounded-lg border border-line bg-panel px-2 text-[12px]">
                 <option value="deadline">deadline</option>
                 <option value="appointment">appointment</option>
                 <option value="hearing">hearing</option>
                 <option value="payment">payment</option>
                 <option value="renewal">renewal</option>
               </select>
-              <button className="h-8 px-3 rounded bg-fg text-bg text-[12px] cursor-pointer">Add</button>
+              <button className="h-8 px-3 rounded-lg bg-fg text-bg text-[12px] cursor-pointer">Add</button>
             </form>
             <Heading>open · {open.length}</Heading>
             <EventList events={open} empty="no open dates" />

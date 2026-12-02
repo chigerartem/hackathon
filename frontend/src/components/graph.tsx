@@ -30,7 +30,7 @@ const COLOR = {
 };
 
 function radius(n: SimNode) {
-  if (n.kind === "self") return 7;
+  if (n.kind === "self") return 8;
   if (n.kind === "ward") return 4.5 + Math.min(4, Math.sqrt(n.degree) * 0.9);
   if (n.kind === "org") return 2.5 + Math.min(5, Math.sqrt(n.degree) * 1.1);
   if (n.kind === "event") return 3.2;
@@ -39,7 +39,7 @@ function radius(n: SimNode) {
 
 function fill(n: SimNode) {
   if (n.kind === "event") return n.status === "overdue" ? COLOR.danger : n.status === "soon" ? COLOR.accent : n.status === "done" ? COLOR.ok : COLOR.muted;
-  if (n.kind === "self") return COLOR.accent;
+  if (n.kind === "self") return COLOR.fg;
   if (n.kind === "ward") return COLOR.fg;
   if (n.kind === "org") return COLOR.bg;
   if (n.kind === "doc") return n.status === "action" ? COLOR.accent : COLOR.faint;
@@ -193,7 +193,7 @@ export default function Graph({ nodes, links, height = 560, legend = true }: { n
                 y1={l.source.y}
                 x2={l.target.x}
                 y2={l.target.y}
-                stroke={on ? COLOR.accent : COLOR.line}
+                stroke={on ? COLOR.fg : COLOR.line}
                 strokeOpacity={focus && !on ? 0.25 : on ? 0.9 : 0.75}
                 strokeWidth={(on ? 1.3 : 0.8) / Math.sqrt(view.k)}
               />
@@ -244,7 +244,7 @@ export default function Graph({ nodes, links, height = 560, legend = true }: { n
       </svg>
 
       {hovered && (
-        <div className="pointer-events-none absolute left-4 bottom-4 max-w-sm rounded-md border border-line bg-panel/95 px-3 py-2">
+        <div className="pointer-events-none absolute left-4 bottom-4 max-w-sm rounded-lg border border-line bg-panel/95 px-3 py-2">
           <p className="text-[13px] text-fg">{hovered.label}</p>
           {hovered.sub && <p className="mt-0.5 font-mono text-[11px] text-muted">{hovered.sub}</p>}
           <p className="mt-0.5 font-mono text-[11px] text-faint">{(neighbours.get(hovered.id)?.size ?? 0)} connections{hovered.href ? " · click to open" : ""}</p>

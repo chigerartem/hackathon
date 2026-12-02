@@ -28,7 +28,7 @@ export default function WardForm() {
         <div className="grid sm:grid-cols-2 gap-4">
           <label className="block">
             <span className="block text-[13px] font-medium mb-1.5">Lives in</span>
-            <select name="residence" className="w-full h-8 rounded border border-line bg-panel px-2.5 text-[13px]">
+            <select name="residence" className="w-full h-8 rounded-lg border border-line bg-panel px-2.5 text-[13px]">
               <option value="">–</option>
               <option>Own flat</option>
               <option>Assisted living</option>
@@ -61,11 +61,11 @@ export default function WardForm() {
         </fieldset>
         <label className="block">
           <span className="block text-[13px] font-medium mb-1.5">Notes</span>
-          <textarea name="notes" rows={3} className="w-full rounded border border-line bg-transparent px-3 py-2 text-[13px] outline-none focus:border-line-strong" />
+          <textarea name="notes" rows={3} className="w-full rounded-lg border border-line bg-transparent px-3 py-2 text-[13px] outline-none focus:border-line-strong" />
         </label>
       </Group>
-      {state?.error && <p role="alert" className="text-sm text-danger rounded px-3 py-2.5">{state.error}</p>}
-      <button disabled={pending} className="h-8 px-4 rounded bg-fg text-bg text-sm font-medium disabled:opacity-60 cursor-pointer">
+      {state?.error && <p role="alert" className="text-sm text-danger rounded-lg px-3 py-2.5">{state.error}</p>}
+      <button disabled={pending} className="h-8 px-4 rounded-lg bg-fg text-bg text-sm font-medium disabled:opacity-60 cursor-pointer">
         {pending ? "Saving…" : "Add person"}
       </button>
     </form>
@@ -88,7 +88,7 @@ function F({ label, ...p }: { label: string } & React.InputHTMLAttributes<HTMLIn
         {label}
         {p.required && <span className="text-accent"> *</span>}
       </span>
-      <input {...p} className="w-full h-8 rounded border border-line bg-transparent px-3 text-[13px] outline-none focus:border-line-strong" />
+      <input {...p} className="w-full h-8 rounded-lg border border-line bg-transparent px-3 text-[13px] outline-none focus:border-line-strong" />
     </label>
   );
 }
